@@ -1,0 +1,336 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX lithogenetictype: <http://data.bgs.ac.uk/id/Lexicon/LithogeneticType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+lithogenetictype:AEOLD
+    a skos:Concept ;
+    rdfs:label "Aeolian"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Aeolian: sand dunes, loess"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Aeolian"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:CALC
+    a skos:Concept ;
+    rdfs:label "Shallow marine calcareous mudstone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shallow marine calcareous mudstone"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Shallow marine calcareous mudstone"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:CARB
+    a skos:Concept ;
+    rdfs:label "Shallow marine carbonate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shallow marine carbonate: shelves, ramps, includes shallow marine evaporites"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Shallow marine carbonate"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:CLSH
+    a skos:Concept ;
+    rdfs:label "Clastic shoreline"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clastic shoreline: beach, barrier island"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Clastic shoreline"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:DCLST
+    a skos:Concept ;
+    rdfs:label "Deep marine clastic (turbidite deposits)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Deep marine clastic (turbidite deposits)"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Deep marine clastic (turbidite deposits)"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:EXT
+    a skos:Concept ;
+    rdfs:label "Extrusive igneous rocks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Extrusive igneous rocks"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Extrusive igneous rocks"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:FINT
+    a skos:Concept ;
+    rdfs:label "Intrusive magmatism: mainly felsic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Intrusive magmatism: mainly felsic"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Intrusive magmatism: mainly felsic"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:FLAVA
+    a skos:Concept ;
+    rdfs:label "Lavas: felsic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lavas: felsic"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Lavas: felsic"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:FLUV
+    a skos:Concept ;
+    rdfs:label "Alluvial"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Alluvial: alluvial fans, fluviatile"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Alluvial"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:FMINT
+    a skos:Concept ;
+    rdfs:label "Intrusive magmatism: felsic and mafic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Intrusive magmatism: felsic and mafic"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Intrusive magmatism: felsic and mafic"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:GLACI
+    a skos:Concept ;
+    rdfs:label "Glacial"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Glacial"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Glacial"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:IINT
+    a skos:Concept ;
+    rdfs:label "Intrusive magmatism: intermediate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Intrusive magmatism: intermediate"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Intrusive magmatism: intermediate"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:ILAVA
+    a skos:Concept ;
+    rdfs:label "Lavas: intermediate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lavas: intermediate"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Lavas: intermediate"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:INT
+    a skos:Concept ;
+    rdfs:label "Intrusive magmatism"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Intrusive magmatism"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Intrusive magmatism"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:LDE
+    a skos:Concept ;
+    rdfs:label "Lacustrine"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lacustrine, including playa lakes, lagoons, and coastal sabkha evaporites"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Lacustrine"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:MCLST
+    a skos:Concept ;
+    rdfs:label "Shallow marine siliciclastic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shallow marine siliciclastic"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Shallow marine siliciclastic"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:MET
+    a skos:Concept ;
+    rdfs:label "Metamorphic rocks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metamorphic rocks"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Metamorphic rocks"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:METIG
+    a skos:Concept ;
+    rdfs:label "Regional metamorphism: high grade, dominantly intrusive igneous (felsic & mafic) protolith"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Regional metamorphism: high grade, dominantly intrusive igneous (felsic & mafic) protolith"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Regional metamorphism: high grade, dominantly intrusive igneous (felsic & mafic) protolith"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:METOP
+    a skos:Concept ;
+    rdfs:label "Metamorphic overprint"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metamorphic overprint"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Metamorphic overprint"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:METSD
+    a skos:Concept ;
+    rdfs:label "Regional metamorphism: high grade, sedimentary protolith"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Regional metamorphism: high grade, sedimentary protolith"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Regional metamorphism: high grade, sedimentary protolith"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:MINT
+    a skos:Concept ;
+    rdfs:label "Intrusive magmatism: mainly mafic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Intrusive magmatism: mainly mafic"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Intrusive magmatism: mainly mafic"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:MLAVA
+    a skos:Concept ;
+    rdfs:label "Lavas: mafic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lavas: mafic"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Lavas: mafic"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:PARA
+    a skos:Concept ;
+    rdfs:label "Paralic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Paralic: deltaic, estuarine"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Paralic"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:PELG
+    a skos:Concept ;
+    rdfs:label "Pelagic and hemipelagic (suspension deposits)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Pelagic and hemipelagic (suspension deposits), including chalk"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Pelagic and hemipelagic (suspension deposits)"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:RESID
+    a skos:Concept ;
+    rdfs:label "Residual deposits"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Residual deposits"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Residual deposits"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:SED
+    a skos:Concept ;
+    rdfs:label "Sedimentary environments"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sedimentary environments"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Sedimentary environments"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+lithogenetictype:VOLC
+    a skos:Concept ;
+    rdfs:label "Volcaniclastic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Volcaniclastic"@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+    skos:prefLabel "Volcaniclastic"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType>
+    dcterms:created "2010-09-14"^^xsd:date ;
+    dcterms:modified "2026-03-02"^^xsd:date ;
+    skos:hasTopConcept
+        lithogenetictype:AEOLD ,
+        lithogenetictype:CALC ,
+        lithogenetictype:CARB ,
+        lithogenetictype:CLSH ,
+        lithogenetictype:DCLST ,
+        lithogenetictype:EXT ,
+        lithogenetictype:FINT ,
+        lithogenetictype:FLAVA ,
+        lithogenetictype:FLUV ,
+        lithogenetictype:FMINT ,
+        lithogenetictype:GLACI ,
+        lithogenetictype:IINT ,
+        lithogenetictype:ILAVA ,
+        lithogenetictype:INT ,
+        lithogenetictype:LDE ,
+        lithogenetictype:MCLST ,
+        lithogenetictype:MET ,
+        lithogenetictype:METIG ,
+        lithogenetictype:METOP ,
+        lithogenetictype:METSD ,
+        lithogenetictype:MINT ,
+        lithogenetictype:MLAVA ,
+        lithogenetictype:PARA ,
+        lithogenetictype:PELG ,
+        lithogenetictype:RESID ,
+        lithogenetictype:SED ,
+        lithogenetictype:VOLC ;
+.

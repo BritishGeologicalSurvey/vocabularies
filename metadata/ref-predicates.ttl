@@ -22,11 +22,6 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     sh:order "1100" ;
 .
 
-<http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/BGSEMC>
-    a sh:PropertyGroup ;
-    sh:order "1200" ;
-.
-
 <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/BGSGC>
     a sh:PropertyGroup ;
     sh:order "3000" ;
@@ -104,6 +99,12 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     rdfs:comment "This property links a described rock component part with the composite earth material class that it is a component of"@en ;
     owl:inverseOf "http://data.bgs.ac.uk/ref/EarthMaterialClass/hasComponentPart"^^xsd:anyURI ;
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
+.
+
+<http://data.bgs.ac.uk/ref/EarthMaterialClass/qualifierTerm>
+    rdfs:label "qualifier term"@en ;
+    rdfs:comment "A descriptive qualifier in the name of a rock type in the BGS Rock Classification Scheme, such as sandy, foliated or olivine. Qualifiers modify the root rock name; a rock name has up to four."@en ;
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/BGSEMC> ;
 .
 
 <http://data.bgs.ac.uk/ref/EarthMaterialClass/subClassMain>
@@ -294,6 +295,12 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> ;
 .
 
+<http://data.bgs.ac.uk/ref/Lexicon/hasLithology>
+    rdfs:label "has lithology"@en ;
+    rdfs:comment "Links a Lexicon named rock unit, or one of its lithology components, to a rock type in the BGS Rock Classification Scheme that the unit is made of."@en ;
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
+.
+
 <http://data.bgs.ac.uk/ref/Lexicon/hasLithologyComponent>
     rdfs:label "has lithology component"@en ;
     rdfs:comment "Property links to a lithological component of the rock unit"@en ;
@@ -315,6 +322,26 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 <http://data.bgs.ac.uk/ref/Lexicon/hasMapNotation>
     rdfs:label "has map notation"@en ;
     rdfs:comment "The notation used on BGS geological maps and in the map legend, if different to the identifying notation code. In cases where a symbol is used on the BGS map (as for example drift or alluvium) then preferred map code takes the value symb."@en ;
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/hasMapSheetCode>
+    rdfs:label "has map sheet code"@en ;
+    rdfs:comment "The code of a BGS 1:50 000 (formerly 1 inch to the mile) geological map sheet: E (England and Wales), S (Scotland) or NI (Northern Ireland) followed by the sheet number, with E or W for a half sheet, e.g. E99, S76W."@en ;
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/ID> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/hasMapSheetName>
+    rdfs:label "has map sheet name"@en ;
+    rdfs:comment "The name of a BGS 1:50 000 geological map sheet, e.g. Chapel en le Frith."@en ;
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/hasMapSheetOccurrence>
+    rdfs:label "has 1:50 000 map sheet occurrence"@en ;
+    rdfs:comment "Links a Lexicon named rock unit to a record that it appears on a BGS 1:50 000 geological map sheet."@en ;
+    owl:inverseOf "http://data.bgs.ac.uk/ref/Lexicon/isMapSheetOccurrenceOf"^^xsd:anyURI ;
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/EXT> ;
 .
 
 <http://data.bgs.ac.uk/ref/Lexicon/hasObsoleteEquivalent>
@@ -448,6 +475,19 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
 .
 
+<http://data.bgs.ac.uk/ref/Lexicon/isLocallyDominant>
+    rdfs:label "is locally dominant"@en ;
+    rdfs:comment "True if the rock type of this lithology component is locally the dominant lithology of the named rock unit, even if it is not its main lithology overall."@en ;
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/isMapSheetOccurrenceOf>
+    rdfs:label "is 1:50 000 map sheet occurrence of"@en ;
+    rdfs:comment "Links a record of a BGS 1:50 000 geological map sheet appearance to the Lexicon named rock unit that appears on the sheet."@en ;
+    owl:inverseOf "http://data.bgs.ac.uk/ref/Lexicon/hasMapSheetOccurrence"^^xsd:anyURI ;
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
+.
+
 <http://data.bgs.ac.uk/ref/Lexicon/isObsoleteEquivalentInRelationship>
     rdfs:label "is obsolete equivalent in"@en ;
     rdfs:comment "Property links to a relationship between this lexicon entry and one that it is replaced by"@en ;
@@ -459,6 +499,12 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     rdfs:comment "Property links to an equivalent rock unit term that replaced this obsolete term"@en ;
     owl:inverseOf "http://data.bgs.ac.uk/ref/Lexicon/hasObsoleteEquivalent"^^xsd:anyURI ;
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/isPrincipalSource>
+    rdfs:label "is principal source"@en ;
+    rdfs:comment "True if the publication cited by this SourceInfo resource is a principal reference for the definition of the Lexicon named rock unit, false if it is a non-principal reference."@en ;
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/PUB> ;
 .
 
 <http://data.bgs.ac.uk/ref/Lexicon/isSourceInfoFor>
@@ -1337,6 +1383,11 @@ schema:url
     sh:order "2000" ;
 .
 
+<http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/BGSEMC>
+    a sh:PropertyGroup ;
+    sh:order "1200" ;
+.
+
 <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DOC>
     a sh:PropertyGroup ;
     sh:order "500" ;
@@ -1382,14 +1433,14 @@ schema:url
     sh:order "350" ;
 .
 
-<http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC>
-    a sh:PropertyGroup ;
-    sh:order "200" ;
-.
-
 <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/CPT>
     a sh:PropertyGroup ;
     sh:order "10" ;
+.
+
+<http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC>
+    a sh:PropertyGroup ;
+    sh:order "200" ;
 .
 
 <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/EXT>

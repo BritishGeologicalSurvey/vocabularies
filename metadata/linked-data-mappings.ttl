@@ -8,6 +8,34 @@ PREFIX reg: <http://purl.org/linked-data/registry#>
 PREFIX sh: <http://www.w3.org/ns/shacl#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 
+<http://data.bgs.ac.uk/ref/Lexicon/LithologyComponent>
+    a rdfs:Class ;
+    rdfs:label "Lithology components"@en ;
+    dcterms:description "Describes the lithological components of a rock unit in the BGS Lexicon of Named Rock Units"@en ;
+    dcterms:title "BGS Lexicon of Named Rock Units: Lithological Components"@en ;
+    rdfs:comment "One coded lithology of a named rock unit in the BGS Lexicon: a rock type in the BGS Rock Classification Scheme and its amount in the unit (main, subsidiary or trace), and whether it is locally dominant."@en ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/MapSheetOccurrence>
+    a rdfs:Class ;
+    rdfs:label "Lexicon 1:50 000 map sheet occurrence"@en ;
+    rdfs:comment "A BGS 1:50 000 geological map sheet that a named rock unit in the BGS Lexicon appears on, with the code the unit has on that sheet's map where it is recorded."@en ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/SourceInfo>
+    a rdfs:Class ;
+    rdfs:label "Lexicon source information"@en ;
+    dcterms:title "BGS Lexicon of Named Rock Units: Source References"@en ;
+    rdfs:comment "A literature reference cited for a named rock unit in the BGS Lexicon: the bibliographic citation, whether it is a principal reference, and any note on what it is cited for."@en ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/Stratotype>
+    a rdfs:Class ;
+    rdfs:label "Lexicon stratotype"@en ;
+    dcterms:title "BGS Lexicon of Named Rock Units: Stratotypes"@en ;
+    rdfs:comment "A type locality of a named rock unit in the BGS Lexicon: a type section, partial type section, type area or reference section where the unit is defined or illustrated."@en ;
+.
+
 <http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRelation/CLST1>
     rdfs:seeAlso <http://dbpedia.org/resource/Clastic_rock> ;
 .
@@ -21601,12 +21629,6 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     dcterms:title "Lithogenesis types"@en ;
 .
 
-<http://data.bgs.ac.uk/ref/Lexicon/LithologyComponent>
-    rdfs:label "Lithology components"@en ;
-    dcterms:description "Describes the lithological components of a rock unit in the BGS Lexicon of Named Rock Units"@en ;
-    dcterms:title "BGS Lexicon of Named Rock Units: Lithological Components"@en ;
-.
-
 <http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit>
     dcterms:bibliographicCitation "British Geological Survey. [year]. The BGS Lexicon of Named Rock Units [Linked Open Data]. Keyworth, Nottingham. Available from https://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit"@en ;
     dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
@@ -21624,19 +21646,9 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     dcterms:title "BGS Lexicon of Named Rock Units: Unit Shape Types"@en ;
 .
 
-<http://data.bgs.ac.uk/ref/Lexicon/SourceInfo>
-    rdfs:label "Lexicon source information"@en ;
-    dcterms:title "BGS Lexicon of Named Rock Units: Source References"@en ;
-.
-
 <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope>
     rdfs:label "Lexicon spatial scopes"@en ;
     dcterms:title "BGS Lexicon of Named Rock Units: Spatial Scope of Definitions"@en ;
-.
-
-<http://data.bgs.ac.uk/ref/Lexicon/Stratotype>
-    rdfs:label "Lexicon stratotype"@en ;
-    dcterms:title "BGS Lexicon of Named Rock Units: Stratotypes"@en ;
 .
 
 <http://data.bgs.ac.uk/ref/Lexicon/StratotypeType>
@@ -21681,6 +21693,10 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> ;
 .
 
+<http://data.bgs.ac.uk/ref/Lexicon/hasLithology>
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
+.
+
 <http://data.bgs.ac.uk/ref/Lexicon/hasLithologyComponent>
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
 .
@@ -21691,6 +21707,22 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 
 <http://data.bgs.ac.uk/ref/Lexicon/hasLowerBoundaryDefinition>
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/hasMapNotation>
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/hasMapSheetCode>
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/ID> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/hasMapSheetName>
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/hasMapSheetOccurrence>
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/EXT> ;
 .
 
 <http://data.bgs.ac.uk/ref/Lexicon/hasObsoleteEquivalent>
@@ -21765,12 +21797,24 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
 .
 
+<http://data.bgs.ac.uk/ref/Lexicon/isLocallyDominant>
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/isMapSheetOccurrenceOf>
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
+.
+
 <http://data.bgs.ac.uk/ref/Lexicon/isObsoleteEquivalentInRelationship>
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
 .
 
 <http://data.bgs.ac.uk/ref/Lexicon/isObsoleteEquivalentOf>
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/isPrincipalSource>
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/PUB> ;
 .
 
 <http://data.bgs.ac.uk/ref/Lexicon/isSourceInfoFor>
@@ -22065,11 +22109,6 @@ rdf:type
 rdf:value
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> ;
     sh:order "3000" ;
-.
-
-rdfs:Class
-    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/CPT> ;
-    sh:order "2000" ;
 .
 
 rdfs:Resource
@@ -22407,6 +22446,11 @@ foaf:topic
     sh:order "550" ;
 .
 
+rdfs:Class
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/CPT> ;
+    sh:order "2000" ;
+.
+
 <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/LIC>
     a sh:PropertyGroup ;
     sh:order "2000" ;
@@ -22432,24 +22476,24 @@ foaf:topic
     sh:order "350" ;
 .
 
-<http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC>
-    a sh:PropertyGroup ;
-    sh:order "200" ;
-.
-
-<http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL>
-    a sh:PropertyGroup ;
-    sh:order "600" ;
-.
-
 <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/CPT>
     a sh:PropertyGroup ;
     sh:order "10" ;
 .
 
+<http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC>
+    a sh:PropertyGroup ;
+    sh:order "200" ;
+.
+
 <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/EXT>
     a sh:PropertyGroup ;
     sh:order "300" ;
+.
+
+<http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL>
+    a sh:PropertyGroup ;
+    sh:order "600" ;
 .
 
 <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/HIER>

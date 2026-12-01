@@ -1,0 +1,48 @@
+PREFIX componentrank: <http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+componentrank:M
+    a skos:Concept ;
+    rdfs:label "Main"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The component is a main constituent of the composite lithology."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> ;
+    skos:prefLabel "Main"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> ;
+.
+
+componentrank:S
+    a skos:Concept ;
+    rdfs:label "Subsidiary"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The component is a subsidiary constituent of the composite lithology."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> ;
+    skos:prefLabel "Subsidiary"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> ;
+.
+
+componentrank:T
+    a skos:Concept ;
+    rdfs:label "Trace"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The component is a trace constituent of the composite lithology."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> ;
+    skos:prefLabel "Trace"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> ;
+.
+
+<http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank>
+    dcterms:created "2004-01-06"^^xsd:date ;
+    dcterms:modified "2019-03-14"^^xsd:date ;
+    skos:hasTopConcept
+        componentrank:M ,
+        componentrank:S ,
+        componentrank:T ;
+.

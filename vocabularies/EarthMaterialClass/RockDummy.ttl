@@ -70,6 +70,7 @@ rockdummy:WATRS
     dcterms:source "http://data.bgs.ac.uk/ref/EarthMaterialClass/RockDummy"^^xsd:anyURI ;
     reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
     owl:sameAs <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/WATRS> ;
+    skos:altLabel "Water, sea"@en ;
     skos:definition "Water, sea"@en ;
     skos:inScheme <http://data.bgs.ac.uk/ref/EarthMaterialClass/RockDummy> ;
     skos:notation "WATRS"@en ;
@@ -79,7 +80,7 @@ rockdummy:WATRS
 
 <http://data.bgs.ac.uk/ref/EarthMaterialClass/RockDummy>
     dcterms:created "2005-02-16"^^xsd:date ;
-    dcterms:modified "2009-05-05"^^xsd:date ;
+    dcterms:modified "2018-08-24"^^xsd:date ;
     skos:hasTopConcept
         rockdummy:NOCO ,
         rockdummy:OPHO ,

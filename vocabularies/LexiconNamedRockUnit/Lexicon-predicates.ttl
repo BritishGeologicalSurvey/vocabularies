@@ -33,6 +33,10 @@ PREFIX sh: <http://www.w3.org/ns/shacl#>
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> ;
 .
 
+<http://data.bgs.ac.uk/ref/Lexicon/hasLithology>
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
+.
+
 <http://data.bgs.ac.uk/ref/Lexicon/hasLithologyComponent>
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
 .
@@ -43,6 +47,22 @@ PREFIX sh: <http://www.w3.org/ns/shacl#>
 
 <http://data.bgs.ac.uk/ref/Lexicon/hasLowerBoundaryDefinition>
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/hasMapNotation>
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/hasMapSheetCode>
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/ID> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/hasMapSheetName>
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/hasMapSheetOccurrence>
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/EXT> ;
 .
 
 <http://data.bgs.ac.uk/ref/Lexicon/hasObsoleteEquivalent>
@@ -117,12 +137,24 @@ PREFIX sh: <http://www.w3.org/ns/shacl#>
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
 .
 
+<http://data.bgs.ac.uk/ref/Lexicon/isLocallyDominant>
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/isMapSheetOccurrenceOf>
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
+.
+
 <http://data.bgs.ac.uk/ref/Lexicon/isObsoleteEquivalentInRelationship>
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
 .
 
 <http://data.bgs.ac.uk/ref/Lexicon/isObsoleteEquivalentOf>
     sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/isPrincipalSource>
+    sh:group <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/PUB> ;
 .
 
 <http://data.bgs.ac.uk/ref/Lexicon/isSourceInfoFor>

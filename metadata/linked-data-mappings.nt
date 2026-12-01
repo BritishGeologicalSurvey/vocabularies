@@ -7392,7 +7392,12 @@
 <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> <http://www.w3.org/2000/01/rdf-schema#label> "Lithogenesis types"@en .
 <http://data.bgs.ac.uk/ref/Lexicon/LithologyComponent> <http://purl.org/dc/terms/description> "Describes the lithological components of a rock unit in the BGS Lexicon of Named Rock Units"@en .
 <http://data.bgs.ac.uk/ref/Lexicon/LithologyComponent> <http://purl.org/dc/terms/title> "BGS Lexicon of Named Rock Units: Lithological Components"@en .
+<http://data.bgs.ac.uk/ref/Lexicon/LithologyComponent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+<http://data.bgs.ac.uk/ref/Lexicon/LithologyComponent> <http://www.w3.org/2000/01/rdf-schema#comment> "One coded lithology of a named rock unit in the BGS Lexicon: a rock type in the BGS Rock Classification Scheme and its amount in the unit (main, subsidiary or trace), and whether it is locally dominant."@en .
 <http://data.bgs.ac.uk/ref/Lexicon/LithologyComponent> <http://www.w3.org/2000/01/rdf-schema#label> "Lithology components"@en .
+<http://data.bgs.ac.uk/ref/Lexicon/MapSheetOccurrence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+<http://data.bgs.ac.uk/ref/Lexicon/MapSheetOccurrence> <http://www.w3.org/2000/01/rdf-schema#comment> "A BGS 1:50 000 geological map sheet that a named rock unit in the BGS Lexicon appears on, with the code the unit has on that sheet's map where it is recorded."@en .
+<http://data.bgs.ac.uk/ref/Lexicon/MapSheetOccurrence> <http://www.w3.org/2000/01/rdf-schema#label> "Lexicon 1:50 000 map sheet occurrence"@en .
 <http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit> <http://purl.org/dc/terms/bibliographicCitation> "British Geological Survey. [year]. The BGS Lexicon of Named Rock Units [Linked Open Data]. Keyworth, Nottingham. Available from https://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit"@en .
 <http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
 <http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit"@en .
@@ -7405,10 +7410,14 @@
 <http://data.bgs.ac.uk/ref/Lexicon/ShapeType> <http://purl.org/dc/terms/title> "BGS Lexicon of Named Rock Units: Unit Shape Types"@en .
 <http://data.bgs.ac.uk/ref/Lexicon/ShapeType> <http://www.w3.org/2000/01/rdf-schema#label> "Lexicon unit shape types"@en .
 <http://data.bgs.ac.uk/ref/Lexicon/SourceInfo> <http://purl.org/dc/terms/title> "BGS Lexicon of Named Rock Units: Source References"@en .
+<http://data.bgs.ac.uk/ref/Lexicon/SourceInfo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+<http://data.bgs.ac.uk/ref/Lexicon/SourceInfo> <http://www.w3.org/2000/01/rdf-schema#comment> "A literature reference cited for a named rock unit in the BGS Lexicon: the bibliographic citation, whether it is a principal reference, and any note on what it is cited for."@en .
 <http://data.bgs.ac.uk/ref/Lexicon/SourceInfo> <http://www.w3.org/2000/01/rdf-schema#label> "Lexicon source information"@en .
 <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> <http://purl.org/dc/terms/title> "BGS Lexicon of Named Rock Units: Spatial Scope of Definitions"@en .
 <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> <http://www.w3.org/2000/01/rdf-schema#label> "Lexicon spatial scopes"@en .
 <http://data.bgs.ac.uk/ref/Lexicon/Stratotype> <http://purl.org/dc/terms/title> "BGS Lexicon of Named Rock Units: Stratotypes"@en .
+<http://data.bgs.ac.uk/ref/Lexicon/Stratotype> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Class> .
+<http://data.bgs.ac.uk/ref/Lexicon/Stratotype> <http://www.w3.org/2000/01/rdf-schema#comment> "A type locality of a named rock unit in the BGS Lexicon: a type section, partial type section, type area or reference section where the unit is defined or illustrated."@en .
 <http://data.bgs.ac.uk/ref/Lexicon/Stratotype> <http://www.w3.org/2000/01/rdf-schema#label> "Lexicon stratotype"@en .
 <http://data.bgs.ac.uk/ref/Lexicon/StratotypeType> <http://purl.org/dc/terms/title> "BGS Lexicon of Named Rock Units: Stratotype Types"@en .
 <http://data.bgs.ac.uk/ref/Lexicon/StratotypeType> <http://www.w3.org/2000/01/rdf-schema#label> "Lexicon Stratotype types"@en .
@@ -7422,9 +7431,14 @@
 <http://data.bgs.ac.uk/ref/Lexicon/hasLateralEquivalentRelationship> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> .
 <http://data.bgs.ac.uk/ref/Lexicon/hasLithogenesis> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> .
 <http://data.bgs.ac.uk/ref/Lexicon/hasLithogenesisDescription> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> .
+<http://data.bgs.ac.uk/ref/Lexicon/hasLithology> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> .
 <http://data.bgs.ac.uk/ref/Lexicon/hasLithologyComponent> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> .
 <http://data.bgs.ac.uk/ref/Lexicon/hasLithologyDescription> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> .
 <http://data.bgs.ac.uk/ref/Lexicon/hasLowerBoundaryDefinition> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> .
+<http://data.bgs.ac.uk/ref/Lexicon/hasMapNotation> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> .
+<http://data.bgs.ac.uk/ref/Lexicon/hasMapSheetCode> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/ID> .
+<http://data.bgs.ac.uk/ref/Lexicon/hasMapSheetName> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> .
+<http://data.bgs.ac.uk/ref/Lexicon/hasMapSheetOccurrence> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/EXT> .
 <http://data.bgs.ac.uk/ref/Lexicon/hasObsoleteEquivalent> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> .
 <http://data.bgs.ac.uk/ref/Lexicon/hasObsoleteEquivalentRelationship> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> .
 <http://data.bgs.ac.uk/ref/Lexicon/hasOldestAge> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/AGE> .
@@ -7443,8 +7457,11 @@
 <http://data.bgs.ac.uk/ref/Lexicon/hasYoungestAge> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/AGE> .
 <http://data.bgs.ac.uk/ref/Lexicon/hasYoungestAgeValue> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/AGE> .
 <http://data.bgs.ac.uk/ref/Lexicon/isLateralEquivalentInRelationship> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> .
+<http://data.bgs.ac.uk/ref/Lexicon/isLocallyDominant> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/DESC> .
+<http://data.bgs.ac.uk/ref/Lexicon/isMapSheetOccurrenceOf> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> .
 <http://data.bgs.ac.uk/ref/Lexicon/isObsoleteEquivalentInRelationship> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> .
 <http://data.bgs.ac.uk/ref/Lexicon/isObsoleteEquivalentOf> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> .
+<http://data.bgs.ac.uk/ref/Lexicon/isPrincipalSource> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/PUB> .
 <http://data.bgs.ac.uk/ref/Lexicon/isSourceInfoFor> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/PUB> .
 <http://data.bgs.ac.uk/ref/Lexicon/isSourceInfoType> <http://www.w3.org/2000/01/rdf-schema#label> "has reference source info type"@en .
 <http://data.bgs.ac.uk/ref/Lexicon/isTypeLocalityFor> <http://www.w3.org/ns/shacl#group> <http://data.bgs.ac.uk/id/LinkedDataPredicateGroup/REL> .

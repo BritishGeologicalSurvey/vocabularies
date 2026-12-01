@@ -1,0 +1,30 @@
+<http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> <http://purl.org/dc/terms/created> "2004-01-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> <http://purl.org/dc/terms/modified> "2019-03-14"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/M> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/S> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/T> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/S> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/T> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/M> <http://www.w3.org/2000/01/rdf-schema#label> "Main"@en .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/S> <http://www.w3.org/2000/01/rdf-schema#label> "Subsidiary"@en .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/T> <http://www.w3.org/2000/01/rdf-schema#label> "Trace"@en .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/M> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/S> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/T> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/M> <http://www.w3.org/2004/02/skos/core#definition> "The component is a main constituent of the composite lithology."@en .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/S> <http://www.w3.org/2004/02/skos/core#definition> "The component is a subsidiary constituent of the composite lithology."@en .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/T> <http://www.w3.org/2004/02/skos/core#definition> "The component is a trace constituent of the composite lithology."@en .
+<http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/M> .
+<http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/S> .
+<http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/T> .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/M> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/S> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/T> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/M> <http://www.w3.org/2004/02/skos/core#prefLabel> "Main"@en .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/S> <http://www.w3.org/2004/02/skos/core#prefLabel> "Subsidiary"@en .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/T> <http://www.w3.org/2004/02/skos/core#prefLabel> "Trace"@en .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/M> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/S> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> .
+<http://data.bgs.ac.uk/id/EarthMaterialClass/ComponentRank/T> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> .
+

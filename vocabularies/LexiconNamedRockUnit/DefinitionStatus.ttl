@@ -1,0 +1,72 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX definitionstatus: <http://data.bgs.ac.uk/id/Lexicon/DefinitionStatus/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+definitionstatus:FULL
+    a skos:Concept ;
+    rdfs:label "Full"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Full definition is essentially a short article describing the unit. The aspiration is that all Lexicon entries at member rank (or equivalent) and higher should eventually have a full definition."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus> ;
+    skos:prefLabel "Full"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus> ;
+.
+
+definitionstatus:FULLPR
+    a skos:Concept ;
+    rdfs:label "Full, pending ratification"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Full, Pending Ratification refers to entries that have been upgraded to Full status and are awaiting checking and signoff by an appropriate stratigraphical expert."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus> ;
+    skos:prefLabel "Full, pending ratification"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus> ;
+.
+
+definitionstatus:FULLWR
+    a skos:Concept ;
+    rdfs:label "Full, without ratification"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Full, Without Ratification refers to entries that have been upgraded to Full status, but no appropriate stratigraphical expert is available to check and sign them off."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus> ;
+    skos:prefLabel "Full, without ratification"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus> ;
+.
+
+definitionstatus:INDEX
+    a skos:Concept ;
+    rdfs:label "Index Level"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Index Level definition is little more than a place-holder with minimal information including name, rank and Lexicon code. New definitions are created at index level. Entries at bed rank and equivalent are unlikely to progress beyond index level, with the exception of certain economically important coal seams and widely-mappable marine bands for which it may be desirable to have more complete descriptions."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus> ;
+    skos:prefLabel "Index Level"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus> ;
+.
+
+definitionstatus:PNDUPG
+    a skos:Concept ;
+    rdfs:label "Pending Upgrade"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Pending Upgrade refers to entries that are awaiting upgrade to Full status. The aspiration is that all Lexicon entries at member rank (or equivalent) and higher should eventually have a full definition."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus> ;
+    skos:prefLabel "Pending Upgrade"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus>
+    dcterms:created "2008-02-05"^^xsd:date ;
+    dcterms:modified "2019-01-31"^^xsd:date ;
+    skos:hasTopConcept
+        definitionstatus:FULL ,
+        definitionstatus:FULLPR ,
+        definitionstatus:FULLWR ,
+        definitionstatus:INDEX ,
+        definitionstatus:PNDUPG ;
+.
