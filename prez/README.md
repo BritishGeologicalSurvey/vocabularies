@@ -2,7 +2,7 @@
 
 Generated nightly by `tools/build_kg.py` in triples-ql-views from the files in this repository. **Do not edit by hand.**
 
-Catalogue: <http://data.bgs.ac.uk/ref/BGSVocabularies> BGS Vocabularies ([`catalogue.ttl`](catalogue.ttl), version 2026-12-03T10:30:59Z)
+Catalogue: <http://data.bgs.ac.uk/ref/BGSVocabularies> BGS Vocabularies ([`catalogue.ttl`](catalogue.ttl), version 2026-12-03T15:20:42Z)
 
 | Vocabulary | Concept scheme (named graph) | Concepts | Triples | Version |
 |:--|:--|--:|--:|:--|
@@ -28,10 +28,13 @@ Catalogue: <http://data.bgs.ac.uk/ref/BGSVocabularies> BGS Vocabularies ([`catal
 | [BeddingSurfaceStructure](vocabs/BeddingSurfaceStructure.ttl) | <http://data.bgs.ac.uk/ref/BeddingSurfaceStructure> | 21 | 182 | 2026-11-03T11:14:26Z |
 | [BoreholeMaterialType](vocabs/BoreholeMaterialType.ttl) | <http://data.bgs.ac.uk/ref/BoreholeMaterialType> | 20 | 174 | 2026-11-03T11:14:26Z |
 
+| Spatial dataset | Dataset (named graph) | Features | Triples | Version |
+|:--|:--|--:|--:|:--|
+| [BGS Geology 1:625 000](datasets/625kGeologyMap.ttl) | <http://data.bgs.ac.uk/ref/625KGeologyMap> | 17249 | 306137 | 2026-12-03T15:20:42Z |
+
 | Other dataset | Named graph | Triples | Version |
 |:--|:--|--:|:--|
-| [BGS discovery metadata (data holdings)](graphs/DiscoveryMetadata.ttl) | <http://data.bgs.ac.uk/ref/DiscoveryMetadata> | 8016 | 2026-12-01T16:25:00Z |
-| [BGS Geology 1:625 000 map units](graphs/625kGeologyMap.ttl) | <http://data.bgs.ac.uk/ref/625KGeologyMap> | 237119 | 2026-11-03T11:14:26Z |
+| [BGS discovery metadata (data holdings)](graphs/DiscoveryMetadata.ttl) | <http://data.bgs.ac.uk/ref/DiscoveryMetadata> | 8022 | 2026-12-03T15:20:42Z |
 | [Registry statuses (AGLDWG)](graphs/RegistryStatuses.ttl) | <http://data.bgs.ac.uk/ref/reg-statuses> | 167 | 2026-11-03T11:14:26Z |
 
 Labels: [`background/labels.ttl`](background/labels.ttl) (8224 triples), loaded into the `http://background` graph.

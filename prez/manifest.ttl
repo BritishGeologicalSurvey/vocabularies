@@ -16,14 +16,20 @@ PREFIX schema: <https://schema.org/>
             schema:name "Catalogue" ;
         ] ,
         [
+            prof:hasArtifact
+                [
+                    owl:versionInfo "2026-12-03T15:20:42Z" ;
+                    schema:contentLocation "datasets/625kGeologyMap.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/625KGeologyMap> ;
+                ] ;
+            prof:hasRole mrr:ResourceData ;
+            schema:description "GeoSPARQL feature collections served by Prez's OGC API - Features, one dcat:Dataset per file, loaded into a named graph named after it" ;
+            schema:name "Spatial datasets" ;
+        ] ,
+        [
             prof:hasArtifact 
                 [
-                    owl:versionInfo "2026-11-03T11:14:26Z" ;
-                    schema:contentLocation "graphs/625kGeologyMap.ttl" ;
-                    schema:mainEntity <http://data.bgs.ac.uk/ref/625KGeologyMap> ;
-                ] ,
-                [
-                    owl:versionInfo "2026-12-01T16:25:00Z" ;
+                    owl:versionInfo "2026-12-03T15:20:42Z" ;
                     schema:contentLocation "graphs/DiscoveryMetadata.ttl" ;
                     schema:mainEntity <http://data.bgs.ac.uk/ref/DiscoveryMetadata> ;
                 ] ,
