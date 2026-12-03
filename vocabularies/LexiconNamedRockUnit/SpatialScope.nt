@@ -1,0 +1,39 @@
+<http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> <http://purl.org/dc/terms/created> "2008-02-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> <http://purl.org/dc/terms/modified> "2019-01-31"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/GENRAL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Lexicon/SpatialScope"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/LOCAL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Lexicon/SpatialScope"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/UNIVRS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Lexicon/SpatialScope"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/WIDER> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Lexicon/SpatialScope"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/GENRAL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/LOCAL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/UNIVRS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/WIDER> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/GENRAL> <http://www.w3.org/2000/01/rdf-schema#label> "General Scope"@en .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/LOCAL> <http://www.w3.org/2000/01/rdf-schema#label> "Local Scope"@en .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/UNIVRS> <http://www.w3.org/2000/01/rdf-schema#label> "Universal Scope"@en .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/WIDER> <http://www.w3.org/2000/01/rdf-schema#label> "Wider Scope than UK"@en .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/GENRAL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/LOCAL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/UNIVRS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/WIDER> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/GENRAL> <http://www.w3.org/2004/02/skos/core#definition> "General Scope means the definition applies to the whole outcrop of the unit, onshore and offshore. General scope is used where the definition is used nationwide, whether the rock unit is widespread or restricted to a small area. General scope could be applied to the definition of a unit seen in a single outcrop if it were considered unlikely that the definition will be modified as new areas are surveyed; the definition is considered to have \"general\" or \"national\" validity."@en .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/LOCAL> <http://www.w3.org/2004/02/skos/core#definition> "Local Scope means the definition, and in particular the description of lithology, applies only to part of the outcrop. A definition with local scope is based on description of the unit in a relatively restricted area, although the unit itself may have a wide area of outcrop."@en .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/UNIVRS> <http://www.w3.org/2004/02/skos/core#definition> "Universal Scope means the definition applies to the whole unit in the United Kingdom at outcrop and subcrop, onshore and offshore."@en .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/WIDER> <http://www.w3.org/2004/02/skos/core#definition> "Wider Scope than UK is used rarely for definitions recognised as having wider validity than the UK. Relatively few definitions will be considered for this status, but the option remains available."@en .
+<http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Lexicon/SpatialScope/GENRAL> .
+<http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Lexicon/SpatialScope/LOCAL> .
+<http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Lexicon/SpatialScope/UNIVRS> .
+<http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Lexicon/SpatialScope/WIDER> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/GENRAL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/LOCAL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/UNIVRS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/WIDER> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/GENRAL> <http://www.w3.org/2004/02/skos/core#prefLabel> "General Scope"@en .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/LOCAL> <http://www.w3.org/2004/02/skos/core#prefLabel> "Local Scope"@en .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/UNIVRS> <http://www.w3.org/2004/02/skos/core#prefLabel> "Universal Scope"@en .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/WIDER> <http://www.w3.org/2004/02/skos/core#prefLabel> "Wider Scope than UK"@en .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/GENRAL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/LOCAL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/UNIVRS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> .
+<http://data.bgs.ac.uk/id/Lexicon/SpatialScope/WIDER> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> .
+

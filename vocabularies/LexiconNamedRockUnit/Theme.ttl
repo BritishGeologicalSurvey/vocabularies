@@ -1,0 +1,60 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX theme: <http://data.bgs.ac.uk/id/Lexicon/Theme/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+theme:ARTIF
+    a skos:Concept ;
+    rdfs:label "Artificial"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/Theme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Artificial theme includes all anthropogenic deposits and excavations."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/Theme> ;
+    skos:prefLabel "Artificial"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/Theme> ;
+.
+
+theme:BEDRCK
+    a skos:Concept ;
+    rdfs:label "Bedrock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/Theme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bedrock theme comprises the crag formations of East Anglia and all pre-Quaternary formations."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/Theme> ;
+    skos:prefLabel "Bedrock"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/Theme> ;
+.
+
+theme:MASMVT
+    a skos:Concept ;
+    rdfs:label "Mass Movement"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/Theme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mass Movement theme comprises deposits formed by outward and downward gravitational movement of earth material on slopes without the aid of running water as a transportational agent."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/Theme> ;
+    skos:prefLabel "Mass Movement"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/Theme> ;
+.
+
+theme:SPRFCL
+    a skos:Concept ;
+    rdfs:label "Superficial"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/Theme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Superficial theme comprises deposits of Quaternary age except for the crag formations of East Anglia."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/Theme> ;
+    skos:prefLabel "Superficial"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/Theme> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/Theme>
+    dcterms:created "2008-02-05"^^xsd:date ;
+    dcterms:modified "2019-01-31"^^xsd:date ;
+    skos:hasTopConcept
+        theme:ARTIF ,
+        theme:BEDRCK ,
+        theme:MASMVT ,
+        theme:SPRFCL ;
+.

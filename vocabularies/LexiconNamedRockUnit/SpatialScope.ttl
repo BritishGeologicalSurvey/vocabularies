@@ -1,0 +1,60 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX spatialscope: <http://data.bgs.ac.uk/id/Lexicon/SpatialScope/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+spatialscope:GENRAL
+    a skos:Concept ;
+    rdfs:label "General Scope"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/SpatialScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "General Scope means the definition applies to the whole outcrop of the unit, onshore and offshore. General scope is used where the definition is used nationwide, whether the rock unit is widespread or restricted to a small area. General scope could be applied to the definition of a unit seen in a single outcrop if it were considered unlikely that the definition will be modified as new areas are surveyed; the definition is considered to have \"general\" or \"national\" validity."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> ;
+    skos:prefLabel "General Scope"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> ;
+.
+
+spatialscope:LOCAL
+    a skos:Concept ;
+    rdfs:label "Local Scope"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/SpatialScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Local Scope means the definition, and in particular the description of lithology, applies only to part of the outcrop. A definition with local scope is based on description of the unit in a relatively restricted area, although the unit itself may have a wide area of outcrop."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> ;
+    skos:prefLabel "Local Scope"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> ;
+.
+
+spatialscope:UNIVRS
+    a skos:Concept ;
+    rdfs:label "Universal Scope"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/SpatialScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Universal Scope means the definition applies to the whole unit in the United Kingdom at outcrop and subcrop, onshore and offshore."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> ;
+    skos:prefLabel "Universal Scope"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> ;
+.
+
+spatialscope:WIDER
+    a skos:Concept ;
+    rdfs:label "Wider Scope than UK"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/SpatialScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Wider Scope than UK is used rarely for definitions recognised as having wider validity than the UK. Relatively few definitions will be considered for this status, but the option remains available."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> ;
+    skos:prefLabel "Wider Scope than UK"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/SpatialScope>
+    dcterms:created "2008-02-05"^^xsd:date ;
+    dcterms:modified "2019-01-31"^^xsd:date ;
+    skos:hasTopConcept
+        spatialscope:GENRAL ,
+        spatialscope:LOCAL ,
+        spatialscope:UNIVRS ,
+        spatialscope:WIDER ;
+.

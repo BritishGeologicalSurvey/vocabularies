@@ -2,16 +2,19 @@
 
 Generated nightly by `tools/build_kg.py` in triples-ql-views from the files in this repository. **Do not edit by hand.**
 
-Catalogue: <http://data.bgs.ac.uk/ref/BGSVocabularies> BGS Vocabularies ([`catalogue.ttl`](catalogue.ttl), version 2026-12-01T16:25:00Z)
+Catalogue: <http://data.bgs.ac.uk/ref/BGSVocabularies> BGS Vocabularies ([`catalogue.ttl`](catalogue.ttl), version 2026-12-03T10:30:59Z)
 
 | Vocabulary | Concept scheme (named graph) | Concepts | Triples | Version |
 |:--|:--|--:|--:|:--|
 | [BGS Geoscience Thesaurus](vocabs/GeoscienceThesaurus.ttl) | <http://data.bgs.ac.uk/ref/GeoscienceThesaurus> | 6128 | 66873 | 2026-11-19T09:01:18Z |
-| [BGS Lexicon of Named Rock Units](vocabs/NamedRockUnit.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit> | 18913 | 807644 | 2026-12-01T16:25:00Z |
+| [BGS Lexicon of Named Rock Units](vocabs/NamedRockUnit.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit> | 18913 | 906150 | 2026-12-03T10:30:59Z |
 | [Lexicon Rock Unit Rank](vocabs/RockUnitRank.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/RockUnitRank> | 86 | 861 | 2026-11-03T11:14:26Z |
 | [Lexicon Definition Status](vocabs/DefinitionStatus.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus> | 5 | 58 | 2026-12-01T16:25:00Z |
 | [Lexicon Lithogenetic Type](vocabs/LithogeneticType.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> | 27 | 256 | 2026-12-01T16:25:00Z |
 | [Lexicon Type Locality Type](vocabs/TypeLocalityType.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/TypeLocalityType> | 4 | 49 | 2026-11-03T11:14:26Z |
+| [Lexicon Theme](vocabs/Theme.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/Theme> | 4 | 49 | 2026-12-03T10:30:59Z |
+| [Lexicon Unit Class](vocabs/Class.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/Class> | 9 | 94 | 2026-12-03T10:30:59Z |
+| [Lexicon Spatial Scope](vocabs/SpatialScope.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> | 4 | 49 | 2026-12-03T10:30:59Z |
 | [Lexicon Source Reference Type](vocabs/SourceReferenceType.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/SourceReferenceType> | 7 | 76 | 2026-11-03T11:14:26Z |
 | [Geochronology Division](vocabs/Geochronology.ttl) | <http://data.bgs.ac.uk/ref/Geochronology/Division> | 423 | 6681 | 2026-12-01T16:25:00Z |
 | [Geochronology Rank](vocabs/GeochronologyRank.ttl) | <http://data.bgs.ac.uk/ref/Geochronology/Rank> | 17 | 164 | 2026-11-03T11:14:26Z |

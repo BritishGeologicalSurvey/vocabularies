@@ -1,0 +1,39 @@
+<http://data.bgs.ac.uk/ref/Lexicon/Theme> <http://purl.org/dc/terms/created> "2008-02-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/Lexicon/Theme> <http://purl.org/dc/terms/modified> "2019-01-31"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/ARTIF> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Lexicon/Theme"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/BEDRCK> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Lexicon/Theme"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/MASMVT> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Lexicon/Theme"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/SPRFCL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Lexicon/Theme"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/ARTIF> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/BEDRCK> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/MASMVT> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/SPRFCL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/ARTIF> <http://www.w3.org/2000/01/rdf-schema#label> "Artificial"@en .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/BEDRCK> <http://www.w3.org/2000/01/rdf-schema#label> "Bedrock"@en .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/MASMVT> <http://www.w3.org/2000/01/rdf-schema#label> "Mass Movement"@en .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/SPRFCL> <http://www.w3.org/2000/01/rdf-schema#label> "Superficial"@en .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/ARTIF> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/BEDRCK> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/MASMVT> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/SPRFCL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/ARTIF> <http://www.w3.org/2004/02/skos/core#definition> "Artificial theme includes all anthropogenic deposits and excavations."@en .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/BEDRCK> <http://www.w3.org/2004/02/skos/core#definition> "Bedrock theme comprises the crag formations of East Anglia and all pre-Quaternary formations."@en .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/MASMVT> <http://www.w3.org/2004/02/skos/core#definition> "Mass Movement theme comprises deposits formed by outward and downward gravitational movement of earth material on slopes without the aid of running water as a transportational agent."@en .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/SPRFCL> <http://www.w3.org/2004/02/skos/core#definition> "Superficial theme comprises deposits of Quaternary age except for the crag formations of East Anglia."@en .
+<http://data.bgs.ac.uk/ref/Lexicon/Theme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Lexicon/Theme/ARTIF> .
+<http://data.bgs.ac.uk/ref/Lexicon/Theme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Lexicon/Theme/BEDRCK> .
+<http://data.bgs.ac.uk/ref/Lexicon/Theme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Lexicon/Theme/MASMVT> .
+<http://data.bgs.ac.uk/ref/Lexicon/Theme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Lexicon/Theme/SPRFCL> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/ARTIF> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Lexicon/Theme> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/BEDRCK> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Lexicon/Theme> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/MASMVT> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Lexicon/Theme> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/SPRFCL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Lexicon/Theme> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/ARTIF> <http://www.w3.org/2004/02/skos/core#prefLabel> "Artificial"@en .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/BEDRCK> <http://www.w3.org/2004/02/skos/core#prefLabel> "Bedrock"@en .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/MASMVT> <http://www.w3.org/2004/02/skos/core#prefLabel> "Mass Movement"@en .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/SPRFCL> <http://www.w3.org/2004/02/skos/core#prefLabel> "Superficial"@en .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/ARTIF> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Lexicon/Theme> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/BEDRCK> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Lexicon/Theme> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/MASMVT> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Lexicon/Theme> .
+<http://data.bgs.ac.uk/id/Lexicon/Theme/SPRFCL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Lexicon/Theme> .
+

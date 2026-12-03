@@ -1,0 +1,120 @@
+PREFIX class: <http://data.bgs.ac.uk/id/Lexicon/Class/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+class:AGE
+    a skos:Concept ;
+    rdfs:label "Age Based"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/Class"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Unit classified according to age (or composite age or age range). E.g. Devonian rocks, undifferentiated. Always Informal."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+    skos:prefLabel "Age Based"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+.
+
+class:CMP
+    a skos:Concept ;
+    rdfs:label "Composite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/Class"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Composite unit of two or more individually defined units, but not itself a valid unit. E.g. Penarth Group and Lias Group, undifferentiated. Always Informal, although the components may individually be Formal."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+    skos:prefLabel "Composite"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+.
+
+class:LDIN
+    a skos:Concept ;
+    rdfs:label "Lithodemic Intrusive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/Class"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Units of igneous intrusive origin and their recognisable metamorphosed equivalents. E.g. Mull Dyke Swarm; Criffel-Dalbeattie Pluton; Fethaland Metagabbro. Formal or Informal."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+    skos:prefLabel "Lithodemic Intrusive"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+.
+
+class:LDMX
+    a skos:Concept ;
+    rdfs:label "Lithodemic Mixed-class"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/Class"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mappable units comprising child units that represent two or more of the three classes of unit that are distinguished and delimited on the basis of rock characteristics (lithostratigraphical, intrusive and tectono-metamorphic), each in sufficient proportion that the essential character of the parent unit is 'mixed'; for example, a mappable unit encompassing a sill-swarm (intrusive) and its sedimentary country rocks (lithostratigraphical). E.g. Lewisian Supercomplex; Anglesey Megacomplex. Formal or Informal."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+    skos:prefLabel "Lithodemic Mixed-class"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+.
+
+class:LDTM
+    a skos:Concept ;
+    rdfs:label "Lithodemic Tectono-metamorphic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/Class"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Predominantly single-class mappable units whose original character and/or setting has been modified substantially by deformation and/or metamorphism such that they cannot now be classified as, or linked to, a formally recognised lithostratigraphical unit or intrusive unit. Includes intensely deformed units such as fault rocks, shear zones, cataclasites, mylonites and impactites. E.g. An Cnoc Quartzite Lens; Newtown Harzburgite Layer; Glen Trail Amphibolite Train; Glen Ordie Metasedimentary Parcel; Strathy Gneiss Package; Menai Assemblage. Formal or Informal."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+    skos:prefLabel "Lithodemic Tectono-metamorphic"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+.
+
+class:LMG
+    a skos:Concept ;
+    rdfs:label "Litho-morpho-genetic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/Class"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Generic types of superficial deposit based primarily on lithology, morphology, genesis or combination of these; sometimes with geographic or age qualifiers but no lithostratigraphical name. E.g. Peat; Tidal Flat Deposits; Alluvium; River Terrace Deposits; Blown Sand; Glaciofluvial Deposits; Till; Hummock (Moundy) Glacial Deposits. Always Informal."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+    skos:prefLabel "Litho-morpho-genetic"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+.
+
+class:LS
+    a skos:Concept ;
+    rdfs:label "Lithostratigraphical"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/Class"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stratified units (conforming to the law of superposition) including sedimentary, volcanic and volcaniclastic units and their recognisable metamorphosed equivalents. E.g. Culver Chalk Formation; Borrowdale Volcanic Group; Litton Tuff Member; Tummel Psammite Formation; Binnein Schist Member. Formal or Informal."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+    skos:prefLabel "Lithostratigraphical"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+.
+
+class:MADE
+    a skos:Concept ;
+    rdfs:label "Man Made Ground"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/Class"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "All anthropogenic deposits or excavations. E.g. Made Ground (undivided). Always Informal (q.v)."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+    skos:prefLabel "Man Made Ground"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+.
+
+class:MISC
+    a skos:Concept ;
+    rdfs:label "Miscellaneous"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/Class"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Rock unit that cannot properly be classified as any of the others. E.g. Unnamed Mineral Flat in Carboniferous limestone. Always Informal."@en ;
+    skos:inScheme <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+    skos:prefLabel "Miscellaneous"@en ;
+    skos:topConceptOf <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+.
+
+<http://data.bgs.ac.uk/ref/Lexicon/Class>
+    dcterms:created "2008-02-05"^^xsd:date ;
+    dcterms:modified "2010-09-09"^^xsd:date ;
+    skos:hasTopConcept
+        class:AGE ,
+        class:CMP ,
+        class:LDIN ,
+        class:LDMX ,
+        class:LDTM ,
+        class:LMG ,
+        class:LS ,
+        class:MADE ,
+        class:MISC ;
+.

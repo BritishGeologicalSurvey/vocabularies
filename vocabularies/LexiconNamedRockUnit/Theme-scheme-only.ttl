@@ -1,0 +1,21 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX lexicon: <http://data.bgs.ac.uk/ref/Lexicon/>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+lexicon:Theme
+    a skos:ConceptScheme ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/Lexicon/Theme"^^xsd:anyURI ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    skos:definition "Dictionary of the controlled vocabulary for DiGMapGB themes. All mapped rock units appearing in DiGMapGB belong to one of four themes: Artificial (including all anthropogenic deposits and excavations), Superficial (comprising deposits of Quaternary age except for the crag formations of East Anglia), Mass Movement (comprising landslide deposits), Bedrock (comprising the crag formations of East Anglia and all pre-Quaternary formations)."@en ;
+    skos:historyNote "Created for internal use in corporate BGS relational database"@en ;
+    skos:prefLabel "Lexicon Theme"@en ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.

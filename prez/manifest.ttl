@@ -58,6 +58,12 @@ PREFIX schema: <https://schema.org/>
                 ] ,
                 [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
+                    owl:versionInfo "2026-12-03T10:30:59Z" ;
+                    schema:contentLocation "vocabs/Class.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
+                ] ,
+                [
+                    dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
                     owl:versionInfo "2026-12-01T16:25:00Z" ;
                     schema:contentLocation "vocabs/ComponentRank.ttl" ;
                     schema:mainEntity <http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> ;
@@ -100,7 +106,7 @@ PREFIX schema: <https://schema.org/>
                 ] ,
                 [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
-                    owl:versionInfo "2026-12-01T16:25:00Z" ;
+                    owl:versionInfo "2026-12-03T10:30:59Z" ;
                     schema:contentLocation "vocabs/NamedRockUnit.ttl" ;
                     schema:mainEntity <http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit> ;
                 ] ,
@@ -145,6 +151,18 @@ PREFIX schema: <https://schema.org/>
                     owl:versionInfo "2026-11-03T11:14:26Z" ;
                     schema:contentLocation "vocabs/SourceReferenceType.ttl" ;
                     schema:mainEntity <http://data.bgs.ac.uk/ref/Lexicon/SourceReferenceType> ;
+                ] ,
+                [
+                    dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
+                    owl:versionInfo "2026-12-03T10:30:59Z" ;
+                    schema:contentLocation "vocabs/SpatialScope.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> ;
+                ] ,
+                [
+                    dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
+                    owl:versionInfo "2026-12-03T10:30:59Z" ;
+                    schema:contentLocation "vocabs/Theme.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Lexicon/Theme> ;
                 ] ,
                 [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
