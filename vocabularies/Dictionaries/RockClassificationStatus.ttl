@@ -1,0 +1,132 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX rockclassificationstatus: <http://data.bgs.ac.uk/id/RockClassificationStatus/>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+rockclassificationstatus:A
+    a skos:Concept ;
+    rdfs:label "Approved Name"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockClassificationStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "An approved name is a unique name that can be assigned to a rock or sediment type where there is insufficient information to classify it fully, i.e. to assign a root name. Approved names occupy all levels of the hierarchy below those containing root names. British Geological Survey Research Report RR/99/06."@en ;
+    skos:inScheme ref:RockClassificationStatus ;
+    skos:notation "A"@en ;
+    skos:prefLabel "Approved Name"@en ;
+    skos:topConceptOf ref:RockClassificationStatus ;
+.
+
+rockclassificationstatus:C
+    a skos:Concept ;
+    rdfs:label "Current"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockClassificationStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "Current"@en ;
+    skos:inScheme ref:RockClassificationStatus ;
+    skos:notation "C"@en ;
+    skos:prefLabel "Current"@en ;
+    skos:topConceptOf ref:RockClassificationStatus ;
+.
+
+rockclassificationstatus:H
+    a skos:Concept ;
+    rdfs:label "Hierarchy"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockClassificationStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "Hierarchy"@en ;
+    skos:inScheme ref:RockClassificationStatus ;
+    skos:notation "H"@en ;
+    skos:prefLabel "Hierarchy"@en ;
+    skos:topConceptOf ref:RockClassificationStatus ;
+.
+
+rockclassificationstatus:N
+    a skos:Concept ;
+    rdfs:label "Non-Validated Entry"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockClassificationStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A name whose validity in the Rock Classification Scheme is uncertain."@en ;
+    skos:inScheme ref:RockClassificationStatus ;
+    skos:notation "N"@en ;
+    skos:prefLabel "Non-Validated Entry"@en ;
+    skos:topConceptOf ref:RockClassificationStatus ;
+.
+
+rockclassificationstatus:O
+    a skos:Concept ;
+    rdfs:label "Obsolete"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockClassificationStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "Obsolete"@en ;
+    skos:inScheme ref:RockClassificationStatus ;
+    skos:notation "O"@en ;
+    skos:prefLabel "Obsolete"@en ;
+    skos:topConceptOf ref:RockClassificationStatus ;
+.
+
+rockclassificationstatus:Q
+    a skos:Concept ;
+    rdfs:label "Non-Compliant Qualifier"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockClassificationStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "Non-Compliant Qualifier"@en ;
+    skos:inScheme ref:RockClassificationStatus ;
+    skos:notation "Q"@en ;
+    skos:prefLabel "Non-Compliant Qualifier"@en ;
+    skos:topConceptOf ref:RockClassificationStatus ;
+.
+
+rockclassificationstatus:R
+    a skos:Concept ;
+    rdfs:label "Root Name"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockClassificationStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A root name is a unique name that can be assigned to a rock or sediment type only when the geologist has all the modal and chemical or fragment size and origin information that is needed to classify it fully. Thus in most cases the root name represents the end-point in classification, and root names appear only at the highest levels of the hierarchy. British Geological Survey Research Report RR/99/06."@en ;
+    skos:inScheme ref:RockClassificationStatus ;
+    skos:notation "R"@en ;
+    skos:prefLabel "Root Name"@en ;
+    skos:topConceptOf ref:RockClassificationStatus ;
+.
+
+rockclassificationstatus:U
+    a skos:Concept ;
+    rdfs:label "Name and Qualifier(s)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockClassificationStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Name is an approved or root name prefixed with one or more qualifier terms."@en ;
+    skos:inScheme ref:RockClassificationStatus ;
+    skos:notation "U"@en ;
+    skos:prefLabel "Name and Qualifier(s)"@en ;
+    skos:topConceptOf ref:RockClassificationStatus ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:RockClassificationStatus
+    a skos:ConceptScheme ;
+    dcterms:created "2003-10-16"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/RockClassificationStatus"^^xsd:anyURI ;
+    dcterms:modified "2019-03-14"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table used to validate field RCS_STATUS in the table DIC_ROCK_NAMEV3. This validation was previously controlled by a check constraint - this is now removed."@en ;
+    skos:hasTopConcept
+        rockclassificationstatus:A ,
+        rockclassificationstatus:C ,
+        rockclassificationstatus:H ,
+        rockclassificationstatus:N ,
+        rockclassificationstatus:O ,
+        rockclassificationstatus:Q ,
+        rockclassificationstatus:R ,
+        rockclassificationstatus:U ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_RCS_STATUS)"@en ;
+    skos:prefLabel "Rock Classification Status"@en ;
+.

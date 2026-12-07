@@ -1,0 +1,210 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX solestructure: <http://data.bgs.ac.uk/id/SoleStructure/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+solestructure:FLUTE
+    a skos:Concept ;
+    rdfs:label "Flute Casts"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SoleStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FLUTE CASTS"@en ;
+    skos:inScheme ref:SoleStructure ;
+    skos:notation "FLUTE"@en ;
+    skos:prefLabel "Flute Casts"@en ;
+    skos:topConceptOf ref:SoleStructure ;
+.
+
+solestructure:GROOVE
+    a skos:Concept ;
+    rdfs:label "Groove Casts"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SoleStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GROOVE CASTS"@en ;
+    skos:inScheme ref:SoleStructure ;
+    skos:notation "GROOVE"@en ;
+    skos:prefLabel "Groove Casts"@en ;
+    skos:topConceptOf ref:SoleStructure ;
+.
+
+solestructure:LOAD
+    a skos:Concept ;
+    rdfs:label "Load Structures"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SoleStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LOAD STRUCTURES, TYPE UNDEFINED"@en ;
+    skos:inScheme ref:SoleStructure ;
+    skos:notation "LOAD"@en ;
+    skos:prefLabel "Load Structures"@en ;
+    skos:topConceptOf ref:SoleStructure ;
+.
+
+solestructure:LOADBALL
+    a skos:Concept ;
+    rdfs:label "     Ball and Pillow Structure"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SoleStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BALL AND PILLOW STRUCTURE"@en ;
+    skos:inScheme ref:SoleStructure ;
+    skos:notation "LOADBALL"@en ;
+    skos:prefLabel "     Ball and Pillow Structure"@en ;
+    skos:topConceptOf ref:SoleStructure ;
+.
+
+solestructure:LOADCAST
+    a skos:Concept ;
+    rdfs:label "     Load Casts"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SoleStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LOAD CASTS"@en ;
+    skos:inScheme ref:SoleStructure ;
+    skos:notation "LOADCAST"@en ;
+    skos:prefLabel "     Load Casts"@en ;
+    skos:topConceptOf ref:SoleStructure ;
+.
+
+solestructure:LOADFLAME
+    a skos:Concept ;
+    rdfs:label "     Flame Structures"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SoleStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FLAME STRUCTURES"@en ;
+    skos:inScheme ref:SoleStructure ;
+    skos:notation "LOADFLAME"@en ;
+    skos:prefLabel "     Flame Structures"@en ;
+    skos:topConceptOf ref:SoleStructure ;
+.
+
+solestructure:S
+    a skos:Concept ;
+    rdfs:label "Not Applicable"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SoleStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NOT APPLICABLE"@en ;
+    skos:inScheme ref:SoleStructure ;
+    skos:notation "*"@en ;
+    skos:prefLabel "Not Applicable"@en ;
+    skos:topConceptOf ref:SoleStructure ;
+.
+
+solestructure:SCOUR
+    a skos:Concept ;
+    rdfs:label "Scour Marks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SoleStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SCOUR MARKS"@en ;
+    skos:inScheme ref:SoleStructure ;
+    skos:notation "SCOUR"@en ;
+    skos:prefLabel "Scour Marks"@en ;
+    skos:topConceptOf ref:SoleStructure ;
+.
+
+solestructure:TOOL
+    a skos:Concept ;
+    rdfs:label "Tool Marks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SoleStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TOOL MARKS, TYPE UNDEFINED"@en ;
+    skos:inScheme ref:SoleStructure ;
+    skos:notation "TOOL"@en ;
+    skos:prefLabel "Tool Marks"@en ;
+    skos:topConceptOf ref:SoleStructure ;
+.
+
+solestructure:TOOLBOUNCE
+    a skos:Concept ;
+    rdfs:label "     Bounce Marks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SoleStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BOUNCE MARKS"@en ;
+    skos:inScheme ref:SoleStructure ;
+    skos:notation "TOOLBOUNCE"@en ;
+    skos:prefLabel "     Bounce Marks"@en ;
+    skos:topConceptOf ref:SoleStructure ;
+.
+
+solestructure:TOOLBRUSH
+    a skos:Concept ;
+    rdfs:label "     Brush Marks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SoleStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BRUSH MARKS"@en ;
+    skos:inScheme ref:SoleStructure ;
+    skos:notation "TOOLBRUSH"@en ;
+    skos:prefLabel "     Brush Marks"@en ;
+    skos:topConceptOf ref:SoleStructure ;
+.
+
+solestructure:TOOLPROD
+    a skos:Concept ;
+    rdfs:label "     Prod Marks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SoleStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PROD MARKS"@en ;
+    skos:inScheme ref:SoleStructure ;
+    skos:notation "TOOLPROD"@en ;
+    skos:prefLabel "     Prod Marks"@en ;
+    skos:topConceptOf ref:SoleStructure ;
+.
+
+solestructure:TOOLROLL
+    a skos:Concept ;
+    rdfs:label "     Roll Marks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SoleStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ROLL MARKS"@en ;
+    skos:inScheme ref:SoleStructure ;
+    skos:notation "TOOLROLL"@en ;
+    skos:prefLabel "     Roll Marks"@en ;
+    skos:topConceptOf ref:SoleStructure ;
+.
+
+solestructure:TOOLSKIP
+    a skos:Concept ;
+    rdfs:label "     Skip Marks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SoleStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SKIP MARKS"@en ;
+    skos:inScheme ref:SoleStructure ;
+    skos:notation "TOOLSKIP"@en ;
+    skos:prefLabel "     Skip Marks"@en ;
+    skos:topConceptOf ref:SoleStructure ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SoleStructure
+    a skos:ConceptScheme ;
+    dcterms:created "2003-06-04"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SoleStructure"^^xsd:anyURI ;
+    dcterms:modified "2003-06-04"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table listing and expanding the codes for different types of sole structure, eg. flute casts, flame structures."@en ;
+    skos:hasTopConcept
+        solestructure:FLUTE ,
+        solestructure:GROOVE ,
+        solestructure:LOAD ,
+        solestructure:LOADBALL ,
+        solestructure:LOADCAST ,
+        solestructure:LOADFLAME ,
+        solestructure:S ,
+        solestructure:SCOUR ,
+        solestructure:TOOL ,
+        solestructure:TOOLBOUNCE ,
+        solestructure:TOOLBRUSH ,
+        solestructure:TOOLPROD ,
+        solestructure:TOOLROLL ,
+        solestructure:TOOLSKIP ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SOLE_STRUCTURE)"@en ;
+    skos:prefLabel "Sole Structure"@en ;
+.

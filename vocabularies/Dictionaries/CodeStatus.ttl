@@ -1,0 +1,67 @@
+PREFIX codestatus: <http://data.bgs.ac.uk/id/CodeStatus/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+codestatus:C
+    a skos:Concept ;
+    rdfs:label "CURRENT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/CodeStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "THIS DICTIONARY CODE'S STATUS IS CURRENT"@en ;
+    skos:inScheme ref:CodeStatus ;
+    skos:notation "C"@en ;
+    skos:prefLabel "CURRENT"@en ;
+    skos:topConceptOf ref:CodeStatus ;
+.
+
+codestatus:D
+    a skos:Concept ;
+    rdfs:label "DEVELOPMENT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/CodeStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "THIS DICTIONARY CODE'S STATUS IS DEVELOPMENTAL"@en ;
+    skos:inScheme ref:CodeStatus ;
+    skos:notation "D"@en ;
+    skos:prefLabel "DEVELOPMENT"@en ;
+    skos:topConceptOf ref:CodeStatus ;
+.
+
+codestatus:O
+    a skos:Concept ;
+    rdfs:label "OBSOLETE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/CodeStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "THIS DICTIONARY CODE'S STATUS IS OBSOLETE"@en ;
+    skos:inScheme ref:CodeStatus ;
+    skos:notation "O"@en ;
+    skos:prefLabel "OBSOLETE"@en ;
+    skos:topConceptOf ref:CodeStatus ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:CodeStatus
+    a skos:ConceptScheme ;
+    dcterms:created "1993-03-23"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/CodeStatus"^^xsd:anyURI ;
+    dcterms:modified "1993-03-23"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table containing dictionary code status descriptions, eg. Current."@en ;
+    skos:hasTopConcept
+        codestatus:C ,
+        codestatus:D ,
+        codestatus:O ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_CODE_STAT)"@en ;
+    skos:prefLabel "Code Status"@en ;
+.

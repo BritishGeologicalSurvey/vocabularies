@@ -1,0 +1,119 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX metadatadataassociation: <http://data.bgs.ac.uk/id/MetadataDataAssociation/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+metadatadataassociation:001
+    a skos:Concept ;
+    rdfs:label "crossReference"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDataAssociation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "reference from one dataset to another"@en ;
+    skos:inScheme ref:MetadataDataAssociation ;
+    skos:notation "001"@en ;
+    skos:prefLabel "crossReference"@en ;
+    skos:topConceptOf ref:MetadataDataAssociation ;
+.
+
+metadatadataassociation:002
+    a skos:Concept ;
+    rdfs:label "largerWorkCitation"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDataAssociation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "reference to a master dataset of which this one is a part"@en ;
+    skos:inScheme ref:MetadataDataAssociation ;
+    skos:notation "002"@en ;
+    skos:prefLabel "largerWorkCitation"@en ;
+    skos:topConceptOf ref:MetadataDataAssociation ;
+.
+
+metadatadataassociation:003
+    a skos:Concept ;
+    rdfs:label "partOfSeamlessDatabase"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDataAssociation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "part of same structured set of data held in a computer"@en ;
+    skos:inScheme ref:MetadataDataAssociation ;
+    skos:notation "003"@en ;
+    skos:prefLabel "partOfSeamlessDatabase"@en ;
+    skos:topConceptOf ref:MetadataDataAssociation ;
+.
+
+metadatadataassociation:004
+    a skos:Concept ;
+    rdfs:label "source"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDataAssociation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "mapping and charting information from which the dataset content originates"@en ;
+    skos:inScheme ref:MetadataDataAssociation ;
+    skos:notation "004"@en ;
+    skos:prefLabel "source"@en ;
+    skos:topConceptOf ref:MetadataDataAssociation ;
+.
+
+metadatadataassociation:005
+    a skos:Concept ;
+    rdfs:label "stereoMate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDataAssociation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "part of a set of imagery that when used together, provides three-dimensional images"@en ;
+    skos:inScheme ref:MetadataDataAssociation ;
+    skos:notation "005"@en ;
+    skos:prefLabel "stereoMate"@en ;
+    skos:topConceptOf ref:MetadataDataAssociation ;
+.
+
+metadatadataassociation:10001
+    a skos:Concept ;
+    rdfs:label "derivedCitation"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDataAssociation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "reference to a resource from which this resource is derived"@en ;
+    skos:inScheme ref:MetadataDataAssociation ;
+    skos:notation "10001"@en ;
+    skos:prefLabel "derivedCitation"@en ;
+    skos:topConceptOf ref:MetadataDataAssociation ;
+.
+
+metadatadataassociation:10002
+    a skos:Concept ;
+    rdfs:label "modeltoData"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDataAssociation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "relationship between Model and (Model) Data resources"@en ;
+    skos:inScheme ref:MetadataDataAssociation ;
+    skos:notation "10002"@en ;
+    skos:prefLabel "modeltoData"@en ;
+    skos:topConceptOf ref:MetadataDataAssociation ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MetadataDataAssociation
+    a skos:ConceptScheme ;
+    dcterms:created "2004-05-12"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MetadataDataAssociation"^^xsd:anyURI ;
+    dcterms:modified "2004-09-15"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metadata dictionary of types of association between resources. An implementation and extension of ISO codelist B.5.7 DS_AssociationTypeCode."@en ;
+    skos:hasTopConcept
+        metadatadataassociation:001 ,
+        metadatadataassociation:002 ,
+        metadatadataassociation:003 ,
+        metadatadataassociation:004 ,
+        metadatadataassociation:005 ,
+        metadatadataassociation:10001 ,
+        metadatadataassociation:10002 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MET_DATA_ASSOCIATION)"@en ;
+    skos:prefLabel "Metadata Data Association"@en ;
+.

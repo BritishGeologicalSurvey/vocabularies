@@ -1,0 +1,184 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX offshoresitesurveytype: <http://data.bgs.ac.uk/id/OffshoreSiteSurveyType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+offshoresitesurveytype:DC
+    a skos:Concept ;
+    rdfs:label "Debris Clearance Survey"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Debris Clearance Survey"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyType ;
+    skos:notation "DC"@en ;
+    skos:prefLabel "Debris Clearance Survey"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyType ;
+.
+
+offshoresitesurveytype:DH
+    a skos:Concept ;
+    rdfs:label "Drilling Hazard Survey"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Drilling Hazard Survey"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyType ;
+    skos:notation "DH"@en ;
+    skos:prefLabel "Drilling Hazard Survey"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyType ;
+.
+
+offshoresitesurveytype:ED
+    a skos:Concept ;
+    rdfs:label "Exploration Drilling Survey"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Exploration Drilling Survey"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyType ;
+    skos:notation "ED"@en ;
+    skos:prefLabel "Exploration Drilling Survey"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyType ;
+.
+
+offshoresitesurveytype:EN
+    a skos:Concept ;
+    rdfs:label "Environmental Survey"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Environmental Survey"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyType ;
+    skos:notation "EN"@en ;
+    skos:prefLabel "Environmental Survey"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyType ;
+.
+
+offshoresitesurveytype:JR
+    a skos:Concept ;
+    rdfs:label "Jack-Up Rig"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Jack-Up Rig"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyType ;
+    skos:notation "JR"@en ;
+    skos:prefLabel "Jack-Up Rig"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyType ;
+.
+
+offshoresitesurveytype:OT
+    a skos:Concept ;
+    rdfs:label "Site Survey"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Other Site Survey (Undefined)"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyType ;
+    skos:notation "OT"@en ;
+    skos:prefLabel "Site Survey"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyType ;
+.
+
+offshoresitesurveytype:PT
+    a skos:Concept ;
+    rdfs:label "Platform Survey"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Platform Survey"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyType ;
+    skos:notation "PT"@en ;
+    skos:prefLabel "Platform Survey"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyType ;
+.
+
+offshoresitesurveytype:RS
+    a skos:Concept ;
+    rdfs:label "Route Survey"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Route Survey"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyType ;
+    skos:notation "RS"@en ;
+    skos:prefLabel "Route Survey"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyType ;
+.
+
+offshoresitesurveytype:RT
+    a skos:Concept ;
+    rdfs:label "Pipeline/Cable Route Survey"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Pipeline/Cable Route Survey"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyType ;
+    skos:notation "RT"@en ;
+    skos:prefLabel "Pipeline/Cable Route Survey"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyType ;
+.
+
+offshoresitesurveytype:SI
+    a skos:Concept ;
+    rdfs:label "Seabed Infrastructure Survey"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Seabed Infrastructure Survey"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyType ;
+    skos:notation "SI"@en ;
+    skos:prefLabel "Seabed Infrastructure Survey"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyType ;
+.
+
+offshoresitesurveytype:SR
+    a skos:Concept ;
+    rdfs:label "Semi-Sub Rig"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Semi-Sub Rig"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyType ;
+    skos:notation "SR"@en ;
+    skos:prefLabel "Semi-Sub Rig"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyType ;
+.
+
+offshoresitesurveytype:WF
+    a skos:Concept ;
+    rdfs:label "Wind Farm Survey"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Wind Farm Survey"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyType ;
+    skos:notation "WF"@en ;
+    skos:prefLabel "Wind Farm Survey"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:OffshoreSiteSurveyType
+    a skos:ConceptScheme ;
+    dcterms:created "2010-02-04"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyType"^^xsd:anyURI ;
+    dcterms:modified "2011-01-06"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of site survey types for use with site surveys in the Coastal and Marine Database."@en ;
+    skos:hasTopConcept
+        offshoresitesurveytype:DC ,
+        offshoresitesurveytype:DH ,
+        offshoresitesurveytype:ED ,
+        offshoresitesurveytype:EN ,
+        offshoresitesurveytype:JR ,
+        offshoresitesurveytype:OT ,
+        offshoresitesurveytype:PT ,
+        offshoresitesurveytype:RS ,
+        offshoresitesurveytype:RT ,
+        offshoresitesurveytype:SI ,
+        offshoresitesurveytype:SR ,
+        offshoresitesurveytype:WF ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_CMD_SITE_SVY_TYPE)"@en ;
+    skos:prefLabel "Offshore Site Survey Type"@en ;
+.

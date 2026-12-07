@@ -1,0 +1,106 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX metadatainspiretheme: <http://data.bgs.ac.uk/id/MetadataInspireTheme/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+metadatainspiretheme:13
+    a skos:Concept ;
+    rdfs:label "Geology"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataInspireTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geology characterised according to composition and structure. Includes bedrock, aquifers and geomorphology."@en ;
+    skos:inScheme ref:MetadataInspireTheme ;
+    skos:notation "13"@en ;
+    skos:prefLabel "Geology"@en ;
+    skos:topConceptOf ref:MetadataInspireTheme ;
+.
+
+metadatainspiretheme:16
+    a skos:Concept ;
+    rdfs:label "Soil"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataInspireTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Soils and subsoil characterised according to depth, texture, structure and content of particles and organic material, stoniness, erosion, where appropriate mean slope and anticipated water storage capacity."@en ;
+    skos:inScheme ref:MetadataInspireTheme ;
+    skos:notation "16"@en ;
+    skos:prefLabel "Soil"@en ;
+    skos:topConceptOf ref:MetadataInspireTheme ;
+.
+
+metadatainspiretheme:29
+    a skos:Concept ;
+    rdfs:label "Sea Regions"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataInspireTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Physical conditions of seas and saline water bodies divided into regions and sub-regions with common characteristics."@en ;
+    skos:inScheme ref:MetadataInspireTheme ;
+    skos:notation "29"@en ;
+    skos:prefLabel "Sea Regions"@en ;
+    skos:topConceptOf ref:MetadataInspireTheme ;
+.
+
+metadatainspiretheme:33
+    a skos:Concept ;
+    rdfs:label "Energy Resources"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataInspireTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Energy resources including hydrocarbons, hydropower, bio-energy, solar, wind, etc., where relevant including depth/height information on the extent of the resource."@en ;
+    skos:inScheme ref:MetadataInspireTheme ;
+    skos:notation "33"@en ;
+    skos:prefLabel "Energy Resources"@en ;
+    skos:topConceptOf ref:MetadataInspireTheme ;
+.
+
+metadatainspiretheme:34
+    a skos:Concept ;
+    rdfs:label "Mineral Resources"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataInspireTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mineral resources including metal ores, industrial minerals, etc., where relevant including depth/height information on the extent of the resource."@en ;
+    skos:inScheme ref:MetadataInspireTheme ;
+    skos:notation "34"@en ;
+    skos:prefLabel "Mineral Resources"@en ;
+    skos:topConceptOf ref:MetadataInspireTheme ;
+.
+
+metadatainspiretheme:8
+    a skos:Concept ;
+    rdfs:label "Hydrography"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataInspireTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Hydrographic elements, including marine areas and all other water bodies and items related to them, including river basins and sub-basins. Where appropriate, according to the definitions set out in Directive 2000/60/EC of the European Parliament and of the Council of 23 October 2000 establishing a framework for Community action in the field of water policy (2) and in the form of networks."@en ;
+    skos:inScheme ref:MetadataInspireTheme ;
+    skos:notation "8"@en ;
+    skos:prefLabel "Hydrography"@en ;
+    skos:topConceptOf ref:MetadataInspireTheme ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MetadataInspireTheme
+    a skos:ConceptScheme ;
+    dcterms:created "2011-09-13"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MetadataInspireTheme"^^xsd:anyURI ;
+    dcterms:modified "2025-09-24"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table of INSPIRE spatial data themes from the GEMET Thesaurus. Not an exhaustive list, only the concepts that might be needed within BGS. Taken from http://www.eionet.europa.eu/gemet/inspire_themes?langcode=en. Citation title for this keyword collection=INSPIRE Spatial Data Themes"@en ;
+    skos:hasTopConcept
+        metadatainspiretheme:13 ,
+        metadatainspiretheme:16 ,
+        metadatainspiretheme:29 ,
+        metadatainspiretheme:33 ,
+        metadatainspiretheme:34 ,
+        metadatainspiretheme:8 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MET_INSPIRE_THEME)"@en ;
+    skos:prefLabel "Metadata Inspire Theme"@en ;
+.

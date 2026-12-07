@@ -1,0 +1,84 @@
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://purl.org/dc/terms/created> "2003-06-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/BGSGrainSort"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://purl.org/dc/terms/modified> "2003-06-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/MS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/BGSGrainSort"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/BGSGrainSort"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSE> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/BGSGrainSort"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSV> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/BGSGrainSort"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/BGSGrainSort"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSM> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/BGSGrainSort"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSV> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/BGSGrainSort"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/MS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSV> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSV> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/MS> <http://www.w3.org/2000/01/rdf-schema#label> "BGS Moderately-Sorted"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PS> <http://www.w3.org/2000/01/rdf-schema#label> "BGS Poorly-Sorted"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSE> <http://www.w3.org/2000/01/rdf-schema#label> "BGS Extremely Poorly-Sorted"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSV> <http://www.w3.org/2000/01/rdf-schema#label> "BGS Very Poorly-Sorted"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WS> <http://www.w3.org/2000/01/rdf-schema#label> "BGS Well-Sorted"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSM> <http://www.w3.org/2000/01/rdf-schema#label> "BGS Moderately Well-Sorted"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSV> <http://www.w3.org/2000/01/rdf-schema#label> "BGS Very Well-Sorted"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/MS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSE> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSV> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSM> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSV> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/MS> <http://www.w3.org/2004/02/skos/core#definition> "MODERATELY-SORTED (0.71 TO 1.0 IGSD PHI UNITS)"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PS> <http://www.w3.org/2004/02/skos/core#definition> "POORLY-SORTED (1.0 TO 2.0 IGSD PHI UNITS)"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSE> <http://www.w3.org/2004/02/skos/core#definition> "EXTREMELY POORLY-SORTED (> 5.0 IGSD PHI UNITS)"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSV> <http://www.w3.org/2004/02/skos/core#definition> "VERY POORLY-SORTED (2.0 TO 5.0 IGSD PHI UNITS)"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WS> <http://www.w3.org/2004/02/skos/core#definition> "WELL-SORTED (0.35 TO 0.5 IGSD PHI UNITS)"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSM> <http://www.w3.org/2004/02/skos/core#definition> "MODERATELY WELL-SORTED (0.5 TO 0.71 IGSD PHI UNITS)"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSV> <http://www.w3.org/2004/02/skos/core#definition> "VERY WELL-SORTED (< 0.35 IGSD PHI UNITS)"@en .
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary of various grades of grain sorting using the BGS RCS sorting scheme."@en .
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/BGSGrainSort/MS> .
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/BGSGrainSort/PS> .
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/BGSGrainSort/PSE> .
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/BGSGrainSort/PSV> .
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/BGSGrainSort/WS> .
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/BGSGrainSort/WSM> .
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/BGSGrainSort/WSV> .
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_GRAIN_SORT_BGS)"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/MS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/BGSGrainSort> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/BGSGrainSort> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSE> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/BGSGrainSort> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSV> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/BGSGrainSort> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/BGSGrainSort> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSM> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/BGSGrainSort> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSV> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/BGSGrainSort> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/MS> <http://www.w3.org/2004/02/skos/core#notation> "MS"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PS> <http://www.w3.org/2004/02/skos/core#notation> "PS"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSE> <http://www.w3.org/2004/02/skos/core#notation> "PSE"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSV> <http://www.w3.org/2004/02/skos/core#notation> "PSV"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WS> <http://www.w3.org/2004/02/skos/core#notation> "WS"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSM> <http://www.w3.org/2004/02/skos/core#notation> "WSM"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSV> <http://www.w3.org/2004/02/skos/core#notation> "WSV"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/MS> <http://www.w3.org/2004/02/skos/core#prefLabel> "BGS Moderately-Sorted"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PS> <http://www.w3.org/2004/02/skos/core#prefLabel> "BGS Poorly-Sorted"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSE> <http://www.w3.org/2004/02/skos/core#prefLabel> "BGS Extremely Poorly-Sorted"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSV> <http://www.w3.org/2004/02/skos/core#prefLabel> "BGS Very Poorly-Sorted"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WS> <http://www.w3.org/2004/02/skos/core#prefLabel> "BGS Well-Sorted"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSM> <http://www.w3.org/2004/02/skos/core#prefLabel> "BGS Moderately Well-Sorted"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSV> <http://www.w3.org/2004/02/skos/core#prefLabel> "BGS Very Well-Sorted"@en .
+<http://data.bgs.ac.uk/ref/BGSGrainSort> <http://www.w3.org/2004/02/skos/core#prefLabel> "BGS Grain Sort"@en .
+<http://data.bgs.ac.uk/id/BGSGrainSort/MS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/BGSGrainSort> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/BGSGrainSort> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSE> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/BGSGrainSort> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/PSV> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/BGSGrainSort> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/BGSGrainSort> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSM> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/BGSGrainSort> .
+<http://data.bgs.ac.uk/id/BGSGrainSort/WSV> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/BGSGrainSort> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

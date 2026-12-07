@@ -1,0 +1,44 @@
+<http://data.bgs.ac.uk/ref/OffshoreJointing> <http://purl.org/dc/terms/created> "2010-07-16"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/OffshoreJointing> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/OffshoreJointing> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/OffshoreJointing"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/OffshoreJointing> <http://purl.org/dc/terms/modified> "2011-07-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/OffshoreJointing> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/OffshoreJointing/D> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/OffshoreJointing"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/OffshoreJointing/F> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/OffshoreJointing"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/OffshoreJointing/J> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/OffshoreJointing"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/OffshoreJointing/D> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/OffshoreJointing/F> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/OffshoreJointing/J> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/OffshoreJointing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/OffshoreJointing/D> <http://www.w3.org/2000/01/rdf-schema#label> "Prominent discontinuities"@en .
+<http://data.bgs.ac.uk/id/OffshoreJointing/F> <http://www.w3.org/2000/01/rdf-schema#label> "Fissuring"@en .
+<http://data.bgs.ac.uk/id/OffshoreJointing/J> <http://www.w3.org/2000/01/rdf-schema#label> "Prominent joints"@en .
+<http://data.bgs.ac.uk/id/OffshoreJointing/D> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/OffshoreJointing/F> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/OffshoreJointing/J> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/OffshoreJointing> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/OffshoreJointing/D> <http://www.w3.org/2004/02/skos/core#definition> "Prominent discontinuities in the physical or chemical characteristics are observed in the soil or rock."@en .
+<http://data.bgs.ac.uk/id/OffshoreJointing/F> <http://www.w3.org/2004/02/skos/core#definition> "Fissuring is observed in the soil or rock."@en .
+<http://data.bgs.ac.uk/id/OffshoreJointing/J> <http://www.w3.org/2004/02/skos/core#definition> "Prominent jointing is observed in the rock."@en .
+<http://data.bgs.ac.uk/ref/OffshoreJointing> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary of jointing for use with samples in the Coastal and Marine Database, based on the Bieniawski Geomechanics Classification."@en .
+<http://data.bgs.ac.uk/ref/OffshoreJointing> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/OffshoreJointing/D> .
+<http://data.bgs.ac.uk/ref/OffshoreJointing> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/OffshoreJointing/F> .
+<http://data.bgs.ac.uk/ref/OffshoreJointing> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/OffshoreJointing/J> .
+<http://data.bgs.ac.uk/ref/OffshoreJointing> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_CMD_JOINTING)"@en .
+<http://data.bgs.ac.uk/id/OffshoreJointing/D> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/OffshoreJointing> .
+<http://data.bgs.ac.uk/id/OffshoreJointing/F> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/OffshoreJointing> .
+<http://data.bgs.ac.uk/id/OffshoreJointing/J> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/OffshoreJointing> .
+<http://data.bgs.ac.uk/id/OffshoreJointing/D> <http://www.w3.org/2004/02/skos/core#notation> "D"@en .
+<http://data.bgs.ac.uk/id/OffshoreJointing/F> <http://www.w3.org/2004/02/skos/core#notation> "F"@en .
+<http://data.bgs.ac.uk/id/OffshoreJointing/J> <http://www.w3.org/2004/02/skos/core#notation> "J"@en .
+<http://data.bgs.ac.uk/id/OffshoreJointing/D> <http://www.w3.org/2004/02/skos/core#prefLabel> "Prominent discontinuities"@en .
+<http://data.bgs.ac.uk/id/OffshoreJointing/F> <http://www.w3.org/2004/02/skos/core#prefLabel> "Fissuring"@en .
+<http://data.bgs.ac.uk/id/OffshoreJointing/J> <http://www.w3.org/2004/02/skos/core#prefLabel> "Prominent joints"@en .
+<http://data.bgs.ac.uk/ref/OffshoreJointing> <http://www.w3.org/2004/02/skos/core#prefLabel> "Offshore Jointing"@en .
+<http://data.bgs.ac.uk/id/OffshoreJointing/D> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/OffshoreJointing> .
+<http://data.bgs.ac.uk/id/OffshoreJointing/F> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/OffshoreJointing> .
+<http://data.bgs.ac.uk/id/OffshoreJointing/J> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/OffshoreJointing> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

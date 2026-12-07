@@ -1,0 +1,133 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX mineralslandusestatus: <http://data.bgs.ac.uk/id/MineralsLandUseStatus/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+mineralslandusestatus:A
+    a skos:Concept ;
+    rdfs:label "Active"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsLandUseStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Site which is actively extracting mineral products, or in the case of wharfs and rail depots, is actively handing minerals"@en ;
+    skos:inScheme ref:MineralsLandUseStatus ;
+    skos:notation "A"@en ;
+    skos:prefLabel "Active"@en ;
+    skos:topConceptOf ref:MineralsLandUseStatus ;
+.
+
+mineralslandusestatus:C
+    a skos:Concept ;
+    rdfs:label "Ceased"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsLandUseStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Site which, at date of entry, has ceased to extract minerals. May be considered as 'Closed' by operator. May be considered to have 'Active', 'Dormant' or 'Expired' planning permissions by the Mineral Planning Authority"@en ;
+    skos:inScheme ref:MineralsLandUseStatus ;
+    skos:notation "C"@en ;
+    skos:prefLabel "Ceased"@en ;
+    skos:topConceptOf ref:MineralsLandUseStatus ;
+.
+
+mineralslandusestatus:D
+    a skos:Concept ;
+    rdfs:label "Dormant"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsLandUseStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Site which, at the date of entry, is defined under the Environment Act 1995 as a mineral site where no mineral development has taken place to any substantial extent in, on, or under the site at any time in the period 22nd February 1982 and 6 June 1995."@en ;
+    skos:inScheme ref:MineralsLandUseStatus ;
+    skos:notation "D"@en ;
+    skos:prefLabel "Dormant"@en ;
+    skos:topConceptOf ref:MineralsLandUseStatus ;
+.
+
+mineralslandusestatus:H
+    a skos:Concept ;
+    rdfs:label "Historic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsLandUseStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Historic mineral workings, usually historic building stone sites, where not currently active and the location is not known for certain. These sites usually predate the Ordnance Survey mapping"@en ;
+    skos:inScheme ref:MineralsLandUseStatus ;
+    skos:notation "H"@en ;
+    skos:prefLabel "Historic"@en ;
+    skos:topConceptOf ref:MineralsLandUseStatus ;
+.
+
+mineralslandusestatus:I
+    a skos:Concept ;
+    rdfs:label "Inactive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsLandUseStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Site which, at date of entry, is not extracting minerals, but which still has a valid planning permission to do so, and can restart at any time. May be considered 'Mothballed' by operator. May be considered to have 'Active' or 'Dormant' planning permission by the Mineral Planning Authority"@en ;
+    skos:inScheme ref:MineralsLandUseStatus ;
+    skos:notation "I"@en ;
+    skos:prefLabel "Inactive"@en ;
+    skos:topConceptOf ref:MineralsLandUseStatus ;
+.
+
+mineralslandusestatus:S
+    a skos:Concept ;
+    rdfs:label "Special"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsLandUseStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sites which are used for other purposes than extraction, but which are still covered by the Mines and Quarries Acts, e.g. tourist mines."@en ;
+    skos:inScheme ref:MineralsLandUseStatus ;
+    skos:notation "S"@en ;
+    skos:prefLabel "Special"@en ;
+    skos:topConceptOf ref:MineralsLandUseStatus ;
+.
+
+mineralslandusestatus:T
+    a skos:Concept ;
+    rdfs:label "Tipping"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsLandUseStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition """Landfill taking place in void created by mineral extraction. May be considered to have 'Active' planning permissions by Mineral Planning Authority.\r
+"""@en ;
+    skos:inScheme ref:MineralsLandUseStatus ;
+    skos:notation "T"@en ;
+    skos:prefLabel "Tipping"@en ;
+    skos:topConceptOf ref:MineralsLandUseStatus ;
+.
+
+mineralslandusestatus:Y
+    a skos:Concept ;
+    rdfs:label "Yet to Begin"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsLandUseStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sites which have been notified to BGS by operators or Mineral Planning Authorities but have not started extracting mineral at date of entry. Will be considered to have 'Active' planning permissions by Mineral Planning Authority."@en ;
+    skos:inScheme ref:MineralsLandUseStatus ;
+    skos:notation "Y"@en ;
+    skos:prefLabel "Yet to Begin"@en ;
+    skos:topConceptOf ref:MineralsLandUseStatus ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MineralsLandUseStatus
+    a skos:ConceptScheme ;
+    dcterms:created "2007-10-18"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MineralsLandUseStatus"^^xsd:anyURI ;
+    dcterms:modified "2025-10-09"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table containing codes for use of mineral sites past and present, e.g.  active, landfill."@en ;
+    skos:hasTopConcept
+        mineralslandusestatus:A ,
+        mineralslandusestatus:C ,
+        mineralslandusestatus:D ,
+        mineralslandusestatus:H ,
+        mineralslandusestatus:I ,
+        mineralslandusestatus:S ,
+        mineralslandusestatus:T ,
+        mineralslandusestatus:Y ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MQ_PIT_STATUS)"@en ;
+    skos:prefLabel "Minerals Land Use Status"@en ;
+.

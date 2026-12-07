@@ -1,0 +1,119 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX landformline: <http://data.bgs.ac.uk/id/LandformLine/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+landformline:B
+    a skos:Concept ;
+    rdfs:label "LANDFORM BOUNDARY, UNDIFFERENTIATED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformLine"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAPPED BOUNDARY OF A LANDFORM, USUALLY USED WHERE THE BREAK OF SLOPE AT THE EDGE OF A LANDFORM IS VERY SUBDUED, OR AT THE MARGINS OF COMPLEX LANDFORMS WHERE A SINGLE BREAK OF SLOPE SYMBOL WOULD NOT BE APPROPRIATE"@en ;
+    skos:inScheme ref:LandformLine ;
+    skos:notation "B"@en ;
+    skos:prefLabel "LANDFORM BOUNDARY, UNDIFFERENTIATED"@en ;
+    skos:topConceptOf ref:LandformLine ;
+.
+
+landformline:C
+    a skos:Concept ;
+    rdfs:label "CREST LINE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformLine"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LINE JOINING HIGHEST POINTS AT THE CULMINATION OF AN ELONGATE RIDGE OR MOUND; SEPARATES TWO SLOPE FACETS THAT SLOPE AWAY FROM THE LINE ON BOTH SIDES"@en ;
+    skos:inScheme ref:LandformLine ;
+    skos:notation "C"@en ;
+    skos:prefLabel "CREST LINE"@en ;
+    skos:topConceptOf ref:LandformLine ;
+.
+
+landformline:E
+    a skos:Concept ;
+    rdfs:label "EDGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformLine"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SHARP EDGE OF A PRECIPITOUS SLOPE SUCH AS A NATURAL CLIFF OR QUARRY EDGE"@en ;
+    skos:inScheme ref:LandformLine ;
+    skos:notation "E"@en ;
+    skos:prefLabel "EDGE"@en ;
+    skos:topConceptOf ref:LandformLine ;
+.
+
+landformline:G
+    a skos:Concept ;
+    rdfs:label "CENTRE LINE OF GULLY OR CHANNEL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformLine"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LINE JOINING LOWEST POINTS ALONG THE FLOOR OF A GULLY OR CHANNEL (THALWEG), WITH A CONSISTENT UNIDIRECTIONAL GRADIENT ALONG THE GULLY FLOOR REPRESENTING THE DIRECTION OF WATER FLOW"@en ;
+    skos:inScheme ref:LandformLine ;
+    skos:notation "G"@en ;
+    skos:prefLabel "CENTRE LINE OF GULLY OR CHANNEL"@en ;
+    skos:topConceptOf ref:LandformLine ;
+.
+
+landformline:T
+    a skos:Concept ;
+    rdfs:label "CENTRE LINE OF TROUGH"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformLine"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LINE JOINING LOWEST POINTS ALONG THE FLOOR OF AN ELONGATED HOLLOW OR TROUGH; GROUND SLOPES TOWARDS THE LINE ON BOTH SIDES"@en ;
+    skos:inScheme ref:LandformLine ;
+    skos:notation "T"@en ;
+    skos:prefLabel "CENTRE LINE OF TROUGH"@en ;
+    skos:topConceptOf ref:LandformLine ;
+.
+
+landformline:V
+    a skos:Concept ;
+    rdfs:label "CONCAVE BREAK OF SLOPE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformLine"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LINE SEPARATING TWO SLOPE FACETS AND REPRESENTING A MARKED DOWNSLOPE DECREASE IN GRADIENT"@en ;
+    skos:inScheme ref:LandformLine ;
+    skos:notation "V"@en ;
+    skos:prefLabel "CONCAVE BREAK OF SLOPE"@en ;
+    skos:topConceptOf ref:LandformLine ;
+.
+
+landformline:X
+    a skos:Concept ;
+    rdfs:label "CONVEX BREAK OF SLOPE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformLine"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LINE SEPARATING TWO SLOPE FACETS AND REPRESENTING A MARKED DOWNSLOPE INCREASE IN GRADIENT"@en ;
+    skos:inScheme ref:LandformLine ;
+    skos:notation "X"@en ;
+    skos:prefLabel "CONVEX BREAK OF SLOPE"@en ;
+    skos:topConceptOf ref:LandformLine ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LandformLine
+    a skos:ConceptScheme ;
+    dcterms:created "2005-04-05"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LandformLine"^^xsd:anyURI ;
+    dcterms:modified "2005-04-05"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of formlines used in geological feature mapping. Most represent changes in slope between adjacent slope facets."@en ;
+    skos:hasTopConcept
+        landformline:B ,
+        landformline:C ,
+        landformline:E ,
+        landformline:G ,
+        landformline:T ,
+        landformline:V ,
+        landformline:X ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_FORMLINE)"@en ;
+    skos:prefLabel "Landform Line"@en ;
+.

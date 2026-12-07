@@ -18,9 +18,25 @@ PREFIX schema: <https://schema.org/>
         [
             prof:hasArtifact
                 [
-                    owl:versionInfo "2026-12-03T15:20:42Z" ;
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "catalogues/BGSSpatial.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BGSSpatial> ;
+                ] ;
+            prof:hasRole mrr:ResourceData ;
+            schema:description "DCAT catalogues of a group of vocabularies (e.g. the BGS dictionaries), each loaded into a named graph named after it; parts of the catalogue" ;
+            schema:name "Sub-catalogues" ;
+        ] ,
+        [
+            prof:hasArtifact 
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
                     schema:contentLocation "datasets/625kGeologyMap.ttl" ;
                     schema:mainEntity <http://data.bgs.ac.uk/ref/625KGeologyMap> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "datasets/MapSheetGrids.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MapSheetGrids> ;
                 ] ;
             prof:hasRole mrr:ResourceData ;
             schema:description "GeoSPARQL feature collections served by Prez's OGC API - Features, one dcat:Dataset per file, loaded into a named graph named after it" ;
@@ -51,16 +67,211 @@ PREFIX schema: <https://schema.org/>
         [
             prof:hasArtifact 
                 [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/AccuracyMetres.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/AccuracyMetres> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/ApproximateFacingDirection.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/ApproximateFacingDirection> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/ApproximateVergenceDirection.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/ApproximateVergenceDirection> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/AssignedGeologicalNameBasis.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/AssignedGeologicalNameBasis> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BGSBaseColour.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BGSBaseColour> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BGSBusinessActivity.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BGSBusinessActivity> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BGSColourQualifier.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BGSColourQualifier> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BGSColourRelationship.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BGSColourRelationship> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BGSColourShade.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BGSColourShade> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BGSColourStrength.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BGSColourStrength> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BGSGrainShape.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BGSGrainShape> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BGSGrainSize.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BGSGrainSize> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BGSGrainSort.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BGSGrainSort> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BGSSite.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BGSSite> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BPActivity.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BPActivity> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BS5930DensCompStrength.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BS5930DensCompStrength> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BS5930GrainShape.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BS5930GrainShape> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BS5930GrainSize.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BS5930GrainSize> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BS812Lithology.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BS812Lithology> ;
+                ] ,
+                [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
-                    owl:versionInfo "2026-11-03T11:14:26Z" ;
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
                     schema:contentLocation "vocabs/BeddingSurfaceStructure.ttl" ;
                     schema:mainEntity <http://data.bgs.ac.uk/ref/BeddingSurfaceStructure> ;
                 ] ,
                 [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BestPracticeCategory.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BestPracticeCategory> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BibliographicReferenceType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BibliographicReferenceType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BoreholeDataManagement.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BoreholeDataManagement> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BoreholeGeologyComment.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BoreholeGeologyComment> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BoreholeGeologyLogBedBaseCharacter.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BoreholeInclination.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BoreholeInclination> ;
+                ] ,
+                [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
-                    owl:versionInfo "2026-11-03T11:14:26Z" ;
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
                     schema:contentLocation "vocabs/BoreholeMaterialType.ttl" ;
                     schema:mainEntity <http://data.bgs.ac.uk/ref/BoreholeMaterialType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BoreholeMineralWorkingsEncountered.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BoreholeMineralWorkingsEncountered> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BoundaryRelationship.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BoundaryRelationship> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BuildingDamage.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BuildingDamage> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BuildingStonesAreaUsage.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BuildingStonesAreaUsage> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BuildingStonesEventType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BuildingStonesEventType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BuildingStonesHistoricalEra.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BuildingStonesHistoricalEra> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BuildingStonesListedStatus.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BuildingStonesListedStatus> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BuildingStonesReferenceScheme.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BuildingStonesReferenceScheme> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BuildingStonesSiteMaterial.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/BuildingStonesSiteType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/BuildingStonesSiteType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/CMDOrganisation.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/CMDOrganisation> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/CavityType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/CavityType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/Certainty.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Certainty> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/CharacterSet.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/CharacterSet> ;
                 ] ,
                 [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
@@ -69,10 +280,85 @@ PREFIX schema: <https://schema.org/>
                     schema:mainEntity <http://data.bgs.ac.uk/ref/Lexicon/Class> ;
                 ] ,
                 [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/CoalPropertyAnalysisSource.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/CoalPropertyAnalysisSource> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/CoalPropertySamplePreparationType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/CoalPropertySamplePreparationType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/CoalPropertyType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/CoalPropertyType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/CodeStatus.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/CodeStatus> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/ColourCodeOrigin.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/ColourCodeOrigin> ;
+                ] ,
+                [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
                     owl:versionInfo "2026-12-01T16:25:00Z" ;
                     schema:contentLocation "vocabs/ComponentRank.ttl" ;
                     schema:mainEntity <http://data.bgs.ac.uk/ref/EarthMaterialClass/ComponentRank> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/Confidentiality.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Confidentiality> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/CoreCharacterDeterminant.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/CoreCharacterDeterminant> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/Country.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Country> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/CountyMapSheet.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/CountyMapSheet> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/Curator.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Curator> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DatafileStorageType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DatafileStorageType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DateAccuracy.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DateAccuracy> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DateKnown.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DateKnown> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DateStatus.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DateStatus> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DatingMethod.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DatingMethod> ;
                 ] ,
                 [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
@@ -81,10 +367,170 @@ PREFIX schema: <https://schema.org/>
                     schema:mainEntity <http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus> ;
                 ] ,
                 [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DeformationEpisode.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DeformationEpisode> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DeliveryFormat.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DeliveryFormat> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DensCompStrength.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DensCompStrength> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DepositOrientation.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DepositOrientation> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/Determinand.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Determinand> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DeterminandQualifier.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DeterminandQualifier> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DigitalElevationModelHeightOrigin.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DigitalElevationModelHeightOrigin> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/Dip.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Dip> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DipDeterminationMethod.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DipDeterminationMethod> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DolinePlanShape.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DolinePlanShape> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DolineProfile.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DolineProfile> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DolineSubsidenceType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DolineSubsidenceType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DolineType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DolineType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/DrillingEquipment.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/DrillingEquipment> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/EconomicPlanningRegion.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/EconomicPlanningRegion> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/Element.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Element> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/Epsg.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Epsg> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/ExportFormat.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/ExportFormat> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/ExportType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/ExportType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/FaultDisplacement.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/FaultDisplacement> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/FeatureType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/FeatureType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/FileExtension.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/FileExtension> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/FoldAxialPlaneAttitude.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/FoldAxialPlaneAttitude> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/FoldAxisVergenceType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/FoldAxisVergenceType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/FoldClass.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/FoldClass> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/FoldShape.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/FoldShape> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/FoldType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/FoldType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/FormerCounty.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/FormerCounty> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/FossilBandType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/FossilBandType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GLOSFileType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GLOSFileType> ;
+                ] ,
+                [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
                     owl:versionInfo "2026-12-01T16:25:00Z" ;
                     schema:contentLocation "vocabs/Geochronology.ttl" ;
                     schema:mainEntity <http://data.bgs.ac.uk/ref/Geochronology/Division> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeochronologyAgeDeterminationType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeochronologyAgeDeterminationType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeochronologyInterim.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeochronologyInterim> ;
                 ] ,
                 [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
@@ -93,10 +539,385 @@ PREFIX schema: <https://schema.org/>
                     schema:mainEntity <http://data.bgs.ac.uk/ref/Geochronology/Rank> ;
                 ] ,
                 [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeochronologyScheme.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeochronologyScheme> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeologicalBeddingSurfaceType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeologicalBeddingSurfaceType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeologicalSurfaceType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeologicalSurfaceType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeomagneticComponent.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeomagneticComponent> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeomagneticInstrumentType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeomagneticInstrumentType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeomagneticObservatory.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeomagneticObservatory> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeophysicalLog.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeophysicalLog> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeophysicalMethod.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeophysicalMethod> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeophysicalPublication.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeophysicalPublication> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeophysicalRecordMedium.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeophysicalRecordMedium> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeophysicalSurveyConfidentiality.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeophysicalSurveyObjective.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeophysicalSurveyObjective> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeophysicalSurveyType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeophysicalSurveyType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeophysicalTechnique.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeophysicalTechnique> ;
+                ] ,
+                [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
                     owl:versionInfo "2026-11-19T09:01:18Z" ;
                     schema:contentLocation "vocabs/GeoscienceThesaurus.ttl" ;
                     schema:mainEntity <http://data.bgs.ac.uk/ref/GeoscienceThesaurus> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalCBRCondition.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalCBRCondition> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalCBRMethod.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalCBRMethod> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalCVType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalCVType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalChalkDensity.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalChalkDensity> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalChalkFlintContent.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalChalkFlintContent> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalChalkGrade.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalChalkGrade> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalCompactionTestType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalCompactionTestType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalCompactionType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalCompactionType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalConsolidationCondition.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalConsolidationCondition> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalConsolidationType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalConsolidationType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalContaminantType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalContaminantType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalDateAccuracy.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalDateAccuracy> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalDiscontinuity.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalDiscontinuityTermination.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuityTermination> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalDiscontinuityType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuityType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalDrillingMethod.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalDrillingMethod> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalFeatures.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalFeatures> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalHoleLocationMethod.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalHoleLocationMethod> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalInsituPenetrationTestType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalInsituPenetrationTestType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalInsituPermeabilityMethod.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalInsituPermeabilityMethod> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalInsituResistivityMethod.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalInsituResistivityMethod> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalPermeabilityTestSampleCondition.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalPermeabilityTestSampleCondition> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalPointLoadType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalPointLoadType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalPressureMeterType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalPressureMeterType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalSampleType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalSampleType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalShearBoxType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalShearBoxType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalStaticConeType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalStaticConeType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalSuctionMethod.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalSuctionMethod> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalTriaxialModeOfFailure.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalTriaxialModeOfFailure> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalTriaxialSampleCondition.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalTriaxialSampleCondition> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GeotechnicalTriaxialType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GeotechnicalTriaxialType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GrainShape.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GrainShape> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GrainSize.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GrainSize> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/GrainSort.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/GrainSort> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/HCLReactionStrength.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/HCLReactionStrength> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/HorizCoordinateReferenceSystem.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/HorizCoordinateReferenceSystem> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/HydrocarbonType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/HydrocarbonType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/HydrochloricAcidReaction.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/HydrochloricAcidReaction> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/IGNPlanarStructureType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/IGNPlanarStructureType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/InternalStructure.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/InternalStructure> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandformLine.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandformLine> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandformObservedPointType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandformObservedPointType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandformType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandformType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideAgeEstimate.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideAgeEstimate> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideCause.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideCause> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideCauseNature.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideCauseNature> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideDamageClass.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideDamageClass> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideDataSource.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideDataSource> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideDegreeOfStability.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideDirection.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideDirection> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideImageType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideImageType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideLandUse.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideLandUse> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideMovementStyle.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideMovementStyle> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideMovementType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideMovementType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideProvenance.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideProvenance> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideRelativePosition.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideRelativePosition> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideSourceMaterial.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideSourceMaterial> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideSpacing.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideSpacing> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideStabilityDevelopment.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LandslideWaterConditions.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LandslideWaterConditions> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LatLongCalculationMethod.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LatLongCalculationMethod> ;
                 ] ,
                 [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
@@ -105,10 +926,355 @@ PREFIX schema: <https://schema.org/>
                     schema:mainEntity <http://data.bgs.ac.uk/ref/licensing/action/> ;
                 ] ,
                 [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LinearBedrockMapFeature.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LinearBedrockMapFeature> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LinearSuperficialMapFeature.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LinearSuperficialMapFeature> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LineationIgneousStructure.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LineationIgneousStructure> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LineationMovementSense.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LineationMovementSense> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LineationSedimentaryStructure.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LineationSedimentaryStructure> ;
+                ] ,
+                [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
                     owl:versionInfo "2026-12-01T16:25:00Z" ;
                     schema:contentLocation "vocabs/LithogeneticType.ttl" ;
                     schema:mainEntity <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LithostratigraphicFormalStatus.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LithostratigraphicFormalStatus> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LithostratigraphicRank.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LithostratigraphicRank> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LithostratigraphicReferenceType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LithostratigraphicReferenceType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/LithostratigraphicStratotype.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/LithostratigraphicStratotype> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MagnetogramRecordingMethod.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MagnetogramRecordingMethod> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MajorArealStructureType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MajorArealStructureType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MajorLinearStructureType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MajorLinearStructureType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/ManMadeAreaType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/ManMadeAreaType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MapScale.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MapScale> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MapSeries.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MapSeries> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MapSheet10K.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MapSheet10K> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MapSheet250K.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MapSheet250K> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MapSheet50K.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MapSheet50K> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MapTheme.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MapTheme> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MappedSurface.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MappedSurface> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MappingStatus.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MappingStatus> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MarineGeophysicsOffshoreEquipmentType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MarineGeophysicsOffshoreEquipmentType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataAccessAndUseRestrictions.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataAccessAndUseRestrictions> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataBusinessValue.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataBusinessValue> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataCatalogueCollection.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataCatalogueCollection> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataCollection.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataCollection> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataConfidentiality.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataConfidentiality> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataContactRole.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataContactRole> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataDataAssociation.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataDataAssociation> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataDataConfidence.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataDataConfidence> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataDateEvent.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataDateEvent> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataDigitalFormat.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataDigitalFormat> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataInspireTheme.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataInspireTheme> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataMaintenanceFrequency.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataMeasureOfQuality.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataOnlineFunction.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataOnlineFunction> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataPresentationFormat.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataPresentationFormat> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataProcessingStep.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataProcessingStep> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataProgressStatus.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataProgressStatus> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataSpatialRepresentationType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataSpatialRepresentationType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MetadataTopicCategory.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MetadataTopicCategory> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MineEntranceDataSource2.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MineEntranceDataSource2> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MineEntranceType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MineEntranceType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MinePlanRecordType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MinePlanRecordType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MinePlanSeries.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MinePlanSeries> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/Mineral.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Mineral> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MineralAbundance.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MineralAbundance> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MineralCommodity.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MineralCommodity> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MineralEndUse.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MineralEndUse> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MineralPlanningAuthority.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MineralPlanningAuthority> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MineralWorkingSiteType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MineralWorkingSiteType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MineralsClassificationScheme.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MineralsClassificationScheme> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MineralsCommodity.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MineralsCommodity> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MineralsCommodityType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MineralsCommodityType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MineralsLandUseStatus.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MineralsLandUseStatus> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MineralsStatisticsSource.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MineralsStatisticsSource> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MineralsStoneAssessment.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MineralsStoneAssessment> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MineralsTableType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MineralsTableType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MineralsUnitOfMeasure.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/ModellingSoftwareProduct.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/ModellingSoftwareProduct> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MunsellBaseColour.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MunsellBaseColour> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/MunsellColour.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/MunsellColour> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/NGDCAccessionCollection.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/NGDCAccessionCollection> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/NGDCAccessionCompany.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/NGDCAccessionCompany> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/NGDCAccessionDocumentType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/NGDCAccessionDocumentType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/NGDCAccessionProject.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/NGDCAccessionProject> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/NGDCAccessionType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/NGDCAccessionType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/NGDCTraySize.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/NGDCTraySize> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/NGDCTrayType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/NGDCTrayType> ;
                 ] ,
                 [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
@@ -117,16 +1283,216 @@ PREFIX schema: <https://schema.org/>
                     schema:mainEntity <http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit> ;
                 ] ,
                 [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OSCode.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OSCode> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/ObservedGeologicalBoundaryCharacter.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/ObservedGeologicalBoundaryCharacter> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OffshoreBioturbation.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OffshoreBioturbation> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OffshoreHydrogenSulphideOdour.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OffshoreHydrogenSulphideOdour> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OffshoreJointing.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OffshoreJointing> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OffshoreMudHardness.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OffshoreMudHardness> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OffshoreMudPlasticity.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OffshoreMudPlasticity> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OffshoreMultibeamCoverage.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OffshoreMultibeamDataType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OffshoreMultibeamDataType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OffshoreNavigationEquipment.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OffshoreNavigationEquipment> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OffshorePaperFormType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OffshorePaperFormType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OffshorePropertySource.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OffshorePropertySource> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OffshorePropertyType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OffshorePropertyType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OffshoreSampleMethod.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OffshoreSampleMethod> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OffshoreSampleSuccess.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OffshoreSampleSuccess> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OffshoreSiteSurveyEquipment.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OffshoreSiteSurveyType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OffshoreSiteSurveyType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OneInchMapSheet.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OneInchMapSheet> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OperatingSystem.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OperatingSystem> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/OrganicContent.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/OrganicContent> ;
+                ] ,
+                [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
                     owl:versionInfo "2026-11-03T11:14:26Z" ;
                     schema:contentLocation "vocabs/Organisations.ttl" ;
                     schema:mainEntity <http://data.bgs.ac.uk/ref/org> ;
                 ] ,
                 [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/PalaeosaurusFossilComment.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/PalaeosaurusFossilComment> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/PalaeosaurusIdentificationComment.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/PalaeosaurusIdentificationComment> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/PalaeosaurusItemType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/PalaeosaurusItemType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/PalaeosaurusLocationMethodDescription.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/PalaeosaurusLocationMethodDescription> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/PalaeosaurusStratigraphicalQualifier.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/PalaeosaurusStratigraphicalQualifier> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/PalaeosaurusTaxonomy.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/PalaeosaurusTaxonomy> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/PalaeosaurusTypeStatus.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/PalaeosaurusTypeStatus> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/PaleocurrentFlow.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/PaleocurrentFlow> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/PaleogeologicalTerrainType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/PlanarStructureType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/PlanarStructureType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/Priority.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Priority> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/ProductFileExtension.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/ProductFileExtension> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/PropertiesDataSource.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/PropertiesDataSource> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/PropertiesMeasurementType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/PropertiesMeasurementType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/PropertyType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/PropertyType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/QuarryProduct.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/QuarryProduct> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/ReferenceMaterial.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/ReferenceMaterial> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/RockAllSource.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/RockAllSource> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/RockAlterationProcess.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/RockAlterationProcess> ;
+                ] ,
+                [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
                     owl:versionInfo "2026-12-01T16:25:00Z" ;
                     schema:contentLocation "vocabs/RockClassAll.ttl" ;
                     schema:mainEntity <http://data.bgs.ac.uk/ref/EarthMaterialClass/RockClassAll> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/RockClassificationStatus.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/RockClassificationStatus> ;
                 ] ,
                 [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
@@ -141,6 +1507,11 @@ PREFIX schema: <https://schema.org/>
                     schema:mainEntity <http://data.bgs.ac.uk/ref/EarthMaterialClass/RockDummy> ;
                 ] ,
                 [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/RockHierarchy.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/RockHierarchy> ;
+                ] ,
+                [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
                     owl:versionInfo "2026-12-01T16:25:00Z" ;
                     schema:contentLocation "vocabs/RockName.ttl" ;
@@ -151,6 +1522,146 @@ PREFIX schema: <https://schema.org/>
                     owl:versionInfo "2026-11-03T11:14:26Z" ;
                     schema:contentLocation "vocabs/RockUnitRank.ttl" ;
                     schema:mainEntity <http://data.bgs.ac.uk/ref/Lexicon/RockUnitRank> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/ScanQuality.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/ScanQuality> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SecondaryDiscontinuity.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SecondaryDiscontinuity> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SecondaryLinearFeature.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SecondaryLinearFeature> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SectionComponentType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SectionComponentType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SectionGeometryType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SectionGeometryType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SectionSource.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SectionSource> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SectionType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SectionType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SedimentaryStructureCode.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SedimentaryStructureCode> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SedimentaryYoungFaceEvidence.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SeismicDataSource.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SeismicDataSource> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SeismicLineCollection.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SeismicLineCollection> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SeismicLineDataFormat.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SeismicLineDataFormat> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SeismicLineOperator.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SeismicLineOperator> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SeismicLineProcess.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SeismicLineProcess> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SeismicLineStore.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SeismicLineStore> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SeismicSurveyType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SeismicSurveyType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SeismicSurveyZone.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SeismicSurveyZone> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SheetQuarter.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SheetQuarter> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/Ships.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Ships> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/Side.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Side> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SinkFlow.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SinkFlow> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SinkMorphology.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SinkMorphology> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SinkSize.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SinkSize> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SlopeProfile.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SlopeProfile> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SoleStructure.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SoleStructure> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SourceOfScanQuality.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SourceOfScanQuality> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SourceOfSpatialCoordinates.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SourceOfSpatialCoordinates> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SourceOfSpatialCoordinates2.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SourceOfSpatialCoordinates2> ;
                 ] ,
                 [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
@@ -165,6 +1676,136 @@ PREFIX schema: <https://schema.org/>
                     schema:mainEntity <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> ;
                 ] ,
                 [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SpringCharacter.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SpringCharacter> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SpringFlow.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SpringFlow> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SpringMapFeature.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SpringMapFeature> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SpringSituation.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SpringSituation> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SpringSize.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SpringSize> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SpringUses.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SpringUses> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SpringWaterType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SpringWaterType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/StageEquivalent1.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/StageEquivalent1> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/StageEquivalent2.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/StageEquivalent2> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/StandardsBody.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/StandardsBody> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/StratigraphicSurfaceDataSource.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/StratigraphicSurfaceDataSource> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/StratigraphicSurfaceDeterminationPurpose.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/StratigraphicSurfaceDeterminationPurpose> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/StratigraphicSurfaceType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/StratigraphicSurfaceType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/StructureFace.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/StructureFace> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SubsidenceCause.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SubsidenceCause> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SurfaceRepresentationType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SurfaceRepresentationType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/SuspendedSolidsAbundance.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/SuspendedSolidsAbundance> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/TaxonomicClass.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/TaxonomicClass> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/TaxonomicRank.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/TaxonomicRank> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/TechnicalMetadataBusinessRuleCategory.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/TechnicalMetadataBusinessRuleCategory> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/TechnicalMetadataGlossary.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/TechnicalMetadataGlossary> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/TectonicEventPeriod.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/TectonicEventPeriod> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/TectonicFoliation.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/TectonicFoliation> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/TectonicPlateBoundaryType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/TectonicPlateBoundaryType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/TemporalPosition.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/TemporalPosition> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/TenKMapArea.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/TenKMapArea> ;
+                ] ,
+                [
                     dcterms:conformsTo <https://linked.data.gov.au/def/vocpub/validator> ;
                     owl:versionInfo "2026-12-03T10:30:59Z" ;
                     schema:contentLocation "vocabs/Theme.ttl" ;
@@ -175,6 +1816,96 @@ PREFIX schema: <https://schema.org/>
                     owl:versionInfo "2026-11-03T11:14:26Z" ;
                     schema:contentLocation "vocabs/TypeLocalityType.ttl" ;
                     schema:mainEntity <http://data.bgs.ac.uk/ref/Lexicon/TypeLocalityType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/UKWMStatisticType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/UKWMStatisticType> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/UWGrainSize.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/UWGrainSize> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/Unit.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Unit> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/UpdateFrequency.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/UpdateFrequency> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/VegetableMatter.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/VegetableMatter> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/Vegetation.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/Vegetation> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/VeinMorphology.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/VeinMorphology> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/VeinName.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/VeinName> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/VerticalCoordinateReferenceSystem.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/VerticalCoordinateReferenceSystem> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/VerticalEpsg.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/VerticalEpsg> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/VerticalScope.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/VerticalScope> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/WaterDepthMeasureEquipment.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/WaterDepthMeasureEquipment> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/WaterStruck.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/WaterStruck> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/WorkflowSection.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/WorkflowSection> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/WorkflowSubsection.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/WorkflowSubsection> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/WorkflowURLCategory.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/WorkflowURLCategory> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/WorkflowURLText.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/WorkflowURLText> ;
+                ] ,
+                [
+                    owl:versionInfo "2026-12-07T13:22:43Z" ;
+                    schema:contentLocation "vocabs/WorldGazetteerFeatureType.ttl" ;
+                    schema:mainEntity <http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType> ;
                 ] ;
             prof:hasRole mrr:ResourceData ;
             schema:description "One SKOS vocabulary per file, loaded into a named graph named after its ConceptScheme" ;

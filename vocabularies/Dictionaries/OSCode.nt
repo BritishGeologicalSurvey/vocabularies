@@ -1,0 +1,54 @@
+<http://data.bgs.ac.uk/ref/OSCode> <http://purl.org/dc/terms/created> "1998-07-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/OSCode> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/OSCode> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/OSCode"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/OSCode> <http://purl.org/dc/terms/modified> "1998-07-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/OSCode> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/OSCode/ISO> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/OSCode"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/OSCode/NT> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/OSCode"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/OSCode/UNIX> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/OSCode"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/OSCode/VMS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/OSCode"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/OSCode/ISO> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/OSCode/NT> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/OSCode/UNIX> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/OSCode/VMS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/OSCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/OSCode/ISO> <http://www.w3.org/2000/01/rdf-schema#label> "ISO"@en .
+<http://data.bgs.ac.uk/id/OSCode/NT> <http://www.w3.org/2000/01/rdf-schema#label> "NT"@en .
+<http://data.bgs.ac.uk/id/OSCode/UNIX> <http://www.w3.org/2000/01/rdf-schema#label> "UNIX"@en .
+<http://data.bgs.ac.uk/id/OSCode/VMS> <http://www.w3.org/2000/01/rdf-schema#label> "VMS"@en .
+<http://data.bgs.ac.uk/id/OSCode/ISO> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/OSCode/NT> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/OSCode/UNIX> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/OSCode/VMS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/OSCode> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/OSCode/ISO> <http://www.w3.org/2004/02/skos/core#definition> "ISO"@en .
+<http://data.bgs.ac.uk/id/OSCode/NT> <http://www.w3.org/2004/02/skos/core#definition> "NT"@en .
+<http://data.bgs.ac.uk/id/OSCode/UNIX> <http://www.w3.org/2004/02/skos/core#definition> "UNIX"@en .
+<http://data.bgs.ac.uk/id/OSCode/VMS> <http://www.w3.org/2004/02/skos/core#definition> "VMS"@en .
+<http://data.bgs.ac.uk/ref/OSCode> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary of codes detailing the operating system that the storage medium of digital map was written. Relates to the DIGMAPGB Index."@en .
+<http://data.bgs.ac.uk/ref/OSCode> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/OSCode/ISO> .
+<http://data.bgs.ac.uk/ref/OSCode> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/OSCode/NT> .
+<http://data.bgs.ac.uk/ref/OSCode> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/OSCode/UNIX> .
+<http://data.bgs.ac.uk/ref/OSCode> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/OSCode/VMS> .
+<http://data.bgs.ac.uk/ref/OSCode> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_OS)"@en .
+<http://data.bgs.ac.uk/id/OSCode/ISO> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/OSCode> .
+<http://data.bgs.ac.uk/id/OSCode/NT> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/OSCode> .
+<http://data.bgs.ac.uk/id/OSCode/UNIX> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/OSCode> .
+<http://data.bgs.ac.uk/id/OSCode/VMS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/OSCode> .
+<http://data.bgs.ac.uk/id/OSCode/ISO> <http://www.w3.org/2004/02/skos/core#notation> "ISO"@en .
+<http://data.bgs.ac.uk/id/OSCode/NT> <http://www.w3.org/2004/02/skos/core#notation> "NT"@en .
+<http://data.bgs.ac.uk/id/OSCode/UNIX> <http://www.w3.org/2004/02/skos/core#notation> "UNIX"@en .
+<http://data.bgs.ac.uk/id/OSCode/VMS> <http://www.w3.org/2004/02/skos/core#notation> "VMS"@en .
+<http://data.bgs.ac.uk/id/OSCode/ISO> <http://www.w3.org/2004/02/skos/core#prefLabel> "ISO"@en .
+<http://data.bgs.ac.uk/id/OSCode/NT> <http://www.w3.org/2004/02/skos/core#prefLabel> "NT"@en .
+<http://data.bgs.ac.uk/id/OSCode/UNIX> <http://www.w3.org/2004/02/skos/core#prefLabel> "UNIX"@en .
+<http://data.bgs.ac.uk/id/OSCode/VMS> <http://www.w3.org/2004/02/skos/core#prefLabel> "VMS"@en .
+<http://data.bgs.ac.uk/ref/OSCode> <http://www.w3.org/2004/02/skos/core#prefLabel> "OS Code"@en .
+<http://data.bgs.ac.uk/id/OSCode/ISO> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/OSCode> .
+<http://data.bgs.ac.uk/id/OSCode/NT> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/OSCode> .
+<http://data.bgs.ac.uk/id/OSCode/UNIX> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/OSCode> .
+<http://data.bgs.ac.uk/id/OSCode/VMS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/OSCode> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

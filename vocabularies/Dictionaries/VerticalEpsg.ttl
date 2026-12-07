@@ -1,0 +1,2394 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX verticalepsg: <http://data.bgs.ac.uk/id/VerticalEpsg/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+verticalepsg:5600
+    a skos:Concept ;
+    rdfs:label "NGPF"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NGPF"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5600> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5600"@en ;
+    skos:prefLabel "NGPF"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5601
+    a skos:Concept ;
+    rdfs:label "IGN 1966"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "IGN 1966"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5601> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5601"@en ;
+    skos:prefLabel "IGN 1966"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5602
+    a skos:Concept ;
+    rdfs:label "Moorea SAU 1981"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Moorea SAU 1981"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5602> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5602"@en ;
+    skos:prefLabel "Moorea SAU 1981"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5603
+    a skos:Concept ;
+    rdfs:label "Raiatea SAU 2001"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Raiatea SAU 2001"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5603> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5603"@en ;
+    skos:prefLabel "Raiatea SAU 2001"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5604
+    a skos:Concept ;
+    rdfs:label "Maupiti SAU 2001"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Maupiti SAU 2001"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5604> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5604"@en ;
+    skos:prefLabel "Maupiti SAU 2001"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5605
+    a skos:Concept ;
+    rdfs:label "Huahine SAU 2001"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Huahine SAU 2001"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5605> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5605"@en ;
+    skos:prefLabel "Huahine SAU 2001"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5606
+    a skos:Concept ;
+    rdfs:label "Tahaa SAU 2001"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Tahaa SAU 2001"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5606> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5606"@en ;
+    skos:prefLabel "Tahaa SAU 2001"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5607
+    a skos:Concept ;
+    rdfs:label "Bora Bora SAU 2001"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bora Bora SAU 2001"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5607> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5607"@en ;
+    skos:prefLabel "Bora Bora SAU 2001"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5701
+    a skos:Concept ;
+    rdfs:label "Newlyn"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Newlyn"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5701> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5701"@en ;
+    skos:prefLabel "Newlyn"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5702
+    a skos:Concept ;
+    rdfs:label "National Geodetic Vertical Datum of 1929"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "National Geodetic Vertical Datum of 1929"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5702> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5702"@en ;
+    skos:prefLabel "National Geodetic Vertical Datum of 1929"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5703
+    a skos:Concept ;
+    rdfs:label "North American Vertical Datum of 1988"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "North American Vertical Datum of 1988"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5703> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5703"@en ;
+    skos:prefLabel "North American Vertical Datum of 1988"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5704
+    a skos:Concept ;
+    rdfs:label "Yellow Sea"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Yellow Sea"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5704> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5704"@en ;
+    skos:prefLabel "Yellow Sea"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5705
+    a skos:Concept ;
+    rdfs:label "Baltic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Baltic"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5705> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5705"@en ;
+    skos:prefLabel "Baltic"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5706
+    a skos:Concept ;
+    rdfs:label "Caspian"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Caspian"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5706> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5706"@en ;
+    skos:prefLabel "Caspian"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5709
+    a skos:Concept ;
+    rdfs:label "Normaal Amsterdams Peil"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Normaal Amsterdams Peil"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5709> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5709"@en ;
+    skos:prefLabel "Normaal Amsterdams Peil"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5710
+    a skos:Concept ;
+    rdfs:label "Oostende"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Oostende"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5710> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5710"@en ;
+    skos:prefLabel "Oostende"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5711
+    a skos:Concept ;
+    rdfs:label "Australian Height Datum"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Australian Height Datum"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5711> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5711"@en ;
+    skos:prefLabel "Australian Height Datum"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5712
+    a skos:Concept ;
+    rdfs:label "Australian Height Datum (Tasmania)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Australian Height Datum (Tasmania)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5712> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5712"@en ;
+    skos:prefLabel "Australian Height Datum (Tasmania)"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5713
+    a skos:Concept ;
+    rdfs:label "Canadian Geodetic Vertical Datum of 1928"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Canadian Geodetic Vertical Datum of 1928"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5713> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5713"@en ;
+    skos:prefLabel "Canadian Geodetic Vertical Datum of 1928"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5714
+    a skos:Concept ;
+    rdfs:label "mean sea level height"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "mean sea level height"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5714> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5714"@en ;
+    skos:prefLabel "mean sea level height"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5715
+    a skos:Concept ;
+    rdfs:label "mean sea level depth"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "mean sea level depth"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5715> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5715"@en ;
+    skos:prefLabel "mean sea level depth"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5716
+    a skos:Concept ;
+    rdfs:label "Piraeus"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Piraeus"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5716> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5716"@en ;
+    skos:prefLabel "Piraeus"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5717
+    a skos:Concept ;
+    rdfs:label "N60"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "N60"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5717> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5717"@en ;
+    skos:prefLabel "N60"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5718
+    a skos:Concept ;
+    rdfs:label "RH70"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RH70"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5718> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5718"@en ;
+    skos:prefLabel "RH70"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5719
+    a skos:Concept ;
+    rdfs:label "NGF Lallemand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NGF Lallemand"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5719> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5719"@en ;
+    skos:prefLabel "NGF Lallemand"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5720
+    a skos:Concept ;
+    rdfs:label "NGF IGN69"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NGF IGN69"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5720> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5720"@en ;
+    skos:prefLabel "NGF IGN69"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5721
+    a skos:Concept ;
+    rdfs:label "IGN78 Corsica"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "IGN78 Corsica"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5721> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5721"@en ;
+    skos:prefLabel "IGN78 Corsica"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5722
+    a skos:Concept ;
+    rdfs:label "Maputo"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Maputo"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5722> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5722"@en ;
+    skos:prefLabel "Maputo"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5723
+    a skos:Concept ;
+    rdfs:label "Japanese Standard Levelling Datum"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Japanese Standard Levelling Datum"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5723> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5723"@en ;
+    skos:prefLabel "Japanese Standard Levelling Datum"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5724
+    a skos:Concept ;
+    rdfs:label "PDO Height Datum 1993"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PDO Height Datum 1993"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5724> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5724"@en ;
+    skos:prefLabel "PDO Height Datum 1993"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5725
+    a skos:Concept ;
+    rdfs:label "Fahud Height Datum 1993"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fahud Height Datum 1993"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5725> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5725"@en ;
+    skos:prefLabel "Fahud Height Datum 1993"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5726
+    a skos:Concept ;
+    rdfs:label "Ha Tien 1960"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ha Tien 1960"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5726> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5726"@en ;
+    skos:prefLabel "Ha Tien 1960"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5727
+    a skos:Concept ;
+    rdfs:label "Hon Dau 1992"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Hon Dau 1992"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5727> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5727"@en ;
+    skos:prefLabel "Hon Dau 1992"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5728
+    a skos:Concept ;
+    rdfs:label "Landesnivellement 1902"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Landesnivellement 1902"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5728> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5728"@en ;
+    skos:prefLabel "Landesnivellement 1902"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5729
+    a skos:Concept ;
+    rdfs:label "Landeshohennetz 1995"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Landeshohennetz 1995"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5729> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5729"@en ;
+    skos:prefLabel "Landeshohennetz 1995"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5730
+    a skos:Concept ;
+    rdfs:label "EVRF2000"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "EVRF2000"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5730> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5730"@en ;
+    skos:prefLabel "EVRF2000"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5731
+    a skos:Concept ;
+    rdfs:label "Malin Head"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Malin Head"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5731> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5731"@en ;
+    skos:prefLabel "Malin Head"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5732
+    a skos:Concept ;
+    rdfs:label "Belfast"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Belfast"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5732> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5732"@en ;
+    skos:prefLabel "Belfast"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5733
+    a skos:Concept ;
+    rdfs:label "Dansk Normal Nul"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dansk Normal Nul"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5733> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5733"@en ;
+    skos:prefLabel "Dansk Normal Nul"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5734
+    a skos:Concept ;
+    rdfs:label "AIOC95 depths"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AIOC95 depths"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5734> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5734"@en ;
+    skos:prefLabel "AIOC95 depths"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5735
+    a skos:Concept ;
+    rdfs:label "Black Sea"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Black Sea"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5735> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5735"@en ;
+    skos:prefLabel "Black Sea"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5736
+    a skos:Concept ;
+    rdfs:label "Yellow Sea 1956"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Yellow Sea 1956"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5736> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5736"@en ;
+    skos:prefLabel "Yellow Sea 1956"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5737
+    a skos:Concept ;
+    rdfs:label "Yellow Sea 1985"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Yellow Sea 1985"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5737> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5737"@en ;
+    skos:prefLabel "Yellow Sea 1985"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5738
+    a skos:Concept ;
+    rdfs:label "Hong Kong Principal Datum"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Hong Kong Principal Datum"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5738> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5738"@en ;
+    skos:prefLabel "Hong Kong Principal Datum"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5739
+    a skos:Concept ;
+    rdfs:label "Hong Kong Chart Datum"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Hong Kong Chart Datum"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5739> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5739"@en ;
+    skos:prefLabel "Hong Kong Chart Datum"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5740
+    a skos:Concept ;
+    rdfs:label "Newlyn (Orkney Isles)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Newlyn (Orkney Isles)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5740> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5740"@en ;
+    skos:prefLabel "Newlyn (Orkney Isles)"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5741
+    a skos:Concept ;
+    rdfs:label "Fair Isle"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fair Isle"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5741> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5741"@en ;
+    skos:prefLabel "Fair Isle"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5742
+    a skos:Concept ;
+    rdfs:label "Lerwick"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lerwick"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5742> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5742"@en ;
+    skos:prefLabel "Lerwick"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5743
+    a skos:Concept ;
+    rdfs:label "Foula"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Foula"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5743> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5743"@en ;
+    skos:prefLabel "Foula"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5744
+    a skos:Concept ;
+    rdfs:label "Sule Skerry"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sule Skerry"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5744> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5744"@en ;
+    skos:prefLabel "Sule Skerry"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5745
+    a skos:Concept ;
+    rdfs:label "North Rona"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "North Rona"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5745> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5745"@en ;
+    skos:prefLabel "North Rona"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5746
+    a skos:Concept ;
+    rdfs:label "Stornoway"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stornoway"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5746> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5746"@en ;
+    skos:prefLabel "Stornoway"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5747
+    a skos:Concept ;
+    rdfs:label "St. Kilda"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "St. Kilda"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5747> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5747"@en ;
+    skos:prefLabel "St. Kilda"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5748
+    a skos:Concept ;
+    rdfs:label "Flannan Isles"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Flannan Isles"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5748> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5748"@en ;
+    skos:prefLabel "Flannan Isles"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5749
+    a skos:Concept ;
+    rdfs:label "St. Marys"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "St. Marys"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5749> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5749"@en ;
+    skos:prefLabel "St. Marys"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5750
+    a skos:Concept ;
+    rdfs:label "Douglas"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Douglas"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5750> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5750"@en ;
+    skos:prefLabel "Douglas"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5751
+    a skos:Concept ;
+    rdfs:label "Fao"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fao"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5751> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5751"@en ;
+    skos:prefLabel "Fao"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5752
+    a skos:Concept ;
+    rdfs:label "Bandar Abbas"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bandar Abbas"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5752> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5752"@en ;
+    skos:prefLabel "Bandar Abbas"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5753
+    a skos:Concept ;
+    rdfs:label "NGNC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NGNC"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5753> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5753"@en ;
+    skos:prefLabel "NGNC"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5754
+    a skos:Concept ;
+    rdfs:label "Poolbeg"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Poolbeg"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5754> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5754"@en ;
+    skos:prefLabel "Poolbeg"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5755
+    a skos:Concept ;
+    rdfs:label "NGG1977"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NGG1977"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5755> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5755"@en ;
+    skos:prefLabel "NGG1977"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5756
+    a skos:Concept ;
+    rdfs:label "Martinique 1987"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Martinique 1987"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5756> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5756"@en ;
+    skos:prefLabel "Martinique 1987"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5757
+    a skos:Concept ;
+    rdfs:label "Guadeloupe 1988"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Guadeloupe 1988"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5757> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5757"@en ;
+    skos:prefLabel "Guadeloupe 1988"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5758
+    a skos:Concept ;
+    rdfs:label "Reunion 1989"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Reunion 1989"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5758> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5758"@en ;
+    skos:prefLabel "Reunion 1989"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5759
+    a skos:Concept ;
+    rdfs:label "Auckland"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Auckland"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5759> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5759"@en ;
+    skos:prefLabel "Auckland"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5760
+    a skos:Concept ;
+    rdfs:label "Bluff"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bluff"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5760> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5760"@en ;
+    skos:prefLabel "Bluff"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5761
+    a skos:Concept ;
+    rdfs:label "Dunedin"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dunedin"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5761> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5761"@en ;
+    skos:prefLabel "Dunedin"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5762
+    a skos:Concept ;
+    rdfs:label "Gisborne"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Gisborne"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5762> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5762"@en ;
+    skos:prefLabel "Gisborne"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5763
+    a skos:Concept ;
+    rdfs:label "Lyttleton"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lyttleton"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5763> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5763"@en ;
+    skos:prefLabel "Lyttleton"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5764
+    a skos:Concept ;
+    rdfs:label "Moturiki"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Moturiki"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5764> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5764"@en ;
+    skos:prefLabel "Moturiki"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5765
+    a skos:Concept ;
+    rdfs:label "Napier"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Napier"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5765> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5765"@en ;
+    skos:prefLabel "Napier"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5766
+    a skos:Concept ;
+    rdfs:label "Nelson"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Nelson"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5766> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5766"@en ;
+    skos:prefLabel "Nelson"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5767
+    a skos:Concept ;
+    rdfs:label "One Tree Point"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "One Tree Point"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5767> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5767"@en ;
+    skos:prefLabel "One Tree Point"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5768
+    a skos:Concept ;
+    rdfs:label "Tararu"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Tararu"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5768> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5768"@en ;
+    skos:prefLabel "Tararu"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5769
+    a skos:Concept ;
+    rdfs:label "Taranaki"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Taranaki"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5769> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5769"@en ;
+    skos:prefLabel "Taranaki"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5770
+    a skos:Concept ;
+    rdfs:label "Wellington"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Wellington"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5770> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5770"@en ;
+    skos:prefLabel "Wellington"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5771
+    a skos:Concept ;
+    rdfs:label "Chatham Island"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Chatham Island"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5771> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5771"@en ;
+    skos:prefLabel "Chatham Island"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5772
+    a skos:Concept ;
+    rdfs:label "Stewart Island"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stewart Island"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5772> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5772"@en ;
+    skos:prefLabel "Stewart Island"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5773
+    a skos:Concept ;
+    rdfs:label "EGM96 geoid"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "EGM96 geoid"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5773> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5773"@en ;
+    skos:prefLabel "EGM96 geoid"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5774
+    a skos:Concept ;
+    rdfs:label "NG-L"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NG-L"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5774> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5774"@en ;
+    skos:prefLabel "NG-L"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5775
+    a skos:Concept ;
+    rdfs:label "Antalya"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Antalya"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5775> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5775"@en ;
+    skos:prefLabel "Antalya"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5776
+    a skos:Concept ;
+    rdfs:label "NN54"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NN54"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5776> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5776"@en ;
+    skos:prefLabel "NN54"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5777
+    a skos:Concept ;
+    rdfs:label "Durres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Durres"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5777> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5777"@en ;
+    skos:prefLabel "Durres"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5778
+    a skos:Concept ;
+    rdfs:label "GHA"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GHA"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5778> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5778"@en ;
+    skos:prefLabel "GHA"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5779
+    a skos:Concept ;
+    rdfs:label "NVN99"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NVN99"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5779> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5779"@en ;
+    skos:prefLabel "NVN99"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5780
+    a skos:Concept ;
+    rdfs:label "Cascais"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cascais"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5780> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5780"@en ;
+    skos:prefLabel "Cascais"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5781
+    a skos:Concept ;
+    rdfs:label "Constanta"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Constanta"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5781> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5781"@en ;
+    skos:prefLabel "Constanta"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5782
+    a skos:Concept ;
+    rdfs:label "Alicante"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Alicante"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5782> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5782"@en ;
+    skos:prefLabel "Alicante"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5783
+    a skos:Concept ;
+    rdfs:label "DHHN92"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DHHN92"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5783> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5783"@en ;
+    skos:prefLabel "DHHN92"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5784
+    a skos:Concept ;
+    rdfs:label "DHHN85"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DHHN85"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5784> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5784"@en ;
+    skos:prefLabel "DHHN85"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5785
+    a skos:Concept ;
+    rdfs:label "SNN76"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SNN76"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5785> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5785"@en ;
+    skos:prefLabel "SNN76"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5786
+    a skos:Concept ;
+    rdfs:label "Baltic 1982"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Baltic 1982"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5786> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5786"@en ;
+    skos:prefLabel "Baltic 1982"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5787
+    a skos:Concept ;
+    rdfs:label "EOMA 1980"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "EOMA 1980"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5787> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5787"@en ;
+    skos:prefLabel "EOMA 1980"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5788
+    a skos:Concept ;
+    rdfs:label "Kuwait PWD"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Kuwait PWD"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5788> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5788"@en ;
+    skos:prefLabel "Kuwait PWD"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5789
+    a skos:Concept ;
+    rdfs:label "KOC WD"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "KOC WD"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5789> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5789"@en ;
+    skos:prefLabel "KOC WD"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5790
+    a skos:Concept ;
+    rdfs:label "KOC CD"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "KOC CD"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5790> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5790"@en ;
+    skos:prefLabel "KOC CD"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5791
+    a skos:Concept ;
+    rdfs:label "NGC 1948"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NGC 1948"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5791> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5791"@en ;
+    skos:prefLabel "NGC 1948"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5792
+    a skos:Concept ;
+    rdfs:label "Danger 1950"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Danger 1950"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5792> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5792"@en ;
+    skos:prefLabel "Danger 1950"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5793
+    a skos:Concept ;
+    rdfs:label "Mayotte 1950"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mayotte 1950"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5793> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5793"@en ;
+    skos:prefLabel "Mayotte 1950"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5794
+    a skos:Concept ;
+    rdfs:label "Martinique 1955"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Martinique 1955"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5794> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5794"@en ;
+    skos:prefLabel "Martinique 1955"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5795
+    a skos:Concept ;
+    rdfs:label "Guadeloupe 1951"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Guadeloupe 1951"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5795> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5795"@en ;
+    skos:prefLabel "Guadeloupe 1951"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5796
+    a skos:Concept ;
+    rdfs:label "Lagos 1955"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lagos 1955"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5796> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5796"@en ;
+    skos:prefLabel "Lagos 1955"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5797
+    a skos:Concept ;
+    rdfs:label "AIOC95 heights"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AIOC95 heights"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5797> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5797"@en ;
+    skos:prefLabel "AIOC95 heights"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:5798
+    a skos:Concept ;
+    rdfs:label "EGM84 geoid"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "EGM84 geoid"@en ;
+    skos:exactMatch <http://www.opengis.net/def/crs/EPSG/0/5798> ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "5798"@en ;
+    skos:prefLabel "EGM84 geoid"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC10_D
+    a skos:Concept ;
+    rdfs:label "Depth below Mean high water springs"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Mean high water springs"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC10_D"@en ;
+    skos:prefLabel "Depth below Mean high water springs"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC10_H
+    a skos:Concept ;
+    rdfs:label "Height above Mean high water springs"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Mean high water springs"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC10_H"@en ;
+    skos:prefLabel "Height above Mean high water springs"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC11_D
+    a skos:Concept ;
+    rdfs:label "Depth below Mean low water neap"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Mean low water neap"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC11_D"@en ;
+    skos:prefLabel "Depth below Mean low water neap"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC11_H
+    a skos:Concept ;
+    rdfs:label "Height above Mean low water neap"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Mean low water neap"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC11_H"@en ;
+    skos:prefLabel "Height above Mean low water neap"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC12_D
+    a skos:Concept ;
+    rdfs:label "Depth below Mean high water neap"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Mean high water neap"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC12_D"@en ;
+    skos:prefLabel "Depth below Mean high water neap"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC12_H
+    a skos:Concept ;
+    rdfs:label "Height above Mean high water neap"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Mean high water neap"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC12_H"@en ;
+    skos:prefLabel "Height above Mean high water neap"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC13_D
+    a skos:Concept ;
+    rdfs:label "Depth below Mean lower low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Mean lower low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC13_D"@en ;
+    skos:prefLabel "Depth below Mean lower low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC13_H
+    a skos:Concept ;
+    rdfs:label "Height above Mean lower low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Mean lower low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC13_H"@en ;
+    skos:prefLabel "Height above Mean lower low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC14_D
+    a skos:Concept ;
+    rdfs:label "Depth below Mean lower low water springs"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Mean lower low water springs"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC14_D"@en ;
+    skos:prefLabel "Depth below Mean lower low water springs"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC14_H
+    a skos:Concept ;
+    rdfs:label "Height above Mean lower low water springs"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Mean lower low water springs"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC14_H"@en ;
+    skos:prefLabel "Height above Mean lower low water springs"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC15_D
+    a skos:Concept ;
+    rdfs:label "Depth below Mean higher high water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Mean higher high water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC15_D"@en ;
+    skos:prefLabel "Depth below Mean higher high water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC15_H
+    a skos:Concept ;
+    rdfs:label "Height above Mean higher high water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Mean higher high water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC15_H"@en ;
+    skos:prefLabel "Height above Mean higher high water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC16_D
+    a skos:Concept ;
+    rdfs:label "Depth below Mean higher low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Mean higher low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC16_D"@en ;
+    skos:prefLabel "Depth below Mean higher low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC16_H
+    a skos:Concept ;
+    rdfs:label "Height above Mean higher low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Mean higher low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC16_H"@en ;
+    skos:prefLabel "Height above Mean higher low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC17_D
+    a skos:Concept ;
+    rdfs:label "Depth below Mean lower high water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Mean lower high water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC17_D"@en ;
+    skos:prefLabel "Depth below Mean lower high water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC17_H
+    a skos:Concept ;
+    rdfs:label "Height above Mean lower high water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Mean lower high water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC17_H"@en ;
+    skos:prefLabel "Height above Mean lower high water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC18_D
+    a skos:Concept ;
+    rdfs:label "Depth below Spring tide"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Spring tide"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC18_D"@en ;
+    skos:prefLabel "Depth below Spring tide"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC18_H
+    a skos:Concept ;
+    rdfs:label "Height above Spring tide"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Spring tide"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC18_H"@en ;
+    skos:prefLabel "Height above Spring tide"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC19_D
+    a skos:Concept ;
+    rdfs:label "Depth below Tropic lower low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Tropic lower low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC19_D"@en ;
+    skos:prefLabel "Depth below Tropic lower low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC19_H
+    a skos:Concept ;
+    rdfs:label "Height above Tropic lower low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Tropic lower low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC19_H"@en ;
+    skos:prefLabel "Height above Tropic lower low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC1_D
+    a skos:Concept ;
+    rdfs:label "Depth below Local surface"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Local surface"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC1_D"@en ;
+    skos:prefLabel "Depth below Local surface"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC1_H
+    a skos:Concept ;
+    rdfs:label "Height above Local surface"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Local surface"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC1_H"@en ;
+    skos:prefLabel "Height above Local surface"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC20_D
+    a skos:Concept ;
+    rdfs:label "Depth below Neap tide"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Neap tide"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC20_D"@en ;
+    skos:prefLabel "Depth below Neap tide"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC20_H
+    a skos:Concept ;
+    rdfs:label "Height above Neap tide"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Neap tide"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC20_H"@en ;
+    skos:prefLabel "Height above Neap tide"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC21_D
+    a skos:Concept ;
+    rdfs:label "Depth below High water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below High water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC21_D"@en ;
+    skos:prefLabel "Depth below High water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC21_H
+    a skos:Concept ;
+    rdfs:label "Height above High water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above High water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC21_H"@en ;
+    skos:prefLabel "Height above High water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC22_D
+    a skos:Concept ;
+    rdfs:label "Depth below Higher high water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Higher high water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC22_D"@en ;
+    skos:prefLabel "Depth below Higher high water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC22_H
+    a skos:Concept ;
+    rdfs:label "Height above Higher high water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Higher high water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC22_H"@en ;
+    skos:prefLabel "Height above Higher high water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC23_D
+    a skos:Concept ;
+    rdfs:label "Depth below Low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC23_D"@en ;
+    skos:prefLabel "Depth below Low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC23_H
+    a skos:Concept ;
+    rdfs:label "Height above Low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC23_H"@en ;
+    skos:prefLabel "Height above Low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC24_D
+    a skos:Concept ;
+    rdfs:label "Depth below Low-water datum"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Low-water datum"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC24_D"@en ;
+    skos:prefLabel "Depth below Low-water datum"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC24_H
+    a skos:Concept ;
+    rdfs:label "Height above Low-water datum"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Low-water datum"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC24_H"@en ;
+    skos:prefLabel "Height above Low-water datum"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC25_D
+    a skos:Concept ;
+    rdfs:label "Depth below Lowest low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Lowest low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC25_D"@en ;
+    skos:prefLabel "Depth below Lowest low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC25_H
+    a skos:Concept ;
+    rdfs:label "Height above Lowest low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Lowest low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC25_H"@en ;
+    skos:prefLabel "Height above Lowest low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC26_D
+    a skos:Concept ;
+    rdfs:label "Depth below Lower low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Lower low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC26_D"@en ;
+    skos:prefLabel "Depth below Lower low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC26_H
+    a skos:Concept ;
+    rdfs:label "Height above Lower low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Lower low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC26_H"@en ;
+    skos:prefLabel "Height above Lower low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC27_D
+    a skos:Concept ;
+    rdfs:label "Depth below Lowest normal low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Lowest normal low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC27_D"@en ;
+    skos:prefLabel "Depth below Lowest normal low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC27_H
+    a skos:Concept ;
+    rdfs:label "Height above Lowest normal low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Lowest normal low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC27_H"@en ;
+    skos:prefLabel "Height above Lowest normal low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC28_D
+    a skos:Concept ;
+    rdfs:label "Depth below Mean tide level"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Mean tide level"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC28_D"@en ;
+    skos:prefLabel "Depth below Mean tide level"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC28_H
+    a skos:Concept ;
+    rdfs:label "Height above Mean tide level"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Mean tide level"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC28_H"@en ;
+    skos:prefLabel "Height above Mean tide level"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC29_D
+    a skos:Concept ;
+    rdfs:label "Depth below Indian spring low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Indian spring low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC29_D"@en ;
+    skos:prefLabel "Depth below Indian spring low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC29_H
+    a skos:Concept ;
+    rdfs:label "Height above Indian spring low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Indian spring low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC29_H"@en ;
+    skos:prefLabel "Height above Indian spring low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC2_D
+    a skos:Concept ;
+    rdfs:label "Depth below Chart datum; datum for sounding reduction"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Chart datum; datum for sounding reduction"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC2_D"@en ;
+    skos:prefLabel "Depth below Chart datum; datum for sounding reduction"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC2_H
+    a skos:Concept ;
+    rdfs:label "Height above Chart datum; datum for sounding reduction"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Chart datum; datum for sounding reduction"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC2_H"@en ;
+    skos:prefLabel "Height above Chart datum; datum for sounding reduction"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC30_D
+    a skos:Concept ;
+    rdfs:label "Depth below High-water full and charge"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below High-water full and charge"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC30_D"@en ;
+    skos:prefLabel "Depth below High-water full and charge"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC30_H
+    a skos:Concept ;
+    rdfs:label "Height above High-water full and charge"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above High-water full and charge"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC30_H"@en ;
+    skos:prefLabel "Height above High-water full and charge"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC31_D
+    a skos:Concept ;
+    rdfs:label "Depth below Low-water full and charge"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Low-water full and charge"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC31_D"@en ;
+    skos:prefLabel "Depth below Low-water full and charge"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC31_H
+    a skos:Concept ;
+    rdfs:label "Height above Low-water full and charge"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Low-water full and charge"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC31_H"@en ;
+    skos:prefLabel "Height above Low-water full and charge"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC32_D
+    a skos:Concept ;
+    rdfs:label "Depth below Columbia River datum"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Columbia River datum"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC32_D"@en ;
+    skos:prefLabel "Depth below Columbia River datum"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC32_H
+    a skos:Concept ;
+    rdfs:label "Height above Columbia River datum"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Columbia River datum"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC32_H"@en ;
+    skos:prefLabel "Height above Columbia River datum"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC33_D
+    a skos:Concept ;
+    rdfs:label "Depth below Gulf Coast low water datum"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Gulf Coast low water datum"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC33_D"@en ;
+    skos:prefLabel "Depth below Gulf Coast low water datum"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC33_H
+    a skos:Concept ;
+    rdfs:label "Height above Gulf Coast low water datum"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Gulf Coast low water datum"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC33_H"@en ;
+    skos:prefLabel "Height above Gulf Coast low water datum"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC34_D
+    a skos:Concept ;
+    rdfs:label "Depth below Equatorial springs low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Equatorial springs low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC34_D"@en ;
+    skos:prefLabel "Depth below Equatorial springs low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC34_H
+    a skos:Concept ;
+    rdfs:label "Height above Equatorial springs low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Equatorial springs low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC34_H"@en ;
+    skos:prefLabel "Height above Equatorial springs low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC35_D
+    a skos:Concept ;
+    rdfs:label "Depth below Approximate lowest astronomical tide"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Approximate lowest astronomical tide"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC35_D"@en ;
+    skos:prefLabel "Depth below Approximate lowest astronomical tide"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC35_H
+    a skos:Concept ;
+    rdfs:label "Height above Approximate lowest astronomical tide"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Approximate lowest astronomical tide"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC35_H"@en ;
+    skos:prefLabel "Height above Approximate lowest astronomical tide"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC36_D
+    a skos:Concept ;
+    rdfs:label "Depth below instantaneous sea level (no correction)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below instantaneous sea level, no correction for tides"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC36_D"@en ;
+    skos:prefLabel "Depth below instantaneous sea level (no correction)"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC36_H
+    a skos:Concept ;
+    rdfs:label "Height above instantaneous sea level (no correction)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above instantaneous sea level, no correction for tide"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC36_H"@en ;
+    skos:prefLabel "Height above instantaneous sea level (no correction)"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC3_D
+    a skos:Concept ;
+    rdfs:label "Depth below Lowest astronomical tide"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Lowest astronomical tide"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC3_D"@en ;
+    skos:prefLabel "Depth below Lowest astronomical tide"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC3_H
+    a skos:Concept ;
+    rdfs:label "Height above Lowest astronomical tide"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Lowest astronomical tide"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC3_H"@en ;
+    skos:prefLabel "Height above Lowest astronomical tide"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC4_D
+    a skos:Concept ;
+    rdfs:label "Depth below Highest astronomical tide"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Highest astronomical tide"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC4_D"@en ;
+    skos:prefLabel "Depth below Highest astronomical tide"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC4_H
+    a skos:Concept ;
+    rdfs:label "Height above Highest astronomical tide"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Highest astronomical tide"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC4_H"@en ;
+    skos:prefLabel "Height above Highest astronomical tide"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC5_D
+    a skos:Concept ;
+    rdfs:label "Depth below Mean low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Mean low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC5_D"@en ;
+    skos:prefLabel "Depth below Mean low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC5_H
+    a skos:Concept ;
+    rdfs:label "Height above Mean low water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Mean low water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC5_H"@en ;
+    skos:prefLabel "Height above Mean low water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC6_D
+    a skos:Concept ;
+    rdfs:label "Depth below Mean high water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Mean high water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC6_D"@en ;
+    skos:prefLabel "Depth below Mean high water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC6_H
+    a skos:Concept ;
+    rdfs:label "Height above Mean high water"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Mean high water"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC6_H"@en ;
+    skos:prefLabel "Height above Mean high water"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC8_D
+    a skos:Concept ;
+    rdfs:label "Depth below Land survey datum"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Land survey datum"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC8_D"@en ;
+    skos:prefLabel "Depth below Land survey datum"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC8_H
+    a skos:Concept ;
+    rdfs:label "Height above Land survey datum"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Land survey datum"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC8_H"@en ;
+    skos:prefLabel "Height above Land survey datum"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC9_D
+    a skos:Concept ;
+    rdfs:label "Depth below Mean low water springs"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Depth below Mean low water springs"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC9_D"@en ;
+    skos:prefLabel "Depth below Mean low water springs"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+verticalepsg:FGDC9_H
+    a skos:Concept ;
+    rdfs:label "Height above Mean low water springs"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Height above Mean low water springs"@en ;
+    skos:inScheme ref:VerticalEpsg ;
+    skos:notation "FGDC9_H"@en ;
+    skos:prefLabel "Height above Mean low water springs"@en ;
+    skos:topConceptOf ref:VerticalEpsg ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:VerticalEpsg
+    a skos:ConceptScheme ;
+    dcterms:created "2007-05-22"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/VerticalEpsg"^^xsd:anyURI ;
+    dcterms:modified "2011-05-06"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of vertical coordinate systems, mostly sourced from EPSG database and FGDC. Data from the normalised EPSG database is summarised and joined when populating this table. The table should be updated as new versions of the EPSG database are released."@en ;
+    skos:hasTopConcept
+        verticalepsg:5600 ,
+        verticalepsg:5601 ,
+        verticalepsg:5602 ,
+        verticalepsg:5603 ,
+        verticalepsg:5604 ,
+        verticalepsg:5605 ,
+        verticalepsg:5606 ,
+        verticalepsg:5607 ,
+        verticalepsg:5701 ,
+        verticalepsg:5702 ,
+        verticalepsg:5703 ,
+        verticalepsg:5704 ,
+        verticalepsg:5705 ,
+        verticalepsg:5706 ,
+        verticalepsg:5709 ,
+        verticalepsg:5710 ,
+        verticalepsg:5711 ,
+        verticalepsg:5712 ,
+        verticalepsg:5713 ,
+        verticalepsg:5714 ,
+        verticalepsg:5715 ,
+        verticalepsg:5716 ,
+        verticalepsg:5717 ,
+        verticalepsg:5718 ,
+        verticalepsg:5719 ,
+        verticalepsg:5720 ,
+        verticalepsg:5721 ,
+        verticalepsg:5722 ,
+        verticalepsg:5723 ,
+        verticalepsg:5724 ,
+        verticalepsg:5725 ,
+        verticalepsg:5726 ,
+        verticalepsg:5727 ,
+        verticalepsg:5728 ,
+        verticalepsg:5729 ,
+        verticalepsg:5730 ,
+        verticalepsg:5731 ,
+        verticalepsg:5732 ,
+        verticalepsg:5733 ,
+        verticalepsg:5734 ,
+        verticalepsg:5735 ,
+        verticalepsg:5736 ,
+        verticalepsg:5737 ,
+        verticalepsg:5738 ,
+        verticalepsg:5739 ,
+        verticalepsg:5740 ,
+        verticalepsg:5741 ,
+        verticalepsg:5742 ,
+        verticalepsg:5743 ,
+        verticalepsg:5744 ,
+        verticalepsg:5745 ,
+        verticalepsg:5746 ,
+        verticalepsg:5747 ,
+        verticalepsg:5748 ,
+        verticalepsg:5749 ,
+        verticalepsg:5750 ,
+        verticalepsg:5751 ,
+        verticalepsg:5752 ,
+        verticalepsg:5753 ,
+        verticalepsg:5754 ,
+        verticalepsg:5755 ,
+        verticalepsg:5756 ,
+        verticalepsg:5757 ,
+        verticalepsg:5758 ,
+        verticalepsg:5759 ,
+        verticalepsg:5760 ,
+        verticalepsg:5761 ,
+        verticalepsg:5762 ,
+        verticalepsg:5763 ,
+        verticalepsg:5764 ,
+        verticalepsg:5765 ,
+        verticalepsg:5766 ,
+        verticalepsg:5767 ,
+        verticalepsg:5768 ,
+        verticalepsg:5769 ,
+        verticalepsg:5770 ,
+        verticalepsg:5771 ,
+        verticalepsg:5772 ,
+        verticalepsg:5773 ,
+        verticalepsg:5774 ,
+        verticalepsg:5775 ,
+        verticalepsg:5776 ,
+        verticalepsg:5777 ,
+        verticalepsg:5778 ,
+        verticalepsg:5779 ,
+        verticalepsg:5780 ,
+        verticalepsg:5781 ,
+        verticalepsg:5782 ,
+        verticalepsg:5783 ,
+        verticalepsg:5784 ,
+        verticalepsg:5785 ,
+        verticalepsg:5786 ,
+        verticalepsg:5787 ,
+        verticalepsg:5788 ,
+        verticalepsg:5789 ,
+        verticalepsg:5790 ,
+        verticalepsg:5791 ,
+        verticalepsg:5792 ,
+        verticalepsg:5793 ,
+        verticalepsg:5794 ,
+        verticalepsg:5795 ,
+        verticalepsg:5796 ,
+        verticalepsg:5797 ,
+        verticalepsg:5798 ,
+        verticalepsg:FGDC10_D ,
+        verticalepsg:FGDC10_H ,
+        verticalepsg:FGDC11_D ,
+        verticalepsg:FGDC11_H ,
+        verticalepsg:FGDC12_D ,
+        verticalepsg:FGDC12_H ,
+        verticalepsg:FGDC13_D ,
+        verticalepsg:FGDC13_H ,
+        verticalepsg:FGDC14_D ,
+        verticalepsg:FGDC14_H ,
+        verticalepsg:FGDC15_D ,
+        verticalepsg:FGDC15_H ,
+        verticalepsg:FGDC16_D ,
+        verticalepsg:FGDC16_H ,
+        verticalepsg:FGDC17_D ,
+        verticalepsg:FGDC17_H ,
+        verticalepsg:FGDC18_D ,
+        verticalepsg:FGDC18_H ,
+        verticalepsg:FGDC19_D ,
+        verticalepsg:FGDC19_H ,
+        verticalepsg:FGDC1_D ,
+        verticalepsg:FGDC1_H ,
+        verticalepsg:FGDC20_D ,
+        verticalepsg:FGDC20_H ,
+        verticalepsg:FGDC21_D ,
+        verticalepsg:FGDC21_H ,
+        verticalepsg:FGDC22_D ,
+        verticalepsg:FGDC22_H ,
+        verticalepsg:FGDC23_D ,
+        verticalepsg:FGDC23_H ,
+        verticalepsg:FGDC24_D ,
+        verticalepsg:FGDC24_H ,
+        verticalepsg:FGDC25_D ,
+        verticalepsg:FGDC25_H ,
+        verticalepsg:FGDC26_D ,
+        verticalepsg:FGDC26_H ,
+        verticalepsg:FGDC27_D ,
+        verticalepsg:FGDC27_H ,
+        verticalepsg:FGDC28_D ,
+        verticalepsg:FGDC28_H ,
+        verticalepsg:FGDC29_D ,
+        verticalepsg:FGDC29_H ,
+        verticalepsg:FGDC2_D ,
+        verticalepsg:FGDC2_H ,
+        verticalepsg:FGDC30_D ,
+        verticalepsg:FGDC30_H ,
+        verticalepsg:FGDC31_D ,
+        verticalepsg:FGDC31_H ,
+        verticalepsg:FGDC32_D ,
+        verticalepsg:FGDC32_H ,
+        verticalepsg:FGDC33_D ,
+        verticalepsg:FGDC33_H ,
+        verticalepsg:FGDC34_D ,
+        verticalepsg:FGDC34_H ,
+        verticalepsg:FGDC35_D ,
+        verticalepsg:FGDC35_H ,
+        verticalepsg:FGDC36_D ,
+        verticalepsg:FGDC36_H ,
+        verticalepsg:FGDC3_D ,
+        verticalepsg:FGDC3_H ,
+        verticalepsg:FGDC4_D ,
+        verticalepsg:FGDC4_H ,
+        verticalepsg:FGDC5_D ,
+        verticalepsg:FGDC5_H ,
+        verticalepsg:FGDC6_D ,
+        verticalepsg:FGDC6_H ,
+        verticalepsg:FGDC8_D ,
+        verticalepsg:FGDC8_H ,
+        verticalepsg:FGDC9_D ,
+        verticalepsg:FGDC9_H ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_CRS_VERT_CS)"@en ;
+    skos:prefLabel "Vertical Epsg"@en ;
+.

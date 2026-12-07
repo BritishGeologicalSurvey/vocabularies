@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX offshoremultibeamcoverage: <http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+offshoremultibeamcoverage:01
+    a skos:Concept ;
+    rdfs:label "Full"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Complete area coverage"@en ;
+    skos:inScheme ref:OffshoreMultibeamCoverage ;
+    skos:notation "01"@en ;
+    skos:prefLabel "Full"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamCoverage ;
+.
+
+offshoremultibeamcoverage:02
+    a skos:Concept ;
+    rdfs:label "Corridor"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Network of spaced lines with reasonable regularity"@en ;
+    skos:inScheme ref:OffshoreMultibeamCoverage ;
+    skos:notation "02"@en ;
+    skos:prefLabel "Corridor"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamCoverage ;
+.
+
+offshoremultibeamcoverage:03
+    a skos:Concept ;
+    rdfs:label "Mixed"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Combination of full, corridor or sparse"@en ;
+    skos:inScheme ref:OffshoreMultibeamCoverage ;
+    skos:notation "03"@en ;
+    skos:prefLabel "Mixed"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamCoverage ;
+.
+
+offshoremultibeamcoverage:04
+    a skos:Concept ;
+    rdfs:label "Sparse"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Random lines in area"@en ;
+    skos:inScheme ref:OffshoreMultibeamCoverage ;
+    skos:notation "04"@en ;
+    skos:prefLabel "Sparse"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamCoverage ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:OffshoreMultibeamCoverage
+    a skos:ConceptScheme ;
+    dcterms:created "2011-06-23"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage"^^xsd:anyURI ;
+    dcterms:modified "2011-06-23"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "This dictionary contains the terms for the description of the density of coverage of the data collected.  Examples: FULL where there is complete data coverage for the whole polygon area, CORRIDOR where the data has been collected on a regular pattern within the polygon."@en ;
+    skos:hasTopConcept
+        offshoremultibeamcoverage:01 ,
+        offshoremultibeamcoverage:02 ,
+        offshoremultibeamcoverage:03 ,
+        offshoremultibeamcoverage:04 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_CMD_MB_COVERAGE)"@en ;
+    skos:prefLabel "Offshore Multibeam Coverage"@en ;
+.

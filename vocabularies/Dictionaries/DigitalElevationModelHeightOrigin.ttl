@@ -1,0 +1,54 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX digitalelevationmodelheightorigin: <http://data.bgs.ac.uk/id/DigitalElevationModelHeightOrigin/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+digitalelevationmodelheightorigin:A
+    a skos:Concept ;
+    rdfs:label "CEH 2001 using method approved by C J Evans for DGSM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DigitalElevationModelHeightOrigin"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "CEH 2001 using method approved by C J Evans for DGSM"@en ;
+    skos:inScheme ref:DigitalElevationModelHeightOrigin ;
+    skos:notation "A"@en ;
+    skos:prefLabel "CEH 2001 using method approved by C J Evans for DGSM"@en ;
+    skos:topConceptOf ref:DigitalElevationModelHeightOrigin ;
+.
+
+digitalelevationmodelheightorigin:B
+    a skos:Concept ;
+    rdfs:label "Nextmap"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DigitalElevationModelHeightOrigin"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Nextmap"@en ;
+    skos:inScheme ref:DigitalElevationModelHeightOrigin ;
+    skos:notation "B"@en ;
+    skos:prefLabel "Nextmap"@en ;
+    skos:topConceptOf ref:DigitalElevationModelHeightOrigin ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:DigitalElevationModelHeightOrigin
+    a skos:ConceptScheme ;
+    dcterms:created "2001-09-26"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/DigitalElevationModelHeightOrigin"^^xsd:anyURI ;
+    dcterms:modified "2010-05-28"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "This is a dictionary to describe the source DEM for the estimate for the DEM at this borehole location; for example CEH, OS or Nextmap."@en ;
+    skos:hasTopConcept
+        digitalelevationmodelheightorigin:A ,
+        digitalelevationmodelheightorigin:B ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_DEM_HEIGHT_ORIGIN)"@en ;
+    skos:prefLabel "Digital Elevation Model Height Origin"@en ;
+.

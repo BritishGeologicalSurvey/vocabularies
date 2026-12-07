@@ -1,0 +1,34 @@
+<http://data.bgs.ac.uk/ref/Certainty> <http://purl.org/dc/terms/created> "1992-10-28"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/Certainty> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/Certainty> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/Certainty"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/Certainty> <http://purl.org/dc/terms/modified> "2005-05-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/Certainty> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/Certainty/I> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Certainty"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Certainty/O> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Certainty"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Certainty/I> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/Certainty/O> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/Certainty> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/Certainty/I> <http://www.w3.org/2000/01/rdf-schema#label> "INFERRED"@en .
+<http://data.bgs.ac.uk/id/Certainty/O> <http://www.w3.org/2000/01/rdf-schema#label> "OBSERVED"@en .
+<http://data.bgs.ac.uk/id/Certainty/I> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Certainty/O> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/Certainty> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Certainty/I> <http://www.w3.org/2004/02/skos/core#definition> "APPLIED TO A GEOLOGICAL FEATURE, AND/OR ITS POSITION, THAT HAS NOT BEEN DIRECTLY OBSERVED, BUT HAS BEEN ESTIMATED, DEDUCED OR CALCULATED USING ONE OR MORE SOURCES OF EVIDENCE."@en .
+<http://data.bgs.ac.uk/id/Certainty/O> <http://www.w3.org/2004/02/skos/core#definition> "APPLIED TO A GEOLOGICAL FEATURE SEEN AND RECORDED AT A SPECIFIED POSITION, AT THE RESOLUTION OF SURVEY."@en .
+<http://data.bgs.ac.uk/ref/Certainty> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary of the levels of certainty pertaining to an observed or interpreted geological feature shown on a geological map. GSD Notes: Dictionary very minimalist at present to meet immediate need. \"Inferred\" could be expanded later to specify various types or methods of inference"@en .
+<http://data.bgs.ac.uk/ref/Certainty> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Certainty/I> .
+<http://data.bgs.ac.uk/ref/Certainty> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Certainty/O> .
+<http://data.bgs.ac.uk/ref/Certainty> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_CERTAINTY)"@en .
+<http://data.bgs.ac.uk/id/Certainty/I> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Certainty> .
+<http://data.bgs.ac.uk/id/Certainty/O> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Certainty> .
+<http://data.bgs.ac.uk/id/Certainty/I> <http://www.w3.org/2004/02/skos/core#notation> "I"@en .
+<http://data.bgs.ac.uk/id/Certainty/O> <http://www.w3.org/2004/02/skos/core#notation> "O"@en .
+<http://data.bgs.ac.uk/id/Certainty/I> <http://www.w3.org/2004/02/skos/core#prefLabel> "INFERRED"@en .
+<http://data.bgs.ac.uk/id/Certainty/O> <http://www.w3.org/2004/02/skos/core#prefLabel> "OBSERVED"@en .
+<http://data.bgs.ac.uk/ref/Certainty> <http://www.w3.org/2004/02/skos/core#prefLabel> "Certainty"@en .
+<http://data.bgs.ac.uk/id/Certainty/I> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Certainty> .
+<http://data.bgs.ac.uk/id/Certainty/O> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Certainty> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

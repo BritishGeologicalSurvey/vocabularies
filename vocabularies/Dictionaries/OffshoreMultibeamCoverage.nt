@@ -1,0 +1,54 @@
+<http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> <http://purl.org/dc/terms/created> "2011-06-23"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> <http://purl.org/dc/terms/modified> "2011-06-23"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/01> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/02> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/03> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/04> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/01> <http://www.w3.org/2000/01/rdf-schema#label> "Full"@en .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/02> <http://www.w3.org/2000/01/rdf-schema#label> "Corridor"@en .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/03> <http://www.w3.org/2000/01/rdf-schema#label> "Mixed"@en .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/04> <http://www.w3.org/2000/01/rdf-schema#label> "Sparse"@en .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/01> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/02> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/03> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/04> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/01> <http://www.w3.org/2004/02/skos/core#definition> "Complete area coverage"@en .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/02> <http://www.w3.org/2004/02/skos/core#definition> "Network of spaced lines with reasonable regularity"@en .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/03> <http://www.w3.org/2004/02/skos/core#definition> "Combination of full, corridor or sparse"@en .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/04> <http://www.w3.org/2004/02/skos/core#definition> "Random lines in area"@en .
+<http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> <http://www.w3.org/2004/02/skos/core#definition> "This dictionary contains the terms for the description of the density of coverage of the data collected.  Examples: FULL where there is complete data coverage for the whole polygon area, CORRIDOR where the data has been collected on a regular pattern within the polygon."@en .
+<http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/01> .
+<http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/02> .
+<http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/03> .
+<http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/04> .
+<http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_CMD_MB_COVERAGE)"@en .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/01> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/02> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/03> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/04> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/01> <http://www.w3.org/2004/02/skos/core#notation> "01"@en .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/02> <http://www.w3.org/2004/02/skos/core#notation> "02"@en .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/03> <http://www.w3.org/2004/02/skos/core#notation> "03"@en .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/04> <http://www.w3.org/2004/02/skos/core#notation> "04"@en .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/01> <http://www.w3.org/2004/02/skos/core#prefLabel> "Full"@en .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/02> <http://www.w3.org/2004/02/skos/core#prefLabel> "Corridor"@en .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/03> <http://www.w3.org/2004/02/skos/core#prefLabel> "Mixed"@en .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/04> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sparse"@en .
+<http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> <http://www.w3.org/2004/02/skos/core#prefLabel> "Offshore Multibeam Coverage"@en .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/01> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/02> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/03> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> .
+<http://data.bgs.ac.uk/id/OffshoreMultibeamCoverage/04> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/OffshoreMultibeamCoverage> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

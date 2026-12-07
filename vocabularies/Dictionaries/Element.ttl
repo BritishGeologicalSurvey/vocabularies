@@ -1,0 +1,1328 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX element: <http://data.bgs.ac.uk/id/Element/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+element:AC
+    a skos:Concept ;
+    rdfs:label "ACTINIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ACTINIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "AC"@en ;
+    skos:prefLabel "ACTINIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:AG
+    a skos:Concept ;
+    rdfs:label "SILVER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SILVER"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "AG"@en ;
+    skos:prefLabel "SILVER"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:AL
+    a skos:Concept ;
+    rdfs:label "ALUMINIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ALUMINIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "AL"@en ;
+    skos:prefLabel "ALUMINIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:AM
+    a skos:Concept ;
+    rdfs:label "AMERICUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AMERICUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "AM"@en ;
+    skos:prefLabel "AMERICUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:AR
+    a skos:Concept ;
+    rdfs:label "ARGON"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ARGON"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "AR"@en ;
+    skos:prefLabel "ARGON"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:AS
+    a skos:Concept ;
+    rdfs:label "ARSENIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ARSENIC"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "AS"@en ;
+    skos:prefLabel "ARSENIC"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:AT
+    a skos:Concept ;
+    rdfs:label "ASTATINE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ASTATINE"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "AT"@en ;
+    skos:prefLabel "ASTATINE"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:AU
+    a skos:Concept ;
+    rdfs:label "GOLD"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GOLD"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "AU"@en ;
+    skos:prefLabel "GOLD"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:B
+    a skos:Concept ;
+    rdfs:label "BORON"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BORON"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "B"@en ;
+    skos:prefLabel "BORON"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:BI
+    a skos:Concept ;
+    rdfs:label "BISMUTH"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BISMUTH"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "BI"@en ;
+    skos:prefLabel "BISMUTH"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:BK
+    a skos:Concept ;
+    rdfs:label "BERKELIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BERKELIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "BK"@en ;
+    skos:prefLabel "BERKELIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:BR
+    a skos:Concept ;
+    rdfs:label "BROMINE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BROMINE"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "BR"@en ;
+    skos:prefLabel "BROMINE"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:C
+    a skos:Concept ;
+    rdfs:label "CARBON"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CARBON"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "C"@en ;
+    skos:prefLabel "CARBON"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:CA
+    a skos:Concept ;
+    rdfs:label "CALCIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CALCIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "CA"@en ;
+    skos:prefLabel "CALCIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:CD
+    a skos:Concept ;
+    rdfs:label "CADMIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CADMIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "CD"@en ;
+    skos:prefLabel "CADMIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:CE
+    a skos:Concept ;
+    rdfs:label "CERIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CERIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "CE"@en ;
+    skos:prefLabel "CERIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:CF
+    a skos:Concept ;
+    rdfs:label "CALIFORNIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CALIFORNIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "CF"@en ;
+    skos:prefLabel "CALIFORNIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:CM
+    a skos:Concept ;
+    rdfs:label "CURIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CURIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "CM"@en ;
+    skos:prefLabel "CURIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:CO
+    a skos:Concept ;
+    rdfs:label "COBOLT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COBOLT"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "CO"@en ;
+    skos:prefLabel "COBOLT"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:CR
+    a skos:Concept ;
+    rdfs:label "CHROMIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CHROMIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "CR"@en ;
+    skos:prefLabel "CHROMIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:CS
+    a skos:Concept ;
+    rdfs:label "CAESIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CAESIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "CS"@en ;
+    skos:prefLabel "CAESIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:CU
+    a skos:Concept ;
+    rdfs:label "COPPER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COPPER"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "CU"@en ;
+    skos:prefLabel "COPPER"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:DY
+    a skos:Concept ;
+    rdfs:label "DYSPROSIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DYSPROSIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "DY"@en ;
+    skos:prefLabel "DYSPROSIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:ER
+    a skos:Concept ;
+    rdfs:label "ERBIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ERBIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "ER"@en ;
+    skos:prefLabel "ERBIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:ES
+    a skos:Concept ;
+    rdfs:label "EINSTEINIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "EINSTEINIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "ES"@en ;
+    skos:prefLabel "EINSTEINIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:EU
+    a skos:Concept ;
+    rdfs:label "EUROPEUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "EUROPEUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "EU"@en ;
+    skos:prefLabel "EUROPEUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:F
+    a skos:Concept ;
+    rdfs:label "FLOURINE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FLOURINE"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "F"@en ;
+    skos:prefLabel "FLOURINE"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:FE
+    a skos:Concept ;
+    rdfs:label "IRON"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "IRON"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "FE"@en ;
+    skos:prefLabel "IRON"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:FM
+    a skos:Concept ;
+    rdfs:label "FERMIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FERMIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "FM"@en ;
+    skos:prefLabel "FERMIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:FR
+    a skos:Concept ;
+    rdfs:label "FRANCIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FRANCIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "FR"@en ;
+    skos:prefLabel "FRANCIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:GA
+    a skos:Concept ;
+    rdfs:label "GALLIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GALLIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "GA"@en ;
+    skos:prefLabel "GALLIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:GD
+    a skos:Concept ;
+    rdfs:label "GADALONIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GADALONIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "GD"@en ;
+    skos:prefLabel "GADALONIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:GE
+    a skos:Concept ;
+    rdfs:label "GERMANIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GERMANIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "GE"@en ;
+    skos:prefLabel "GERMANIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:H
+    a skos:Concept ;
+    rdfs:label "HYDROGEN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HYDROGEN"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "H"@en ;
+    skos:prefLabel "HYDROGEN"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:HE
+    a skos:Concept ;
+    rdfs:label "HELIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HELIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "HE"@en ;
+    skos:prefLabel "HELIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:HF
+    a skos:Concept ;
+    rdfs:label "HAFNIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HAFNIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "HF"@en ;
+    skos:prefLabel "HAFNIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:HG
+    a skos:Concept ;
+    rdfs:label "MERCURY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MERCURY"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "HG"@en ;
+    skos:prefLabel "MERCURY"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:HO
+    a skos:Concept ;
+    rdfs:label "HOLMIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HOLMIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "HO"@en ;
+    skos:prefLabel "HOLMIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:I
+    a skos:Concept ;
+    rdfs:label "IODINE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "IODINE"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "I"@en ;
+    skos:prefLabel "IODINE"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:IN
+    a skos:Concept ;
+    rdfs:label "INDIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INDIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "IN"@en ;
+    skos:prefLabel "INDIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:IR
+    a skos:Concept ;
+    rdfs:label "IRIDIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "IRIDIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "IR"@en ;
+    skos:prefLabel "IRIDIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:K
+    a skos:Concept ;
+    rdfs:label "POTASSIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "POTASSIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "K"@en ;
+    skos:prefLabel "POTASSIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:KR
+    a skos:Concept ;
+    rdfs:label "KRYPTON"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "KRYPTON"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "KR"@en ;
+    skos:prefLabel "KRYPTON"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:L
+    a skos:Concept ;
+    rdfs:label "LITHIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LITHIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "L"@en ;
+    skos:prefLabel "LITHIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:LA
+    a skos:Concept ;
+    rdfs:label "LANTHANUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LANTHANUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "LA"@en ;
+    skos:prefLabel "LANTHANUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:LU
+    a skos:Concept ;
+    rdfs:label "LUTETIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LUTETIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "LU"@en ;
+    skos:prefLabel "LUTETIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:LW
+    a skos:Concept ;
+    rdfs:label "LAWRENCIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LAWRENCIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "LW"@en ;
+    skos:prefLabel "LAWRENCIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:MD
+    a skos:Concept ;
+    rdfs:label "MENDELEVIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MENDELEVIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "MD"@en ;
+    skos:prefLabel "MENDELEVIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:MG
+    a skos:Concept ;
+    rdfs:label "MAGNESIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAGNESIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "MG"@en ;
+    skos:prefLabel "MAGNESIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:MN
+    a skos:Concept ;
+    rdfs:label "MANGANESE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MANGANESE"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "MN"@en ;
+    skos:prefLabel "MANGANESE"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:MO
+    a skos:Concept ;
+    rdfs:label "MOLYBDENUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MOLYBDENUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "MO"@en ;
+    skos:prefLabel "MOLYBDENUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:N
+    a skos:Concept ;
+    rdfs:label "NITROGEN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NITROGEN"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "N"@en ;
+    skos:prefLabel "NITROGEN"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:NA
+    a skos:Concept ;
+    rdfs:label "SODIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SODIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "NA"@en ;
+    skos:prefLabel "SODIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:NB
+    a skos:Concept ;
+    rdfs:label "NIOBIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NIOBIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "NB"@en ;
+    skos:prefLabel "NIOBIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:ND
+    a skos:Concept ;
+    rdfs:label "NEODYMIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NEODYMIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "ND"@en ;
+    skos:prefLabel "NEODYMIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:NE
+    a skos:Concept ;
+    rdfs:label "NEON"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NEON"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "NE"@en ;
+    skos:prefLabel "NEON"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:NI
+    a skos:Concept ;
+    rdfs:label "NICKEL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NICKEL"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "NI"@en ;
+    skos:prefLabel "NICKEL"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:NO
+    a skos:Concept ;
+    rdfs:label "NOBELIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NOBELIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "NO"@en ;
+    skos:prefLabel "NOBELIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:NP
+    a skos:Concept ;
+    rdfs:label "NEPTUNIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NEPTUNIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "NP"@en ;
+    skos:prefLabel "NEPTUNIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:O
+    a skos:Concept ;
+    rdfs:label "OXYGEN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "OXYGEN"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "O"@en ;
+    skos:prefLabel "OXYGEN"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:OS
+    a skos:Concept ;
+    rdfs:label "OSMIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "OSMIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "OS"@en ;
+    skos:prefLabel "OSMIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:P
+    a skos:Concept ;
+    rdfs:label "PHOSPHOROUS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PHOSPHOROUS"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "P"@en ;
+    skos:prefLabel "PHOSPHOROUS"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:PA
+    a skos:Concept ;
+    rdfs:label "PROTOACTINIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PROTOACTINIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "PA"@en ;
+    skos:prefLabel "PROTOACTINIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:PB
+    a skos:Concept ;
+    rdfs:label "LEAD"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LEAD"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "PB"@en ;
+    skos:prefLabel "LEAD"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:PD
+    a skos:Concept ;
+    rdfs:label "PALLADIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PALLADIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "PD"@en ;
+    skos:prefLabel "PALLADIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:PM
+    a skos:Concept ;
+    rdfs:label "PROMETHIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PROMETHIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "PM"@en ;
+    skos:prefLabel "PROMETHIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:PO
+    a skos:Concept ;
+    rdfs:label "POLONIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "POLONIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "PO"@en ;
+    skos:prefLabel "POLONIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:PR
+    a skos:Concept ;
+    rdfs:label "PRASEDYMIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PRASEDYMIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "PR"@en ;
+    skos:prefLabel "PRASEDYMIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:PT
+    a skos:Concept ;
+    rdfs:label "PLATINUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PLATINUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "PT"@en ;
+    skos:prefLabel "PLATINUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:PU
+    a skos:Concept ;
+    rdfs:label "PLUTONIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PLUTONIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "PU"@en ;
+    skos:prefLabel "PLUTONIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:RA
+    a skos:Concept ;
+    rdfs:label "RADIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RADIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "RA"@en ;
+    skos:prefLabel "RADIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:RB
+    a skos:Concept ;
+    rdfs:label "RUBIDIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RUBIDIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "RB"@en ;
+    skos:prefLabel "RUBIDIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:RE
+    a skos:Concept ;
+    rdfs:label "RHENIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RHENIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "RE"@en ;
+    skos:prefLabel "RHENIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:RH
+    a skos:Concept ;
+    rdfs:label "RHODIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RHODIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "RH"@en ;
+    skos:prefLabel "RHODIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:RN
+    a skos:Concept ;
+    rdfs:label "RADON"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RADON"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "RN"@en ;
+    skos:prefLabel "RADON"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:RU
+    a skos:Concept ;
+    rdfs:label "RUTHENIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RUTHENIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "RU"@en ;
+    skos:prefLabel "RUTHENIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:S
+    a skos:Concept ;
+    rdfs:label "SULPHUR"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SULPHUR"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "S"@en ;
+    skos:prefLabel "SULPHUR"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:SB
+    a skos:Concept ;
+    rdfs:label "ANTIMONY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ANTIMONY"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "SB"@en ;
+    skos:prefLabel "ANTIMONY"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:SC
+    a skos:Concept ;
+    rdfs:label "SCANDIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SCANDIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "SC"@en ;
+    skos:prefLabel "SCANDIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:SE
+    a skos:Concept ;
+    rdfs:label "SELENIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SELENIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "SE"@en ;
+    skos:prefLabel "SELENIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:SI
+    a skos:Concept ;
+    rdfs:label "SILICON"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SILICON"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "SI"@en ;
+    skos:prefLabel "SILICON"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:SM
+    a skos:Concept ;
+    rdfs:label "SAMARIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SAMARIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "SM"@en ;
+    skos:prefLabel "SAMARIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:SN
+    a skos:Concept ;
+    rdfs:label "TIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TIN"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "SN"@en ;
+    skos:prefLabel "TIN"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:SR
+    a skos:Concept ;
+    rdfs:label "STRONTIAN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "STRONTIAN"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "SR"@en ;
+    skos:prefLabel "STRONTIAN"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:TA
+    a skos:Concept ;
+    rdfs:label "TANTALUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TANTALUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "TA"@en ;
+    skos:prefLabel "TANTALUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:TB
+    a skos:Concept ;
+    rdfs:label "TERBIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TERBIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "TB"@en ;
+    skos:prefLabel "TERBIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:TC
+    a skos:Concept ;
+    rdfs:label "TECHNETIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TECHNETIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "TC"@en ;
+    skos:prefLabel "TECHNETIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:TE
+    a skos:Concept ;
+    rdfs:label "TELLURIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TELLURIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "TE"@en ;
+    skos:prefLabel "TELLURIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:TH
+    a skos:Concept ;
+    rdfs:label "THORIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "THORIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "TH"@en ;
+    skos:prefLabel "THORIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:TI
+    a skos:Concept ;
+    rdfs:label "TITANIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TITANIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "TI"@en ;
+    skos:prefLabel "TITANIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:TL
+    a skos:Concept ;
+    rdfs:label "THALLIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "THALLIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "TL"@en ;
+    skos:prefLabel "THALLIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:TM
+    a skos:Concept ;
+    rdfs:label "THULIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "THULIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "TM"@en ;
+    skos:prefLabel "THULIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:U
+    a skos:Concept ;
+    rdfs:label "URANIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "URANIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "U"@en ;
+    skos:prefLabel "URANIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:V
+    a skos:Concept ;
+    rdfs:label "VANADIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VANADIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "V"@en ;
+    skos:prefLabel "VANADIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:W
+    a skos:Concept ;
+    rdfs:label "TUNGSTEN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TUNGSTEN"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "W"@en ;
+    skos:prefLabel "TUNGSTEN"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:XE
+    a skos:Concept ;
+    rdfs:label "XENON"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "XENON"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "XE"@en ;
+    skos:prefLabel "XENON"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:Y
+    a skos:Concept ;
+    rdfs:label "YTTRIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "YTTRIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "Y"@en ;
+    skos:prefLabel "YTTRIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:YB
+    a skos:Concept ;
+    rdfs:label "YTTERBIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "YTTERBIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "YB"@en ;
+    skos:prefLabel "YTTERBIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:ZN
+    a skos:Concept ;
+    rdfs:label "ZINC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ZINC"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "ZN"@en ;
+    skos:prefLabel "ZINC"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+element:ZR
+    a skos:Concept ;
+    rdfs:label "ZIRCONIUM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ZIRCONIUM"@en ;
+    skos:inScheme ref:Element ;
+    skos:notation "ZR"@en ;
+    skos:prefLabel "ZIRCONIUM"@en ;
+    skos:topConceptOf ref:Element ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:Element
+    a skos:ConceptScheme ;
+    dcterms:created "1993-02-22"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/Element"^^xsd:anyURI ;
+    dcterms:modified "1993-02-22"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of substances that cannot be decomposed by chemical reaction into simpler substances."@en ;
+    skos:hasTopConcept
+        element:AC ,
+        element:AG ,
+        element:AL ,
+        element:AM ,
+        element:AR ,
+        element:AS ,
+        element:AT ,
+        element:AU ,
+        element:B ,
+        element:BI ,
+        element:BK ,
+        element:BR ,
+        element:C ,
+        element:CA ,
+        element:CD ,
+        element:CE ,
+        element:CF ,
+        element:CM ,
+        element:CO ,
+        element:CR ,
+        element:CS ,
+        element:CU ,
+        element:DY ,
+        element:ER ,
+        element:ES ,
+        element:EU ,
+        element:F ,
+        element:FE ,
+        element:FM ,
+        element:FR ,
+        element:GA ,
+        element:GD ,
+        element:GE ,
+        element:H ,
+        element:HE ,
+        element:HF ,
+        element:HG ,
+        element:HO ,
+        element:I ,
+        element:IN ,
+        element:IR ,
+        element:K ,
+        element:KR ,
+        element:L ,
+        element:LA ,
+        element:LU ,
+        element:LW ,
+        element:MD ,
+        element:MG ,
+        element:MN ,
+        element:MO ,
+        element:N ,
+        element:NA ,
+        element:NB ,
+        element:ND ,
+        element:NE ,
+        element:NI ,
+        element:NO ,
+        element:NP ,
+        element:O ,
+        element:OS ,
+        element:P ,
+        element:PA ,
+        element:PB ,
+        element:PD ,
+        element:PM ,
+        element:PO ,
+        element:PR ,
+        element:PT ,
+        element:PU ,
+        element:RA ,
+        element:RB ,
+        element:RE ,
+        element:RH ,
+        element:RN ,
+        element:RU ,
+        element:S ,
+        element:SB ,
+        element:SC ,
+        element:SE ,
+        element:SI ,
+        element:SM ,
+        element:SN ,
+        element:SR ,
+        element:TA ,
+        element:TB ,
+        element:TC ,
+        element:TE ,
+        element:TH ,
+        element:TI ,
+        element:TL ,
+        element:TM ,
+        element:U ,
+        element:V ,
+        element:W ,
+        element:XE ,
+        element:Y ,
+        element:YB ,
+        element:ZN ,
+        element:ZR ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_ELEMENT)"@en ;
+    skos:prefLabel "Element"@en ;
+.

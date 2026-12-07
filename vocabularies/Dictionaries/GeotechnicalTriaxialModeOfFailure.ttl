@@ -1,0 +1,145 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geotechnicaltriaxialmodeoffailure: <http://data.bgs.ac.uk/id/GeotechnicalTriaxialModeOfFailure/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geotechnicaltriaxialmodeoffailure:BARREL
+    a skos:Concept ;
+    rdfs:label "Barrel"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialModeOfFailure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Barrel"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialModeOfFailure ;
+    skos:notation "BARREL"@en ;
+    skos:prefLabel "Barrel"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialModeOfFailure ;
+.
+
+geotechnicaltriaxialmodeoffailure:BRIT
+    a skos:Concept ;
+    rdfs:label "Brittle"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialModeOfFailure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Brittle"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialModeOfFailure ;
+    skos:notation "BRIT"@en ;
+    skos:prefLabel "Brittle"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialModeOfFailure ;
+.
+
+geotechnicaltriaxialmodeoffailure:COMB
+    a skos:Concept ;
+    rdfs:label "Combined"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialModeOfFailure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Combined"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialModeOfFailure ;
+    skos:notation "COMB"@en ;
+    skos:prefLabel "Combined"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialModeOfFailure ;
+.
+
+geotechnicaltriaxialmodeoffailure:COMP
+    a skos:Concept ;
+    rdfs:label "Compound"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialModeOfFailure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Compound"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialModeOfFailure ;
+    skos:notation "COMP"@en ;
+    skos:prefLabel "Compound"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialModeOfFailure ;
+.
+
+geotechnicaltriaxialmodeoffailure:COMPLEX
+    a skos:Concept ;
+    rdfs:label "Complex"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialModeOfFailure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Complex"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialModeOfFailure ;
+    skos:notation "COMPLEX"@en ;
+    skos:prefLabel "Complex"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialModeOfFailure ;
+.
+
+geotechnicaltriaxialmodeoffailure:INT
+    a skos:Concept ;
+    rdfs:label "Intermediate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialModeOfFailure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Intermediate"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialModeOfFailure ;
+    skos:notation "INT"@en ;
+    skos:prefLabel "Intermediate"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialModeOfFailure ;
+.
+
+geotechnicaltriaxialmodeoffailure:P
+    a skos:Concept ;
+    rdfs:label "Plastic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialModeOfFailure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Plastic"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialModeOfFailure ;
+    skos:notation "P"@en ;
+    skos:prefLabel "Plastic"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialModeOfFailure ;
+.
+
+geotechnicaltriaxialmodeoffailure:SHEAR
+    a skos:Concept ;
+    rdfs:label "Shear"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialModeOfFailure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shear"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialModeOfFailure ;
+    skos:notation "SHEAR"@en ;
+    skos:prefLabel "Shear"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialModeOfFailure ;
+.
+
+geotechnicaltriaxialmodeoffailure:SHEAR-BARR
+    a skos:Concept ;
+    rdfs:label "Shear / Barrel"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialModeOfFailure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shear / Barrel"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialModeOfFailure ;
+    skos:notation "SHEAR/BARR"@en ;
+    skos:prefLabel "Shear / Barrel"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialModeOfFailure ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeotechnicalTriaxialModeOfFailure
+    a skos:ConceptScheme ;
+    dcterms:created "2008-09-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialModeOfFailure"^^xsd:anyURI ;
+    dcterms:modified "2017-07-06"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geotechnical Database Dictionary Table - Triaxial mode of failure"@en ;
+    skos:hasTopConcept
+        geotechnicaltriaxialmodeoffailure:BARREL ,
+        geotechnicaltriaxialmodeoffailure:BRIT ,
+        geotechnicaltriaxialmodeoffailure:COMB ,
+        geotechnicaltriaxialmodeoffailure:COMP ,
+        geotechnicaltriaxialmodeoffailure:COMPLEX ,
+        geotechnicaltriaxialmodeoffailure:INT ,
+        geotechnicaltriaxialmodeoffailure:P ,
+        geotechnicaltriaxialmodeoffailure:SHEAR ,
+        geotechnicaltriaxialmodeoffailure:SHEAR-BARR ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GTCH_TRIX_MODE)"@en ;
+    skos:prefLabel "Geotechnical Triaxial Mode Of Failure"@en ;
+.

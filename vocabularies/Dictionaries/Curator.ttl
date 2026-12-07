@@ -1,0 +1,67 @@
+PREFIX curator: <http://data.bgs.ac.uk/id/Curator/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+curator:DG
+    a skos:Concept ;
+    rdfs:label "TECTONICS AND DATABASE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Curator"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TECTONICS AND DATABASE"@en ;
+    skos:inScheme ref:Curator ;
+    skos:notation "DG"@en ;
+    skos:prefLabel "TECTONICS AND DATABASE"@en ;
+    skos:topConceptOf ref:Curator ;
+.
+
+curator:NG
+    a skos:Concept ;
+    rdfs:label "NGRC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Curator"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NGRC"@en ;
+    skos:inScheme ref:Curator ;
+    skos:notation "NG"@en ;
+    skos:prefLabel "NGRC"@en ;
+    skos:topConceptOf ref:Curator ;
+.
+
+curator:RG
+    a skos:Concept ;
+    rdfs:label "RGG"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Curator"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RGG"@en ;
+    skos:inScheme ref:Curator ;
+    skos:notation "RG"@en ;
+    skos:prefLabel "RGG"@en ;
+    skos:topConceptOf ref:Curator ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:Curator
+    a skos:ConceptScheme ;
+    dcterms:created "1993-10-14"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/Curator"^^xsd:anyURI ;
+    dcterms:modified "1993-10-14"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table for CURATOR codes, eg code for NGRC."@en ;
+    skos:hasTopConcept
+        curator:DG ,
+        curator:NG ,
+        curator:RG ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table CURATOR_DIC)"@en ;
+    skos:prefLabel "Curator"@en ;
+.

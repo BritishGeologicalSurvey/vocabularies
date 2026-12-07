@@ -1,0 +1,171 @@
+PREFIX bgsbusinessactivity: <http://data.bgs.ac.uk/id/BGSBusinessActivity/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+bgsbusinessactivity:A
+    a skos:Concept ;
+    rdfs:label "Administrative"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBusinessActivity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Administrative activity such as human resources, financial management, estates management."@en ;
+    skos:inScheme ref:BGSBusinessActivity ;
+    skos:notation "A"@en ;
+    skos:prefLabel "Administrative"@en ;
+    skos:topConceptOf ref:BGSBusinessActivity ;
+.
+
+bgsbusinessactivity:D
+    a skos:Concept ;
+    rdfs:label "Metadata"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBusinessActivity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Information management metadata"@en ;
+    skos:inScheme ref:BGSBusinessActivity ;
+    skos:notation "D"@en ;
+    skos:prefLabel "Metadata"@en ;
+    skos:topConceptOf ref:BGSBusinessActivity ;
+.
+
+bgsbusinessactivity:F
+    a skos:Concept ;
+    rdfs:label "Information and Knowledge Exchange"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBusinessActivity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Information and Knowledge exchange activity"@en ;
+    skos:inScheme ref:BGSBusinessActivity ;
+    skos:notation "F"@en ;
+    skos:prefLabel "Information and Knowledge Exchange"@en ;
+    skos:topConceptOf ref:BGSBusinessActivity ;
+.
+
+bgsbusinessactivity:H
+    a skos:Concept ;
+    rdfs:label "Historical/Legacy"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBusinessActivity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Historical and legacy activities"@en ;
+    skos:inScheme ref:BGSBusinessActivity ;
+    skos:notation "H"@en ;
+    skos:prefLabel "Historical/Legacy"@en ;
+    skos:topConceptOf ref:BGSBusinessActivity ;
+.
+
+bgsbusinessactivity:I
+    a skos:Concept ;
+    rdfs:label "Indexing"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBusinessActivity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cataloguing and indexing of resources and collections"@en ;
+    skos:inScheme ref:BGSBusinessActivity ;
+    skos:notation "I"@en ;
+    skos:prefLabel "Indexing"@en ;
+    skos:topConceptOf ref:BGSBusinessActivity ;
+.
+
+bgsbusinessactivity:L
+    a skos:Concept ;
+    rdfs:label "Library/Publication"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBusinessActivity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Library and publication activities"@en ;
+    skos:inScheme ref:BGSBusinessActivity ;
+    skos:notation "L"@en ;
+    skos:prefLabel "Library/Publication"@en ;
+    skos:topConceptOf ref:BGSBusinessActivity ;
+.
+
+bgsbusinessactivity:M
+    a skos:Concept ;
+    rdfs:label "Marketing/Sales"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBusinessActivity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marketing and Sales activities"@en ;
+    skos:inScheme ref:BGSBusinessActivity ;
+    skos:notation "M"@en ;
+    skos:prefLabel "Marketing/Sales"@en ;
+    skos:topConceptOf ref:BGSBusinessActivity ;
+.
+
+bgsbusinessactivity:N
+    a skos:Concept ;
+    rdfs:label "Non-scientific"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBusinessActivity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Any non scientific business activities"@en ;
+    skos:inScheme ref:BGSBusinessActivity ;
+    skos:notation "N"@en ;
+    skos:prefLabel "Non-scientific"@en ;
+    skos:topConceptOf ref:BGSBusinessActivity ;
+.
+
+bgsbusinessactivity:O
+    a skos:Concept ;
+    rdfs:label "Database Management"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBusinessActivity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Oracle database management"@en ;
+    skos:inScheme ref:BGSBusinessActivity ;
+    skos:notation "O"@en ;
+    skos:prefLabel "Database Management"@en ;
+    skos:topConceptOf ref:BGSBusinessActivity ;
+.
+
+bgsbusinessactivity:S
+    a skos:Concept ;
+    rdfs:label "Scientific"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBusinessActivity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Activity involving collection, analysis, monitoring, presentation, or other use of geoscientific information"@en ;
+    skos:inScheme ref:BGSBusinessActivity ;
+    skos:notation "S"@en ;
+    skos:prefLabel "Scientific"@en ;
+    skos:topConceptOf ref:BGSBusinessActivity ;
+.
+
+bgsbusinessactivity:T
+    a skos:Concept ;
+    rdfs:label "Technical/Systems Support"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBusinessActivity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "technical and systems support"@en ;
+    skos:inScheme ref:BGSBusinessActivity ;
+    skos:notation "T"@en ;
+    skos:prefLabel "Technical/Systems Support"@en ;
+    skos:topConceptOf ref:BGSBusinessActivity ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:BGSBusinessActivity
+    a skos:ConceptScheme ;
+    dcterms:created "2008-09-08"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/BGSBusinessActivity"^^xsd:anyURI ;
+    dcterms:modified "2008-10-21"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Hierarchical dictionary of types of business activities within BGS e.g. scientific, administrative. Can be used to classify the usage of database objects and applications."@en ;
+    skos:hasTopConcept
+        bgsbusinessactivity:A ,
+        bgsbusinessactivity:D ,
+        bgsbusinessactivity:F ,
+        bgsbusinessactivity:H ,
+        bgsbusinessactivity:I ,
+        bgsbusinessactivity:L ,
+        bgsbusinessactivity:M ,
+        bgsbusinessactivity:N ,
+        bgsbusinessactivity:O ,
+        bgsbusinessactivity:S ,
+        bgsbusinessactivity:T ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_BUSINESS_ACTIVITY)"@en ;
+    skos:prefLabel "BGS Business Activity"@en ;
+.

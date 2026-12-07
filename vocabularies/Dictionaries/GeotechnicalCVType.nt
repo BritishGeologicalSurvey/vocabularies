@@ -1,0 +1,44 @@
+<http://data.bgs.ac.uk/ref/GeotechnicalCVType> <http://purl.org/dc/terms/created> "2008-09-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/GeotechnicalCVType> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/GeotechnicalCVType> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/GeotechnicalCVType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/GeotechnicalCVType> <http://purl.org/dc/terms/modified> "2008-09-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/GeotechnicalCVType> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/L> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/GeotechnicalCVType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/R> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/GeotechnicalCVType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/REP> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/GeotechnicalCVType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/L> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/R> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/REP> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/GeotechnicalCVType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/L> <http://www.w3.org/2000/01/rdf-schema#label> "Log"@en .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/R> <http://www.w3.org/2000/01/rdf-schema#label> "Square Root"@en .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/REP> <http://www.w3.org/2000/01/rdf-schema#label> "Reported value from AGS data (CONS_INCV)"@en .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/L> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/R> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/REP> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/GeotechnicalCVType> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/experimental> .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/L> <http://www.w3.org/2004/02/skos/core#definition> "Log"@en .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/R> <http://www.w3.org/2004/02/skos/core#definition> "Square Root"@en .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/REP> <http://www.w3.org/2004/02/skos/core#definition> "Reported value from AGS data (CONS_INCV)"@en .
+<http://data.bgs.ac.uk/ref/GeotechnicalCVType> <http://www.w3.org/2004/02/skos/core#definition> "Geotechnical Database Dictionary Table - CV type"@en .
+<http://data.bgs.ac.uk/ref/GeotechnicalCVType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/GeotechnicalCVType/L> .
+<http://data.bgs.ac.uk/ref/GeotechnicalCVType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/GeotechnicalCVType/R> .
+<http://data.bgs.ac.uk/ref/GeotechnicalCVType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/GeotechnicalCVType/REP> .
+<http://data.bgs.ac.uk/ref/GeotechnicalCVType> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_GTCH_CVT)"@en .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/L> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/GeotechnicalCVType> .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/R> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/GeotechnicalCVType> .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/REP> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/GeotechnicalCVType> .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/L> <http://www.w3.org/2004/02/skos/core#notation> "L"@en .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/R> <http://www.w3.org/2004/02/skos/core#notation> "R"@en .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/REP> <http://www.w3.org/2004/02/skos/core#notation> "REP"@en .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/L> <http://www.w3.org/2004/02/skos/core#prefLabel> "Log"@en .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/R> <http://www.w3.org/2004/02/skos/core#prefLabel> "Square Root"@en .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/REP> <http://www.w3.org/2004/02/skos/core#prefLabel> "Reported value from AGS data (CONS_INCV)"@en .
+<http://data.bgs.ac.uk/ref/GeotechnicalCVType> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geotechnical CV Type"@en .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/L> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/GeotechnicalCVType> .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/R> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/GeotechnicalCVType> .
+<http://data.bgs.ac.uk/id/GeotechnicalCVType/REP> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/GeotechnicalCVType> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

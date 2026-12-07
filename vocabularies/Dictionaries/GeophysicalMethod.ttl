@@ -1,0 +1,288 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geophysicalmethod: <http://data.bgs.ac.uk/id/GeophysicalMethod/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geophysicalmethod:AFMAG
+    a skos:Concept ;
+    rdfs:label "AFMAG"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AFMAG"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "AFMAG"@en ;
+    skos:prefLabel "AFMAG"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:AMT
+    a skos:Concept ;
+    rdfs:label "AUDIOMAGNETOTELLURIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AUDIOMAGNETOTELLURIC"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "AMT"@en ;
+    skos:prefLabel "AUDIOMAGNETOTELLURIC"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:BATH
+    a skos:Concept ;
+    rdfs:label "BATHYMETRY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BATHYMETRY"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "BATH"@en ;
+    skos:prefLabel "BATHYMETRY"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:CSAMT
+    a skos:Concept ;
+    rdfs:label "CONTROLLED SOURCE AMT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CONTROLLED SOURCE AMT"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "CSAMT"@en ;
+    skos:prefLabel "CONTROLLED SOURCE AMT"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:EK
+    a skos:Concept ;
+    rdfs:label "ELECTROKINETIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ELECTROKINETIC"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "EK"@en ;
+    skos:prefLabel "ELECTROKINETIC"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:EM
+    a skos:Concept ;
+    rdfs:label "ELECTRO-MAGNETIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ELECTRO-MAGNETIC"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "EM"@en ;
+    skos:prefLabel "ELECTRO-MAGNETIC"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:GPR
+    a skos:Concept ;
+    rdfs:label "GROUND PENETRATING RADAR"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GROUND PENETRATING RADAR"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "GPR"@en ;
+    skos:prefLabel "GROUND PENETRATING RADAR"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:GRAV
+    a skos:Concept ;
+    rdfs:label "GRAVITY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GRAVITY"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "GRAV"@en ;
+    skos:prefLabel "GRAVITY"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:IP-RES
+    a skos:Concept ;
+    rdfs:label "INDUCED POLARISATION / APPARANT RESISTIVITY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INDUCED POLARISATION / APPARANT RESISTIVITY"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "IP/RES"@en ;
+    skos:prefLabel "INDUCED POLARISATION / APPARANT RESISTIVITY"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:MAG
+    a skos:Concept ;
+    rdfs:label "MAGNETIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAGNETIC"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "MAG"@en ;
+    skos:prefLabel "MAGNETIC"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:MICROGRAV
+    a skos:Concept ;
+    rdfs:label "MICROGRAVITY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MICROGRAVITY"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "MICROGRAV"@en ;
+    skos:prefLabel "MICROGRAVITY"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:MT
+    a skos:Concept ;
+    rdfs:label "MAGNETOTELLURIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAGNETOTELLURIC"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "MT"@en ;
+    skos:prefLabel "MAGNETOTELLURIC"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:NONE
+    a skos:Concept ;
+    rdfs:label "No geophysical methods used"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "No geophysical methods used"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "NONE"@en ;
+    skos:prefLabel "No geophysical methods used"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:RAD
+    a skos:Concept ;
+    rdfs:label "RADIOMETRIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RADIOMETRIC"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "RAD"@en ;
+    skos:prefLabel "RADIOMETRIC"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:RES
+    a skos:Concept ;
+    rdfs:label "RESISTIVITY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RESISTIVITY"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "RES"@en ;
+    skos:prefLabel "RESISTIVITY"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:SEIS
+    a skos:Concept ;
+    rdfs:label "SEISMIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SEISMIC"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "SEIS"@en ;
+    skos:prefLabel "SEISMIC"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:SP
+    a skos:Concept ;
+    rdfs:label "SELF POTENTIAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SELF POTENTIAL"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "SP"@en ;
+    skos:prefLabel "SELF POTENTIAL"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:TEM
+    a skos:Concept ;
+    rdfs:label "TRANSIENT EM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TRANSIENT EM"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "TEM"@en ;
+    skos:prefLabel "TRANSIENT EM"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:VARIOUS
+    a skos:Concept ;
+    rdfs:label "VARIOUS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VARIOUS"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "VARIOUS"@en ;
+    skos:prefLabel "VARIOUS"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+geophysicalmethod:VLF
+    a skos:Concept ;
+    rdfs:label "VERY LOW FREQUENCY EM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VERY LOW FREQUENCY EM"@en ;
+    skos:inScheme ref:GeophysicalMethod ;
+    skos:notation "VLF"@en ;
+    skos:prefLabel "VERY LOW FREQUENCY EM"@en ;
+    skos:topConceptOf ref:GeophysicalMethod ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeophysicalMethod
+    a skos:ConceptScheme ;
+    dcterms:created "2008-03-25"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeophysicalMethod"^^xsd:anyURI ;
+    dcterms:modified "2010-11-19"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of geophysical methods - used to constrain GEOP_ACTIVITY table."@en ;
+    skos:hasTopConcept
+        geophysicalmethod:AFMAG ,
+        geophysicalmethod:AMT ,
+        geophysicalmethod:BATH ,
+        geophysicalmethod:CSAMT ,
+        geophysicalmethod:EK ,
+        geophysicalmethod:EM ,
+        geophysicalmethod:GPR ,
+        geophysicalmethod:GRAV ,
+        geophysicalmethod:IP-RES ,
+        geophysicalmethod:MAG ,
+        geophysicalmethod:MICROGRAV ,
+        geophysicalmethod:MT ,
+        geophysicalmethod:NONE ,
+        geophysicalmethod:RAD ,
+        geophysicalmethod:RES ,
+        geophysicalmethod:SEIS ,
+        geophysicalmethod:SP ,
+        geophysicalmethod:TEM ,
+        geophysicalmethod:VARIOUS ,
+        geophysicalmethod:VLF ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GEOP_METHOD)"@en ;
+    skos:prefLabel "Geophysical Method"@en ;
+.

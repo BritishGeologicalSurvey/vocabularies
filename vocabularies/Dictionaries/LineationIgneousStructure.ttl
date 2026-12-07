@@ -1,0 +1,54 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX lineationigneousstructure: <http://data.bgs.ac.uk/id/LineationIgneousStructure/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+lineationigneousstructure:CA
+    a skos:Concept ;
+    rdfs:label "PRIMARY CRYSTAL ALIGNMENT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationIgneousStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PRIMARY CRYSTAL ALIGNMENT"@en ;
+    skos:inScheme ref:LineationIgneousStructure ;
+    skos:notation "CA"@en ;
+    skos:prefLabel "PRIMARY CRYSTAL ALIGNMENT"@en ;
+    skos:topConceptOf ref:LineationIgneousStructure ;
+.
+
+lineationigneousstructure:TA
+    a skos:Concept ;
+    rdfs:label "TROUGH STRUCTURE, AXIS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationIgneousStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TROUGH STRUCTURE, AXIS"@en ;
+    skos:inScheme ref:LineationIgneousStructure ;
+    skos:notation "TA"@en ;
+    skos:prefLabel "TROUGH STRUCTURE, AXIS"@en ;
+    skos:topConceptOf ref:LineationIgneousStructure ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LineationIgneousStructure
+    a skos:ConceptScheme ;
+    dcterms:created "2005-04-04"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LineationIgneousStructure"^^xsd:anyURI ;
+    dcterms:modified "2005-04-04"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of terms classifying the feature forming a primary (i.e. 'non-tectonic') lineation. Expanded from DIC_SOLE_STRUCTURE and DIC_BED_SURFACE_STRUCT."@en ;
+    skos:hasTopConcept
+        lineationigneousstructure:CA ,
+        lineationigneousstructure:TA ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_LIN_IGN_STRUCT)"@en ;
+    skos:prefLabel "Lineation Igneous Structure"@en ;
+.

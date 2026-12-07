@@ -1,0 +1,223 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX sectiontype: <http://data.bgs.ac.uk/id/SectionType/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+sectiontype:AUGER
+    a skos:Concept ;
+    rdfs:label "Auger"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SectionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Auger: Point Source"@en ;
+    skos:inScheme ref:SectionType ;
+    skos:notation "AUGER"@en ;
+    skos:prefLabel "Auger"@en ;
+    skos:topConceptOf ref:SectionType ;
+.
+
+sectiontype:CAVEF
+    a skos:Concept ;
+    rdfs:label "Cave Floor"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SectionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cave Floor: Sub-horizontal"@en ;
+    skos:inScheme ref:SectionType ;
+    skos:notation "CAVEF"@en ;
+    skos:prefLabel "Cave Floor"@en ;
+    skos:topConceptOf ref:SectionType ;
+.
+
+sectiontype:CAVER
+    a skos:Concept ;
+    rdfs:label "Cave Roof"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SectionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cave Roof: Sub-horizontal"@en ;
+    skos:inScheme ref:SectionType ;
+    skos:notation "CAVER"@en ;
+    skos:prefLabel "Cave Roof"@en ;
+    skos:topConceptOf ref:SectionType ;
+.
+
+sectiontype:CAVEW
+    a skos:Concept ;
+    rdfs:label "Cave Wall"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SectionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cave Wall (or CAVE FACE) : Sub-vertical"@en ;
+    skos:inScheme ref:SectionType ;
+    skos:notation "CAVEW"@en ;
+    skos:prefLabel "Cave Wall"@en ;
+    skos:topConceptOf ref:SectionType ;
+.
+
+sectiontype:CLIFF
+    a skos:Concept ;
+    rdfs:label "Cliff Section"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SectionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cliff Section: Sub-vertical"@en ;
+    skos:inScheme ref:SectionType ;
+    skos:notation "CLIFF"@en ;
+    skos:prefLabel "Cliff Section"@en ;
+    skos:topConceptOf ref:SectionType ;
+.
+
+sectiontype:EXPOS
+    a skos:Concept ;
+    rdfs:label "Exposure"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SectionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Exposure: Point Source"@en ;
+    skos:inScheme ref:SectionType ;
+    skos:notation "EXPOS"@en ;
+    skos:prefLabel "Exposure"@en ;
+    skos:topConceptOf ref:SectionType ;
+.
+
+sectiontype:MINEB
+    a skos:Concept ;
+    rdfs:label "Mine Floor"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SectionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mine Floor: Sub-horizontal"@en ;
+    skos:inScheme ref:SectionType ;
+    skos:notation "MINEB"@en ;
+    skos:prefLabel "Mine Floor"@en ;
+    skos:topConceptOf ref:SectionType ;
+.
+
+sectiontype:MINEF
+    a skos:Concept ;
+    rdfs:label "Mine Face"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SectionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mine Face (or Mine Wall) : Sub-vertical"@en ;
+    skos:inScheme ref:SectionType ;
+    skos:notation "MINEF"@en ;
+    skos:prefLabel "Mine Face"@en ;
+    skos:topConceptOf ref:SectionType ;
+.
+
+sectiontype:PIT
+    a skos:Concept ;
+    rdfs:label "Pit"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SectionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Pit : Complex Section"@en ;
+    skos:inScheme ref:SectionType ;
+    skos:notation "PIT"@en ;
+    skos:prefLabel "Pit"@en ;
+    skos:topConceptOf ref:SectionType ;
+.
+
+sectiontype:QUARRYB
+    a skos:Concept ;
+    rdfs:label "Quarry Floor"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SectionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Quarry Floor: Sub-horizontal"@en ;
+    skos:inScheme ref:SectionType ;
+    skos:notation "QUARRYB"@en ;
+    skos:prefLabel "Quarry Floor"@en ;
+    skos:topConceptOf ref:SectionType ;
+.
+
+sectiontype:QUARRYF
+    a skos:Concept ;
+    rdfs:label "Quarry Face"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SectionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Quarry  Face: Sub-vertical"@en ;
+    skos:inScheme ref:SectionType ;
+    skos:notation "QUARRYF"@en ;
+    skos:prefLabel "Quarry Face"@en ;
+    skos:topConceptOf ref:SectionType ;
+.
+
+sectiontype:STREAMB
+    a skos:Concept ;
+    rdfs:label "Stream Section Bed"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SectionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stream Section Bed: Sub-horizontal"@en ;
+    skos:inScheme ref:SectionType ;
+    skos:notation "STREAMB"@en ;
+    skos:prefLabel "Stream Section Bed"@en ;
+    skos:topConceptOf ref:SectionType ;
+.
+
+sectiontype:STREAMF
+    a skos:Concept ;
+    rdfs:label "Stream Section"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SectionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stream Section Face (or SIDE, WALL) : Sub-vertical"@en ;
+    skos:inScheme ref:SectionType ;
+    skos:notation "STREAMF"@en ;
+    skos:prefLabel "Stream Section"@en ;
+    skos:topConceptOf ref:SectionType ;
+.
+
+sectiontype:TRENCH
+    a skos:Concept ;
+    rdfs:label "Trench"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SectionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Trench: Complex Section"@en ;
+    skos:inScheme ref:SectionType ;
+    skos:notation "TRENCH"@en ;
+    skos:prefLabel "Trench"@en ;
+    skos:topConceptOf ref:SectionType ;
+.
+
+sectiontype:TRIALPIT
+    a skos:Concept ;
+    rdfs:label "Trial Pit"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SectionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Trial Pit : Complex Section"@en ;
+    skos:inScheme ref:SectionType ;
+    skos:notation "TRIALPIT"@en ;
+    skos:prefLabel "Trial Pit"@en ;
+    skos:topConceptOf ref:SectionType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SectionType
+    a skos:ConceptScheme ;
+    dcterms:created "2009-09-21"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SectionType"^^xsd:anyURI ;
+    dcterms:modified "2009-09-21"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Domain containing all Section Types."@en ;
+    skos:hasTopConcept
+        sectiontype:AUGER ,
+        sectiontype:CAVEF ,
+        sectiontype:CAVER ,
+        sectiontype:CAVEW ,
+        sectiontype:CLIFF ,
+        sectiontype:EXPOS ,
+        sectiontype:MINEB ,
+        sectiontype:MINEF ,
+        sectiontype:PIT ,
+        sectiontype:QUARRYB ,
+        sectiontype:QUARRYF ,
+        sectiontype:STREAMB ,
+        sectiontype:STREAMF ,
+        sectiontype:TRENCH ,
+        sectiontype:TRIALPIT ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SEC_TYPE)"@en ;
+    skos:prefLabel "Section Type"@en ;
+.

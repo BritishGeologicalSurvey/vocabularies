@@ -1,0 +1,223 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX metadatamaintenancefrequency: <http://data.bgs.ac.uk/id/MetadataMaintenanceFrequency/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+metadatamaintenancefrequency:001
+    a skos:Concept ;
+    rdfs:label "continual"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "data is repeatedly and frequently updated"@en ;
+    skos:inScheme ref:MetadataMaintenanceFrequency ;
+    skos:notation "001"@en ;
+    skos:prefLabel "continual"@en ;
+    skos:topConceptOf ref:MetadataMaintenanceFrequency ;
+.
+
+metadatamaintenancefrequency:002
+    a skos:Concept ;
+    rdfs:label "daily"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "data is updated each day"@en ;
+    skos:inScheme ref:MetadataMaintenanceFrequency ;
+    skos:notation "002"@en ;
+    skos:prefLabel "daily"@en ;
+    skos:topConceptOf ref:MetadataMaintenanceFrequency ;
+.
+
+metadatamaintenancefrequency:003
+    a skos:Concept ;
+    rdfs:label "weekly"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "data is updated on a weekly basis"@en ;
+    skos:inScheme ref:MetadataMaintenanceFrequency ;
+    skos:notation "003"@en ;
+    skos:prefLabel "weekly"@en ;
+    skos:topConceptOf ref:MetadataMaintenanceFrequency ;
+.
+
+metadatamaintenancefrequency:004
+    a skos:Concept ;
+    rdfs:label "fortnightly"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "data is updated every two weeks"@en ;
+    skos:inScheme ref:MetadataMaintenanceFrequency ;
+    skos:notation "004"@en ;
+    skos:prefLabel "fortnightly"@en ;
+    skos:topConceptOf ref:MetadataMaintenanceFrequency ;
+.
+
+metadatamaintenancefrequency:005
+    a skos:Concept ;
+    rdfs:label "monthly"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "data is updated each month"@en ;
+    skos:inScheme ref:MetadataMaintenanceFrequency ;
+    skos:notation "005"@en ;
+    skos:prefLabel "monthly"@en ;
+    skos:topConceptOf ref:MetadataMaintenanceFrequency ;
+.
+
+metadatamaintenancefrequency:006
+    a skos:Concept ;
+    rdfs:label "quarterly"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "data is updated every three months"@en ;
+    skos:inScheme ref:MetadataMaintenanceFrequency ;
+    skos:notation "006"@en ;
+    skos:prefLabel "quarterly"@en ;
+    skos:topConceptOf ref:MetadataMaintenanceFrequency ;
+.
+
+metadatamaintenancefrequency:007
+    a skos:Concept ;
+    rdfs:label "biannually"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "data is updated twice each year"@en ;
+    skos:inScheme ref:MetadataMaintenanceFrequency ;
+    skos:notation "007"@en ;
+    skos:prefLabel "biannually"@en ;
+    skos:topConceptOf ref:MetadataMaintenanceFrequency ;
+.
+
+metadatamaintenancefrequency:008
+    a skos:Concept ;
+    rdfs:label "annually"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "data is updated every year"@en ;
+    skos:inScheme ref:MetadataMaintenanceFrequency ;
+    skos:notation "008"@en ;
+    skos:prefLabel "annually"@en ;
+    skos:topConceptOf ref:MetadataMaintenanceFrequency ;
+.
+
+metadatamaintenancefrequency:009
+    a skos:Concept ;
+    rdfs:label "as needed"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "data is updated as deemed necessary"@en ;
+    skos:inScheme ref:MetadataMaintenanceFrequency ;
+    skos:notation "009"@en ;
+    skos:prefLabel "as needed"@en ;
+    skos:topConceptOf ref:MetadataMaintenanceFrequency ;
+.
+
+metadatamaintenancefrequency:010
+    a skos:Concept ;
+    rdfs:label "irregular"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "data is updated in intervals that are uneven in duration"@en ;
+    skos:inScheme ref:MetadataMaintenanceFrequency ;
+    skos:notation "010"@en ;
+    skos:prefLabel "irregular"@en ;
+    skos:topConceptOf ref:MetadataMaintenanceFrequency ;
+.
+
+metadatamaintenancefrequency:011
+    a skos:Concept ;
+    rdfs:label "not planned"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "there are no plans to update the data"@en ;
+    skos:inScheme ref:MetadataMaintenanceFrequency ;
+    skos:notation "011"@en ;
+    skos:prefLabel "not planned"@en ;
+    skos:topConceptOf ref:MetadataMaintenanceFrequency ;
+.
+
+metadatamaintenancefrequency:012
+    a skos:Concept ;
+    rdfs:label "unknown"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "frequency of maintenance for the data is not known"@en ;
+    skos:inScheme ref:MetadataMaintenanceFrequency ;
+    skos:notation "012"@en ;
+    skos:prefLabel "unknown"@en ;
+    skos:topConceptOf ref:MetadataMaintenanceFrequency ;
+.
+
+metadatamaintenancefrequency:900
+    a skos:Concept ;
+    rdfs:label "hourly"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "data is updated every hour"@en ;
+    skos:inScheme ref:MetadataMaintenanceFrequency ;
+    skos:notation "900"@en ;
+    skos:prefLabel "hourly"@en ;
+    skos:topConceptOf ref:MetadataMaintenanceFrequency ;
+.
+
+metadatamaintenancefrequency:901
+    a skos:Concept ;
+    rdfs:label "every minute"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "data is updated every minute"@en ;
+    skos:inScheme ref:MetadataMaintenanceFrequency ;
+    skos:notation "901"@en ;
+    skos:prefLabel "every minute"@en ;
+    skos:topConceptOf ref:MetadataMaintenanceFrequency ;
+.
+
+metadatamaintenancefrequency:902
+    a skos:Concept ;
+    rdfs:label "every second"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "data is updated every second"@en ;
+    skos:inScheme ref:MetadataMaintenanceFrequency ;
+    skos:notation "902"@en ;
+    skos:prefLabel "every second"@en ;
+    skos:topConceptOf ref:MetadataMaintenanceFrequency ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MetadataMaintenanceFrequency
+    a skos:ConceptScheme ;
+    dcterms:created "2004-01-07"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MetadataMaintenanceFrequency"^^xsd:anyURI ;
+    dcterms:modified "2025-10-02"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Discovery Metadata dictionary of frequency of update of resources. An implementation and extension of ISO codelist B.5.18 MD_MaintenanceFrequencyCode."@en ;
+    skos:hasTopConcept
+        metadatamaintenancefrequency:001 ,
+        metadatamaintenancefrequency:002 ,
+        metadatamaintenancefrequency:003 ,
+        metadatamaintenancefrequency:004 ,
+        metadatamaintenancefrequency:005 ,
+        metadatamaintenancefrequency:006 ,
+        metadatamaintenancefrequency:007 ,
+        metadatamaintenancefrequency:008 ,
+        metadatamaintenancefrequency:009 ,
+        metadatamaintenancefrequency:010 ,
+        metadatamaintenancefrequency:011 ,
+        metadatamaintenancefrequency:012 ,
+        metadatamaintenancefrequency:900 ,
+        metadatamaintenancefrequency:901 ,
+        metadatamaintenancefrequency:902 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MET_MAINTFREQ)"@en ;
+    skos:prefLabel "Metadata Maintenance Frequency"@en ;
+.

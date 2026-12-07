@@ -1,0 +1,340 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX lineationsedimentarystructure: <http://data.bgs.ac.uk/id/LineationSedimentaryStructure/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+lineationsedimentarystructure:B
+    a skos:Concept ;
+    rdfs:label "BEDFORM (UNDIFF)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CONSTRUCTIONAL FEATURE PRESERVED ON TOPS OF BEDS (PARENT TERM, NOT USED FOR CAPTURE)"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "B"@en ;
+    skos:prefLabel "BEDFORM (UNDIFF)"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:CFLU
+    a skos:Concept ;
+    rdfs:label "FLUTE CAST"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SPATULATE OR 'HEEL SHAPED' FEATURES, (APEX OF FLUTE POINTS UP FLOW)"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "CFLU"@en ;
+    skos:prefLabel "FLUTE CAST"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:CGUT
+    a skos:Concept ;
+    rdfs:label "GUTTER CAST"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MINOR SCOUR AND FILL CHANNEL, USUALLY SLIGHTLY SINUOUS, CURRENT DIRECTION AMBIGUOUS BUT PARALLEL TO AXIS OF CHANNEL"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "CGUT"@en ;
+    skos:prefLabel "GUTTER CAST"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:IMB
+    a skos:Concept ;
+    rdfs:label "IMBRICATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TYPICALLY IDENTIFIED BY STACKED AND INCLINED OBLATE PEBBLES OR DEBRIS, AZIMUTH OF LONG AXIS OF OBJECT POINTS DOWNFLOW."@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "IMB"@en ;
+    skos:prefLabel "IMBRICATION"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:O
+    a skos:Concept ;
+    rdfs:label "OBSTACLE MARK"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CRESCENT SHAPED FEATURE FORMED BY CURRENTS DEFLECTED AROUND AN OBSTACLE ON THE SEDIMENT SURFACE, CUSPS POINT DOWNCURRENT"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "O"@en ;
+    skos:prefLabel "OBSTACLE MARK"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:OBJ
+    a skos:Concept ;
+    rdfs:label "ORIENTATED OBJECT (IE REED FRAGMENT)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ANY OBJECT PRESERVED WITHIN DEPOSIT WITH A MEASURABLE LONG AXIS. EG PLANT STEM. GENERALLY THESE ARE ORIENTATED PARALLEL TO FLOW, BUT MAY BE ORIENTATED PERPENDICULARLY IN BIMODAL FLOW SYSTEMS (ASSOCIATED WITH WAVE RIPPLES)"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "OBJ"@en ;
+    skos:prefLabel "ORIENTATED OBJECT (IE REED FRAGMENT)"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:P
+    a skos:Concept ;
+    rdfs:label "PARTING SURFACE STRUCTURES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "STRUCTURES PRESERVED ON SEDIMENTARY PARTING SURFACES (NOT USED FOR CAPTURE)"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "P"@en ;
+    skos:prefLabel "PARTING SURFACE STRUCTURES"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:PPCL
+    a skos:Concept ;
+    rdfs:label "PRIMARY CURRENT LINEATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PRIMARY CURRENT LINEATION, FLOW IS PARALLEL TO LINEATION BUT DIRECTION IS AMBIGUOUS"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "PPCL"@en ;
+    skos:prefLabel "PRIMARY CURRENT LINEATION"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:PRF
+    a skos:Concept ;
+    rdfs:label "RIB AND FURROW"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RIBS AND FURROWS ON PARTING SURFACES PRODUCED BY SINUOUS RIPPLE CROSS LAMINATION. CURRENT DIRECTION IS DOWN AXIS OF FURROWS."@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "PRF"@en ;
+    skos:prefLabel "RIB AND FURROW"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:RAIN
+    a skos:Concept ;
+    rdfs:label "WIND RIPPLES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TYPICALLY SINUOUS RIPPLE CRESTS (SEE ABOVE, GENERALLY NOTED BY THEIR 'FLAT TOPPED' APPEARANCE. (PERPENDICULAR TO FLOW)"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "RAIN"@en ;
+    skos:prefLabel "WIND RIPPLES"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:RC
+    a skos:Concept ;
+    rdfs:label "CURRENT RIPPLE CREST (UNDIVIDED)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CURRENT RIPPLE CRESTS ARE FEATURES FORMED PERPENDICULAR TO FLOW IN UNI AND BI-DIRECTIONAL FLOW REGIMES. (THIS CODE SHOULD BE USED FOR GENERIC CURRENT RIPPLES)"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "RC"@en ;
+    skos:prefLabel "CURRENT RIPPLE CREST (UNDIVIDED)"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:RCCA
+    a skos:Concept ;
+    rdfs:label "CATENARY CRESTED RIPPLES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AS ABOVE BUT RIPPLES SHOW CATENARY CRESTS (PERPENDICULAR TO FLOW, ORIENTATION APPROXIMATED TO AXIS OF CREST)"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "RCCA"@en ;
+    skos:prefLabel "CATENARY CRESTED RIPPLES"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:RCLI
+    a skos:Concept ;
+    rdfs:label "LINGOID RIPPLES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INDIVIDUAL RIPPLE FORMING CRESENT- SHAPED  CRESTS (APEX OF CREST POINTS DOWN FLOW), THESE FEATURES ARE COMMONLY MEASURED AS 'TROUGH FORMS'"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "RCLI"@en ;
+    skos:prefLabel "LINGOID RIPPLES"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:RCLU
+    a skos:Concept ;
+    rdfs:label "LUNATE RIPPLES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INDIVIDUAL RIPPLE FORMING CRESENT- SHAPED  CRESTS (APEX OF CREST POINTS UP FLOW), THESE FEATURES ARE COMMONLY MEASURED AS 'TROUGH FORMS'"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "RCLU"@en ;
+    skos:prefLabel "LUNATE RIPPLES"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:RCSI
+    a skos:Concept ;
+    rdfs:label "SINUOUS CRESTED RIPPLES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AS ABOVE BUT RIPPLES SHOW SINUOUS CRESTS (PERPENDICULAR TO FLOW, ORIENTATION APPROXIMATED TO AXIS OF CREST)"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "RCSI"@en ;
+    skos:prefLabel "SINUOUS CRESTED RIPPLES"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:RCST
+    a skos:Concept ;
+    rdfs:label "STRAIGHT CRESTED RIPPLES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AS ABOVE, BUT RIPPLES ARE NOTABLY STRAIGHT CRESTED (PERPENDICULAR TO FLOW)"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "RCST"@en ;
+    skos:prefLabel "STRAIGHT CRESTED RIPPLES"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:RW
+    a skos:Concept ;
+    rdfs:label "WAVE RIPPLE CREST (UNDIVIDED)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WAVE RIPPLE CRESTS ARE FEATURES FORMED PERPENDICULAR TO FLOW IN BIDIRECTIONAL FLOW REGIMES. CRESTS ARE NORMALLY SLIGHTLY SINUOUS AND COMMONLY BIFURCATED."@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "RW"@en ;
+    skos:prefLabel "WAVE RIPPLE CREST (UNDIVIDED)"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:SC
+    a skos:Concept ;
+    rdfs:label "SCOUR FEATURES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FEATURES FORMED ON THE SEDIMENT SURFACE AS A RESULT OF EROSION BY A CURRENT FLOWING OVER IT, USUALLY CASTED AND PRESERVED ON THE BASE OF THE OVERLYING BED"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "SC"@en ;
+    skos:prefLabel "SCOUR FEATURES"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:T
+    a skos:Concept ;
+    rdfs:label "TOOL MARK (UNDIFFERENTIATED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INDENTATION ON A BED SURFACE PRODUCED BY IMPACT OF AN OBJECT TRANSPORTED BY A CURRENT, FLOW DIRECTION USUALLY AMBIGUOUS"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "T"@en ;
+    skos:prefLabel "TOOL MARK (UNDIFFERENTIATED"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:TGRV
+    a skos:Concept ;
+    rdfs:label "TOOL MARK (GROOVE)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GENERIC TERM FOR ANY GROOVE LIKE FEATURE. GROOVES MAY EXHIBIT A PROMINENT STARTING POINT, AND LESS DISTINCT END POINT. GROOVES ARE USUALLY ORIENTATED PARALLEL OR SEMI-PARALLEL TO FLOW (DISTINCT START POINT INDICATES UP FLOW END)"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "TGRV"@en ;
+    skos:prefLabel "TOOL MARK (GROOVE)"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:TPROD
+    a skos:Concept ;
+    rdfs:label "TOOL MARK(PROD)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AN INDENTATION OF THE BED SURFACE CAUSED BY IMPACT, THESE GENERALLY BECOME MODIFIED BY FLOW, SO MAY FORM AN ASYMMETRICAL FEATURE EVENTUALLY FORMING A FLUTE MARK."@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "TPROD"@en ;
+    skos:prefLabel "TOOL MARK(PROD)"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:TROLL
+    a skos:Concept ;
+    rdfs:label "TOOL MARK (ROLL)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SIMILAR TO GROOVE, BUT CAUSED BY OBJECT ROLLING ALONG BED SURFACE AND LEAVING A CONTINUOUS TRACE. OBJECT MAY BE FOSSIL, PEBBLE OR OTHER DEBRIS. TYPICALLY THESE ARE SUB-PARALLEL TO FLOW"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "TROLL"@en ;
+    skos:prefLabel "TOOL MARK (ROLL)"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:TSKIP
+    a skos:Concept ;
+    rdfs:label "TOOL MARK (BOUNCE/SKIP)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SIMILAR TO GROOVE, BUT CAUSED BY OBJECT BOUNCING ALONG BED SURFACE AND LEAVING A SEMI CONTINUOUS TRACE OR SERIES OF 'IMPACT MARKS'(SEE TL PROD). OBJECT MAY BE FOSSIL, PEBBLE OR OTHER DEBRIS. TYPICALLY THESE ARE SUB-PARALLEL TO FLOW, BUT DIRECTION MAY BE AMBIGUOUS"@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "TSKIP"@en ;
+    skos:prefLabel "TOOL MARK (BOUNCE/SKIP)"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+lineationsedimentarystructure:WRM
+    a skos:Concept ;
+    rdfs:label "WRINKLE MARKS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SMALL RIPPLE-LIKE FEATURE FORMED BY WRINKLING OF WET COHESIVE MATERIAL WHEN WIND BLOWS OVER IT. WRINKLE CRESTS ARE PERPENDICULAR TO WIND DIRECTION, BUT WIND DIRECTION IS AMBIGUOUS."@en ;
+    skos:inScheme ref:LineationSedimentaryStructure ;
+    skos:notation "WRM"@en ;
+    skos:prefLabel "WRINKLE MARKS"@en ;
+    skos:topConceptOf ref:LineationSedimentaryStructure ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LineationSedimentaryStructure
+    a skos:ConceptScheme ;
+    dcterms:created "2004-06-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LineationSedimentaryStructure"^^xsd:anyURI ;
+    dcterms:modified "2005-06-14"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of terms classifying the feature forming a primary (i.e. non-tectonic) lineation. Expanded from DIC_SOLE_STRUCTURE and DIC.BED_SURFACE_STRUCT E.g. \"Flute\", \"Groove\", \"Primary Current Lineation\"."@en ;
+    skos:hasTopConcept
+        lineationsedimentarystructure:B ,
+        lineationsedimentarystructure:CFLU ,
+        lineationsedimentarystructure:CGUT ,
+        lineationsedimentarystructure:IMB ,
+        lineationsedimentarystructure:O ,
+        lineationsedimentarystructure:OBJ ,
+        lineationsedimentarystructure:P ,
+        lineationsedimentarystructure:PPCL ,
+        lineationsedimentarystructure:PRF ,
+        lineationsedimentarystructure:RAIN ,
+        lineationsedimentarystructure:RC ,
+        lineationsedimentarystructure:RCCA ,
+        lineationsedimentarystructure:RCLI ,
+        lineationsedimentarystructure:RCLU ,
+        lineationsedimentarystructure:RCSI ,
+        lineationsedimentarystructure:RCST ,
+        lineationsedimentarystructure:RW ,
+        lineationsedimentarystructure:SC ,
+        lineationsedimentarystructure:T ,
+        lineationsedimentarystructure:TGRV ,
+        lineationsedimentarystructure:TPROD ,
+        lineationsedimentarystructure:TROLL ,
+        lineationsedimentarystructure:TSKIP ,
+        lineationsedimentarystructure:WRM ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_LIN_SED_STRUCT)"@en ;
+    skos:prefLabel "Lineation Sedimentary Structure"@en ;
+.

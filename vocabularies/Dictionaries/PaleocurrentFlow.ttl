@@ -1,0 +1,106 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX paleocurrentflow: <http://data.bgs.ac.uk/id/PaleocurrentFlow/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+paleocurrentflow:DCCW
+    a skos:Concept ;
+    rdfs:label "AZIMUTH OF PLUNGE MINUS 90"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/PaleocurrentFlow"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PALAEOCURRENT DIRECTION IS COUNTERCLOCKWISE NORMAL TO AZIMUTH OF PLUNGE (FLOW IS 'TOWARDS THE  LEFT' LOOKING DOWN PLUNGE)"@en ;
+    skos:inScheme ref:PaleocurrentFlow ;
+    skos:notation "DCCW"@en ;
+    skos:prefLabel "AZIMUTH OF PLUNGE MINUS 90"@en ;
+    skos:topConceptOf ref:PaleocurrentFlow ;
+.
+
+paleocurrentflow:DCW
+    a skos:Concept ;
+    rdfs:label "AZIMUTH OF PLUNGE  PLUS 90"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/PaleocurrentFlow"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PALAEOCURRENT DIRECTION IS CLOCKWISE NORMAL TO AZIMUTH OF PLUNGE (FLOW IS 'TOWARDS THE RIGHT' LOOKING DOWN PLUNGE)"@en ;
+    skos:inScheme ref:PaleocurrentFlow ;
+    skos:notation "DCW"@en ;
+    skos:prefLabel "AZIMUTH OF PLUNGE  PLUS 90"@en ;
+    skos:topConceptOf ref:PaleocurrentFlow ;
+.
+
+paleocurrentflow:DDOWN
+    a skos:Concept ;
+    rdfs:label "DOWN PLUNGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/PaleocurrentFlow"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PALAEOCURRENT DIRECTION IS DOWN PLUNGE"@en ;
+    skos:inScheme ref:PaleocurrentFlow ;
+    skos:notation "DDOWN"@en ;
+    skos:prefLabel "DOWN PLUNGE"@en ;
+    skos:topConceptOf ref:PaleocurrentFlow ;
+.
+
+paleocurrentflow:DUP
+    a skos:Concept ;
+    rdfs:label "UP PLUNGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/PaleocurrentFlow"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PALAEOCURRENT DIRECTION IS UP PLUNGE"@en ;
+    skos:inScheme ref:PaleocurrentFlow ;
+    skos:notation "DUP"@en ;
+    skos:prefLabel "UP PLUNGE"@en ;
+    skos:topConceptOf ref:PaleocurrentFlow ;
+.
+
+paleocurrentflow:OPARA
+    a skos:Concept ;
+    rdfs:label "PLUNGE PARALLEL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/PaleocurrentFlow"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PALAEOCURRENT TREND IS PARALLEL TO PLUNGE, BUT DIRECTION IS AMBIGUOUS"@en ;
+    skos:inScheme ref:PaleocurrentFlow ;
+    skos:notation "OPARA"@en ;
+    skos:prefLabel "PLUNGE PARALLEL"@en ;
+    skos:topConceptOf ref:PaleocurrentFlow ;
+.
+
+paleocurrentflow:OPERP
+    a skos:Concept ;
+    rdfs:label "PLUNGE PERPENDICULAR"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/PaleocurrentFlow"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PALAEOCURRENT TREND IS PERPENDICULAR TO PLUNGE, BUT DIRECTION IS AMBIGUOUS"@en ;
+    skos:inScheme ref:PaleocurrentFlow ;
+    skos:notation "OPERP"@en ;
+    skos:prefLabel "PLUNGE PERPENDICULAR"@en ;
+    skos:topConceptOf ref:PaleocurrentFlow ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:PaleocurrentFlow
+    a skos:ConceptScheme ;
+    dcterms:created "2004-06-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/PaleocurrentFlow"^^xsd:anyURI ;
+    dcterms:modified "2005-06-14"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of terms describing the direction of palaeocurrent flow relative to a linear sedimentary structure measurement. The terms are described as relative to the plunge of the lineation measurement e.g. \"down plunge\". Parameter is needed to assist correction of palaeocurrent measurement for tectonic dip."@en ;
+    skos:hasTopConcept
+        paleocurrentflow:DCCW ,
+        paleocurrentflow:DCW ,
+        paleocurrentflow:DDOWN ,
+        paleocurrentflow:DUP ,
+        paleocurrentflow:OPARA ,
+        paleocurrentflow:OPERP ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_PALAEOCURRENT_REL)"@en ;
+    skos:prefLabel "Paleocurrent Flow"@en ;
+.

@@ -1,0 +1,184 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX foldclass: <http://data.bgs.ac.uk/id/FoldClass/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+foldclass:BO
+    a skos:Concept ;
+    rdfs:label "BOX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldClass"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BOX"@en ;
+    skos:inScheme ref:FoldClass ;
+    skos:notation "BO"@en ;
+    skos:prefLabel "BOX"@en ;
+    skos:topConceptOf ref:FoldClass ;
+.
+
+foldclass:CH
+    a skos:Concept ;
+    rdfs:label "CHEVRON"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldClass"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CHEVRON"@en ;
+    skos:inScheme ref:FoldClass ;
+    skos:notation "CH"@en ;
+    skos:prefLabel "CHEVRON"@en ;
+    skos:topConceptOf ref:FoldClass ;
+.
+
+foldclass:CO
+    a skos:Concept ;
+    rdfs:label "CONCENTRIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldClass"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CONCENTRIC"@en ;
+    skos:inScheme ref:FoldClass ;
+    skos:notation "CO"@en ;
+    skos:prefLabel "CONCENTRIC"@en ;
+    skos:topConceptOf ref:FoldClass ;
+.
+
+foldclass:CU
+    a skos:Concept ;
+    rdfs:label "CURVILINEAR"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldClass"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CURVILINEAR"@en ;
+    skos:inScheme ref:FoldClass ;
+    skos:notation "CU"@en ;
+    skos:prefLabel "CURVILINEAR"@en ;
+    skos:topConceptOf ref:FoldClass ;
+.
+
+foldclass:CV
+    a skos:Concept ;
+    rdfs:label "CONVOLUTE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldClass"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CONVOLUTE"@en ;
+    skos:inScheme ref:FoldClass ;
+    skos:notation "CV"@en ;
+    skos:prefLabel "CONVOLUTE"@en ;
+    skos:topConceptOf ref:FoldClass ;
+.
+
+foldclass:DH
+    a skos:Concept ;
+    rdfs:label "DISHARMONIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldClass"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DISHARMONIC"@en ;
+    skos:inScheme ref:FoldClass ;
+    skos:notation "DH"@en ;
+    skos:prefLabel "DISHARMONIC"@en ;
+    skos:topConceptOf ref:FoldClass ;
+.
+
+foldclass:KI
+    a skos:Concept ;
+    rdfs:label "KINK"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldClass"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "KINK"@en ;
+    skos:inScheme ref:FoldClass ;
+    skos:notation "KI"@en ;
+    skos:prefLabel "KINK"@en ;
+    skos:topConceptOf ref:FoldClass ;
+.
+
+foldclass:PA
+    a skos:Concept ;
+    rdfs:label "PARALLEL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldClass"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PARALLEL"@en ;
+    skos:inScheme ref:FoldClass ;
+    skos:notation "PA"@en ;
+    skos:prefLabel "PARALLEL"@en ;
+    skos:topConceptOf ref:FoldClass ;
+.
+
+foldclass:PT
+    a skos:Concept ;
+    rdfs:label "PTYGMATIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldClass"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PTYGMATIC"@en ;
+    skos:inScheme ref:FoldClass ;
+    skos:notation "PT"@en ;
+    skos:prefLabel "PTYGMATIC"@en ;
+    skos:topConceptOf ref:FoldClass ;
+.
+
+foldclass:SH
+    a skos:Concept ;
+    rdfs:label "SHEATH"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldClass"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SHEATH"@en ;
+    skos:inScheme ref:FoldClass ;
+    skos:notation "SH"@en ;
+    skos:prefLabel "SHEATH"@en ;
+    skos:topConceptOf ref:FoldClass ;
+.
+
+foldclass:SI
+    a skos:Concept ;
+    rdfs:label "SIMILAR"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldClass"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SIMILAR"@en ;
+    skos:inScheme ref:FoldClass ;
+    skos:notation "SI"@en ;
+    skos:prefLabel "SIMILAR"@en ;
+    skos:topConceptOf ref:FoldClass ;
+.
+
+foldclass:SLUMP
+    a skos:Concept ;
+    rdfs:label "SLUMPED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldClass"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "SLUMPED"@en ;
+    skos:inScheme ref:FoldClass ;
+    skos:notation "SLUMP"@en ;
+    skos:prefLabel "SLUMPED"@en ;
+    skos:topConceptOf ref:FoldClass ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:FoldClass
+    a skos:ConceptScheme ;
+    dcterms:created "2004-06-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/FoldClass"^^xsd:anyURI ;
+    dcterms:modified "2005-06-14"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary table to hold fold classes."@en ;
+    skos:hasTopConcept
+        foldclass:BO ,
+        foldclass:CH ,
+        foldclass:CO ,
+        foldclass:CU ,
+        foldclass:CV ,
+        foldclass:DH ,
+        foldclass:KI ,
+        foldclass:PA ,
+        foldclass:PT ,
+        foldclass:SH ,
+        foldclass:SI ,
+        foldclass:SLUMP ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_FOLD_CLASS)"@en ;
+    skos:prefLabel "Fold Class"@en ;
+.

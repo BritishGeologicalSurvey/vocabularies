@@ -1,0 +1,64 @@
+<http://data.bgs.ac.uk/ref/DipDeterminationMethod> <http://purl.org/dc/terms/created> "2004-06-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/DipDeterminationMethod> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/DipDeterminationMethod> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/DipDeterminationMethod"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/DipDeterminationMethod> <http://purl.org/dc/terms/modified> "2004-06-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/DipDeterminationMethod> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/CALC> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/DipDeterminationMethod"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/DSLOPE> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/DipDeterminationMethod"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/ESTIM> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/DipDeterminationMethod"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/MEAS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/DipDeterminationMethod"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/PHOTOG> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/DipDeterminationMethod"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/CALC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/DSLOPE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/ESTIM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/MEAS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/PHOTOG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/DipDeterminationMethod> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/CALC> <http://www.w3.org/2000/01/rdf-schema#label> "CALCULATED"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/DSLOPE> <http://www.w3.org/2000/01/rdf-schema#label> "INFERRED FROM DIP SLOPE"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/ESTIM> <http://www.w3.org/2000/01/rdf-schema#label> "ESTIMATED"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/MEAS> <http://www.w3.org/2000/01/rdf-schema#label> "MEASURED"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/PHOTOG> <http://www.w3.org/2000/01/rdf-schema#label> "INFERRED FROM PHOTOGRAMMETRY"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/CALC> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/DSLOPE> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/ESTIM> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/MEAS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/PHOTOG> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/DipDeterminationMethod> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/CALC> <http://www.w3.org/2004/02/skos/core#definition> "CALCULATED FROM STRUCTURE CONTOURS, GRIDDED OR TRIANGULATED DATA"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/DSLOPE> <http://www.w3.org/2004/02/skos/core#definition> "SLOPE INCLINATION MEASURED IN THE FIELD AND INFERRED TO BE CONCORDANT WITH DIP"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/ESTIM> <http://www.w3.org/2004/02/skos/core#definition> "ESTIMATED WITHOUT MEASUREMENT"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/MEAS> <http://www.w3.org/2004/02/skos/core#definition> "FIELD MEASUREMENT"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/PHOTOG> <http://www.w3.org/2004/02/skos/core#definition> "SLOPE INCLINATION PHOTOGRAMMETRICALLY AND INFERRED TO BE CONCORDANT WITH DIP"@en .
+<http://data.bgs.ac.uk/ref/DipDeterminationMethod> <http://www.w3.org/2004/02/skos/core#definition> " Dictionary describing method used to determine dip of an inclined surface"@en .
+<http://data.bgs.ac.uk/ref/DipDeterminationMethod> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/DipDeterminationMethod/CALC> .
+<http://data.bgs.ac.uk/ref/DipDeterminationMethod> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/DipDeterminationMethod/DSLOPE> .
+<http://data.bgs.ac.uk/ref/DipDeterminationMethod> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/DipDeterminationMethod/ESTIM> .
+<http://data.bgs.ac.uk/ref/DipDeterminationMethod> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/DipDeterminationMethod/MEAS> .
+<http://data.bgs.ac.uk/ref/DipDeterminationMethod> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/DipDeterminationMethod/PHOTOG> .
+<http://data.bgs.ac.uk/ref/DipDeterminationMethod> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_DIP_METHOD)"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/CALC> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/DipDeterminationMethod> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/DSLOPE> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/DipDeterminationMethod> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/ESTIM> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/DipDeterminationMethod> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/MEAS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/DipDeterminationMethod> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/PHOTOG> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/DipDeterminationMethod> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/CALC> <http://www.w3.org/2004/02/skos/core#notation> "CALC"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/DSLOPE> <http://www.w3.org/2004/02/skos/core#notation> "DSLOPE"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/ESTIM> <http://www.w3.org/2004/02/skos/core#notation> "ESTIM"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/MEAS> <http://www.w3.org/2004/02/skos/core#notation> "MEAS"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/PHOTOG> <http://www.w3.org/2004/02/skos/core#notation> "PHOTOG"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/CALC> <http://www.w3.org/2004/02/skos/core#prefLabel> "CALCULATED"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/DSLOPE> <http://www.w3.org/2004/02/skos/core#prefLabel> "INFERRED FROM DIP SLOPE"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/ESTIM> <http://www.w3.org/2004/02/skos/core#prefLabel> "ESTIMATED"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/MEAS> <http://www.w3.org/2004/02/skos/core#prefLabel> "MEASURED"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/PHOTOG> <http://www.w3.org/2004/02/skos/core#prefLabel> "INFERRED FROM PHOTOGRAMMETRY"@en .
+<http://data.bgs.ac.uk/ref/DipDeterminationMethod> <http://www.w3.org/2004/02/skos/core#prefLabel> "Dip Determination Method"@en .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/CALC> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/DipDeterminationMethod> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/DSLOPE> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/DipDeterminationMethod> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/ESTIM> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/DipDeterminationMethod> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/MEAS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/DipDeterminationMethod> .
+<http://data.bgs.ac.uk/id/DipDeterminationMethod/PHOTOG> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/DipDeterminationMethod> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

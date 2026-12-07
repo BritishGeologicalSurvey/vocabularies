@@ -1,0 +1,327 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX mineralsunitofmeasure: <http://data.bgs.ac.uk/id/MineralsUnitOfMeasure/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+mineralsunitofmeasure:1
+    a skos:Concept ;
+    rdfs:label "tonnes (metric)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Tonnes"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "1"@en ;
+    skos:prefLabel "tonnes (metric)"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:10
+    a skos:Concept ;
+    rdfs:label "# thousand Pounds Sterling"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "# thousand Pounds Sterling"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "10"@en ;
+    skos:prefLabel "# thousand Pounds Sterling"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:17
+    a skos:Concept ;
+    rdfs:label "GWh"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GWh"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "17"@en ;
+    skos:prefLabel "GWh"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:18
+    a skos:Concept ;
+    rdfs:label "milllions"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Milllions"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "18"@en ;
+    skos:prefLabel "milllions"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:19
+    a skos:Concept ;
+    rdfs:label "tonnes per #1000"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "tonnes per #1000"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "19"@en ;
+    skos:prefLabel "tonnes per #1000"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:2
+    a skos:Concept ;
+    rdfs:label "pounds sterling"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "pounds sterling"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "2"@en ;
+    skos:prefLabel "pounds sterling"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:24
+    a skos:Concept ;
+    rdfs:label "Million tonnes of  oil equivalent"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Million tonnes of  oil equivalent"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "24"@en ;
+    skos:prefLabel "Million tonnes of  oil equivalent"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:3
+    a skos:Concept ;
+    rdfs:label "cubic metres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cubic metres"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "3"@en ;
+    skos:prefLabel "cubic metres"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:31
+    a skos:Concept ;
+    rdfs:label "thousand tonnes"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "thousand tonnes"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "31"@en ;
+    skos:prefLabel "thousand tonnes"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:32
+    a skos:Concept ;
+    rdfs:label "Million tonnes"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Million tonnes"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "32"@en ;
+    skos:prefLabel "Million tonnes"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:35
+    a skos:Concept ;
+    rdfs:label "million cubic metres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Million cubic metres"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "35"@en ;
+    skos:prefLabel "million cubic metres"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:36
+    a skos:Concept ;
+    rdfs:label "tonnes (metal content)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "tonnes (metal content)"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "36"@en ;
+    skos:prefLabel "tonnes (metal content)"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:37
+    a skos:Concept ;
+    rdfs:label "kilograms (metal content)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "kilograms (metal content)"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "37"@en ;
+    skos:prefLabel "kilograms (metal content)"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:38
+    a skos:Concept ;
+    rdfs:label "tonnes (K2O content)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "tonnes (K2O content)"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "38"@en ;
+    skos:prefLabel "tonnes (K2O content)"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:39
+    a skos:Concept ;
+    rdfs:label "tonnes (sulphur content)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "tonnes (sulphur content)"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "39"@en ;
+    skos:prefLabel "tonnes (sulphur content)"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:4
+    a skos:Concept ;
+    rdfs:label "Carats"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "carats"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "4"@en ;
+    skos:prefLabel "Carats"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:40
+    a skos:Concept ;
+    rdfs:label "tonnes (Al2O3 content)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "tonnes (Al2O3 content)"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "40"@en ;
+    skos:prefLabel "tonnes (Al2O3 content)"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:41
+    a skos:Concept ;
+    rdfs:label "tonnes (MoS2 content or equivalent)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "tonnes (MoS2 content or equivalent)"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "41"@en ;
+    skos:prefLabel "tonnes (MoS2 content or equivalent)"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:42
+    a skos:Concept ;
+    rdfs:label "tonnes (WO3 est.)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "tonnes (WO3 est.)"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "42"@en ;
+    skos:prefLabel "tonnes (WO3 est.)"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:5
+    a skos:Concept ;
+    rdfs:label "kilograms"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "kilograms"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "5"@en ;
+    skos:prefLabel "kilograms"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:6
+    a skos:Concept ;
+    rdfs:label "Million square metres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "million square metres"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "6"@en ;
+    skos:prefLabel "Million square metres"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:7
+    a skos:Concept ;
+    rdfs:label "thousand cubic metres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Thousand cubic metres"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "7"@en ;
+    skos:prefLabel "thousand cubic metres"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+mineralsunitofmeasure:9
+    a skos:Concept ;
+    rdfs:label "# million Pounds Sterling"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "# million Pounds Sterling"@en ;
+    skos:inScheme ref:MineralsUnitOfMeasure ;
+    skos:notation "9"@en ;
+    skos:prefLabel "# million Pounds Sterling"@en ;
+    skos:topConceptOf ref:MineralsUnitOfMeasure ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MineralsUnitOfMeasure
+    a skos:ConceptScheme ;
+    dcterms:created "2008-10-06"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MineralsUnitOfMeasure"^^xsd:anyURI ;
+    dcterms:modified "2026-02-25"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of unit measures in which a statistic is held in the World Mineral Statistic database. This should only be used for the World minerals statictic database."@en ;
+    skos:hasTopConcept
+        mineralsunitofmeasure:1 ,
+        mineralsunitofmeasure:10 ,
+        mineralsunitofmeasure:17 ,
+        mineralsunitofmeasure:18 ,
+        mineralsunitofmeasure:19 ,
+        mineralsunitofmeasure:2 ,
+        mineralsunitofmeasure:24 ,
+        mineralsunitofmeasure:3 ,
+        mineralsunitofmeasure:31 ,
+        mineralsunitofmeasure:32 ,
+        mineralsunitofmeasure:35 ,
+        mineralsunitofmeasure:36 ,
+        mineralsunitofmeasure:37 ,
+        mineralsunitofmeasure:38 ,
+        mineralsunitofmeasure:39 ,
+        mineralsunitofmeasure:4 ,
+        mineralsunitofmeasure:40 ,
+        mineralsunitofmeasure:41 ,
+        mineralsunitofmeasure:42 ,
+        mineralsunitofmeasure:5 ,
+        mineralsunitofmeasure:6 ,
+        mineralsunitofmeasure:7 ,
+        mineralsunitofmeasure:9 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_UKWM_STAT_MEASURE)"@en ;
+    skos:prefLabel "Minerals Unit Of Measure"@en ;
+.

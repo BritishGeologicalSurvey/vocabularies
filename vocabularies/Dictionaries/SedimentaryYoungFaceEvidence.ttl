@@ -1,0 +1,223 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX sedimentaryyoungfaceevidence: <http://data.bgs.ac.uk/id/SedimentaryYoungFaceEvidence/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+sedimentaryyoungfaceevidence:CS
+    a skos:Concept ;
+    rdfs:label "CROSS-STRATIFICATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CROSS-STRATIFICATION"@en ;
+    skos:inScheme ref:SedimentaryYoungFaceEvidence ;
+    skos:notation "CS"@en ;
+    skos:prefLabel "CROSS-STRATIFICATION"@en ;
+    skos:topConceptOf ref:SedimentaryYoungFaceEvidence ;
+.
+
+sedimentaryyoungfaceevidence:DC
+    a skos:Concept ;
+    rdfs:label "DESICCATION CRACKS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DESICCATION CRACKS"@en ;
+    skos:inScheme ref:SedimentaryYoungFaceEvidence ;
+    skos:notation "DC"@en ;
+    skos:prefLabel "DESICCATION CRACKS"@en ;
+    skos:topConceptOf ref:SedimentaryYoungFaceEvidence ;
+.
+
+sedimentaryyoungfaceevidence:DS
+    a skos:Concept ;
+    rdfs:label "DEWATERING STRUCTURES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DEWATERING STRUCTURES"@en ;
+    skos:inScheme ref:SedimentaryYoungFaceEvidence ;
+    skos:notation "DS"@en ;
+    skos:prefLabel "DEWATERING STRUCTURES"@en ;
+    skos:topConceptOf ref:SedimentaryYoungFaceEvidence ;
+.
+
+sedimentaryyoungfaceevidence:FI
+    a skos:Concept ;
+    rdfs:label "BURROWS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BURROWS"@en ;
+    skos:inScheme ref:SedimentaryYoungFaceEvidence ;
+    skos:notation "FI"@en ;
+    skos:prefLabel "BURROWS"@en ;
+    skos:topConceptOf ref:SedimentaryYoungFaceEvidence ;
+.
+
+sedimentaryyoungfaceevidence:FM
+    a skos:Concept ;
+    rdfs:label "FOSSILS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FOSSILS, INCLUDES STROMATOLITES"@en ;
+    skos:inScheme ref:SedimentaryYoungFaceEvidence ;
+    skos:notation "FM"@en ;
+    skos:prefLabel "FOSSILS"@en ;
+    skos:topConceptOf ref:SedimentaryYoungFaceEvidence ;
+.
+
+sedimentaryyoungfaceevidence:GB
+    a skos:Concept ;
+    rdfs:label "GRADED BEDDING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GRADED BEDDING"@en ;
+    skos:inScheme ref:SedimentaryYoungFaceEvidence ;
+    skos:notation "GB"@en ;
+    skos:prefLabel "GRADED BEDDING"@en ;
+    skos:topConceptOf ref:SedimentaryYoungFaceEvidence ;
+.
+
+sedimentaryyoungfaceevidence:GP
+    a skos:Concept ;
+    rdfs:label "GEOPETAL STRUCTURES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GEOPETAL STRUCTURES"@en ;
+    skos:inScheme ref:SedimentaryYoungFaceEvidence ;
+    skos:notation "GP"@en ;
+    skos:prefLabel "GEOPETAL STRUCTURES"@en ;
+    skos:topConceptOf ref:SedimentaryYoungFaceEvidence ;
+.
+
+sedimentaryyoungfaceevidence:LS
+    a skos:Concept ;
+    rdfs:label "LOAD STRUCTURES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LOAD STRUCTURES"@en ;
+    skos:inScheme ref:SedimentaryYoungFaceEvidence ;
+    skos:notation "LS"@en ;
+    skos:prefLabel "LOAD STRUCTURES"@en ;
+    skos:topConceptOf ref:SedimentaryYoungFaceEvidence ;
+.
+
+sedimentaryyoungfaceevidence:PL
+    a skos:Concept ;
+    rdfs:label "PILLOWS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PILLOWS"@en ;
+    skos:inScheme ref:SedimentaryYoungFaceEvidence ;
+    skos:notation "PL"@en ;
+    skos:prefLabel "PILLOWS"@en ;
+    skos:topConceptOf ref:SedimentaryYoungFaceEvidence ;
+.
+
+sedimentaryyoungfaceevidence:RM
+    a skos:Concept ;
+    rdfs:label "RIPPLE MARKS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RIPPLE MARKS"@en ;
+    skos:inScheme ref:SedimentaryYoungFaceEvidence ;
+    skos:notation "RM"@en ;
+    skos:prefLabel "RIPPLE MARKS"@en ;
+    skos:topConceptOf ref:SedimentaryYoungFaceEvidence ;
+.
+
+sedimentaryyoungfaceevidence:SC
+    a skos:Concept ;
+    rdfs:label "SCOURS AND CHANNELS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SCOURS AND CHANNELS"@en ;
+    skos:inScheme ref:SedimentaryYoungFaceEvidence ;
+    skos:notation "SC"@en ;
+    skos:prefLabel "SCOURS AND CHANNELS"@en ;
+    skos:topConceptOf ref:SedimentaryYoungFaceEvidence ;
+.
+
+sedimentaryyoungfaceevidence:SM
+    a skos:Concept ;
+    rdfs:label "SOLE MARKINGS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SOLE MARKINGS"@en ;
+    skos:inScheme ref:SedimentaryYoungFaceEvidence ;
+    skos:notation "SM"@en ;
+    skos:prefLabel "SOLE MARKINGS"@en ;
+    skos:topConceptOf ref:SedimentaryYoungFaceEvidence ;
+.
+
+sedimentaryyoungfaceevidence:SMF
+    a skos:Concept ;
+    rdfs:label "FLUTE CASTS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FLUTE CASTS"@en ;
+    skos:inScheme ref:SedimentaryYoungFaceEvidence ;
+    skos:notation "SMF"@en ;
+    skos:prefLabel "FLUTE CASTS"@en ;
+    skos:topConceptOf ref:SedimentaryYoungFaceEvidence ;
+.
+
+sedimentaryyoungfaceevidence:VE
+    a skos:Concept ;
+    rdfs:label "VESICLES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VESICLES"@en ;
+    skos:inScheme ref:SedimentaryYoungFaceEvidence ;
+    skos:notation "VE"@en ;
+    skos:prefLabel "VESICLES"@en ;
+    skos:topConceptOf ref:SedimentaryYoungFaceEvidence ;
+.
+
+sedimentaryyoungfaceevidence:WS
+    a skos:Concept ;
+    rdfs:label "WEATHERING SURFACES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WEATHERING SURFACES"@en ;
+    skos:inScheme ref:SedimentaryYoungFaceEvidence ;
+    skos:notation "WS"@en ;
+    skos:prefLabel "WEATHERING SURFACES"@en ;
+    skos:topConceptOf ref:SedimentaryYoungFaceEvidence ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SedimentaryYoungFaceEvidence
+    a skos:ConceptScheme ;
+    dcterms:created "2005-04-04"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SedimentaryYoungFaceEvidence"^^xsd:anyURI ;
+    dcterms:modified "2005-04-04"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary describing features used as evidence in defining young surfaces in individual sedimentary structures, eg. ripple marks, burrows, load structures."@en ;
+    skos:hasTopConcept
+        sedimentaryyoungfaceevidence:CS ,
+        sedimentaryyoungfaceevidence:DC ,
+        sedimentaryyoungfaceevidence:DS ,
+        sedimentaryyoungfaceevidence:FI ,
+        sedimentaryyoungfaceevidence:FM ,
+        sedimentaryyoungfaceevidence:GB ,
+        sedimentaryyoungfaceevidence:GP ,
+        sedimentaryyoungfaceevidence:LS ,
+        sedimentaryyoungfaceevidence:PL ,
+        sedimentaryyoungfaceevidence:RM ,
+        sedimentaryyoungfaceevidence:SC ,
+        sedimentaryyoungfaceevidence:SM ,
+        sedimentaryyoungfaceevidence:SMF ,
+        sedimentaryyoungfaceevidence:VE ,
+        sedimentaryyoungfaceevidence:WS ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_YOUNGFACE_EVIDN)"@en ;
+    skos:prefLabel "Sedimentary Young Face Evidence"@en ;
+.

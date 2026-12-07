@@ -1,0 +1,54 @@
+<http://data.bgs.ac.uk/ref/SeismicLineStore> <http://purl.org/dc/terms/created> "2005-03-24"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/SeismicLineStore> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/SeismicLineStore> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/SeismicLineStore"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/SeismicLineStore> <http://purl.org/dc/terms/modified> "2005-03-24"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/SeismicLineStore> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/BCSM> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SeismicLineStore"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/CSM> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SeismicLineStore"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/H208> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SeismicLineStore"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/J042> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SeismicLineStore"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/BCSM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/CSM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/H208> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/J042> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/SeismicLineStore> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/BCSM> <http://www.w3.org/2000/01/rdf-schema#label> "BELOW CORE STORE MEZZANINE"@en .
+<http://data.bgs.ac.uk/id/SeismicLineStore/CSM> <http://www.w3.org/2000/01/rdf-schema#label> "CORE STORE MEZZANINE"@en .
+<http://data.bgs.ac.uk/id/SeismicLineStore/H208> <http://www.w3.org/2000/01/rdf-schema#label> "RECORDS RM, TOP FLR H-BLK"@en .
+<http://data.bgs.ac.uk/id/SeismicLineStore/J042> <http://www.w3.org/2000/01/rdf-schema#label> "SNS COMPUTER RM, J-BLK"@en .
+<http://data.bgs.ac.uk/id/SeismicLineStore/BCSM> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/CSM> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/H208> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/J042> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/SeismicLineStore> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/BCSM> <http://www.w3.org/2004/02/skos/core#definition> "BELOW CORE STORE MEZZANINE"@en .
+<http://data.bgs.ac.uk/id/SeismicLineStore/CSM> <http://www.w3.org/2004/02/skos/core#definition> "CORE STORE MEZZANINE"@en .
+<http://data.bgs.ac.uk/id/SeismicLineStore/H208> <http://www.w3.org/2004/02/skos/core#definition> "RECORDS RM, TOP FLR H-BLK"@en .
+<http://data.bgs.ac.uk/id/SeismicLineStore/J042> <http://www.w3.org/2004/02/skos/core#definition> "SNS COMPUTER RM, J-BLK"@en .
+<http://data.bgs.ac.uk/ref/SeismicLineStore> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary which identifies the area where seismic data is stored."@en .
+<http://data.bgs.ac.uk/ref/SeismicLineStore> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SeismicLineStore/BCSM> .
+<http://data.bgs.ac.uk/ref/SeismicLineStore> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SeismicLineStore/CSM> .
+<http://data.bgs.ac.uk/ref/SeismicLineStore> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SeismicLineStore/H208> .
+<http://data.bgs.ac.uk/ref/SeismicLineStore> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SeismicLineStore/J042> .
+<http://data.bgs.ac.uk/ref/SeismicLineStore> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_SLI_STORE)"@en .
+<http://data.bgs.ac.uk/id/SeismicLineStore/BCSM> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SeismicLineStore> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/CSM> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SeismicLineStore> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/H208> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SeismicLineStore> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/J042> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SeismicLineStore> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/BCSM> <http://www.w3.org/2004/02/skos/core#notation> "BCSM"@en .
+<http://data.bgs.ac.uk/id/SeismicLineStore/CSM> <http://www.w3.org/2004/02/skos/core#notation> "CSM"@en .
+<http://data.bgs.ac.uk/id/SeismicLineStore/H208> <http://www.w3.org/2004/02/skos/core#notation> "H208"@en .
+<http://data.bgs.ac.uk/id/SeismicLineStore/J042> <http://www.w3.org/2004/02/skos/core#notation> "J042"@en .
+<http://data.bgs.ac.uk/id/SeismicLineStore/BCSM> <http://www.w3.org/2004/02/skos/core#prefLabel> "BELOW CORE STORE MEZZANINE"@en .
+<http://data.bgs.ac.uk/id/SeismicLineStore/CSM> <http://www.w3.org/2004/02/skos/core#prefLabel> "CORE STORE MEZZANINE"@en .
+<http://data.bgs.ac.uk/id/SeismicLineStore/H208> <http://www.w3.org/2004/02/skos/core#prefLabel> "RECORDS RM, TOP FLR H-BLK"@en .
+<http://data.bgs.ac.uk/id/SeismicLineStore/J042> <http://www.w3.org/2004/02/skos/core#prefLabel> "SNS COMPUTER RM, J-BLK"@en .
+<http://data.bgs.ac.uk/ref/SeismicLineStore> <http://www.w3.org/2004/02/skos/core#prefLabel> "Seismic Line Store"@en .
+<http://data.bgs.ac.uk/id/SeismicLineStore/BCSM> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SeismicLineStore> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/CSM> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SeismicLineStore> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/H208> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SeismicLineStore> .
+<http://data.bgs.ac.uk/id/SeismicLineStore/J042> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SeismicLineStore> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

@@ -1,0 +1,210 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX metadatacontactrole: <http://data.bgs.ac.uk/id/MetadataContactRole/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+metadatacontactrole:001
+    a skos:Concept ;
+    rdfs:label "resource provider"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataContactRole"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "party that supplies the resource"@en ;
+    skos:inScheme ref:MetadataContactRole ;
+    skos:notation "001"@en ;
+    skos:prefLabel "resource provider"@en ;
+    skos:topConceptOf ref:MetadataContactRole ;
+.
+
+metadatacontactrole:002
+    a skos:Concept ;
+    rdfs:label "custodian"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataContactRole"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "party that accepts accountability and responsibility for the data and ensures appropriate care and maintenance of the resource"@en ;
+    skos:inScheme ref:MetadataContactRole ;
+    skos:notation "002"@en ;
+    skos:prefLabel "custodian"@en ;
+    skos:topConceptOf ref:MetadataContactRole ;
+.
+
+metadatacontactrole:003
+    a skos:Concept ;
+    rdfs:label "owner"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataContactRole"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "party that owns the resource"@en ;
+    skos:inScheme ref:MetadataContactRole ;
+    skos:notation "003"@en ;
+    skos:prefLabel "owner"@en ;
+    skos:topConceptOf ref:MetadataContactRole ;
+.
+
+metadatacontactrole:004
+    a skos:Concept ;
+    rdfs:label "user"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataContactRole"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "party who uses the resource"@en ;
+    skos:inScheme ref:MetadataContactRole ;
+    skos:notation "004"@en ;
+    skos:prefLabel "user"@en ;
+    skos:topConceptOf ref:MetadataContactRole ;
+.
+
+metadatacontactrole:005
+    a skos:Concept ;
+    rdfs:label "distributor"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataContactRole"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "party who distributes the resource"@en ;
+    skos:inScheme ref:MetadataContactRole ;
+    skos:notation "005"@en ;
+    skos:prefLabel "distributor"@en ;
+    skos:topConceptOf ref:MetadataContactRole ;
+.
+
+metadatacontactrole:006
+    a skos:Concept ;
+    rdfs:label "originator"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataContactRole"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "party who created the resource"@en ;
+    skos:inScheme ref:MetadataContactRole ;
+    skos:notation "006"@en ;
+    skos:prefLabel "originator"@en ;
+    skos:topConceptOf ref:MetadataContactRole ;
+.
+
+metadatacontactrole:007
+    a skos:Concept ;
+    rdfs:label "point of contact"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataContactRole"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "party who can be contacted for acquiring knowledge about or acquisition of the resource"@en ;
+    skos:inScheme ref:MetadataContactRole ;
+    skos:notation "007"@en ;
+    skos:prefLabel "point of contact"@en ;
+    skos:topConceptOf ref:MetadataContactRole ;
+.
+
+metadatacontactrole:008
+    a skos:Concept ;
+    rdfs:label "principal investigator"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataContactRole"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "key party responsible for gathering information and conducting research"@en ;
+    skos:inScheme ref:MetadataContactRole ;
+    skos:notation "008"@en ;
+    skos:prefLabel "principal investigator"@en ;
+    skos:topConceptOf ref:MetadataContactRole ;
+.
+
+metadatacontactrole:009
+    a skos:Concept ;
+    rdfs:label "processor"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataContactRole"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "party who has processed the data in a manner such that the resource has been modified"@en ;
+    skos:inScheme ref:MetadataContactRole ;
+    skos:notation "009"@en ;
+    skos:prefLabel "processor"@en ;
+    skos:topConceptOf ref:MetadataContactRole ;
+.
+
+metadatacontactrole:010
+    a skos:Concept ;
+    rdfs:label "publisher"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataContactRole"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "party who published the resource"@en ;
+    skos:inScheme ref:MetadataContactRole ;
+    skos:notation "010"@en ;
+    skos:prefLabel "publisher"@en ;
+    skos:topConceptOf ref:MetadataContactRole ;
+.
+
+metadatacontactrole:011
+    a skos:Concept ;
+    rdfs:label "author"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataContactRole"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "party who authored the resource"@en ;
+    skos:inScheme ref:MetadataContactRole ;
+    skos:notation "011"@en ;
+    skos:prefLabel "author"@en ;
+    skos:topConceptOf ref:MetadataContactRole ;
+.
+
+metadatacontactrole:10001
+    a skos:Concept ;
+    rdfs:label "project"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataContactRole"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "project that was responsible for the creation of the resource"@en ;
+    skos:inScheme ref:MetadataContactRole ;
+    skos:notation "10001"@en ;
+    skos:prefLabel "project"@en ;
+    skos:topConceptOf ref:MetadataContactRole ;
+.
+
+metadatacontactrole:10002
+    a skos:Concept ;
+    rdfs:label "industrial partner"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataContactRole"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Partner from industry"@en ;
+    skos:inScheme ref:MetadataContactRole ;
+    skos:notation "10002"@en ;
+    skos:prefLabel "industrial partner"@en ;
+    skos:topConceptOf ref:MetadataContactRole ;
+.
+
+metadatacontactrole:10003
+    a skos:Concept ;
+    rdfs:label "sector manager"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataContactRole"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The manager of the Information Management Programme sector this dataset comes under, eg. geochemistry,geophysics."@en ;
+    skos:inScheme ref:MetadataContactRole ;
+    skos:notation "10003"@en ;
+    skos:prefLabel "sector manager"@en ;
+    skos:topConceptOf ref:MetadataContactRole ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MetadataContactRole
+    a skos:ConceptScheme ;
+    dcterms:created "2003-07-30"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MetadataContactRole"^^xsd:anyURI ;
+    dcterms:modified "2005-02-16"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Discovery Metadata dictionary of functions performed by a responsible party. An implementation and extension of ISO codelist B.5.5 CI_RoleCode."@en ;
+    skos:hasTopConcept
+        metadatacontactrole:001 ,
+        metadatacontactrole:002 ,
+        metadatacontactrole:003 ,
+        metadatacontactrole:004 ,
+        metadatacontactrole:005 ,
+        metadatacontactrole:006 ,
+        metadatacontactrole:007 ,
+        metadatacontactrole:008 ,
+        metadatacontactrole:009 ,
+        metadatacontactrole:010 ,
+        metadatacontactrole:011 ,
+        metadatacontactrole:10001 ,
+        metadatacontactrole:10002 ,
+        metadatacontactrole:10003 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MET_CONTACTROLE)"@en ;
+    skos:prefLabel "Metadata Contact Role"@en ;
+.

@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX landslidesourcematerial: <http://data.bgs.ac.uk/id/LandslideSourceMaterial/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+landslidesourcematerial:DEBRIS
+    a skos:Concept ;
+    rdfs:label "DEBRIS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideSourceMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Debris.Coarse grained engineering soils dominated by material of gravel size or greater (including boulders)"@en ;
+    skos:inScheme ref:LandslideSourceMaterial ;
+    skos:notation "DEBRIS"@en ;
+    skos:prefLabel "DEBRIS"@en ;
+    skos:topConceptOf ref:LandslideSourceMaterial ;
+.
+
+landslidesourcematerial:EARTH
+    a skos:Concept ;
+    rdfs:label "EARTH"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideSourceMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Earth. Fine-grained engineering soils dominated by clay to sand-size fractions."@en ;
+    skos:inScheme ref:LandslideSourceMaterial ;
+    skos:notation "EARTH"@en ;
+    skos:prefLabel "EARTH"@en ;
+    skos:topConceptOf ref:LandslideSourceMaterial ;
+.
+
+landslidesourcematerial:MUD
+    a skos:Concept ;
+    rdfs:label "MUD"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideSourceMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mud"@en ;
+    skos:inScheme ref:LandslideSourceMaterial ;
+    skos:notation "MUD"@en ;
+    skos:prefLabel "MUD"@en ;
+    skos:topConceptOf ref:LandslideSourceMaterial ;
+.
+
+landslidesourcematerial:ROCK
+    a skos:Concept ;
+    rdfs:label "ROCK"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideSourceMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Rock. Engineering rock lithified or indurated to a degree that it cannot be excavated by digging."@en ;
+    skos:inScheme ref:LandslideSourceMaterial ;
+    skos:notation "ROCK"@en ;
+    skos:prefLabel "ROCK"@en ;
+    skos:topConceptOf ref:LandslideSourceMaterial ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LandslideSourceMaterial
+    a skos:ConceptScheme ;
+    dcterms:created "2001-08-30"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LandslideSourceMaterial"^^xsd:anyURI ;
+    dcterms:modified "2001-10-11"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary table with codes denoting dominant constituents of material making up the landslide -  for example: debris (mainly gravel or pebbles), earth (dominantly clay) etc.."@en ;
+    skos:hasTopConcept
+        landslidesourcematerial:DEBRIS ,
+        landslidesourcematerial:EARTH ,
+        landslidesourcematerial:MUD ,
+        landslidesourcematerial:ROCK ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_LS_DOM_SOURCE_MAT)"@en ;
+    skos:prefLabel "Landslide Source Material"@en ;
+.

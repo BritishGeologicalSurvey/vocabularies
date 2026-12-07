@@ -1,0 +1,509 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX offshoresamplemethod: <http://data.bgs.ac.uk/id/OffshoreSampleMethod/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+offshoresamplemethod:AM
+    a skos:Concept ;
+    rdfs:label "Grab: Amon or Hamon"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of mechanically operated grab sampling device for obtaining a sample of unconsolidated sediment, and/or gravel, and/or shell debris, and/or infauna"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "AM"@en ;
+    skos:prefLabel "Grab: Amon or Hamon"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:BC
+    a skos:Concept ;
+    rdfs:label "Corer: Box"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of mechanically operated, grab-like device for obtaining bulk, virtually undisturbed samples of unconsolidated, surface and subsurface sediment and infauna where the recovered 'core' is cube-shaped rather than the normal, narrow-diameter cylindrical shape"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "BC"@en ;
+    skos:prefLabel "Corer: Box"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:BH
+    a skos:Concept ;
+    rdfs:label "Borehole"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Wireline coring (using rotary, push, hammer and piston coring techniques) and logging, from a fixed or floating platform, used for unconsolidated sediment and/or rock"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "BH"@en ;
+    skos:prefLabel "Borehole"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:BS
+    a skos:Concept ;
+    rdfs:label "Beach Sample"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Manually obtained sample of unconsolidated sediment or rock from the shoreline above the low-water mark using a scoop, core tube, drill or hammer"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "BS"@en ;
+    skos:prefLabel "Beach Sample"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:CC
+    a skos:Concept ;
+    rdfs:label "Corer: Craib"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of push corer that uses a hydraulic mechanism to obtain  virtually undisturbed cores of unconsolidated sediment, and also water samples from the sediment/water interface to an maximum operating water depth to 3000m"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "CC"@en ;
+    skos:prefLabel "Corer: Craib"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:CM
+    a skos:Concept ;
+    rdfs:label "Corer: Multi-Corer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of push coring device that uses gravity (usually lead weight) to obtain multiple, virtually undisturbed, short cores of unconsolidated sediment and the sediment/water interface simultaneously"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "CM"@en ;
+    skos:prefLabel "Corer: Multi-Corer"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:CP
+    a skos:Concept ;
+    rdfs:label "Cone Penetrometer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "An instrumented cone, with the tip facing down, pushed into the sea bed at a controlled rate to obtain in situ measurements of geotechnical parameters in unconsolidated sediment"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "CP"@en ;
+    skos:prefLabel "Cone Penetrometer"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:CR
+    a skos:Concept ;
+    rdfs:label "Corer: Rock Gravity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of push coring device that uses gravity (usually lead weight and free-fall) to obtain a short (and likely disturbed) core of rock and/or overconsolidated sediment at outcrop"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "CR"@en ;
+    skos:prefLabel "Corer: Rock Gravity"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:CS
+    a skos:Concept ;
+    rdfs:label "Corer: Sediment Gravity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of push coring device that uses gravity (usually lead weight and free-fall) to obtain a core of unconsolidated sediment and/or or soft rock at outcrop or shallow subcrop"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "CS"@en ;
+    skos:prefLabel "Corer: Sediment Gravity"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:CT
+    a skos:Concept ;
+    rdfs:label "Conductivity Temperature and Depth Sample"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A tool deployed in the water column to obtain depth-profile or time-series data on the measured parameters conductivity, temperature and pressure, or their derivatives salinity, density and sound velocity"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "CT"@en ;
+    skos:prefLabel "Conductivity Temperature and Depth Sample"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:DI
+    a skos:Concept ;
+    rdfs:label "Diver Collected"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Manually obtaining a sample of unconsolidated sediment or rock from the sea bed below the low-water mark using a scoop, core tube, drill or hammer, or collecting epibenthic fauna, or sea-bed artifacts, or making a visual observation"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "DI"@en ;
+    skos:prefLabel "Diver Collected"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:DL
+    a skos:Concept ;
+    rdfs:label "Drill: Multi-barrel"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Generic sea-bed rotary coring device with multiple core barrels used to obtain multiple cores of rock and/or overconsolidated sediment"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "DL"@en ;
+    skos:prefLabel "Drill: Multi-barrel"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:DM
+    a skos:Concept ;
+    rdfs:label "Drill: BGS 1-metre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of legacy BGS rockdrill (sometimes termed the midi-drill), a rotary coring device that obtains a core of rock, up to 1.0 m in length and to a maximum operating water depth of 200 m"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "DM"@en ;
+    skos:prefLabel "Drill: BGS 1-metre"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:DO
+    a skos:Concept ;
+    rdfs:label "Drill: Oriented"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of BGS rockdrill, a rotary coring device that obtains an oriented core of rock, up to 0.8 m in length and to a maximum operating water depth of 4500 m"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "DO"@en ;
+    skos:prefLabel "Drill: Oriented"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:DPT
+    a skos:Concept ;
+    rdfs:label "Dynamic Penetration Test"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geotechnical field test used to assess the soil's resistance to penetration, providing insights into its density, stiffness, and overall strength."@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "DPT"@en ;
+    skos:prefLabel "Dynamic Penetration Test"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:DR
+    a skos:Concept ;
+    rdfs:label "Drill"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Generic sea-bed rotary coring device with a single barrel used to obtain a single core of rock and/or overconsolidated sediment, or a sea-bed coring device where the type of drill is unknown"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "DR"@en ;
+    skos:prefLabel "Drill"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:EB
+    a skos:Concept ;
+    rdfs:label "Sledge: Epibenthic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of towed sea-bed observation platform, based on a sledge-like chassis typically fitted with a fine-mesh, plankton type sampling net to capture epibenthic fauna, and possibly other instruments for capturing visual images, and/or oceanographic parameters"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "EB"@en ;
+    skos:prefLabel "Sledge: Epibenthic"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:GD
+    a skos:Concept ;
+    rdfs:label "Grab: Day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of mechanically operated grab sampling device for obtaining a sample of unconsolidated sediment, and/or gravel, and/or shell debris, and/or infauna"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "GD"@en ;
+    skos:prefLabel "Grab: Day"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:GH
+    a skos:Concept ;
+    rdfs:label "Grab: Hydraulic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of hydraulically operated grab sampling device for obtaining a sample of unconsolidated sediment, and/or gravel, and/or shell debris, and/or infauna"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "GH"@en ;
+    skos:prefLabel "Grab: Hydraulic"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:GS
+    a skos:Concept ;
+    rdfs:label "Grab: Shipek"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of mechanically operated grab sampling device for obtaining a sample of unconsolidated sediment, and/or gravel, and/or shell debris, and/or infauna"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "GS"@en ;
+    skos:prefLabel "Grab: Shipek"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:GV
+    a skos:Concept ;
+    rdfs:label "Grab: Van Veen"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of mechanically operated grab sampling device for obtaining a sample of unconsolidated sediment, and/or gravel, and/or shell debris, and/or infauna"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "GV"@en ;
+    skos:prefLabel "Grab: Van Veen"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:MC
+    a skos:Concept ;
+    rdfs:label "Corer: Mackereth"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of hydraulic corer commonly used to obtain lake-sediment cores."@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "MC"@en ;
+    skos:prefLabel "Corer: Mackereth"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:ME
+    a skos:Concept ;
+    rdfs:label "Corer: Megacorer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of multicoring device that uses gravity to obtain multiple, large-diameter, virtually undisturbed, short cores of unconsolidated sediment together with the sediment/water interface."@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "ME"@en ;
+    skos:prefLabel "Corer: Megacorer"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:MO
+    a skos:Concept ;
+    rdfs:label "Metocean"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Meteorological & oceanographic information"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "MO"@en ;
+    skos:prefLabel "Metocean"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:OC
+    a skos:Concept ;
+    rdfs:label "Corer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of generic coring device for obtaining a core of unconsolidated sediment and/or rock where the specific type of coring device is unknown, or where there is no dictionary entry for the specific coring device"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "OC"@en ;
+    skos:prefLabel "Corer"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:OD
+    a skos:Concept ;
+    rdfs:label "Dredge"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of generic dredge or trawl sea-bed sampling device for obtaining a bulk sample of unconsolidated sediment, rock at outcrop, gravel, overconsolidated sediment, shell debris or epibenthic fauna where the specific type of dredge device is unknown, or where there is no dictionary entry for the specific dredge device"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "OD"@en ;
+    skos:prefLabel "Dredge"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:OG
+    a skos:Concept ;
+    rdfs:label "Grab"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of generic grab or scoop sampling device for obtaining a sample of unconsolidated sediment, and/or gravel, and/or shell debris, where the specific type of grab device is unknown, or where there is no dictionary entry for the specific grab device"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "OG"@en ;
+    skos:prefLabel "Grab"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:PC
+    a skos:Concept ;
+    rdfs:label "Corer: Piston"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of push corer that uses a piston mechanism to obtain virtually undisturbed cores in soft sediments and muds."@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "PC"@en ;
+    skos:prefLabel "Corer: Piston"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:PS
+    a skos:Concept ;
+    rdfs:label "Photographic Site"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of generic visual imaging of the sea bed, using a stills photographic camera or a video camera, either at a single location or across an area"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "PS"@en ;
+    skos:prefLabel "Photographic Site"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:RC
+    a skos:Concept ;
+    rdfs:label "Corer: ROV Push Corer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of push coring device operated by a remotely operated vehicle (ROV) that is used to obtain single, virtually undisturbed, short cores of unconsolidated sediment together with the sediment/water interface."@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "RC"@en ;
+    skos:prefLabel "Corer: ROV Push Corer"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:RD
+    a skos:Concept ;
+    rdfs:label "Dredge: Rock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of sea-bed sampling device where a robust metal cage, open at one end, weighted to keep it in contact with the sea bed, and possibly fitted with metallic teeth on the leading edge, that is towed (trawled) astern of the vessel to obtain bulk samples of rock at outcrop and/or coarse gravels, and/or overconsolidated sediment, and/or epibenthic fauna"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "RD"@en ;
+    skos:prefLabel "Dredge: Rock"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:SD
+    a skos:Concept ;
+    rdfs:label "Dredge: Sediment or Shell"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of sea-bed sampling device where a robust, fine-mesh metal cage, open at one end, or 'bucket', weighted to keep it in contact with the sea bed, and possibly fitted with metallic teeth on the leading edge, that is towed (trawled) astern of the vessel to obtain bulk samples of unconsolidated sediments, and/or fine gravels, and/or shell debris , and/or epibenthic fauna"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "SD"@en ;
+    skos:prefLabel "Dredge: Sediment or Shell"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:SU
+    a skos:Concept ;
+    rdfs:label "Submersible"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of crewed or remotely operated diving vessel mounted with a variety of devices for visually imaging, sampling and coring the sea bed and taking samples or measurements of the water column"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "SU"@en ;
+    skos:prefLabel "Submersible"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:TA
+    a skos:Concept ;
+    rdfs:label "Trawl: Agassiz"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of towed sampling device including a net, that is towed (trawled) astern of the vessel to capture epibenthic fauna"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "TA"@en ;
+    skos:prefLabel "Trawl: Agassiz"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:TP
+    a skos:Concept ;
+    rdfs:label "Trial Pit"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A shallow excavation, often dug as part of a ground investigation, to assess subsurface conditions."@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "TP"@en ;
+    skos:prefLabel "Trial Pit"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:US
+    a skos:Concept ;
+    rdfs:label "Underway Sediment Sampler"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of mechanically operated scoop sampling device where the sample is taken while the vessel is moving"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "US"@en ;
+    skos:prefLabel "Underway Sediment Sampler"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+offshoresamplemethod:VE
+    a skos:Concept ;
+    rdfs:label "Corer: Vibrocorer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Type of push coring device that uses a combination of gravity and vibration to obtain a core of unconsolidated sediment and/or soft rock at outcrop or shall subcrop"@en ;
+    skos:inScheme ref:OffshoreSampleMethod ;
+    skos:notation "VE"@en ;
+    skos:prefLabel "Corer: Vibrocorer"@en ;
+    skos:topConceptOf ref:OffshoreSampleMethod ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:OffshoreSampleMethod
+    a skos:ConceptScheme ;
+    dcterms:created "2007-10-17"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/OffshoreSampleMethod"^^xsd:anyURI ;
+    dcterms:modified "2026-05-27"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table containing codes and translations for the sampling equipment used to collect data and samples."@en ;
+    skos:hasTopConcept
+        offshoresamplemethod:AM ,
+        offshoresamplemethod:BC ,
+        offshoresamplemethod:BH ,
+        offshoresamplemethod:BS ,
+        offshoresamplemethod:CC ,
+        offshoresamplemethod:CM ,
+        offshoresamplemethod:CP ,
+        offshoresamplemethod:CR ,
+        offshoresamplemethod:CS ,
+        offshoresamplemethod:CT ,
+        offshoresamplemethod:DI ,
+        offshoresamplemethod:DL ,
+        offshoresamplemethod:DM ,
+        offshoresamplemethod:DO ,
+        offshoresamplemethod:DPT ,
+        offshoresamplemethod:DR ,
+        offshoresamplemethod:EB ,
+        offshoresamplemethod:GD ,
+        offshoresamplemethod:GH ,
+        offshoresamplemethod:GS ,
+        offshoresamplemethod:GV ,
+        offshoresamplemethod:MC ,
+        offshoresamplemethod:ME ,
+        offshoresamplemethod:MO ,
+        offshoresamplemethod:OC ,
+        offshoresamplemethod:OD ,
+        offshoresamplemethod:OG ,
+        offshoresamplemethod:PC ,
+        offshoresamplemethod:PS ,
+        offshoresamplemethod:RC ,
+        offshoresamplemethod:RD ,
+        offshoresamplemethod:SD ,
+        offshoresamplemethod:SU ,
+        offshoresamplemethod:TA ,
+        offshoresamplemethod:TP ,
+        offshoresamplemethod:US ,
+        offshoresamplemethod:VE ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_CMD_SAMP_METHOD)"@en ;
+    skos:prefLabel "Offshore Sample Method"@en ;
+.

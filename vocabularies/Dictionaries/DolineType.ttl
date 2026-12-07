@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX dolinetype: <http://data.bgs.ac.uk/id/DolineType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+dolinetype:COLAPS
+    a skos:Concept ;
+    rdfs:label "COLLAPSE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DolineType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Collapse"@en ;
+    skos:inScheme ref:DolineType ;
+    skos:notation "COLAPS"@en ;
+    skos:prefLabel "COLLAPSE"@en ;
+    skos:topConceptOf ref:DolineType ;
+.
+
+dolinetype:COMPND
+    a skos:Concept ;
+    rdfs:label "COMPOUND"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DolineType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Compound"@en ;
+    skos:inScheme ref:DolineType ;
+    skos:notation "COMPND"@en ;
+    skos:prefLabel "COMPOUND"@en ;
+    skos:topConceptOf ref:DolineType ;
+.
+
+dolinetype:SOLUTN
+    a skos:Concept ;
+    rdfs:label "SOLUTION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DolineType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Solution"@en ;
+    skos:inScheme ref:DolineType ;
+    skos:notation "SOLUTN"@en ;
+    skos:prefLabel "SOLUTION"@en ;
+    skos:topConceptOf ref:DolineType ;
+.
+
+dolinetype:SUFFOS
+    a skos:Concept ;
+    rdfs:label "SUFFOSION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DolineType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Suffosion"@en ;
+    skos:inScheme ref:DolineType ;
+    skos:notation "SUFFOS"@en ;
+    skos:prefLabel "SUFFOSION"@en ;
+    skos:topConceptOf ref:DolineType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:DolineType
+    a skos:ConceptScheme ;
+    dcterms:created "2004-06-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/DolineType"^^xsd:anyURI ;
+    dcterms:modified "2004-06-10"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table which defines the terms for describing the type of doline and how it was formed."@en ;
+    skos:hasTopConcept
+        dolinetype:COLAPS ,
+        dolinetype:COMPND ,
+        dolinetype:SOLUTN ,
+        dolinetype:SUFFOS ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_DOLINE_TYPE)"@en ;
+    skos:prefLabel "Doline Type"@en ;
+.

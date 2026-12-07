@@ -1,0 +1,197 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX offshoremultibeamdatatype: <http://data.bgs.ac.uk/id/OffshoreMultibeamDataType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+offshoremultibeamdatatype:01
+    a skos:Concept ;
+    rdfs:label "XYZ"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamDataType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "XYZ ascii table giving x-coordinate, y-coordinate and depth values for bathymetric data"@en ;
+    skos:inScheme ref:OffshoreMultibeamDataType ;
+    skos:notation "01"@en ;
+    skos:prefLabel "XYZ"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamDataType ;
+.
+
+offshoremultibeamdatatype:02
+    a skos:Concept ;
+    rdfs:label "Caris"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamDataType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CARIS HIPS bathymetric data processing project structure"@en ;
+    skos:inScheme ref:OffshoreMultibeamDataType ;
+    skos:notation "02"@en ;
+    skos:prefLabel "Caris"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamDataType ;
+.
+
+offshoremultibeamdatatype:03
+    a skos:Concept ;
+    rdfs:label "GSF"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamDataType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Generic Sensor Format - Industry standard for exchange of swath-mapping data"@en ;
+    skos:inScheme ref:OffshoreMultibeamDataType ;
+    skos:notation "03"@en ;
+    skos:prefLabel "GSF"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamDataType ;
+.
+
+offshoremultibeamdatatype:04
+    a skos:Concept ;
+    rdfs:label "Raw"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamDataType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Raw multibeam data files - Source, various acquisition software packages"@en ;
+    skos:inScheme ref:OffshoreMultibeamDataType ;
+    skos:notation "04"@en ;
+    skos:prefLabel "Raw"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamDataType ;
+.
+
+offshoremultibeamdatatype:05
+    a skos:Concept ;
+    rdfs:label "ESRIGrid"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamDataType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "An ArcGrid coverage in an ESRI proprietary binary format"@en ;
+    skos:inScheme ref:OffshoreMultibeamDataType ;
+    skos:notation "05"@en ;
+    skos:prefLabel "ESRIGrid"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamDataType ;
+.
+
+offshoremultibeamdatatype:06
+    a skos:Concept ;
+    rdfs:label "Fledermaus"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamDataType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fledermaus SD/Scene file format displaying bathymetry data"@en ;
+    skos:inScheme ref:OffshoreMultibeamDataType ;
+    skos:notation "06"@en ;
+    skos:prefLabel "Fledermaus"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamDataType ;
+.
+
+offshoremultibeamdatatype:07
+    a skos:Concept ;
+    rdfs:label "XYA"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamDataType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "XYA ascii table giving x-coordinate, y-coordinate and amplitude values for backscatter mosaic data"@en ;
+    skos:inScheme ref:OffshoreMultibeamDataType ;
+    skos:notation "07"@en ;
+    skos:prefLabel "XYA"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamDataType ;
+.
+
+offshoremultibeamdatatype:08
+    a skos:Concept ;
+    rdfs:label "Bathy_tif"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamDataType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bathymetry tif image"@en ;
+    skos:inScheme ref:OffshoreMultibeamDataType ;
+    skos:notation "08"@en ;
+    skos:prefLabel "Bathy_tif"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamDataType ;
+.
+
+offshoremultibeamdatatype:09
+    a skos:Concept ;
+    rdfs:label "BS_tif"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamDataType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Backscatter tif image"@en ;
+    skos:inScheme ref:OffshoreMultibeamDataType ;
+    skos:notation "09"@en ;
+    skos:prefLabel "BS_tif"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamDataType ;
+.
+
+offshoremultibeamdatatype:10
+    a skos:Concept ;
+    rdfs:label "BS_Fledermaus"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamDataType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fledermaus SD/Scene file displaying Backscatter data"@en ;
+    skos:inScheme ref:OffshoreMultibeamDataType ;
+    skos:notation "10"@en ;
+    skos:prefLabel "BS_Fledermaus"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamDataType ;
+.
+
+offshoremultibeamdatatype:11
+    a skos:Concept ;
+    rdfs:label "ASCIIGrid"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamDataType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "An ARCGrid coverage in a non-proprietary ASCII format designed for export or exchange"@en ;
+    skos:inScheme ref:OffshoreMultibeamDataType ;
+    skos:notation "11"@en ;
+    skos:prefLabel "ASCIIGrid"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamDataType ;
+.
+
+offshoremultibeamdatatype:12
+    a skos:Concept ;
+    rdfs:label "Pro_Other"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamDataType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Other data processing project structure (Not CARIS)"@en ;
+    skos:inScheme ref:OffshoreMultibeamDataType ;
+    skos:notation "12"@en ;
+    skos:prefLabel "Pro_Other"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamDataType ;
+.
+
+offshoremultibeamdatatype:13
+    a skos:Concept ;
+    rdfs:label "ESRIGrid_BS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMultibeamDataType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "An ArcGrid coverage in an ESRI proprietary binary format displaying Backscatter data"@en ;
+    skos:inScheme ref:OffshoreMultibeamDataType ;
+    skos:notation "13"@en ;
+    skos:prefLabel "ESRIGrid_BS"@en ;
+    skos:topConceptOf ref:OffshoreMultibeamDataType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:OffshoreMultibeamDataType
+    a skos:ConceptScheme ;
+    dcterms:created "2011-06-23"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/OffshoreMultibeamDataType"^^xsd:anyURI ;
+    dcterms:modified "2012-02-09"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "This dictionary contains the different types of data associated with a multibeam dataset"@en ;
+    skos:hasTopConcept
+        offshoremultibeamdatatype:01 ,
+        offshoremultibeamdatatype:02 ,
+        offshoremultibeamdatatype:03 ,
+        offshoremultibeamdatatype:04 ,
+        offshoremultibeamdatatype:05 ,
+        offshoremultibeamdatatype:06 ,
+        offshoremultibeamdatatype:07 ,
+        offshoremultibeamdatatype:08 ,
+        offshoremultibeamdatatype:09 ,
+        offshoremultibeamdatatype:10 ,
+        offshoremultibeamdatatype:11 ,
+        offshoremultibeamdatatype:12 ,
+        offshoremultibeamdatatype:13 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_CMD_MB_DATATYPE)"@en ;
+    skos:prefLabel "Offshore Multibeam Data Type"@en ;
+.

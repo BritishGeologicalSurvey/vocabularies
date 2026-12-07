@@ -1,0 +1,54 @@
+<http://data.bgs.ac.uk/ref/OrganicContent> <http://purl.org/dc/terms/created> "2006-03-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/OrganicContent> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/OrganicContent> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/OrganicContent"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/OrganicContent> <http://purl.org/dc/terms/modified> "2011-12-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/OrganicContent> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/OrganicContent/H> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/OrganicContent"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/OrganicContent/L> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/OrganicContent"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/OrganicContent/M> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/OrganicContent"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/OrganicContent/P> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/OrganicContent"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/OrganicContent/H> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/OrganicContent/L> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/OrganicContent/M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/OrganicContent/P> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/OrganicContent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/OrganicContent/H> <http://www.w3.org/2000/01/rdf-schema#label> "High"@en .
+<http://data.bgs.ac.uk/id/OrganicContent/L> <http://www.w3.org/2000/01/rdf-schema#label> "Low"@en .
+<http://data.bgs.ac.uk/id/OrganicContent/M> <http://www.w3.org/2000/01/rdf-schema#label> "Medium"@en .
+<http://data.bgs.ac.uk/id/OrganicContent/P> <http://www.w3.org/2000/01/rdf-schema#label> "Present"@en .
+<http://data.bgs.ac.uk/id/OrganicContent/H> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/OrganicContent/L> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/OrganicContent/M> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/OrganicContent/P> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/OrganicContent> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/OrganicContent/H> <http://www.w3.org/2004/02/skos/core#definition> "High"@en .
+<http://data.bgs.ac.uk/id/OrganicContent/L> <http://www.w3.org/2004/02/skos/core#definition> "Low"@en .
+<http://data.bgs.ac.uk/id/OrganicContent/M> <http://www.w3.org/2004/02/skos/core#definition> "Medium"@en .
+<http://data.bgs.ac.uk/id/OrganicContent/P> <http://www.w3.org/2004/02/skos/core#definition> "Present"@en .
+<http://data.bgs.ac.uk/ref/OrganicContent> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary of codes for the organic content of a particular lithological unit. Used for the coding of LOIS boreholes."@en .
+<http://data.bgs.ac.uk/ref/OrganicContent> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/OrganicContent/H> .
+<http://data.bgs.ac.uk/ref/OrganicContent> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/OrganicContent/L> .
+<http://data.bgs.ac.uk/ref/OrganicContent> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/OrganicContent/M> .
+<http://data.bgs.ac.uk/ref/OrganicContent> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/OrganicContent/P> .
+<http://data.bgs.ac.uk/ref/OrganicContent> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_ORG_CON)"@en .
+<http://data.bgs.ac.uk/id/OrganicContent/H> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/OrganicContent> .
+<http://data.bgs.ac.uk/id/OrganicContent/L> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/OrganicContent> .
+<http://data.bgs.ac.uk/id/OrganicContent/M> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/OrganicContent> .
+<http://data.bgs.ac.uk/id/OrganicContent/P> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/OrganicContent> .
+<http://data.bgs.ac.uk/id/OrganicContent/H> <http://www.w3.org/2004/02/skos/core#notation> "H"@en .
+<http://data.bgs.ac.uk/id/OrganicContent/L> <http://www.w3.org/2004/02/skos/core#notation> "L"@en .
+<http://data.bgs.ac.uk/id/OrganicContent/M> <http://www.w3.org/2004/02/skos/core#notation> "M"@en .
+<http://data.bgs.ac.uk/id/OrganicContent/P> <http://www.w3.org/2004/02/skos/core#notation> "P"@en .
+<http://data.bgs.ac.uk/id/OrganicContent/H> <http://www.w3.org/2004/02/skos/core#prefLabel> "High"@en .
+<http://data.bgs.ac.uk/id/OrganicContent/L> <http://www.w3.org/2004/02/skos/core#prefLabel> "Low"@en .
+<http://data.bgs.ac.uk/id/OrganicContent/M> <http://www.w3.org/2004/02/skos/core#prefLabel> "Medium"@en .
+<http://data.bgs.ac.uk/id/OrganicContent/P> <http://www.w3.org/2004/02/skos/core#prefLabel> "Present"@en .
+<http://data.bgs.ac.uk/ref/OrganicContent> <http://www.w3.org/2004/02/skos/core#prefLabel> "Organic Content"@en .
+<http://data.bgs.ac.uk/id/OrganicContent/H> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/OrganicContent> .
+<http://data.bgs.ac.uk/id/OrganicContent/L> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/OrganicContent> .
+<http://data.bgs.ac.uk/id/OrganicContent/M> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/OrganicContent> .
+<http://data.bgs.ac.uk/id/OrganicContent/P> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/OrganicContent> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

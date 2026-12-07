@@ -1,0 +1,93 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX dipdeterminationmethod: <http://data.bgs.ac.uk/id/DipDeterminationMethod/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+dipdeterminationmethod:CALC
+    a skos:Concept ;
+    rdfs:label "CALCULATED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DipDeterminationMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CALCULATED FROM STRUCTURE CONTOURS, GRIDDED OR TRIANGULATED DATA"@en ;
+    skos:inScheme ref:DipDeterminationMethod ;
+    skos:notation "CALC"@en ;
+    skos:prefLabel "CALCULATED"@en ;
+    skos:topConceptOf ref:DipDeterminationMethod ;
+.
+
+dipdeterminationmethod:DSLOPE
+    a skos:Concept ;
+    rdfs:label "INFERRED FROM DIP SLOPE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DipDeterminationMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SLOPE INCLINATION MEASURED IN THE FIELD AND INFERRED TO BE CONCORDANT WITH DIP"@en ;
+    skos:inScheme ref:DipDeterminationMethod ;
+    skos:notation "DSLOPE"@en ;
+    skos:prefLabel "INFERRED FROM DIP SLOPE"@en ;
+    skos:topConceptOf ref:DipDeterminationMethod ;
+.
+
+dipdeterminationmethod:ESTIM
+    a skos:Concept ;
+    rdfs:label "ESTIMATED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DipDeterminationMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ESTIMATED WITHOUT MEASUREMENT"@en ;
+    skos:inScheme ref:DipDeterminationMethod ;
+    skos:notation "ESTIM"@en ;
+    skos:prefLabel "ESTIMATED"@en ;
+    skos:topConceptOf ref:DipDeterminationMethod ;
+.
+
+dipdeterminationmethod:MEAS
+    a skos:Concept ;
+    rdfs:label "MEASURED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DipDeterminationMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FIELD MEASUREMENT"@en ;
+    skos:inScheme ref:DipDeterminationMethod ;
+    skos:notation "MEAS"@en ;
+    skos:prefLabel "MEASURED"@en ;
+    skos:topConceptOf ref:DipDeterminationMethod ;
+.
+
+dipdeterminationmethod:PHOTOG
+    a skos:Concept ;
+    rdfs:label "INFERRED FROM PHOTOGRAMMETRY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DipDeterminationMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SLOPE INCLINATION PHOTOGRAMMETRICALLY AND INFERRED TO BE CONCORDANT WITH DIP"@en ;
+    skos:inScheme ref:DipDeterminationMethod ;
+    skos:notation "PHOTOG"@en ;
+    skos:prefLabel "INFERRED FROM PHOTOGRAMMETRY"@en ;
+    skos:topConceptOf ref:DipDeterminationMethod ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:DipDeterminationMethod
+    a skos:ConceptScheme ;
+    dcterms:created "2004-06-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/DipDeterminationMethod"^^xsd:anyURI ;
+    dcterms:modified "2004-06-10"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition " Dictionary describing method used to determine dip of an inclined surface"@en ;
+    skos:hasTopConcept
+        dipdeterminationmethod:CALC ,
+        dipdeterminationmethod:DSLOPE ,
+        dipdeterminationmethod:ESTIM ,
+        dipdeterminationmethod:MEAS ,
+        dipdeterminationmethod:PHOTOG ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_DIP_METHOD)"@en ;
+    skos:prefLabel "Dip Determination Method"@en ;
+.

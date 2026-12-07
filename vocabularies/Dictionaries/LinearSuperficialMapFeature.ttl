@@ -1,0 +1,132 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX linearsuperficialmapfeature: <http://data.bgs.ac.uk/id/LinearSuperficialMapFeature/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+linearsuperficialmapfeature:BOULDR
+    a skos:Concept ;
+    rdfs:label "BOULDER BED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LinearSuperficialMapFeature"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bed characterised by boulder grade clasts"@en ;
+    skos:inScheme ref:LinearSuperficialMapFeature ;
+    skos:notation "BOULDR"@en ;
+    skos:prefLabel "BOULDER BED"@en ;
+    skos:topConceptOf ref:LinearSuperficialMapFeature ;
+.
+
+linearsuperficialmapfeature:COBBLE
+    a skos:Concept ;
+    rdfs:label "COBBLE BED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LinearSuperficialMapFeature"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bed characterised by cobble grade clasts"@en ;
+    skos:inScheme ref:LinearSuperficialMapFeature ;
+    skos:notation "COBBLE"@en ;
+    skos:prefLabel "COBBLE BED"@en ;
+    skos:topConceptOf ref:LinearSuperficialMapFeature ;
+.
+
+linearsuperficialmapfeature:MAGN
+    a skos:Concept ;
+    rdfs:label "MAGNETIC LAYER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LinearSuperficialMapFeature"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Magnetic layer"@en ;
+    skos:inScheme ref:LinearSuperficialMapFeature ;
+    skos:notation "MAGN"@en ;
+    skos:prefLabel "MAGNETIC LAYER"@en ;
+    skos:topConceptOf ref:LinearSuperficialMapFeature ;
+.
+
+linearsuperficialmapfeature:PEAT
+    a skos:Concept ;
+    rdfs:label "PEAT BED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LinearSuperficialMapFeature"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Peat bed or 'seam'"@en ;
+    skos:inScheme ref:LinearSuperficialMapFeature ;
+    skos:notation "PEAT"@en ;
+    skos:prefLabel "PEAT BED"@en ;
+    skos:topConceptOf ref:LinearSuperficialMapFeature ;
+.
+
+linearsuperficialmapfeature:PEBBLE
+    a skos:Concept ;
+    rdfs:label "PEBBLE BED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LinearSuperficialMapFeature"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bed characterised by pebble grade clasts"@en ;
+    skos:inScheme ref:LinearSuperficialMapFeature ;
+    skos:notation "PEBBLE"@en ;
+    skos:prefLabel "PEBBLE BED"@en ;
+    skos:topConceptOf ref:LinearSuperficialMapFeature ;
+.
+
+linearsuperficialmapfeature:SDYKE
+    a skos:Concept ;
+    rdfs:label "INTRUSIVE SEDIMENTARY DYKE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LinearSuperficialMapFeature"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Intrusive sedimentary dyke"@en ;
+    skos:inScheme ref:LinearSuperficialMapFeature ;
+    skos:notation "SDYKE"@en ;
+    skos:prefLabel "INTRUSIVE SEDIMENTARY DYKE"@en ;
+    skos:topConceptOf ref:LinearSuperficialMapFeature ;
+.
+
+linearsuperficialmapfeature:SHELL
+    a skos:Concept ;
+    rdfs:label "SHELL BED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LinearSuperficialMapFeature"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shell bed or 'seam'"@en ;
+    skos:inScheme ref:LinearSuperficialMapFeature ;
+    skos:notation "SHELL"@en ;
+    skos:prefLabel "SHELL BED"@en ;
+    skos:topConceptOf ref:LinearSuperficialMapFeature ;
+.
+
+linearsuperficialmapfeature:UNDIFF
+    a skos:Concept ;
+    rdfs:label "UNDIFFERENTIATED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LinearSuperficialMapFeature"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Linear unit undifferentiated. Used for linear units or marker beds that can be characterised by specific lithology or biogenic content"@en ;
+    skos:inScheme ref:LinearSuperficialMapFeature ;
+    skos:notation "UNDIFF"@en ;
+    skos:prefLabel "UNDIFFERENTIATED"@en ;
+    skos:topConceptOf ref:LinearSuperficialMapFeature ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LinearSuperficialMapFeature
+    a skos:ConceptScheme ;
+    dcterms:created "2004-07-30"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LinearSuperficialMapFeature"^^xsd:anyURI ;
+    dcterms:modified "2004-08-10"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of geology extents that require representation as a linear object on maps, at the scale of representation ."@en ;
+    skos:hasTopConcept
+        linearsuperficialmapfeature:BOULDR ,
+        linearsuperficialmapfeature:COBBLE ,
+        linearsuperficialmapfeature:MAGN ,
+        linearsuperficialmapfeature:PEAT ,
+        linearsuperficialmapfeature:PEBBLE ,
+        linearsuperficialmapfeature:SDYKE ,
+        linearsuperficialmapfeature:SHELL ,
+        linearsuperficialmapfeature:UNDIFF ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_LINEAR_SUPERFICIAL)"@en ;
+    skos:prefLabel "Linear Superficial Map Feature"@en ;
+.

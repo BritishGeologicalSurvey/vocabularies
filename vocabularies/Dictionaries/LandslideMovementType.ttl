@@ -1,0 +1,145 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX landslidemovementtype: <http://data.bgs.ac.uk/id/LandslideMovementType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+landslidemovementtype:FA
+    a skos:Concept ;
+    rdfs:label "FALL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideMovementType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fall. Detachment of soil or rock from a steep slope  with little or no shearing. Descent mainly through air by falling, bouncing or rolling. Rapid to extremely rapid. Initial detachment may be by sliding or toppling."@en ;
+    skos:inScheme ref:LandslideMovementType ;
+    skos:notation "FA"@en ;
+    skos:prefLabel "FALL"@en ;
+    skos:topConceptOf ref:LandslideMovementType ;
+.
+
+landslidemovementtype:FL
+    a skos:Concept ;
+    rdfs:label "FLOW"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideMovementType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Flow. Slow to very rapid movement of saturated material  inter-grain movement predominating over shear surface movements. Initial displacement usually by sliding, rapidly transforming to flow."@en ;
+    skos:inScheme ref:LandslideMovementType ;
+    skos:notation "FL"@en ;
+    skos:prefLabel "FLOW"@en ;
+    skos:topConceptOf ref:LandslideMovementType ;
+.
+
+landslidemovementtype:SD
+    a skos:Concept ;
+    rdfs:label "SPREAD"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideMovementType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Spread. An extension of a coherent soil or rock mass combined with the subsidence of the fractured mass of cohesive material into softer underlying material. The surface of rupture is not a surface of intense shear."@en ;
+    skos:inScheme ref:LandslideMovementType ;
+    skos:notation "SD"@en ;
+    skos:prefLabel "SPREAD"@en ;
+    skos:topConceptOf ref:LandslideMovementType ;
+.
+
+landslidemovementtype:SF
+    a skos:Concept ;
+    rdfs:label "SLOPE FAILURE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideMovementType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Slope Failure"@en ;
+    skos:inScheme ref:LandslideMovementType ;
+    skos:notation "SF"@en ;
+    skos:prefLabel "SLOPE FAILURE"@en ;
+    skos:topConceptOf ref:LandslideMovementType ;
+.
+
+landslidemovementtype:SP
+    a skos:Concept ;
+    rdfs:label "PLANAR SLIDE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideMovementType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Slide planar. Downslope movement of soil or rock, dominantly on a planar surface of rupture or relatively thin zones of intense shear strain. The mass may slide beyond the surface of rupture over the ground surface which becomes a surface of separation."@en ;
+    skos:inScheme ref:LandslideMovementType ;
+    skos:notation "SP"@en ;
+    skos:prefLabel "PLANAR SLIDE"@en ;
+    skos:topConceptOf ref:LandslideMovementType ;
+.
+
+landslidemovementtype:SR
+    a skos:Concept ;
+    rdfs:label "ROTATIONAL SLIDE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideMovementType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Slide rotational. Downslope movement of soil or rock, dominantly on a curved surface of rupture or relatively thin zones of intense shear strain. The mass may slide beyond the surface of rupture over the ground surface called a surface of separation."@en ;
+    skos:inScheme ref:LandslideMovementType ;
+    skos:notation "SR"@en ;
+    skos:prefLabel "ROTATIONAL SLIDE"@en ;
+    skos:topConceptOf ref:LandslideMovementType ;
+.
+
+landslidemovementtype:SU
+    a skos:Concept ;
+    rdfs:label "SLIDE UNDIFFERENTIATED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideMovementType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Slide undifferentiated. Known to be a slide but not known if planar or rotational"@en ;
+    skos:inScheme ref:LandslideMovementType ;
+    skos:notation "SU"@en ;
+    skos:prefLabel "SLIDE UNDIFFERENTIATED"@en ;
+    skos:topConceptOf ref:LandslideMovementType ;
+.
+
+landslidemovementtype:TO
+    a skos:Concept ;
+    rdfs:label "TOPPLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideMovementType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Topple. Forward rotation out of slope of soil or rock about a point or axis below the centre of gravity of the displaced mass. Extremely slow to extremely rapid sometimes accelerating throughout the movement."@en ;
+    skos:inScheme ref:LandslideMovementType ;
+    skos:notation "TO"@en ;
+    skos:prefLabel "TOPPLE"@en ;
+    skos:topConceptOf ref:LandslideMovementType ;
+.
+
+landslidemovementtype:X
+    a skos:Concept ;
+    rdfs:label "COMPLEX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideMovementType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "Complex. A slide involving one of the five main types of movement followed by two or more of the other main types of movement"@en ;
+    skos:inScheme ref:LandslideMovementType ;
+    skos:notation "X"@en ;
+    skos:prefLabel "COMPLEX"@en ;
+    skos:topConceptOf ref:LandslideMovementType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LandslideMovementType
+    a skos:ConceptScheme ;
+    dcterms:created "2001-08-30"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LandslideMovementType"^^xsd:anyURI ;
+    dcterms:modified "2014-03-03"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table assigning unique codes to different types (as opposed to styles) of landslide movement."@en ;
+    skos:hasTopConcept
+        landslidemovementtype:FA ,
+        landslidemovementtype:FL ,
+        landslidemovementtype:SD ,
+        landslidemovementtype:SF ,
+        landslidemovementtype:SP ,
+        landslidemovementtype:SR ,
+        landslidemovementtype:SU ,
+        landslidemovementtype:TO ,
+        landslidemovementtype:X ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MOVEMENT_TYPE)"@en ;
+    skos:prefLabel "Landslide Movement Type"@en ;
+.

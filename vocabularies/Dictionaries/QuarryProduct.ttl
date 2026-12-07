@@ -1,0 +1,262 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX quarryproduct: <http://data.bgs.ac.uk/id/QuarryProduct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+quarryproduct:AGLM
+    a skos:Concept ;
+    rdfs:label "Agricultural Fertilisers"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AGRICULTURAL LIME/GROUND LIMESTONE"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "AGLM"@en ;
+    skos:prefLabel "Agricultural Fertilisers"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:BUST
+    a skos:Concept ;
+    rdfs:label "Building Stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BUILDING STONE"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "BUST"@en ;
+    skos:prefLabel "Building Stone"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:CONB
+    a skos:Concept ;
+    rdfs:label "Concrete Blocks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PRODUCTS USED IN CONCRETE BLOCK PRODUCTION"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "CONB"@en ;
+    skos:prefLabel "Concrete Blocks"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:DRYS
+    a skos:Concept ;
+    rdfs:label "Dry Stone Walling"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DRY STONE WALLING"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "DRYS"@en ;
+    skos:prefLabel "Dry Stone Walling"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:FLAG
+    a skos:Concept ;
+    rdfs:label "Flagstones"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FLAGSTONES"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "FLAG"@en ;
+    skos:prefLabel "Flagstones"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:IRSF
+    a skos:Concept ;
+    rdfs:label "Flux in Steel Industry"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LIMESTONE AS FLUX IN IRON/STEEL MAKING"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "IRSF"@en ;
+    skos:prefLabel "Flux in Steel Industry"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:OSBV
+    a skos:Concept ;
+    rdfs:label "Osmond Stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "OSMOND STONE USED IN CONSTRUCTION OF BAKERS OVENS"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "OSBV"@en ;
+    skos:prefLabel "Osmond Stone"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:PPMA
+    a skos:Concept ;
+    rdfs:label "Paper Making"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LIMESTONE IN PAPER MAKING"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "PPMA"@en ;
+    skos:prefLabel "Paper Making"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:ROST
+    a skos:Concept ;
+    rdfs:label "Roadstone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ROADSTONE"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "ROST"@en ;
+    skos:prefLabel "Roadstone"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:SAGG
+    a skos:Concept ;
+    rdfs:label "Aggregates"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SANDSTONE AGGREGATES"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "SAGG"@en ;
+    skos:prefLabel "Aggregates"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:SBUI
+    a skos:Concept ;
+    rdfs:label "Sand (Building Trade)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SAND USED IN BUILDING TRADE"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "SBUI"@en ;
+    skos:prefLabel "Sand (Building Trade)"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:SDBU
+    a skos:Concept ;
+    rdfs:label "Bulk Fill"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SANDSTONE FOR BULK FILL"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "SDBU"@en ;
+    skos:prefLabel "Bulk Fill"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:SDCM
+    a skos:Concept ;
+    rdfs:label "Dusting (Coal Mining)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LIMESTONE DUSTING (COAL MINING)"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "SDCM"@en ;
+    skos:prefLabel "Dusting (Coal Mining)"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:SIGL
+    a skos:Concept ;
+    rdfs:label "Silica Sand (Glass Industry)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SILICA SAND IN GLASS INDUSTRY"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "SIGL"@en ;
+    skos:prefLabel "Silica Sand (Glass Industry)"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:SMIL
+    a skos:Concept ;
+    rdfs:label "Millstones(Sandstone)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SANDSTONE USED AS MILLSTONES"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "SMIL"@en ;
+    skos:prefLabel "Millstones(Sandstone)"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:SSFY
+    a skos:Concept ;
+    rdfs:label "Silica Sand (Foundry Work)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SILICA SAND USED IN FOUNDRY WORK"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "SSFY"@en ;
+    skos:prefLabel "Silica Sand (Foundry Work)"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:WHET
+    a skos:Concept ;
+    rdfs:label "Whetstones/Abrasives"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WHETSTONE /ABRASIVE"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "WHET"@en ;
+    skos:prefLabel "Whetstones/Abrasives"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+quarryproduct:WMIL
+    a skos:Concept ;
+    rdfs:label "Millstones(Whin)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WHINSTONE USED AS MILLSTONES"@en ;
+    skos:inScheme ref:QuarryProduct ;
+    skos:notation "WMIL"@en ;
+    skos:prefLabel "Millstones(Whin)"@en ;
+    skos:topConceptOf ref:QuarryProduct ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:QuarryProduct
+    a skos:ConceptScheme ;
+    dcterms:created "2001-02-14"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/QuarryProduct"^^xsd:anyURI ;
+    dcterms:modified "2006-07-19"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table containing a listing of quarry products. (e.g Agricultural Fertilisers, building stone, concrete blocks, dry stone walling etc.)"@en ;
+    skos:hasTopConcept
+        quarryproduct:AGLM ,
+        quarryproduct:BUST ,
+        quarryproduct:CONB ,
+        quarryproduct:DRYS ,
+        quarryproduct:FLAG ,
+        quarryproduct:IRSF ,
+        quarryproduct:OSBV ,
+        quarryproduct:PPMA ,
+        quarryproduct:ROST ,
+        quarryproduct:SAGG ,
+        quarryproduct:SBUI ,
+        quarryproduct:SDBU ,
+        quarryproduct:SDCM ,
+        quarryproduct:SIGL ,
+        quarryproduct:SMIL ,
+        quarryproduct:SSFY ,
+        quarryproduct:WHET ,
+        quarryproduct:WMIL ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_QUARRY_PRODUCT)"@en ;
+    skos:prefLabel "Quarry Product"@en ;
+.

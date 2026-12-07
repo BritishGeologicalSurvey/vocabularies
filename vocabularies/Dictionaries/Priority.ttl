@@ -1,0 +1,93 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX priority: <http://data.bgs.ac.uk/id/Priority/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+priority:HI
+    a skos:Concept ;
+    rdfs:label "2"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Priority"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "High - fix ASAP"@en ;
+    skos:inScheme ref:Priority ;
+    skos:notation "HI"@en ;
+    skos:prefLabel "2"@en ;
+    skos:topConceptOf ref:Priority ;
+.
+
+priority:LOW
+    a skos:Concept ;
+    rdfs:label "4"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Priority"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Low - fix within a week"@en ;
+    skos:inScheme ref:Priority ;
+    skos:notation "LOW"@en ;
+    skos:prefLabel "4"@en ;
+    skos:topConceptOf ref:Priority ;
+.
+
+priority:MED
+    a skos:Concept ;
+    rdfs:label "3"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Priority"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Medium - fix within two days"@en ;
+    skos:inScheme ref:Priority ;
+    skos:notation "MED"@en ;
+    skos:prefLabel "3"@en ;
+    skos:topConceptOf ref:Priority ;
+.
+
+priority:VHI
+    a skos:Concept ;
+    rdfs:label "1"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Priority"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Very high - urgent, fix now"@en ;
+    skos:inScheme ref:Priority ;
+    skos:notation "VHI"@en ;
+    skos:prefLabel "1"@en ;
+    skos:topConceptOf ref:Priority ;
+.
+
+priority:VLO
+    a skos:Concept ;
+    rdfs:label "5"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Priority"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Very low - fix when possible"@en ;
+    skos:inScheme ref:Priority ;
+    skos:notation "VLO"@en ;
+    skos:prefLabel "5"@en ;
+    skos:topConceptOf ref:Priority ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:Priority
+    a skos:ConceptScheme ;
+    dcterms:created "2002-11-05"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/Priority"^^xsd:anyURI ;
+    dcterms:modified "2004-06-07"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table containing valid priorities for the software error reporting system (from very high to very low)."@en ;
+    skos:hasTopConcept
+        priority:HI ,
+        priority:LOW ,
+        priority:MED ,
+        priority:VHI ,
+        priority:VLO ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_PRIORITY)"@en ;
+    skos:prefLabel "Priority"@en ;
+.

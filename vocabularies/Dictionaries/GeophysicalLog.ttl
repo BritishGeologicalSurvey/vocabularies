@@ -1,0 +1,2706 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geophysicallog: <http://data.bgs.ac.uk/id/GeophysicalLog/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geophysicallog:ABT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "ABSOLUTE TEMPERATURE LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "ABT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:ACA
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "ACOUSTIC COUPLING LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "ACA"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:AGMR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "AIRGUN MONITOR RECORD"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "AGMR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:ARI
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "ELEC. LATEROLOG IMAGER"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "ARI"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:ASLC
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SONIC AMPL COMPRESS WAVE"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "ASLC"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:ASLS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SONIC AMPL SHEAR WAVE"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "ASLS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:ASVL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "AIRGUN SEISMIC VELOCITY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "ASVL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:AWVL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "AIRGUN WELL VELOCITY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "AWVL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:BD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "BULK DENSITY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "BD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:BGL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "BOREHOLE GEOMETRY LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "BGL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:BGS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "BOREHOLE GRAVITY SURVEY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "BGS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:BHCS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "BH COMPENSATED SONIC LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "BHCS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:BHTV
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "BOREHOLE TELEVIEWER"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "BHTV"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:BIND
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CEMENT BOND INDEX"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "BIND"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:BIST
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "BIOSTRATIGRAPHIC SUCCESS."@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "BIST"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:BP
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "BAKER PLUGS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "BP"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:BRD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "BED RESOLUTION DENSITY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "BRD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CAL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CALIPER LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CAL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CBD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "COAL BULK DENSITY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CBD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CBL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CEMENT BOND LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CBL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CBP
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "COMPUTED BULK PROPERTIES"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CBP"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CCL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CASING COLLAR LOCATOR"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CCL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CCLB
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CASING COLLAR/BRIDGE PLUG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CCLB"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CCLK
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CASING COLLAR/PACKER REC."@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CCLK"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CCLP
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CASING COLLAR/PERFORATION"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CCLP"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CDIR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CONT. DIRECTIONAL LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CDIR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CDM
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CONTINUOUS DIPMETER"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CDM"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CDMA
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DIPMETER ARROW PLOT"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CDMA"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CDMC
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DIP. CORRELATION CURVES"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CDMC"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CDMI
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DIPMETER INTERP/ANALYSIS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CDMI"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CDMP
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DIPMETER POLAR PLOTS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CDMP"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CDMS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DIPMETER STEREO PLOTS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CDMS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CEP
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CONT. ECCENTRICITY PLOT"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CEP"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CFDL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "COMP. FORMATION DENSITY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CFDL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CHRM
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CHROMATOGRAPHIC ANALYSIS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CHRM"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CHST
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CHRONO-STRAT. SUCCESSION"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CHST"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CNFD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "COMP. NEUT. FORM. DENS."@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CNFD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CNL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "COMPENSATED NEUTRON LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CNL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:COMP
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "COMPOSITE LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "COMP"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CORA
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CORE ANALYSIS DATA/STUDY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CORA"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CORD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CORE DESCRIPTION SHEETS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CORD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CORI
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CORIBAND"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CORI"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CPI
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "COMP. PROCESSED INTERP."@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CPI"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CPPL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "COMP. PROC. POROSITY LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CPPL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CSHT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CHECKSHOTS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CSHT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CST
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CORE SAMPLE TAKER"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CST"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CUTD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CUTTING DESCRPTN. SHEETS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CUTD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CVA
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CONT.VERTICALITY ANALYSIS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CVA"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CVL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CONTINUOUS VELOCITY LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CVL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CYB
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CYBERDIP"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CYB"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:CYBL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "CYBERLOOK"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "CYBL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:DCAL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DUAL CALIPER"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "DCAL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:DCOA
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DEAD CRUDE OIL ANALYSIS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "DCOA"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:DENS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DENSITY LOG - UNSPECIFIED"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "DENS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:DEVN
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DEVIATION LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "DEVN"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:DHR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "HIGH RESOLUTION DENSITY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "DHR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:DIFT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DIFFERENTIAL TEMPERATURE"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "DIFT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:DIL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DUAL INDUCTION LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "DIL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:DLIS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DETAILED LITH SUCCESSION"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "DLIS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:DLL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DUAL LATEROLOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "DLL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:DPC
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DRILLING PROGRESS CHART"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "DPC"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:DRLR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DRILLING REPORT"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "DRLR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:DST
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DRILL STEM TEST RESULTS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "DST"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:EIP
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "ELEC. INDUCTION PHASER"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "EIP"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:ELEC
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "ELECTRICAL LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "ELEC"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:EMPL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "EM PROPOGATION TOOL"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "EMPL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:ENGR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "ENGINEERING REPORT"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "ENGR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:ENL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "EPITHERMAL NEUTRON LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "ENL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:ETGT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "EM THICKNESS GAUGE"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "ETGT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:FACS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "FACIES SUCCESSION DATA"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "FACS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:FAS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "FORMATION ANALYSIS SHEET"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "FAS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:FCEC
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "FOCUSSED ELECTRIC LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "FCEC"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:FIL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "FRACTURE IDENTIFICATION"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "FIL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:FITR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "FORM'N INTERVAL TEST RES."@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "FITR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:FMI
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DIP. FORM'N MICROSCANNER"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "FMI"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:FMS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DIP. FORM'N MICROSCANNER"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "FMS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:FORR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "FORMATION REPT AND ANAL."@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "FORR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:FRTL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "FORM'N RESISTIVITY TOOL"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "FRTL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:FT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "FORMATION TESTER"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "FT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:FWSA
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "FORM. WATER SAMPLE ANAL."@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "FWSA"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:GEOC
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "GEOCHEMICAL REPORT"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "GEOC"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:GEOL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "COMPANY GEOLOGICAL REPORT"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "GEOL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:GEOR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "GEOLOGICAL REPORT"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "GEOR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:GGLT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "GEOCHEMICAL LOGGING TOOL"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "GGLT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:GLOB
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "COMP INTERP GLOBAL LOGS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "GLOB"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:GLOG
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "GRAPHOLOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "GLOG"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:GR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "GAMMA RAY LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "GR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:GRDL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "GUARD LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "GRDL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:GRN
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "GAMMA RAY NEUTRON LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "GRN"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:GRS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "GAMMA RAY SPECTROMETER"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "GRS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:GS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "GEOLOGICAL SUMMARY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "GS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:GSFR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "GEOPHONE SURV. FIELD REPT"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "GSFR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:GSHA
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "GAS HYDROCARBON ANALYSIS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "GSHA"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:HDTL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DIPMETER LISTING"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "HDTL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:HF
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "HEAT FLOW INFORMATION"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "HF"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:HRD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "HIGH RESOLUTION DIPMETER"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "HRD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:HSC
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "HYDROCARBON SOURCE CHAR."@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "HSC"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:HYDI
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "HYDROCARBON INDICATOR"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "HYDI"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:HYDS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "HYDROCARBONS SUMMARY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "HYDS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:IL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "INDUCTION LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "IL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:ILD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DEEP INDUCTION LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "ILD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:ILM
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "MEDIUM INDUCTION LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "ILM"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:IP
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "INDUCED POLARISATION"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "IP"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:IPS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "INJECTION PROFILE SURVEY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "IPS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:ISF
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SPHER. FOCCUSED INDUCTION"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "ISF"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:LD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "LINEAR DENSITY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "LD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:LDT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "LITHOLOGICAL DENSITY TOOL"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "LDT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:LINV
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "LINEAR VELOCITY LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "LINV"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:LIST
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "LITHO-STRAT. SUCCESSION"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "LIST"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:LITH
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "LITHOLOGY - UNSPECIFIED"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "LITH"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:LL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "LATEROLOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "LL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:LL3
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "LATEROLOG 3"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "LL3"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:LL7
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "LATEROLOG 7"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "LL7"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:LL8
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "LATEROLOG 8"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "LL8"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:LL9
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "LATEROLOG 9 (DEEP)"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "LL9"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:LLS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SHALLOW LATEROLOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "LLS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:LSD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "LONG SPACED DENSITY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "LSD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:LVLR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "LVL MONITOR RECORD"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "LVLR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:MCAL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "MICROCALIPER"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "MCAL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:MCSL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "MULTI CHANNEL SONIC LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "MCSL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:ML
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "MICROLOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "ML"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:MLL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "MICRO-LATEROLOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "MLL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:MML
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "MICROLATERO-MICROLOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "MML"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:MPAL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "MICRO-PALAEO DATA"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "MPAL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:MPSR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "MICROPALAEO-STRAT REPORT"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "MPSR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:MSFL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "MICROSPHERICALLY FOCUSSED"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "MSFL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:MUDL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "MUDLOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "MUDL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:NACT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "NEUTRON ACTIVATION LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "NACT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:NEUT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "NEUTRON LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "NEUT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:NL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "NORMAL LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "NL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:NLD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "DUAL NORMAL LOG (16\"&64\")"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "NLD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:NLL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "LONG NORMAL LOG (64\")"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "NLL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:NLS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SHORT NORMAL LOG (16\")"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "NLS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:NPL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "NEUTRON POROSITY LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "NPL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:OTH
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "UNSPECIFIED LOG TYPE"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "OTH"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PA
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PIPE ANALYSIS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PA"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PAL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PALAEONTOLOGICAL DATA"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PAL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PALR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PALAEONTOLOGICAL REPORTS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PALR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PDWD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PERTNT DRILLING/WELL DATA"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PDWD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PERF
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PERFORATION RECORD"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PERF"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PET
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PETROGRAPHIC DATA"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PET"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PETR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PETROGRAPHIC REPORTS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PETR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PF
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PRODUCTION FLOWMETER"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PF"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PFCT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PROD.FLOWMETER COMBINED"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PFCT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PFT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "RESISTIVITY PROFILE TOOL"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PFT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PHCL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PHOTOCLINOMETER SURVEY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PHCL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PHIS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PRODUCTION HISTORY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PHIS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PHOT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PHOTOGRAPHS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PHOT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PROXIMITY LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PLWD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PRODUCTION WELL LOGGING"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PLWD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PPD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PETROPHYSICAL DATA"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PPD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PRL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PRESSURE LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PRL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PROD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PRODUCTION TEST DATA"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PROD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PSR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PLUG SETTING RECORD"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PSR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PST
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PRODUCTION SAMPLING TOOL"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PST"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:PVT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "PRODUCTION ANALYSIS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "PVT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:REFA
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "REFLECTOR ANALYSIS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "REFA"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:REPT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "REPORT - UNSPECIFIED"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "REPT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:RES
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "RESISTIVITY LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "RES"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:RESL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "RESIDUE LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "RESL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:RESR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "RESEVOIR REPORT"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "RESR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:RFT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "REPEAT FORMATION TESTER"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "RFT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SALI
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SAMPLE LITHOLOGICAL DATA"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SALI"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SCIN
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SCINTILLATION LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SCIN"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SEDI
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SEDIMENTORY HISTORY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SEDI"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SEIS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SEISMIC DATA -UNSPECIFIED"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SEIS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SFL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SPHERICALLY FOCUSSED LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SFL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SGR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SONIC GAMMA RAY LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SGR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SHAL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SHALINESS LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SHAL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SIRI
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SIRIBAND"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SIRI"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SKLS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SKELETON LITH/STRAT SUCC."@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SKLS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SLIS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SUMMARY LITH SUCCESSION"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SLIS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SLSD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SHORT/LONG SPACED DENSITY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SLSD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SNL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SIDEWALL NEUTRON LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SNL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SONL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SONIC LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SONL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SP
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SPONTANEOUS POTENTIAL"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SP"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SPEC
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SPECTROMETRY LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SPEC"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SPR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SINGLE POINT RESISTANCE"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SPR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "HYDROCARBONS SHOW REPORT"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:STDE
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "STANDARD ELECTRIC LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "STDE"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:STIB
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "STUCK POINT INDICATORS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "STIB"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:STPL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "STRAT-PALAEO REPORT"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "STPL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:STRA
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "STRATIGRAPHIC SUCCESSION"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "STRA"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SUSC
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "MAGNETIC SUSCEPTIBILITY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SUSC"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SWSD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SIDEWALL SAMPLE DESC."@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SWSD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:SYNS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "SYNTHETIC SEISMOGRAM"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "SYNS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:TCAL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "THREE ARM CALIPER"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "TCAL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:TL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "TEMPERATURE LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "TL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:TNDT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "THERMAL NEUT. DECAY TIME"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "TNDT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:TVD
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "TRUE VERTICAL DEPTH LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "TVD"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:TVT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "TRUE VERTICAL THICKNESS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "TVT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:TWTT
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "TWO WAY TRAVEL TIMES"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "TWTT"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:USI
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "ACOUSTIC ULTRASONIC"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "USI"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:VDL
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "VARIABLE DENSITY LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "VDL"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:VL3D
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "3D VELOCITY LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "VL3D"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:VSP
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "VERTICAL SEISMIC PROFILE"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "VSP"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:WAR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "WATER ANALYSIS RESULTS"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "WAR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:WCON
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "WATER CONDUCTIVITY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "WCON"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:WCR
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "WELL COMPLETION REPORT"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "WCR"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:WDC
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "WELL DATA CHART"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "WDC"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:WELO
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "WELL LOCATION PLAN"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "WELO"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:WF
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "ACOUSTIC WAVEFORM LOG"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "WF"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:WHIS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "WELL HISTORY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "WHIS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:WREC
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "WELL RECORD"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "WREC"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:WSP
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "WELL SITE PROCESSING"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "WSP"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+geophysicallog:WVS
+    a skos:Concept ;
+    rdfs:label "NOT YET DEFINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "WELL VELOCITY SURVEY"@en ;
+    skos:inScheme ref:GeophysicalLog ;
+    skos:notation "WVS"@en ;
+    skos:prefLabel "NOT YET DEFINED"@en ;
+    skos:topConceptOf ref:GeophysicalLog ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeophysicalLog
+    a skos:ConceptScheme ;
+    dcterms:created "2003-11-07"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeophysicalLog"^^xsd:anyURI ;
+    dcterms:modified "2003-11-07"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table containing codes for geophysical log types, eg DIL = dual induction log."@en ;
+    skos:hasTopConcept
+        geophysicallog:ABT ,
+        geophysicallog:ACA ,
+        geophysicallog:AGMR ,
+        geophysicallog:ARI ,
+        geophysicallog:ASLC ,
+        geophysicallog:ASLS ,
+        geophysicallog:ASVL ,
+        geophysicallog:AWVL ,
+        geophysicallog:BD ,
+        geophysicallog:BGL ,
+        geophysicallog:BGS ,
+        geophysicallog:BHCS ,
+        geophysicallog:BHTV ,
+        geophysicallog:BIND ,
+        geophysicallog:BIST ,
+        geophysicallog:BP ,
+        geophysicallog:BRD ,
+        geophysicallog:CAL ,
+        geophysicallog:CBD ,
+        geophysicallog:CBL ,
+        geophysicallog:CBP ,
+        geophysicallog:CCL ,
+        geophysicallog:CCLB ,
+        geophysicallog:CCLK ,
+        geophysicallog:CCLP ,
+        geophysicallog:CDIR ,
+        geophysicallog:CDM ,
+        geophysicallog:CDMA ,
+        geophysicallog:CDMC ,
+        geophysicallog:CDMI ,
+        geophysicallog:CDMP ,
+        geophysicallog:CDMS ,
+        geophysicallog:CEP ,
+        geophysicallog:CFDL ,
+        geophysicallog:CHRM ,
+        geophysicallog:CHST ,
+        geophysicallog:CNFD ,
+        geophysicallog:CNL ,
+        geophysicallog:COMP ,
+        geophysicallog:CORA ,
+        geophysicallog:CORD ,
+        geophysicallog:CORI ,
+        geophysicallog:CPI ,
+        geophysicallog:CPPL ,
+        geophysicallog:CSHT ,
+        geophysicallog:CST ,
+        geophysicallog:CUTD ,
+        geophysicallog:CVA ,
+        geophysicallog:CVL ,
+        geophysicallog:CYB ,
+        geophysicallog:CYBL ,
+        geophysicallog:DCAL ,
+        geophysicallog:DCOA ,
+        geophysicallog:DENS ,
+        geophysicallog:DEVN ,
+        geophysicallog:DHR ,
+        geophysicallog:DIFT ,
+        geophysicallog:DIL ,
+        geophysicallog:DLIS ,
+        geophysicallog:DLL ,
+        geophysicallog:DPC ,
+        geophysicallog:DRLR ,
+        geophysicallog:DST ,
+        geophysicallog:EIP ,
+        geophysicallog:ELEC ,
+        geophysicallog:EMPL ,
+        geophysicallog:ENGR ,
+        geophysicallog:ENL ,
+        geophysicallog:ETGT ,
+        geophysicallog:FACS ,
+        geophysicallog:FAS ,
+        geophysicallog:FCEC ,
+        geophysicallog:FIL ,
+        geophysicallog:FITR ,
+        geophysicallog:FMI ,
+        geophysicallog:FMS ,
+        geophysicallog:FORR ,
+        geophysicallog:FRTL ,
+        geophysicallog:FT ,
+        geophysicallog:FWSA ,
+        geophysicallog:GEOC ,
+        geophysicallog:GEOL ,
+        geophysicallog:GEOR ,
+        geophysicallog:GGLT ,
+        geophysicallog:GLOB ,
+        geophysicallog:GLOG ,
+        geophysicallog:GR ,
+        geophysicallog:GRDL ,
+        geophysicallog:GRN ,
+        geophysicallog:GRS ,
+        geophysicallog:GS ,
+        geophysicallog:GSFR ,
+        geophysicallog:GSHA ,
+        geophysicallog:HDTL ,
+        geophysicallog:HF ,
+        geophysicallog:HRD ,
+        geophysicallog:HSC ,
+        geophysicallog:HYDI ,
+        geophysicallog:HYDS ,
+        geophysicallog:IL ,
+        geophysicallog:ILD ,
+        geophysicallog:ILM ,
+        geophysicallog:IP ,
+        geophysicallog:IPS ,
+        geophysicallog:ISF ,
+        geophysicallog:LD ,
+        geophysicallog:LDT ,
+        geophysicallog:LINV ,
+        geophysicallog:LIST ,
+        geophysicallog:LITH ,
+        geophysicallog:LL ,
+        geophysicallog:LL3 ,
+        geophysicallog:LL7 ,
+        geophysicallog:LL8 ,
+        geophysicallog:LL9 ,
+        geophysicallog:LLS ,
+        geophysicallog:LSD ,
+        geophysicallog:LVLR ,
+        geophysicallog:MCAL ,
+        geophysicallog:MCSL ,
+        geophysicallog:ML ,
+        geophysicallog:MLL ,
+        geophysicallog:MML ,
+        geophysicallog:MPAL ,
+        geophysicallog:MPSR ,
+        geophysicallog:MSFL ,
+        geophysicallog:MUDL ,
+        geophysicallog:NACT ,
+        geophysicallog:NEUT ,
+        geophysicallog:NL ,
+        geophysicallog:NLD ,
+        geophysicallog:NLL ,
+        geophysicallog:NLS ,
+        geophysicallog:NPL ,
+        geophysicallog:OTH ,
+        geophysicallog:PA ,
+        geophysicallog:PAL ,
+        geophysicallog:PALR ,
+        geophysicallog:PDWD ,
+        geophysicallog:PERF ,
+        geophysicallog:PET ,
+        geophysicallog:PETR ,
+        geophysicallog:PF ,
+        geophysicallog:PFCT ,
+        geophysicallog:PFT ,
+        geophysicallog:PHCL ,
+        geophysicallog:PHIS ,
+        geophysicallog:PHOT ,
+        geophysicallog:PL ,
+        geophysicallog:PLWD ,
+        geophysicallog:PPD ,
+        geophysicallog:PRL ,
+        geophysicallog:PROD ,
+        geophysicallog:PSR ,
+        geophysicallog:PST ,
+        geophysicallog:PVT ,
+        geophysicallog:REFA ,
+        geophysicallog:REPT ,
+        geophysicallog:RES ,
+        geophysicallog:RESL ,
+        geophysicallog:RESR ,
+        geophysicallog:RFT ,
+        geophysicallog:SALI ,
+        geophysicallog:SCIN ,
+        geophysicallog:SEDI ,
+        geophysicallog:SEIS ,
+        geophysicallog:SFL ,
+        geophysicallog:SGR ,
+        geophysicallog:SHAL ,
+        geophysicallog:SIRI ,
+        geophysicallog:SKLS ,
+        geophysicallog:SLIS ,
+        geophysicallog:SLSD ,
+        geophysicallog:SNL ,
+        geophysicallog:SONL ,
+        geophysicallog:SP ,
+        geophysicallog:SPEC ,
+        geophysicallog:SPR ,
+        geophysicallog:SR ,
+        geophysicallog:STDE ,
+        geophysicallog:STIB ,
+        geophysicallog:STPL ,
+        geophysicallog:STRA ,
+        geophysicallog:SUSC ,
+        geophysicallog:SWSD ,
+        geophysicallog:SYNS ,
+        geophysicallog:TCAL ,
+        geophysicallog:TL ,
+        geophysicallog:TNDT ,
+        geophysicallog:TVD ,
+        geophysicallog:TVT ,
+        geophysicallog:TWTT ,
+        geophysicallog:USI ,
+        geophysicallog:VDL ,
+        geophysicallog:VL3D ,
+        geophysicallog:VSP ,
+        geophysicallog:WAR ,
+        geophysicallog:WCON ,
+        geophysicallog:WCR ,
+        geophysicallog:WDC ,
+        geophysicallog:WELO ,
+        geophysicallog:WF ,
+        geophysicallog:WHIS ,
+        geophysicallog:WREC ,
+        geophysicallog:WSP ,
+        geophysicallog:WVS ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GEOPHYSICS_LOG)"@en ;
+    skos:prefLabel "Geophysical Log"@en ;
+.

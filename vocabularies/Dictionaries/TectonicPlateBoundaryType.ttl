@@ -1,0 +1,67 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX tectonicplateboundarytype: <http://data.bgs.ac.uk/id/TectonicPlateBoundaryType/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+tectonicplateboundarytype:SPRDCN
+    a skos:Concept ;
+    rdfs:label "Spreading centre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicPlateBoundaryType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Spreading centre"@en ;
+    skos:inScheme ref:TectonicPlateBoundaryType ;
+    skos:notation "SPRDCN"@en ;
+    skos:prefLabel "Spreading centre"@en ;
+    skos:topConceptOf ref:TectonicPlateBoundaryType ;
+.
+
+tectonicplateboundarytype:SUBDCT
+    a skos:Concept ;
+    rdfs:label "Subduction zone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicPlateBoundaryType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Subduction zone"@en ;
+    skos:inScheme ref:TectonicPlateBoundaryType ;
+    skos:notation "SUBDCT"@en ;
+    skos:prefLabel "Subduction zone"@en ;
+    skos:topConceptOf ref:TectonicPlateBoundaryType ;
+.
+
+tectonicplateboundarytype:TRNMRG
+    a skos:Concept ;
+    rdfs:label "Transform margin"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicPlateBoundaryType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Transform margin"@en ;
+    skos:inScheme ref:TectonicPlateBoundaryType ;
+    skos:notation "TRNMRG"@en ;
+    skos:prefLabel "Transform margin"@en ;
+    skos:topConceptOf ref:TectonicPlateBoundaryType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:TectonicPlateBoundaryType
+    a skos:ConceptScheme ;
+    dcterms:created "2005-04-28"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/TectonicPlateBoundaryType"^^xsd:anyURI ;
+    dcterms:modified "2005-04-28"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of the types of plate boundaries. E.g. Spreading centre, subduction zone, transform margin."@en ;
+    skos:hasTopConcept
+        tectonicplateboundarytype:SPRDCN ,
+        tectonicplateboundarytype:SUBDCT ,
+        tectonicplateboundarytype:TRNMRG ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_PLATE_BOUND_TYPE)"@en ;
+    skos:prefLabel "Tectonic Plate Boundary Type"@en ;
+.

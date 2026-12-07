@@ -1,0 +1,106 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX offshorebioturbation: <http://data.bgs.ac.uk/id/OffshoreBioturbation/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+offshorebioturbation:1
+    a skos:Concept ;
+    rdfs:label "No bioturbation; sedimentary structures preserved"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreBioturbation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "No bioturbation recorded; all sedimentary structures preserved."@en ;
+    skos:inScheme ref:OffshoreBioturbation ;
+    skos:notation "1"@en ;
+    skos:prefLabel "No bioturbation; sedimentary structures preserved"@en ;
+    skos:topConceptOf ref:OffshoreBioturbation ;
+.
+
+offshorebioturbation:2
+    a skos:Concept ;
+    rdfs:label "Bedding up to 10% disturbed"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreBioturbation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Discrete, isolated fossils; up to 10% of original bedding disturbed."@en ;
+    skos:inScheme ref:OffshoreBioturbation ;
+    skos:notation "2"@en ;
+    skos:prefLabel "Bedding up to 10% disturbed"@en ;
+    skos:topConceptOf ref:OffshoreBioturbation ;
+.
+
+offshorebioturbation:3
+    a skos:Concept ;
+    rdfs:label "Bedding approximately 10% to 40% disturbed"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreBioturbation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Approximately 10 to 40% of original bedding disturbed. Burrows are generally isolated, but locally overlap."@en ;
+    skos:inScheme ref:OffshoreBioturbation ;
+    skos:notation "3"@en ;
+    skos:prefLabel "Bedding approximately 10% to 40% disturbed"@en ;
+    skos:topConceptOf ref:OffshoreBioturbation ;
+.
+
+offshorebioturbation:4
+    a skos:Concept ;
+    rdfs:label "Bedding approximately 40% to 60% disturbed"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreBioturbation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Last vestiges of bedding discernable; approximately 40 to 60% disturbed. Burrows overlap and are not always well defined."@en ;
+    skos:inScheme ref:OffshoreBioturbation ;
+    skos:notation "4"@en ;
+    skos:prefLabel "Bedding approximately 40% to 60% disturbed"@en ;
+    skos:topConceptOf ref:OffshoreBioturbation ;
+.
+
+offshorebioturbation:5
+    a skos:Concept ;
+    rdfs:label "Bedding completed disturbed"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreBioturbation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bedding is completely disturbed, but burrows are still discrete in places and the fabric is not mixed."@en ;
+    skos:inScheme ref:OffshoreBioturbation ;
+    skos:notation "5"@en ;
+    skos:prefLabel "Bedding completed disturbed"@en ;
+    skos:topConceptOf ref:OffshoreBioturbation ;
+.
+
+offshorebioturbation:6
+    a skos:Concept ;
+    rdfs:label "Bedding nearly or totally homogenized"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreBioturbation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bedding is nearly or totally homogenized."@en ;
+    skos:inScheme ref:OffshoreBioturbation ;
+    skos:notation "6"@en ;
+    skos:prefLabel "Bedding nearly or totally homogenized"@en ;
+    skos:topConceptOf ref:OffshoreBioturbation ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:OffshoreBioturbation
+    a skos:ConceptScheme ;
+    dcterms:created "2010-08-11"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/OffshoreBioturbation"^^xsd:anyURI ;
+    dcterms:modified "2011-03-30"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of bioturbation for use with samples in the Coastal and Marine Database"@en ;
+    skos:hasTopConcept
+        offshorebioturbation:1 ,
+        offshorebioturbation:2 ,
+        offshorebioturbation:3 ,
+        offshorebioturbation:4 ,
+        offshorebioturbation:5 ,
+        offshorebioturbation:6 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_CMD_BIOTURBATION)"@en ;
+    skos:prefLabel "Offshore Bioturbation"@en ;
+.

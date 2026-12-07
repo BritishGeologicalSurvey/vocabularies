@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX landslideageestimate: <http://data.bgs.ac.uk/id/LandslideAgeEstimate/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+landslideageestimate:A
+    a skos:Concept ;
+    rdfs:label "ANCIENT/RELICT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideAgeEstimate"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ancient/relict (>1000 Years old?) Landslide event prehistoric,  in a relict condition and occurred under different climatic conditions to the present time."@en ;
+    skos:inScheme ref:LandslideAgeEstimate ;
+    skos:notation "A"@en ;
+    skos:prefLabel "ANCIENT/RELICT"@en ;
+    skos:topConceptOf ref:LandslideAgeEstimate ;
+.
+
+landslideageestimate:O
+    a skos:Concept ;
+    rdfs:label "OLD"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideAgeEstimate"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Old (< 1000 Years Old?). Landslide event unlikely to have been recorded unless significant magnitude, may have occurred under different climatic conditions to the present and be in a relict condition."@en ;
+    skos:inScheme ref:LandslideAgeEstimate ;
+    skos:notation "O"@en ;
+    skos:prefLabel "OLD"@en ;
+    skos:topConceptOf ref:LandslideAgeEstimate ;
+.
+
+landslideageestimate:R
+    a skos:Concept ;
+    rdfs:label "RECENT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideAgeEstimate"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Recent <100  Years Old. Recorded locally, somewhat degraded,  occured under current climatic conditions."@en ;
+    skos:inScheme ref:LandslideAgeEstimate ;
+    skos:notation "R"@en ;
+    skos:prefLabel "RECENT"@en ;
+    skos:topConceptOf ref:LandslideAgeEstimate ;
+.
+
+landslideageestimate:V
+    a skos:Concept ;
+    rdfs:label "VERY RECENT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideAgeEstimate"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Very Recent < 10 Years Old. Remembered locally, features still very fresh occurred under current climatic conditions."@en ;
+    skos:inScheme ref:LandslideAgeEstimate ;
+    skos:notation "V"@en ;
+    skos:prefLabel "VERY RECENT"@en ;
+    skos:topConceptOf ref:LandslideAgeEstimate ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LandslideAgeEstimate
+    a skos:ConceptScheme ;
+    dcterms:created "2001-09-19"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LandslideAgeEstimate"^^xsd:anyURI ;
+    dcterms:modified "2002-01-02"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary table containing codes for the estimated age of a landslide."@en ;
+    skos:hasTopConcept
+        landslideageestimate:A ,
+        landslideageestimate:O ,
+        landslideageestimate:R ,
+        landslideageestimate:V ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_LS_ESTIMATED_AGE)"@en ;
+    skos:prefLabel "Landslide Age Estimate"@en ;
+.

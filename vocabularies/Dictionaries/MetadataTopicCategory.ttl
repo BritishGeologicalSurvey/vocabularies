@@ -1,0 +1,278 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX metadatatopiccategory: <http://data.bgs.ac.uk/id/MetadataTopicCategory/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+metadatatopiccategory:001
+    a skos:Concept ;
+    rdfs:label "farming"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "rearing of animals and/or cultivation of plants.  Examples: agriculture, irrigation, aquaculture, plantations, herding, pests and diseases affecting crops and livestock"@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "001"@en ;
+    skos:prefLabel "farming"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:002
+    a skos:Concept ;
+    rdfs:label "biota"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition """flora and/or fauna in natural environment.  Examples: wildlife, vegetation, biological sciences, ecology, wilderness, sealife,
+wetlands, habitat"""@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "002"@en ;
+    skos:prefLabel "biota"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:003
+    a skos:Concept ;
+    rdfs:label "boundaries"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "legal land descriptions  Examples: political and administrative boundaries"@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "003"@en ;
+    skos:prefLabel "boundaries"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:004
+    a skos:Concept ;
+    rdfs:label "climatologymeteorologyatmosphere"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition """processes and phenomena of the atmosphere  Examples: cloud cover, weather, climate, atmospheric conditions, climate change,
+precipitation"""@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "004"@en ;
+    skos:prefLabel "climatologymeteorologyatmosphere"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:005
+    a skos:Concept ;
+    rdfs:label "economy"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "economic activities, conditions and employment  Examples: production, labour, revenue, commerce, industry, tourism and ecotourism, forestry, fisheries, commercial or subsistence hunting, exploration and exploitation of resources such as minerals, oil and gas"@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "005"@en ;
+    skos:prefLabel "economy"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:006
+    a skos:Concept ;
+    rdfs:label "elevation"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "height above or below sea level.  Examples: altitude, bathymetry, digital elevation models, slope, derived products"@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "006"@en ;
+    skos:prefLabel "elevation"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:007
+    a skos:Concept ;
+    rdfs:label "environment"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "environmental resources, protection and conservation  Examples: environmental pollution, waste storage and treatment, environmental impact assessment, monitoring environmental risk, nature reserves, landscape"@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "007"@en ;
+    skos:prefLabel "environment"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:008
+    a skos:Concept ;
+    rdfs:label "geoscientificinformation"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "information pertaining to earth sciences  Examples: geophysical features and processes, geology, minerals, sciences dealing with the composition, structure and origin of the earth?s rocks, risks of earthquakes, volcanic activity, landslides, gravity information, soils, permafrost, hydrogeology, erosion"@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "008"@en ;
+    skos:prefLabel "geoscientificinformation"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:009
+    a skos:Concept ;
+    rdfs:label "health"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "health, health services, human ecology, and safety  Examples: disease and illness, factors affecting health, hygiene, substance abuse, mental and physical health, health services"@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "009"@en ;
+    skos:prefLabel "health"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:010
+    a skos:Concept ;
+    rdfs:label "imagerybasemapsearthcover"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "base maps  Examples: land cover, topographic maps, imagery, unclassified images, annotations"@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "010"@en ;
+    skos:prefLabel "imagerybasemapsearthcover"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:011
+    a skos:Concept ;
+    rdfs:label "intelligencemilitary"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "military bases, structures, activities  Examples: barracks, training grounds, military transportation, information collection"@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "011"@en ;
+    skos:prefLabel "intelligencemilitary"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:012
+    a skos:Concept ;
+    rdfs:label "inlandwaters"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "inland water features, drainage systems and their characteristics  Examples: rivers and glaciers, salt lakes, water utilization plans, dams, currents, floods, water quality, hydrographic charts"@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "012"@en ;
+    skos:prefLabel "inlandwaters"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:013
+    a skos:Concept ;
+    rdfs:label "location"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "positional information and services  Examples: addresses, geodetic networks, control points, postal zones and services, place names"@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "013"@en ;
+    skos:prefLabel "location"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:014
+    a skos:Concept ;
+    rdfs:label "oceans"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "features and characteristics of salt water bodies (excluding inland waters)  Examples: tides, tidal waves, coastal information, reefs"@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "014"@en ;
+    skos:prefLabel "oceans"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:015
+    a skos:Concept ;
+    rdfs:label "planningcadastre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "information used for appropriate actions for future use of the land  Examples: land use maps, zoning maps, cadastral surveys, land ownership"@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "015"@en ;
+    skos:prefLabel "planningcadastre"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:016
+    a skos:Concept ;
+    rdfs:label "society"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "characteristics of society and cultures  Examples: settlements, anthropology, archaeology, education, traditional beliefs, manners and customs, demographic data, recreational areas and activities, social impact assessments, crime and justice, census information"@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "016"@en ;
+    skos:prefLabel "society"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:017
+    a skos:Concept ;
+    rdfs:label "structure"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "man-made construction  Examples: buildings, museums, churches, factories, housing, monuments, shops, towers"@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "017"@en ;
+    skos:prefLabel "structure"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:018
+    a skos:Concept ;
+    rdfs:label "transportation"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "means and aids for conveying persons and/or goods  Examples: roads, airports/airstrips, shipping routes, tunnels, nautical charts, vehicle or vessel location, aeronautical charts, railways"@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "018"@en ;
+    skos:prefLabel "transportation"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+metadatatopiccategory:019
+    a skos:Concept ;
+    rdfs:label "utilitiescommunication"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition """energy, water and waste systems and communications infrastructure and services  Examples: hydroelectricity, geothermal, solar and nuclear sources of energy, water purification and distribution, sewage collection and disposal, electricity and gas distribution, data communication, telecommunication, radio, communication
+networks"""@en ;
+    skos:inScheme ref:MetadataTopicCategory ;
+    skos:notation "019"@en ;
+    skos:prefLabel "utilitiescommunication"@en ;
+    skos:topConceptOf ref:MetadataTopicCategory ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MetadataTopicCategory
+    a skos:ConceptScheme ;
+    dcterms:created "2003-07-30"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MetadataTopicCategory"^^xsd:anyURI ;
+    dcterms:modified "2004-02-13"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metadata dictionary of high level thematic classification that can be applied to a resource. Contains values from ISO codelist B.5.27 MD_TopicCategoryCode."@en ;
+    skos:hasTopConcept
+        metadatatopiccategory:001 ,
+        metadatatopiccategory:002 ,
+        metadatatopiccategory:003 ,
+        metadatatopiccategory:004 ,
+        metadatatopiccategory:005 ,
+        metadatatopiccategory:006 ,
+        metadatatopiccategory:007 ,
+        metadatatopiccategory:008 ,
+        metadatatopiccategory:009 ,
+        metadatatopiccategory:010 ,
+        metadatatopiccategory:011 ,
+        metadatatopiccategory:012 ,
+        metadatatopiccategory:013 ,
+        metadatatopiccategory:014 ,
+        metadatatopiccategory:015 ,
+        metadatatopiccategory:016 ,
+        metadatatopiccategory:017 ,
+        metadatatopiccategory:018 ,
+        metadatatopiccategory:019 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MET_TOPICCATCD)"@en ;
+    skos:prefLabel "Metadata Topic Category"@en ;
+.

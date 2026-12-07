@@ -1,0 +1,119 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX metadatadataconfidence: <http://data.bgs.ac.uk/id/MetadataDataConfidence/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+metadatadataconfidence:1
+    a skos:Concept ;
+    rdfs:label "invalid"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDataConfidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Interpretation, assumption or methodology known to be invalid"@en ;
+    skos:inScheme ref:MetadataDataConfidence ;
+    skos:notation "1"@en ;
+    skos:prefLabel "invalid"@en ;
+    skos:topConceptOf ref:MetadataDataConfidence ;
+.
+
+metadatadataconfidence:2
+    a skos:Concept ;
+    rdfs:label "suspect"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDataConfidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Interpretation, assumption or methodology not proven to be invalid but under suspicion"@en ;
+    skos:inScheme ref:MetadataDataConfidence ;
+    skos:notation "2"@en ;
+    skos:prefLabel "suspect"@en ;
+    skos:topConceptOf ref:MetadataDataConfidence ;
+.
+
+metadatadataconfidence:3
+    a skos:Concept ;
+    rdfs:label "not entered"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDataConfidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Confidence level not assessed yet; may or may not be applicable"@en ;
+    skos:inScheme ref:MetadataDataConfidence ;
+    skos:notation "3"@en ;
+    skos:prefLabel "not entered"@en ;
+    skos:topConceptOf ref:MetadataDataConfidence ;
+.
+
+metadatadataconfidence:4
+    a skos:Concept ;
+    rdfs:label "not available"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDataConfidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Confidence level assessed and is applicable but no value could be found"@en ;
+    skos:inScheme ref:MetadataDataConfidence ;
+    skos:notation "4"@en ;
+    skos:prefLabel "not available"@en ;
+    skos:topConceptOf ref:MetadataDataConfidence ;
+.
+
+metadatadataconfidence:5
+    a skos:Concept ;
+    rdfs:label "low"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDataConfidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "One of many equally valid assumptions or interpretations giving different results; method is valid but results can be unstable"@en ;
+    skos:inScheme ref:MetadataDataConfidence ;
+    skos:notation "5"@en ;
+    skos:prefLabel "low"@en ;
+    skos:topConceptOf ref:MetadataDataConfidence ;
+.
+
+metadatadataconfidence:6
+    a skos:Concept ;
+    rdfs:label "moderate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDataConfidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Valid interpretation made by expert; assumptions based on expert experience; valid but unpublished method giving repeatable results"@en ;
+    skos:inScheme ref:MetadataDataConfidence ;
+    skos:notation "6"@en ;
+    skos:prefLabel "moderate"@en ;
+    skos:topConceptOf ref:MetadataDataConfidence ;
+.
+
+metadatadataconfidence:7
+    a skos:Concept ;
+    rdfs:label "high"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDataConfidence"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Interpretation backed up by independent results, or interpretation is the only valid one; assumption based on published work; published or commercially available methodology giving repeatable results"@en ;
+    skos:inScheme ref:MetadataDataConfidence ;
+    skos:notation "7"@en ;
+    skos:prefLabel "high"@en ;
+    skos:topConceptOf ref:MetadataDataConfidence ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MetadataDataConfidence
+    a skos:ConceptScheme ;
+    dcterms:created "2004-05-12"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MetadataDataConfidence"^^xsd:anyURI ;
+    dcterms:modified "2004-05-12"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metadata dictionary to describe the confidence or uncertainty in data, interpretations, modelling assumptions etc."@en ;
+    skos:hasTopConcept
+        metadatadataconfidence:1 ,
+        metadatadataconfidence:2 ,
+        metadatadataconfidence:3 ,
+        metadatadataconfidence:4 ,
+        metadatadataconfidence:5 ,
+        metadatadataconfidence:6 ,
+        metadatadataconfidence:7 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MET_DATACONFIDENCE)"@en ;
+    skos:prefLabel "Metadata Data Confidence"@en ;
+.

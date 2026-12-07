@@ -1,0 +1,262 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX workflowurlcategory: <http://data.bgs.ac.uk/id/WorkflowURLCategory/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+workflowurlcategory:1
+    a skos:Concept ;
+    rdfs:label "Data Selection and Preparation"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Data Selection and Preparation"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "1"@en ;
+    skos:prefLabel "Data Selection and Preparation"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:10
+    a skos:Concept ;
+    rdfs:label "Modelling"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Modelling"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "10"@en ;
+    skos:prefLabel "Modelling"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:11
+    a skos:Concept ;
+    rdfs:label "Search Interfaces"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Search Interfaces"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "11"@en ;
+    skos:prefLabel "Search Interfaces"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:12
+    a skos:Concept ;
+    rdfs:label "Inspection"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Inspection"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "12"@en ;
+    skos:prefLabel "Inspection"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:13
+    a skos:Concept ;
+    rdfs:label "Approval"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Approval"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "13"@en ;
+    skos:prefLabel "Approval"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:14
+    a skos:Concept ;
+    rdfs:label "Start"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Start"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "14"@en ;
+    skos:prefLabel "Start"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:15
+    a skos:Concept ;
+    rdfs:label "General"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "General"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "15"@en ;
+    skos:prefLabel "General"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:16
+    a skos:Concept ;
+    rdfs:label "All"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "All"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "16"@en ;
+    skos:prefLabel "All"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:17
+    a skos:Concept ;
+    rdfs:label "Uncertainty"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Uncertainty"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "17"@en ;
+    skos:prefLabel "Uncertainty"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:18
+    a skos:Concept ;
+    rdfs:label "Case studies"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Case studies"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "18"@en ;
+    skos:prefLabel "Case studies"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:2
+    a skos:Concept ;
+    rdfs:label "Applications"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Applications"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "2"@en ;
+    skos:prefLabel "Applications"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:3
+    a skos:Concept ;
+    rdfs:label "Contacts"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Contacts"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "3"@en ;
+    skos:prefLabel "Contacts"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:4
+    a skos:Concept ;
+    rdfs:label "Best Practice"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Best Practice"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "4"@en ;
+    skos:prefLabel "Best Practice"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:5
+    a skos:Concept ;
+    rdfs:label "Planning"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Planning"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "5"@en ;
+    skos:prefLabel "Planning"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:6
+    a skos:Concept ;
+    rdfs:label "Metadata"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metadata"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "6"@en ;
+    skos:prefLabel "Metadata"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:7
+    a skos:Concept ;
+    rdfs:label "Reporting"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Reporting"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "7"@en ;
+    skos:prefLabel "Reporting"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:8
+    a skos:Concept ;
+    rdfs:label "Archiving"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Archiving"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "8"@en ;
+    skos:prefLabel "Archiving"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+workflowurlcategory:9
+    a skos:Concept ;
+    rdfs:label "Closure"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Closure"@en ;
+    skos:inScheme ref:WorkflowURLCategory ;
+    skos:notation "9"@en ;
+    skos:prefLabel "Closure"@en ;
+    skos:topConceptOf ref:WorkflowURLCategory ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:WorkflowURLCategory
+    a skos:ConceptScheme ;
+    dcterms:created "2006-02-14"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/WorkflowURLCategory"^^xsd:anyURI ;
+    dcterms:modified "2006-02-14"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of categories within the 3DMS (ex. DGSM) WorkFlow, used to logically group items within the workflow.  Used as datasource for intranet based 3DMS WorkFlow application (http://bgsintranet/projects/dgsm/building.html)."@en ;
+    skos:hasTopConcept
+        workflowurlcategory:1 ,
+        workflowurlcategory:10 ,
+        workflowurlcategory:11 ,
+        workflowurlcategory:12 ,
+        workflowurlcategory:13 ,
+        workflowurlcategory:14 ,
+        workflowurlcategory:15 ,
+        workflowurlcategory:16 ,
+        workflowurlcategory:17 ,
+        workflowurlcategory:18 ,
+        workflowurlcategory:2 ,
+        workflowurlcategory:3 ,
+        workflowurlcategory:4 ,
+        workflowurlcategory:5 ,
+        workflowurlcategory:6 ,
+        workflowurlcategory:7 ,
+        workflowurlcategory:8 ,
+        workflowurlcategory:9 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_WF_LINK_CATEGORY)"@en ;
+    skos:prefLabel "Workflow URL Category"@en ;
+.

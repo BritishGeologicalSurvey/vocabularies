@@ -1,0 +1,210 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX faultdisplacement: <http://data.bgs.ac.uk/id/FaultDisplacement/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+faultdisplacement:DS
+    a skos:Concept ;
+    rdfs:label "DIP-SLIP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FaultDisplacement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dip-Slip"@en ;
+    skos:inScheme ref:FaultDisplacement ;
+    skos:notation "DS"@en ;
+    skos:prefLabel "DIP-SLIP"@en ;
+    skos:topConceptOf ref:FaultDisplacement ;
+.
+
+faultdisplacement:DSN
+    a skos:Concept ;
+    rdfs:label "NORMAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FaultDisplacement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Normal"@en ;
+    skos:inScheme ref:FaultDisplacement ;
+    skos:notation "DSN"@en ;
+    skos:prefLabel "NORMAL"@en ;
+    skos:topConceptOf ref:FaultDisplacement ;
+.
+
+faultdisplacement:DSR
+    a skos:Concept ;
+    rdfs:label "REVERSE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FaultDisplacement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Reverse"@en ;
+    skos:inScheme ref:FaultDisplacement ;
+    skos:notation "DSR"@en ;
+    skos:prefLabel "REVERSE"@en ;
+    skos:topConceptOf ref:FaultDisplacement ;
+.
+
+faultdisplacement:DSRT
+    a skos:Concept ;
+    rdfs:label "THRUST"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FaultDisplacement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Thrust"@en ;
+    skos:inScheme ref:FaultDisplacement ;
+    skos:notation "DSRT"@en ;
+    skos:prefLabel "THRUST"@en ;
+    skos:topConceptOf ref:FaultDisplacement ;
+.
+
+faultdisplacement:DSX
+    a skos:Concept ;
+    rdfs:label "SCISSOR"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FaultDisplacement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Scissor"@en ;
+    skos:inScheme ref:FaultDisplacement ;
+    skos:notation "DSX"@en ;
+    skos:prefLabel "SCISSOR"@en ;
+    skos:topConceptOf ref:FaultDisplacement ;
+.
+
+faultdisplacement:DU
+    a skos:Concept ;
+    rdfs:label "FAULT, THROW KNOWN, DISPLACEMENT SENSE UNKNOWN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FaultDisplacement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fault, throw direction known, displacement sense unknown"@en ;
+    skos:inScheme ref:FaultDisplacement ;
+    skos:notation "DU"@en ;
+    skos:prefLabel "FAULT, THROW KNOWN, DISPLACEMENT SENSE UNKNOWN"@en ;
+    skos:topConceptOf ref:FaultDisplacement ;
+.
+
+faultdisplacement:OS
+    a skos:Concept ;
+    rdfs:label "OBLIQUE SLIP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FaultDisplacement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Oblique slip"@en ;
+    skos:inScheme ref:FaultDisplacement ;
+    skos:notation "OS"@en ;
+    skos:prefLabel "OBLIQUE SLIP"@en ;
+    skos:topConceptOf ref:FaultDisplacement ;
+.
+
+faultdisplacement:OSDN
+    a skos:Concept ;
+    rdfs:label "DEXTRAL NORMAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FaultDisplacement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dextral normal"@en ;
+    skos:inScheme ref:FaultDisplacement ;
+    skos:notation "OSDN"@en ;
+    skos:prefLabel "DEXTRAL NORMAL"@en ;
+    skos:topConceptOf ref:FaultDisplacement ;
+.
+
+faultdisplacement:OSDR
+    a skos:Concept ;
+    rdfs:label "DEXTRAL REVERSE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FaultDisplacement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dextral reverse"@en ;
+    skos:inScheme ref:FaultDisplacement ;
+    skos:notation "OSDR"@en ;
+    skos:prefLabel "DEXTRAL REVERSE"@en ;
+    skos:topConceptOf ref:FaultDisplacement ;
+.
+
+faultdisplacement:OSSN
+    a skos:Concept ;
+    rdfs:label "SINISTRAL NORMAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FaultDisplacement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sinistral normal"@en ;
+    skos:inScheme ref:FaultDisplacement ;
+    skos:notation "OSSN"@en ;
+    skos:prefLabel "SINISTRAL NORMAL"@en ;
+    skos:topConceptOf ref:FaultDisplacement ;
+.
+
+faultdisplacement:OSSR
+    a skos:Concept ;
+    rdfs:label "SINISTRAL REVERSE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FaultDisplacement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sinistral reverse"@en ;
+    skos:inScheme ref:FaultDisplacement ;
+    skos:notation "OSSR"@en ;
+    skos:prefLabel "SINISTRAL REVERSE"@en ;
+    skos:topConceptOf ref:FaultDisplacement ;
+.
+
+faultdisplacement:SS
+    a skos:Concept ;
+    rdfs:label "STRIKE SLIP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FaultDisplacement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Strike slip"@en ;
+    skos:inScheme ref:FaultDisplacement ;
+    skos:notation "SS"@en ;
+    skos:prefLabel "STRIKE SLIP"@en ;
+    skos:topConceptOf ref:FaultDisplacement ;
+.
+
+faultdisplacement:SSD
+    a skos:Concept ;
+    rdfs:label "DEXTRAL STRIKE SLIP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FaultDisplacement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dextral stirke slip"@en ;
+    skos:inScheme ref:FaultDisplacement ;
+    skos:notation "SSD"@en ;
+    skos:prefLabel "DEXTRAL STRIKE SLIP"@en ;
+    skos:topConceptOf ref:FaultDisplacement ;
+.
+
+faultdisplacement:SSS
+    a skos:Concept ;
+    rdfs:label "SINISTRAL STRIKE SLIP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FaultDisplacement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sinistral strike slip"@en ;
+    skos:inScheme ref:FaultDisplacement ;
+    skos:notation "SSS"@en ;
+    skos:prefLabel "SINISTRAL STRIKE SLIP"@en ;
+    skos:topConceptOf ref:FaultDisplacement ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:FaultDisplacement
+    a skos:ConceptScheme ;
+    dcterms:created "2004-06-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/FaultDisplacement"^^xsd:anyURI ;
+    dcterms:modified "2006-06-21"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary containing the sense of displacement across fault or shear zones. (Descriptions of different fault types)."@en ;
+    skos:hasTopConcept
+        faultdisplacement:DS ,
+        faultdisplacement:DSN ,
+        faultdisplacement:DSR ,
+        faultdisplacement:DSRT ,
+        faultdisplacement:DSX ,
+        faultdisplacement:DU ,
+        faultdisplacement:OS ,
+        faultdisplacement:OSDN ,
+        faultdisplacement:OSDR ,
+        faultdisplacement:OSSN ,
+        faultdisplacement:OSSR ,
+        faultdisplacement:SS ,
+        faultdisplacement:SSD ,
+        faultdisplacement:SSS ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_FAULT_DISPL)"@en ;
+    skos:prefLabel "Fault Displacement"@en ;
+.

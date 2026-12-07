@@ -1,0 +1,119 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX sinkmorphology: <http://data.bgs.ac.uk/id/SinkMorphology/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+sinkmorphology:CAVE
+    a skos:Concept ;
+    rdfs:label "CAVE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkMorphology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cave"@en ;
+    skos:inScheme ref:SinkMorphology ;
+    skos:notation "CAVE"@en ;
+    skos:prefLabel "CAVE"@en ;
+    skos:topConceptOf ref:SinkMorphology ;
+.
+
+sinkmorphology:CONCLD
+    a skos:Concept ;
+    rdfs:label "CONCEALED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkMorphology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Concealed"@en ;
+    skos:inScheme ref:SinkMorphology ;
+    skos:notation "CONCLD"@en ;
+    skos:prefLabel "CONCEALED"@en ;
+    skos:topConceptOf ref:SinkMorphology ;
+.
+
+sinkmorphology:DIFUSE
+    a skos:Concept ;
+    rdfs:label "DIFFUSE SINK"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkMorphology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Diffuse Sink"@en ;
+    skos:inScheme ref:SinkMorphology ;
+    skos:notation "DIFUSE"@en ;
+    skos:prefLabel "DIFFUSE SINK"@en ;
+    skos:topConceptOf ref:SinkMorphology ;
+.
+
+sinkmorphology:DISCMP
+    a skos:Concept ;
+    rdfs:label "DISCRETE COMPOUND SINK"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkMorphology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Discrete Compound Sink"@en ;
+    skos:inScheme ref:SinkMorphology ;
+    skos:notation "DISCMP"@en ;
+    skos:prefLabel "DISCRETE COMPOUND SINK"@en ;
+    skos:topConceptOf ref:SinkMorphology ;
+.
+
+sinkmorphology:DISSNG
+    a skos:Concept ;
+    rdfs:label "DISCRETE SINGLE SINK"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkMorphology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Discrete Single Sink"@en ;
+    skos:inScheme ref:SinkMorphology ;
+    skos:notation "DISSNG"@en ;
+    skos:prefLabel "DISCRETE SINGLE SINK"@en ;
+    skos:topConceptOf ref:SinkMorphology ;
+.
+
+sinkmorphology:PONDED
+    a skos:Concept ;
+    rdfs:label "PONDED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkMorphology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ponded"@en ;
+    skos:inScheme ref:SinkMorphology ;
+    skos:notation "PONDED"@en ;
+    skos:prefLabel "PONDED"@en ;
+    skos:topConceptOf ref:SinkMorphology ;
+.
+
+sinkmorphology:RIVBED
+    a skos:Concept ;
+    rdfs:label "LOSING STREAM (RIVER BED)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkMorphology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Losing Stream (River Bed)"@en ;
+    skos:inScheme ref:SinkMorphology ;
+    skos:notation "RIVBED"@en ;
+    skos:prefLabel "LOSING STREAM (RIVER BED)"@en ;
+    skos:topConceptOf ref:SinkMorphology ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SinkMorphology
+    a skos:ConceptScheme ;
+    dcterms:created "2004-06-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SinkMorphology"^^xsd:anyURI ;
+    dcterms:modified "2004-06-10"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary with codes for different types of sinkhole, eg. compound sink, single sink."@en ;
+    skos:hasTopConcept
+        sinkmorphology:CAVE ,
+        sinkmorphology:CONCLD ,
+        sinkmorphology:DIFUSE ,
+        sinkmorphology:DISCMP ,
+        sinkmorphology:DISSNG ,
+        sinkmorphology:PONDED ,
+        sinkmorphology:RIVBED ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SINK_MORPHOLOGY)"@en ;
+    skos:prefLabel "Sink Morphology"@en ;
+.

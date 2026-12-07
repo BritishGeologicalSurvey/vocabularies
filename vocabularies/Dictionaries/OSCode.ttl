@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX oscode: <http://data.bgs.ac.uk/id/OSCode/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+oscode:ISO
+    a skos:Concept ;
+    rdfs:label "ISO"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OSCode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ISO"@en ;
+    skos:inScheme ref:OSCode ;
+    skos:notation "ISO"@en ;
+    skos:prefLabel "ISO"@en ;
+    skos:topConceptOf ref:OSCode ;
+.
+
+oscode:NT
+    a skos:Concept ;
+    rdfs:label "NT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OSCode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NT"@en ;
+    skos:inScheme ref:OSCode ;
+    skos:notation "NT"@en ;
+    skos:prefLabel "NT"@en ;
+    skos:topConceptOf ref:OSCode ;
+.
+
+oscode:UNIX
+    a skos:Concept ;
+    rdfs:label "UNIX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OSCode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNIX"@en ;
+    skos:inScheme ref:OSCode ;
+    skos:notation "UNIX"@en ;
+    skos:prefLabel "UNIX"@en ;
+    skos:topConceptOf ref:OSCode ;
+.
+
+oscode:VMS
+    a skos:Concept ;
+    rdfs:label "VMS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OSCode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VMS"@en ;
+    skos:inScheme ref:OSCode ;
+    skos:notation "VMS"@en ;
+    skos:prefLabel "VMS"@en ;
+    skos:topConceptOf ref:OSCode ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:OSCode
+    a skos:ConceptScheme ;
+    dcterms:created "1998-07-29"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/OSCode"^^xsd:anyURI ;
+    dcterms:modified "1998-07-29"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of codes detailing the operating system that the storage medium of digital map was written. Relates to the DIGMAPGB Index."@en ;
+    skos:hasTopConcept
+        oscode:ISO ,
+        oscode:NT ,
+        oscode:UNIX ,
+        oscode:VMS ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_OS)"@en ;
+    skos:prefLabel "OS Code"@en ;
+.

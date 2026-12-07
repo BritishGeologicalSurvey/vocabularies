@@ -1,0 +1,262 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX metadatacataloguecollection: <http://data.bgs.ac.uk/id/MetadataCatalogueCollection/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+metadatacataloguecollection:BGS-GeoIDS
+    a skos:Concept ;
+    rdfs:label "BGS Data Holding"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BGS Data Holding"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "BGS-GeoIDS"@en ;
+    skos:prefLabel "BGS Data Holding"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:DGSM
+    a skos:Concept ;
+    rdfs:label "DGSM Model or Dataset"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DGSM Model or Dataset"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "DGSM"@en ;
+    skos:prefLabel "DGSM Model or Dataset"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:External
+    a skos:Concept ;
+    rdfs:label "External Data Holding"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "External Data Holding"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "External"@en ;
+    skos:prefLabel "External Data Holding"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:FieldSlip_Cty
+    a skos:Concept ;
+    rdfs:label "Field Slip County"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Field Slip County"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "FieldSlip_Cty"@en ;
+    skos:prefLabel "Field Slip County"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:FieldSlip_NGR
+    a skos:Concept ;
+    rdfs:label "Field Slip National Grid"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Field Slip National Grid"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "FieldSlip_NGR"@en ;
+    skos:prefLabel "Field Slip National Grid"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:FieldSlip_NewCtyBnd
+    a skos:Concept ;
+    rdfs:label "Field Slip New County boundaries"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Field Slip New County boundaries"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "FieldSlip_NewCtyBnd"@en ;
+    skos:prefLabel "Field Slip New County boundaries"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:FieldSlip_NewSeries
+    a skos:Concept ;
+    rdfs:label "Field Slip New Series, New Meridian Coun"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Field Slip New Series, New Meridian Coun"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "FieldSlip_NewSeries"@en ;
+    skos:prefLabel "Field Slip New Series, New Meridian Coun"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:FieldSlip_OldCtyBnd
+    a skos:Concept ;
+    rdfs:label "Field Slip Old County boundaries"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Field Slip Old County boundaries"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "FieldSlip_OldCtyBnd"@en ;
+    skos:prefLabel "Field Slip Old County boundaries"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:FieldSlip_Unknown
+    a skos:Concept ;
+    rdfs:label "Field Slip unknown series"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Field Slip unknown series"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "FieldSlip_Unknown"@en ;
+    skos:prefLabel "Field Slip unknown series"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:Gazetteer
+    a skos:Concept ;
+    rdfs:label "Place Name Gazetteer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Place Name Gazetteer"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "Gazetteer"@en ;
+    skos:prefLabel "Place Name Gazetteer"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:Map_Cty
+    a skos:Concept ;
+    rdfs:label "Map County"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Map County"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "Map_Cty"@en ;
+    skos:prefLabel "Map County"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:Map_NGR
+    a skos:Concept ;
+    rdfs:label "Map National Grid"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Map National Grid"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "Map_NGR"@en ;
+    skos:prefLabel "Map National Grid"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:Map_NewCtyBnd
+    a skos:Concept ;
+    rdfs:label "Map New County boundaries"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Map New County boundaries"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "Map_NewCtyBnd"@en ;
+    skos:prefLabel "Map New County boundaries"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:Map_NewSeries
+    a skos:Concept ;
+    rdfs:label "Map New Series, New Meridian County (Sco"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Map New Series, New Meridian County (Sco"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "Map_NewSeries"@en ;
+    skos:prefLabel "Map New Series, New Meridian County (Sco"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:Map_OldCtyBnd
+    a skos:Concept ;
+    rdfs:label "Map Old County boundaries"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Map Old County boundaries"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "Map_OldCtyBnd"@en ;
+    skos:prefLabel "Map Old County boundaries"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:Map_Unknown
+    a skos:Concept ;
+    rdfs:label "Map unknown series"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Map unknown series"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "Map_Unknown"@en ;
+    skos:prefLabel "Map unknown series"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:OML
+    a skos:Concept ;
+    rdfs:label "Ocean Margin Link Dataset"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ocean Margin Link Dataset"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "OML"@en ;
+    skos:prefLabel "Ocean Margin Link Dataset"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+metadatacataloguecollection:Thesaurus
+    a skos:Concept ;
+    rdfs:label "Subject Keyword Thesaurus"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Subject Keyword Thesaurus"@en ;
+    skos:inScheme ref:MetadataCatalogueCollection ;
+    skos:notation "Thesaurus"@en ;
+    skos:prefLabel "Subject Keyword Thesaurus"@en ;
+    skos:topConceptOf ref:MetadataCatalogueCollection ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MetadataCatalogueCollection
+    a skos:ConceptScheme ;
+    dcterms:created "2004-02-23"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MetadataCatalogueCollection"^^xsd:anyURI ;
+    dcterms:modified "2005-11-29"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A dictionary table of metadata collection titles. Provides values for ISO metadata element no. 371 collective title. This object is a copy of the dictionary in the DGSM schema and is now obsolete; the BGS table DIC_MET_COLLECTION should be used instead."@en ;
+    skos:hasTopConcept
+        metadatacataloguecollection:BGS-GeoIDS ,
+        metadatacataloguecollection:DGSM ,
+        metadatacataloguecollection:External ,
+        metadatacataloguecollection:FieldSlip_Cty ,
+        metadatacataloguecollection:FieldSlip_NGR ,
+        metadatacataloguecollection:FieldSlip_NewCtyBnd ,
+        metadatacataloguecollection:FieldSlip_NewSeries ,
+        metadatacataloguecollection:FieldSlip_OldCtyBnd ,
+        metadatacataloguecollection:FieldSlip_Unknown ,
+        metadatacataloguecollection:Gazetteer ,
+        metadatacataloguecollection:Map_Cty ,
+        metadatacataloguecollection:Map_NGR ,
+        metadatacataloguecollection:Map_NewCtyBnd ,
+        metadatacataloguecollection:Map_NewSeries ,
+        metadatacataloguecollection:Map_OldCtyBnd ,
+        metadatacataloguecollection:Map_Unknown ,
+        metadatacataloguecollection:OML ,
+        metadatacataloguecollection:Thesaurus ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_ADD_COLLTITLE)"@en ;
+    skos:prefLabel "Metadata Catalogue Collection"@en ;
+.

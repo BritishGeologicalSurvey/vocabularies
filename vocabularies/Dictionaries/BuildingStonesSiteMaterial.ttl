@@ -1,0 +1,301 @@
+PREFIX buildingstonessitematerial: <http://data.bgs.ac.uk/id/BuildingStonesSiteMaterial/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+buildingstonessitematerial:BRICK
+    a skos:Concept ;
+    rdfs:label "Brick"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Brick"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "BRICK"@en ;
+    skos:prefLabel "Brick"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:CU_SHEET
+    a skos:Concept ;
+    rdfs:label "Copper Sheet"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Copper Sheet"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "CU_SHEET"@en ;
+    skos:prefLabel "Copper Sheet"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:EARTH
+    a skos:Concept ;
+    rdfs:label "Earth"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Earth"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "EARTH"@en ;
+    skos:prefLabel "Earth"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:FELT_ASB
+    a skos:Concept ;
+    rdfs:label "Felt/Asbestos sheeted or tiled roof"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Felt/Asbestos sheeted or tiled roof"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "FELT_ASB"@en ;
+    skos:prefLabel "Felt/Asbestos sheeted or tiled roof"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:LIMEFLG
+    a skos:Concept ;
+    rdfs:label "Limestone flags"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Limestone flags"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "LIMEFLG"@en ;
+    skos:prefLabel "Limestone flags"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:LIMETILE
+    a skos:Concept ;
+    rdfs:label "Limestone Tiles (Unknown)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Limestone Tiles (Unknown)"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "LIMETILE"@en ;
+    skos:prefLabel "Limestone Tiles (Unknown)"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:METAL
+    a skos:Concept ;
+    rdfs:label "Iron/copper/lead/Aluminium -metal roof covering"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Iron/copper/lead/Aluminium -metal roof covering"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "METAL"@en ;
+    skos:prefLabel "Iron/copper/lead/Aluminium -metal roof covering"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:OTHER
+    a skos:Concept ;
+    rdfs:label "Other"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Other"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "OTHER"@en ;
+    skos:prefLabel "Other"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:PANTILE
+    a skos:Concept ;
+    rdfs:label "Pantiles"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Pantiles"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "PANTILE"@en ;
+    skos:prefLabel "Pantiles"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:PB_SHEET
+    a skos:Concept ;
+    rdfs:label "Lead Sheet"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lead Sheet"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "PB_SHEET"@en ;
+    skos:prefLabel "Lead Sheet"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:PLAINTIL
+    a skos:Concept ;
+    rdfs:label "Plain tiles (ceramic)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Plain tiles (ceramic)"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "PLAINTIL"@en ;
+    skos:prefLabel "Plain tiles (ceramic)"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:SANDFLG
+    a skos:Concept ;
+    rdfs:label "Sandstone flags"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sandstone flags"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "SANDFLG"@en ;
+    skos:prefLabel "Sandstone flags"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:SHINGLES
+    a skos:Concept ;
+    rdfs:label "Shingles"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shingles"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "SHINGLES"@en ;
+    skos:prefLabel "Shingles"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:SLATE
+    a skos:Concept ;
+    rdfs:label "Slate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Slate"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "SLATE"@en ;
+    skos:prefLabel "Slate"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:STEELFRM
+    a skos:Concept ;
+    rdfs:label "Steel Frame"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Steel Frame"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "STEELFRM"@en ;
+    skos:prefLabel "Steel Frame"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:STONE
+    a skos:Concept ;
+    rdfs:label "Stone Building Material Walls, Carving or Dressing"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stone"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "STONE"@en ;
+    skos:prefLabel "Stone Building Material Walls, Carving or Dressing"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:STONEFLG
+    a skos:Concept ;
+    rdfs:label "Stone flags (Unknown)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stone flags (Unknown)"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "STONEFLG"@en ;
+    skos:prefLabel "Stone flags (Unknown)"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:STONETIL
+    a skos:Concept ;
+    rdfs:label "Stone Tiles (Unknown)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stone Tiles (Unknown)"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "STONETIL"@en ;
+    skos:prefLabel "Stone Tiles (Unknown)"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:TERACOTT
+    a skos:Concept ;
+    rdfs:label "Terracotta"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Terracotta"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "TERACOTT"@en ;
+    skos:prefLabel "Terracotta"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:THATCH
+    a skos:Concept ;
+    rdfs:label "Thatch"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Thatch"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "THATCH"@en ;
+    skos:prefLabel "Thatch"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+buildingstonessitematerial:TIMBER
+    a skos:Concept ;
+    rdfs:label "Timber"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Timber"@en ;
+    skos:inScheme ref:BuildingStonesSiteMaterial ;
+    skos:notation "TIMBER"@en ;
+    skos:prefLabel "Timber"@en ;
+    skos:topConceptOf ref:BuildingStonesSiteMaterial ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:BuildingStonesSiteMaterial
+    a skos:ConceptScheme ;
+    dcterms:created "2009-07-06"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/BuildingStonesSiteMaterial"^^xsd:anyURI ;
+    dcterms:modified "2010-10-26"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of the broad classification of material used in a built site. Used by Building stones database."@en ;
+    skos:hasTopConcept
+        buildingstonessitematerial:BRICK ,
+        buildingstonessitematerial:CU_SHEET ,
+        buildingstonessitematerial:EARTH ,
+        buildingstonessitematerial:FELT_ASB ,
+        buildingstonessitematerial:LIMEFLG ,
+        buildingstonessitematerial:LIMETILE ,
+        buildingstonessitematerial:METAL ,
+        buildingstonessitematerial:OTHER ,
+        buildingstonessitematerial:PANTILE ,
+        buildingstonessitematerial:PB_SHEET ,
+        buildingstonessitematerial:PLAINTIL ,
+        buildingstonessitematerial:SANDFLG ,
+        buildingstonessitematerial:SHINGLES ,
+        buildingstonessitematerial:SLATE ,
+        buildingstonessitematerial:STEELFRM ,
+        buildingstonessitematerial:STONE ,
+        buildingstonessitematerial:STONEFLG ,
+        buildingstonessitematerial:STONETIL ,
+        buildingstonessitematerial:TERACOTT ,
+        buildingstonessitematerial:THATCH ,
+        buildingstonessitematerial:TIMBER ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_NSD_BUILDING_MATERIAL)"@en ;
+    skos:prefLabel "Building Stones Site Material"@en ;
+.

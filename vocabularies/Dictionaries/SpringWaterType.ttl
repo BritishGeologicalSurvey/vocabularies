@@ -1,0 +1,106 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX springwatertype: <http://data.bgs.ac.uk/id/SpringWaterType/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+springwatertype:NODAT
+    a skos:Concept ;
+    rdfs:label "No data"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringWaterType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "No data"@en ;
+    skos:inScheme ref:SpringWaterType ;
+    skos:notation "NODAT"@en ;
+    skos:prefLabel "No data"@en ;
+    skos:topConceptOf ref:SpringWaterType ;
+.
+
+springwatertype:NORMAL
+    a skos:Concept ;
+    rdfs:label "Normal or Fresh"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringWaterType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Normal or Fresh"@en ;
+    skos:inScheme ref:SpringWaterType ;
+    skos:notation "NORMAL"@en ;
+    skos:prefLabel "Normal or Fresh"@en ;
+    skos:topConceptOf ref:SpringWaterType ;
+.
+
+springwatertype:OTHER
+    a skos:Concept ;
+    rdfs:label "Other mineral"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringWaterType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Other mineral"@en ;
+    skos:inScheme ref:SpringWaterType ;
+    skos:notation "OTHER"@en ;
+    skos:prefLabel "Other mineral"@en ;
+    skos:topConceptOf ref:SpringWaterType ;
+.
+
+springwatertype:SALINE
+    a skos:Concept ;
+    rdfs:label "Saline"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringWaterType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Saline"@en ;
+    skos:inScheme ref:SpringWaterType ;
+    skos:notation "SALINE"@en ;
+    skos:prefLabel "Saline"@en ;
+    skos:topConceptOf ref:SpringWaterType ;
+.
+
+springwatertype:SULPH
+    a skos:Concept ;
+    rdfs:label "Sulphate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringWaterType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Sulphate"@en ;
+    skos:inScheme ref:SpringWaterType ;
+    skos:notation "SULPH"@en ;
+    skos:prefLabel "Sulphate"@en ;
+    skos:topConceptOf ref:SpringWaterType ;
+.
+
+springwatertype:TUFA
+    a skos:Concept ;
+    rdfs:label "Tufaceous"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringWaterType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Tufaceous"@en ;
+    skos:inScheme ref:SpringWaterType ;
+    skos:notation "TUFA"@en ;
+    skos:prefLabel "Tufaceous"@en ;
+    skos:topConceptOf ref:SpringWaterType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SpringWaterType
+    a skos:ConceptScheme ;
+    dcterms:created "2003-12-22"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SpringWaterType"^^xsd:anyURI ;
+    dcterms:modified "2003-12-23"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of spring water type (eg. saline, fresh), used to generate entries in the database GH_SPRING_VERSION2."@en ;
+    skos:hasTopConcept
+        springwatertype:NODAT ,
+        springwatertype:NORMAL ,
+        springwatertype:OTHER ,
+        springwatertype:SALINE ,
+        springwatertype:SULPH ,
+        springwatertype:TUFA ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SPRING_WATER_TYPE)"@en ;
+    skos:prefLabel "Spring Water Type"@en ;
+.

@@ -1,0 +1,119 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX grainsort: <http://data.bgs.ac.uk/id/GrainSort/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+grainsort:MS
+    a skos:Concept ;
+    rdfs:label "Moderately-Sorted"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainSort"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MODERATELY-SORTED"@en ;
+    skos:inScheme ref:GrainSort ;
+    skos:notation "MS"@en ;
+    skos:prefLabel "Moderately-Sorted"@en ;
+    skos:topConceptOf ref:GrainSort ;
+.
+
+grainsort:PS
+    a skos:Concept ;
+    rdfs:label "Poorly-Sorted"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainSort"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "POORLY-SORTED"@en ;
+    skos:inScheme ref:GrainSort ;
+    skos:notation "PS"@en ;
+    skos:prefLabel "Poorly-Sorted"@en ;
+    skos:topConceptOf ref:GrainSort ;
+.
+
+grainsort:PSE
+    a skos:Concept ;
+    rdfs:label "Extremely Poorly-Sorted"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainSort"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "EXTREMELY POORLY-SORTED"@en ;
+    skos:inScheme ref:GrainSort ;
+    skos:notation "PSE"@en ;
+    skos:prefLabel "Extremely Poorly-Sorted"@en ;
+    skos:topConceptOf ref:GrainSort ;
+.
+
+grainsort:PSV
+    a skos:Concept ;
+    rdfs:label "Very Poorly-Sorted"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainSort"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VERY POORLY-SORTED"@en ;
+    skos:inScheme ref:GrainSort ;
+    skos:notation "PSV"@en ;
+    skos:prefLabel "Very Poorly-Sorted"@en ;
+    skos:topConceptOf ref:GrainSort ;
+.
+
+grainsort:WS
+    a skos:Concept ;
+    rdfs:label "Well-Sorted"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainSort"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WELL-SORTED"@en ;
+    skos:inScheme ref:GrainSort ;
+    skos:notation "WS"@en ;
+    skos:prefLabel "Well-Sorted"@en ;
+    skos:topConceptOf ref:GrainSort ;
+.
+
+grainsort:WSM
+    a skos:Concept ;
+    rdfs:label "Moderately Well-Sorted"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainSort"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MODERATELY WELL-SORTED"@en ;
+    skos:inScheme ref:GrainSort ;
+    skos:notation "WSM"@en ;
+    skos:prefLabel "Moderately Well-Sorted"@en ;
+    skos:topConceptOf ref:GrainSort ;
+.
+
+grainsort:WSV
+    a skos:Concept ;
+    rdfs:label "Very Well-Sorted"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainSort"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VERY WELL-SORTED"@en ;
+    skos:inScheme ref:GrainSort ;
+    skos:notation "WSV"@en ;
+    skos:prefLabel "Very Well-Sorted"@en ;
+    skos:topConceptOf ref:GrainSort ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GrainSort
+    a skos:ConceptScheme ;
+    dcterms:created "2003-07-28"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GrainSort"^^xsd:anyURI ;
+    dcterms:modified "2003-07-28"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A dictionary of various grades of grain sorting."@en ;
+    skos:hasTopConcept
+        grainsort:MS ,
+        grainsort:PS ,
+        grainsort:PSE ,
+        grainsort:PSV ,
+        grainsort:WS ,
+        grainsort:WSM ,
+        grainsort:WSV ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GRAIN_SORT)"@en ;
+    skos:prefLabel "Grain Sort"@en ;
+.

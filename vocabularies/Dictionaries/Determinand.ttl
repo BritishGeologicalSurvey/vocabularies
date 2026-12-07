@@ -1,0 +1,249 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX determinand: <http://data.bgs.ac.uk/id/Determinand/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+determinand:CEC
+    a skos:Concept ;
+    rdfs:label "Cation Exchange Capacity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cation Exchange Capacity. Method used may be noted in COMMENTS."@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "CEC"@en ;
+    skos:prefLabel "Cation Exchange Capacity"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+determinand:KH_Al
+    a skos:Concept ;
+    rdfs:label "Aluminium Henry's coeff"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Henry's coefficient for linear sorption isotherm for Aluminium."@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "KH_Al"@en ;
+    skos:prefLabel "Aluminium Henry's coeff"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+determinand:KH_Ca
+    a skos:Concept ;
+    rdfs:label "Calcium Henry's coeff"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Henry's coefficient for linear sorption isotherm for Calcium."@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "KH_Ca"@en ;
+    skos:prefLabel "Calcium Henry's coeff"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+determinand:KH_Cd
+    a skos:Concept ;
+    rdfs:label "Cadmium Henry's coeff"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Henry's coefficient for linear sorption isotherm for Cadmium."@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "KH_Cd"@en ;
+    skos:prefLabel "Cadmium Henry's coeff"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+determinand:KH_Co
+    a skos:Concept ;
+    rdfs:label "Cobalt Henry's coeff"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Henry's coefficient for linear sorption isotherm for Cobalt."@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "KH_Co"@en ;
+    skos:prefLabel "Cobalt Henry's coeff"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+determinand:KH_Cu
+    a skos:Concept ;
+    rdfs:label "Copper Henry's coeff"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Henry's coefficient for linear sorption isotherm for Copper."@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "KH_Cu"@en ;
+    skos:prefLabel "Copper Henry's coeff"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+determinand:KH_K
+    a skos:Concept ;
+    rdfs:label "Potassium Henry's coeff"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Henry's coefficient for linear sorption isotherm for Potassium."@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "KH_K"@en ;
+    skos:prefLabel "Potassium Henry's coeff"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+determinand:KH_Mg
+    a skos:Concept ;
+    rdfs:label "Magnesium Henry's coeff"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Henry's coefficient for linear sorption isotherm for Magnesium."@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "KH_Mg"@en ;
+    skos:prefLabel "Magnesium Henry's coeff"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+determinand:KH_Na
+    a skos:Concept ;
+    rdfs:label "Sodium Henry's coeff"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Henry's coefficient for linear sorption isotherm for Sodium."@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "KH_Na"@en ;
+    skos:prefLabel "Sodium Henry's coeff"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+determinand:KH_Pb
+    a skos:Concept ;
+    rdfs:label "Lead Henry's coeff"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Henry's coefficient for linear sorption isotherm for Lead."@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "KH_Pb"@en ;
+    skos:prefLabel "Lead Henry's coeff"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+determinand:KH_Zn
+    a skos:Concept ;
+    rdfs:label "Zinc Henry's coeff"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Henry's coefficient for linear sorption isotherm for Zinc."@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "KH_Zn"@en ;
+    skos:prefLabel "Zinc Henry's coeff"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+determinand:TOC
+    a skos:Concept ;
+    rdfs:label "Total Organic Carbon"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Total Organic Carbon (same as 'Organic Carbon')"@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "TOC"@en ;
+    skos:prefLabel "Total Organic Carbon"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+determinand:pH
+    a skos:Concept ;
+    rdfs:label "pH"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "pH, unspecified measurement method"@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "pH"@en ;
+    skos:prefLabel "pH"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+determinand:pH_CaCl2
+    a skos:Concept ;
+    rdfs:label "pH (CaCl2)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "pH measured by CaCl2 method"@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "pH_CaCl2"@en ;
+    skos:prefLabel "pH (CaCl2)"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+determinand:pH_H2O
+    a skos:Concept ;
+    rdfs:label "pH (water)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "pH measured in water"@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "pH_H2O"@en ;
+    skos:prefLabel "pH (water)"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+determinand:pH_KCl
+    a skos:Concept ;
+    rdfs:label "pH (KCl)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "pH measured by KCl method"@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "pH_KCl"@en ;
+    skos:prefLabel "pH (KCl)"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+determinand:pH_NaF
+    a skos:Concept ;
+    rdfs:label "pH (NaF)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "pH measured by NaF method"@en ;
+    skos:inScheme ref:Determinand ;
+    skos:notation "pH_NaF"@en ;
+    skos:prefLabel "pH (NaF)"@en ;
+    skos:topConceptOf ref:Determinand ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:Determinand
+    a skos:ConceptScheme ;
+    dcterms:created "2003-12-11"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/Determinand"^^xsd:anyURI ;
+    dcterms:modified "2003-12-11"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of Determinands - e.g. LOI450, plastic limit, Cu.  Langmuir and Freundlich KDs (for each element) should be included here as separate determinands.  Note that if a determinand has to be quoted in a number of units then each determinand/units combination will have a separate entry in this dictionary"@en ;
+    skos:hasTopConcept
+        determinand:CEC ,
+        determinand:KH_Al ,
+        determinand:KH_Ca ,
+        determinand:KH_Cd ,
+        determinand:KH_Co ,
+        determinand:KH_Cu ,
+        determinand:KH_K ,
+        determinand:KH_Mg ,
+        determinand:KH_Na ,
+        determinand:KH_Pb ,
+        determinand:KH_Zn ,
+        determinand:TOC ,
+        determinand:pH ,
+        determinand:pH_CaCl2 ,
+        determinand:pH_H2O ,
+        determinand:pH_KCl ,
+        determinand:pH_NaF ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_VST_DETMAND)"@en ;
+    skos:prefLabel "Determinand"@en ;
+.

@@ -1,0 +1,106 @@
+PREFIX bgsgrainshape: <http://data.bgs.ac.uk/id/BGSGrainShape/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+bgsgrainshape:AN
+    a skos:Concept ;
+    rdfs:label "BGS Angular"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSGrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ANGULAR"@en ;
+    skos:inScheme ref:BGSGrainShape ;
+    skos:notation "AN"@en ;
+    skos:prefLabel "BGS Angular"@en ;
+    skos:topConceptOf ref:BGSGrainShape ;
+.
+
+bgsgrainshape:ANS
+    a skos:Concept ;
+    rdfs:label "BGS Subangular"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSGrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUBANGULAR"@en ;
+    skos:inScheme ref:BGSGrainShape ;
+    skos:notation "ANS"@en ;
+    skos:prefLabel "BGS Subangular"@en ;
+    skos:topConceptOf ref:BGSGrainShape ;
+.
+
+bgsgrainshape:ANV
+    a skos:Concept ;
+    rdfs:label "BGS Very Angular"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSGrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VERY ANGULAR"@en ;
+    skos:inScheme ref:BGSGrainShape ;
+    skos:notation "ANV"@en ;
+    skos:prefLabel "BGS Very Angular"@en ;
+    skos:topConceptOf ref:BGSGrainShape ;
+.
+
+bgsgrainshape:RN
+    a skos:Concept ;
+    rdfs:label "BGS Rounded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSGrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ROUNDED"@en ;
+    skos:inScheme ref:BGSGrainShape ;
+    skos:notation "RN"@en ;
+    skos:prefLabel "BGS Rounded"@en ;
+    skos:topConceptOf ref:BGSGrainShape ;
+.
+
+bgsgrainshape:RNS
+    a skos:Concept ;
+    rdfs:label "BGS Subrounded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSGrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUBROUNDED"@en ;
+    skos:inScheme ref:BGSGrainShape ;
+    skos:notation "RNS"@en ;
+    skos:prefLabel "BGS Subrounded"@en ;
+    skos:topConceptOf ref:BGSGrainShape ;
+.
+
+bgsgrainshape:RNW
+    a skos:Concept ;
+    rdfs:label "BGS Well-Rounded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSGrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WELL-ROUNDED"@en ;
+    skos:inScheme ref:BGSGrainShape ;
+    skos:notation "RNW"@en ;
+    skos:prefLabel "BGS Well-Rounded"@en ;
+    skos:topConceptOf ref:BGSGrainShape ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:BGSGrainShape
+    a skos:ConceptScheme ;
+    dcterms:created "2003-06-04"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/BGSGrainShape"^^xsd:anyURI ;
+    dcterms:modified "2003-06-04"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A dictionary of grain shape using the BGS RCS shape scheme."@en ;
+    skos:hasTopConcept
+        bgsgrainshape:AN ,
+        bgsgrainshape:ANS ,
+        bgsgrainshape:ANV ,
+        bgsgrainshape:RN ,
+        bgsgrainshape:RNS ,
+        bgsgrainshape:RNW ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GRAIN_SHAPE_BGS)"@en ;
+    skos:prefLabel "BGS Grain Shape"@en ;
+.

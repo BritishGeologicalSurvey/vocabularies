@@ -1,0 +1,67 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX landslidestabilitydevelopment: <http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+landslidestabilitydevelopment:A
+    a skos:Concept ;
+    rdfs:label "ADVANCED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Advanced. Major landslide featutes such as scarps, falls,  rotated blocks and flows are well developed."@en ;
+    skos:inScheme ref:LandslideStabilityDevelopment ;
+    skos:notation "A"@en ;
+    skos:prefLabel "ADVANCED"@en ;
+    skos:topConceptOf ref:LandslideStabilityDevelopment ;
+.
+
+landslidestabilitydevelopment:D
+    a skos:Concept ;
+    rdfs:label "DEGRADED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Degraded. Landslide features are eroded, smoothed and vegetated with little, if any signs, of recent activity."@en ;
+    skos:inScheme ref:LandslideStabilityDevelopment ;
+    skos:notation "D"@en ;
+    skos:prefLabel "DEGRADED"@en ;
+    skos:topConceptOf ref:LandslideStabilityDevelopment ;
+.
+
+landslidestabilitydevelopment:I
+    a skos:Concept ;
+    rdfs:label "INCIPIENT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Incipient.  Fresh, small, landslide features are present such as scarplets, open cracks and bulges and conditions indicate that movement will progress and increase unless conditions change to enhance stability."@en ;
+    skos:inScheme ref:LandslideStabilityDevelopment ;
+    skos:notation "I"@en ;
+    skos:prefLabel "INCIPIENT"@en ;
+    skos:topConceptOf ref:LandslideStabilityDevelopment ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LandslideStabilityDevelopment
+    a skos:ConceptScheme ;
+    dcterms:created "2001-08-30"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment"^^xsd:anyURI ;
+    dcterms:modified "2001-08-30"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary for the condition of a landslide's features, e.g. fresh, advanced or eroded."@en ;
+    skos:hasTopConcept
+        landslidestabilitydevelopment:A ,
+        landslidestabilitydevelopment:D ,
+        landslidestabilitydevelopment:I ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_LS_STABILITY_DEV)"@en ;
+    skos:prefLabel "Landslide Stability Development"@en ;
+.

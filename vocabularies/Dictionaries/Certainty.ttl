@@ -1,0 +1,54 @@
+PREFIX certainty: <http://data.bgs.ac.uk/id/Certainty/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+certainty:I
+    a skos:Concept ;
+    rdfs:label "INFERRED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Certainty"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "APPLIED TO A GEOLOGICAL FEATURE, AND/OR ITS POSITION, THAT HAS NOT BEEN DIRECTLY OBSERVED, BUT HAS BEEN ESTIMATED, DEDUCED OR CALCULATED USING ONE OR MORE SOURCES OF EVIDENCE."@en ;
+    skos:inScheme ref:Certainty ;
+    skos:notation "I"@en ;
+    skos:prefLabel "INFERRED"@en ;
+    skos:topConceptOf ref:Certainty ;
+.
+
+certainty:O
+    a skos:Concept ;
+    rdfs:label "OBSERVED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Certainty"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "APPLIED TO A GEOLOGICAL FEATURE SEEN AND RECORDED AT A SPECIFIED POSITION, AT THE RESOLUTION OF SURVEY."@en ;
+    skos:inScheme ref:Certainty ;
+    skos:notation "O"@en ;
+    skos:prefLabel "OBSERVED"@en ;
+    skos:topConceptOf ref:Certainty ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:Certainty
+    a skos:ConceptScheme ;
+    dcterms:created "1992-10-28"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/Certainty"^^xsd:anyURI ;
+    dcterms:modified "2005-05-10"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of the levels of certainty pertaining to an observed or interpreted geological feature shown on a geological map. GSD Notes: Dictionary very minimalist at present to meet immediate need. \"Inferred\" could be expanded later to specify various types or methods of inference"@en ;
+    skos:hasTopConcept
+        certainty:I ,
+        certainty:O ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_CERTAINTY)"@en ;
+    skos:prefLabel "Certainty"@en ;
+.

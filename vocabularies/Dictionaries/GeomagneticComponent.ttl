@@ -1,0 +1,158 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geomagneticcomponent: <http://data.bgs.ac.uk/id/GeomagneticComponent/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geomagneticcomponent:Bar
+    a skos:Concept ;
+    rdfs:label "Barometric pressure"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeomagneticComponent"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Barometric pressure"@en ;
+    skos:inScheme ref:GeomagneticComponent ;
+    skos:notation "Bar"@en ;
+    skos:prefLabel "Barometric pressure"@en ;
+    skos:topConceptOf ref:GeomagneticComponent ;
+.
+
+geomagneticcomponent:Bifil
+    a skos:Concept ;
+    rdfs:label "Bifilar"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeomagneticComponent"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bifilar"@en ;
+    skos:inScheme ref:GeomagneticComponent ;
+    skos:notation "Bifil"@en ;
+    skos:prefLabel "Bifilar"@en ;
+    skos:topConceptOf ref:GeomagneticComponent ;
+.
+
+geomagneticcomponent:D
+    a skos:Concept ;
+    rdfs:label "The angle (positive east) between geographic north and the magnetic meridian"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeomagneticComponent"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Declination"@en ;
+    skos:inScheme ref:GeomagneticComponent ;
+    skos:notation "D"@en ;
+    skos:prefLabel "The angle (positive east) between geographic north and the magnetic meridian"@en ;
+    skos:topConceptOf ref:GeomagneticComponent ;
+.
+
+geomagneticcomponent:E
+    a skos:Concept ;
+    rdfs:label "Magnitude of magnetic field perpendicular to H component"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeomagneticComponent"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Size of magnetic field perpendicular to H component"@en ;
+    skos:inScheme ref:GeomagneticComponent ;
+    skos:notation "E"@en ;
+    skos:prefLabel "Magnitude of magnetic field perpendicular to H component"@en ;
+    skos:topConceptOf ref:GeomagneticComponent ;
+.
+
+geomagneticcomponent:F
+    a skos:Concept ;
+    rdfs:label "Magnitude of the magnetic field"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeomagneticComponent"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Total Intensity"@en ;
+    skos:inScheme ref:GeomagneticComponent ;
+    skos:notation "F"@en ;
+    skos:prefLabel "Magnitude of the magnetic field"@en ;
+    skos:topConceptOf ref:GeomagneticComponent ;
+.
+
+geomagneticcomponent:H
+    a skos:Concept ;
+    rdfs:label "Horizontal component of the vector along local magnetic meridian"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeomagneticComponent"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Horizontal Intensity"@en ;
+    skos:inScheme ref:GeomagneticComponent ;
+    skos:notation "H"@en ;
+    skos:prefLabel "Horizontal component of the vector along local magnetic meridian"@en ;
+    skos:topConceptOf ref:GeomagneticComponent ;
+.
+
+geomagneticcomponent:I
+    a skos:Concept ;
+    rdfs:label "Angle between horizontal intensity and total intensity vectors"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeomagneticComponent"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Inclination"@en ;
+    skos:inScheme ref:GeomagneticComponent ;
+    skos:notation "I"@en ;
+    skos:prefLabel "Angle between horizontal intensity and total intensity vectors"@en ;
+    skos:topConceptOf ref:GeomagneticComponent ;
+.
+
+geomagneticcomponent:X
+    a skos:Concept ;
+    rdfs:label "Magnitude of northerly component of total intensity vector"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeomagneticComponent"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Northerly Intensity"@en ;
+    skos:inScheme ref:GeomagneticComponent ;
+    skos:notation "X"@en ;
+    skos:prefLabel "Magnitude of northerly component of total intensity vector"@en ;
+    skos:topConceptOf ref:GeomagneticComponent ;
+.
+
+geomagneticcomponent:Y
+    a skos:Concept ;
+    rdfs:label "Magnitude of easterly component of total intensity vector"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeomagneticComponent"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Easterly Intensity"@en ;
+    skos:inScheme ref:GeomagneticComponent ;
+    skos:notation "Y"@en ;
+    skos:prefLabel "Magnitude of easterly component of total intensity vector"@en ;
+    skos:topConceptOf ref:GeomagneticComponent ;
+.
+
+geomagneticcomponent:Z
+    a skos:Concept ;
+    rdfs:label "Magnitude of vertical component of total intensity vector"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeomagneticComponent"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Vertical Intensity"@en ;
+    skos:inScheme ref:GeomagneticComponent ;
+    skos:notation "Z"@en ;
+    skos:prefLabel "Magnitude of vertical component of total intensity vector"@en ;
+    skos:topConceptOf ref:GeomagneticComponent ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeomagneticComponent
+    a skos:ConceptScheme ;
+    dcterms:created "2009-03-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeomagneticComponent"^^xsd:anyURI ;
+    dcterms:modified "2013-05-15"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geomagnetic component dictionary."@en ;
+    skos:hasTopConcept
+        geomagneticcomponent:Bar ,
+        geomagneticcomponent:Bifil ,
+        geomagneticcomponent:D ,
+        geomagneticcomponent:E ,
+        geomagneticcomponent:F ,
+        geomagneticcomponent:H ,
+        geomagneticcomponent:I ,
+        geomagneticcomponent:X ,
+        geomagneticcomponent:Y ,
+        geomagneticcomponent:Z ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MGM_COMPONENT)"@en ;
+    skos:prefLabel "Geomagnetic Component"@en ;
+.

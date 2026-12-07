@@ -1,0 +1,210 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX economicplanningregion: <http://data.bgs.ac.uk/id/EconomicPlanningRegion/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+economicplanningregion:CHA
+    a skos:Concept ;
+    rdfs:label "Channel Islands"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EconomicPlanningRegion"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Channel Islands"@en ;
+    skos:inScheme ref:EconomicPlanningRegion ;
+    skos:notation "CHA"@en ;
+    skos:prefLabel "Channel Islands"@en ;
+    skos:topConceptOf ref:EconomicPlanningRegion ;
+.
+
+economicplanningregion:EEN
+    a skos:Concept ;
+    rdfs:label "East of England"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EconomicPlanningRegion"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "East of England"@en ;
+    skos:inScheme ref:EconomicPlanningRegion ;
+    skos:notation "EEN"@en ;
+    skos:prefLabel "East of England"@en ;
+    skos:topConceptOf ref:EconomicPlanningRegion ;
+.
+
+economicplanningregion:EMD
+    a skos:Concept ;
+    rdfs:label "East Midlands"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EconomicPlanningRegion"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "East Midlands"@en ;
+    skos:inScheme ref:EconomicPlanningRegion ;
+    skos:notation "EMD"@en ;
+    skos:prefLabel "East Midlands"@en ;
+    skos:topConceptOf ref:EconomicPlanningRegion ;
+.
+
+economicplanningregion:IOM
+    a skos:Concept ;
+    rdfs:label "Isle of Man"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EconomicPlanningRegion"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Isle of Man"@en ;
+    skos:inScheme ref:EconomicPlanningRegion ;
+    skos:notation "IOM"@en ;
+    skos:prefLabel "Isle of Man"@en ;
+    skos:topConceptOf ref:EconomicPlanningRegion ;
+.
+
+economicplanningregion:LON
+    a skos:Concept ;
+    rdfs:label "Greater London"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EconomicPlanningRegion"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Greater London"@en ;
+    skos:inScheme ref:EconomicPlanningRegion ;
+    skos:notation "LON"@en ;
+    skos:prefLabel "Greater London"@en ;
+    skos:topConceptOf ref:EconomicPlanningRegion ;
+.
+
+economicplanningregion:NEA
+    a skos:Concept ;
+    rdfs:label "North East"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EconomicPlanningRegion"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "North East"@en ;
+    skos:inScheme ref:EconomicPlanningRegion ;
+    skos:notation "NEA"@en ;
+    skos:prefLabel "North East"@en ;
+    skos:topConceptOf ref:EconomicPlanningRegion ;
+.
+
+economicplanningregion:NIR
+    a skos:Concept ;
+    rdfs:label "Northern Ireland"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EconomicPlanningRegion"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Northern Ireland"@en ;
+    skos:inScheme ref:EconomicPlanningRegion ;
+    skos:notation "NIR"@en ;
+    skos:prefLabel "Northern Ireland"@en ;
+    skos:topConceptOf ref:EconomicPlanningRegion ;
+.
+
+economicplanningregion:NWE
+    a skos:Concept ;
+    rdfs:label "North West"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EconomicPlanningRegion"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "North West"@en ;
+    skos:inScheme ref:EconomicPlanningRegion ;
+    skos:notation "NWE"@en ;
+    skos:prefLabel "North West"@en ;
+    skos:topConceptOf ref:EconomicPlanningRegion ;
+.
+
+economicplanningregion:SCT
+    a skos:Concept ;
+    rdfs:label "Scotland"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EconomicPlanningRegion"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Scotland"@en ;
+    skos:inScheme ref:EconomicPlanningRegion ;
+    skos:notation "SCT"@en ;
+    skos:prefLabel "Scotland"@en ;
+    skos:topConceptOf ref:EconomicPlanningRegion ;
+.
+
+economicplanningregion:SEA
+    a skos:Concept ;
+    rdfs:label "South East"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EconomicPlanningRegion"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "South East"@en ;
+    skos:inScheme ref:EconomicPlanningRegion ;
+    skos:notation "SEA"@en ;
+    skos:prefLabel "South East"@en ;
+    skos:topConceptOf ref:EconomicPlanningRegion ;
+.
+
+economicplanningregion:SWE
+    a skos:Concept ;
+    rdfs:label "South West"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EconomicPlanningRegion"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "South West"@en ;
+    skos:inScheme ref:EconomicPlanningRegion ;
+    skos:notation "SWE"@en ;
+    skos:prefLabel "South West"@en ;
+    skos:topConceptOf ref:EconomicPlanningRegion ;
+.
+
+economicplanningregion:WLS
+    a skos:Concept ;
+    rdfs:label "Wales"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EconomicPlanningRegion"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Wales"@en ;
+    skos:inScheme ref:EconomicPlanningRegion ;
+    skos:notation "WLS"@en ;
+    skos:prefLabel "Wales"@en ;
+    skos:topConceptOf ref:EconomicPlanningRegion ;
+.
+
+economicplanningregion:WMD
+    a skos:Concept ;
+    rdfs:label "West Midlands"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EconomicPlanningRegion"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "West Midlands"@en ;
+    skos:inScheme ref:EconomicPlanningRegion ;
+    skos:notation "WMD"@en ;
+    skos:prefLabel "West Midlands"@en ;
+    skos:topConceptOf ref:EconomicPlanningRegion ;
+.
+
+economicplanningregion:YHU
+    a skos:Concept ;
+    rdfs:label "Yorkshire & the Humber"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/EconomicPlanningRegion"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Yorkshire & the Humber"@en ;
+    skos:inScheme ref:EconomicPlanningRegion ;
+    skos:notation "YHU"@en ;
+    skos:prefLabel "Yorkshire & the Humber"@en ;
+    skos:topConceptOf ref:EconomicPlanningRegion ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:EconomicPlanningRegion
+    a skos:ConceptScheme ;
+    dcterms:created "2001-01-29"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/EconomicPlanningRegion"^^xsd:anyURI ;
+    dcterms:modified "2008-01-18"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of Economic Planning Regions (EPRs) for the Britpits database."@en ;
+    skos:hasTopConcept
+        economicplanningregion:CHA ,
+        economicplanningregion:EEN ,
+        economicplanningregion:EMD ,
+        economicplanningregion:IOM ,
+        economicplanningregion:LON ,
+        economicplanningregion:NEA ,
+        economicplanningregion:NIR ,
+        economicplanningregion:NWE ,
+        economicplanningregion:SCT ,
+        economicplanningregion:SEA ,
+        economicplanningregion:SWE ,
+        economicplanningregion:WLS ,
+        economicplanningregion:WMD ,
+        economicplanningregion:YHU ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_EPR)"@en ;
+    skos:prefLabel "Economic Planning Region"@en ;
+.

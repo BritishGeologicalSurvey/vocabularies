@@ -1,0 +1,197 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX ignplanarstructuretype: <http://data.bgs.ac.uk/id/IGNPlanarStructureType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+ignplanarstructuretype:C
+    a skos:Concept ;
+    rdfs:label "INTRUSIVE IGNEOUS CONTACT, UNSPECIFIED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/IGNPlanarStructureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Intrusive Igneous contact, unspecified"@en ;
+    skos:inScheme ref:IGNPlanarStructureType ;
+    skos:notation "C"@en ;
+    skos:prefLabel "INTRUSIVE IGNEOUS CONTACT, UNSPECIFIED"@en ;
+    skos:topConceptOf ref:IGNPlanarStructureType ;
+.
+
+ignplanarstructuretype:CI
+    a skos:Concept ;
+    rdfs:label "INTRA-IGNEOUS CONTACT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/IGNPlanarStructureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Intra-igneous contact"@en ;
+    skos:inScheme ref:IGNPlanarStructureType ;
+    skos:notation "CI"@en ;
+    skos:prefLabel "INTRA-IGNEOUS CONTACT"@en ;
+    skos:topConceptOf ref:IGNPlanarStructureType ;
+.
+
+ignplanarstructuretype:IFB
+    a skos:Concept ;
+    rdfs:label "FLOW BANDING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/IGNPlanarStructureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Flow banding"@en ;
+    skos:inScheme ref:IGNPlanarStructureType ;
+    skos:notation "IFB"@en ;
+    skos:prefLabel "FLOW BANDING"@en ;
+    skos:topConceptOf ref:IGNPlanarStructureType ;
+.
+
+ignplanarstructuretype:P
+    a skos:Concept ;
+    rdfs:label "PRIMARY IGNEOUS PLANAR FABRIC, UNSPECIFIED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/IGNPlanarStructureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Primary Igneous planar fabric, unspecified"@en ;
+    skos:inScheme ref:IGNPlanarStructureType ;
+    skos:notation "P"@en ;
+    skos:prefLabel "PRIMARY IGNEOUS PLANAR FABRIC, UNSPECIFIED"@en ;
+    skos:topConceptOf ref:IGNPlanarStructureType ;
+.
+
+ignplanarstructuretype:PC
+    a skos:Concept ;
+    rdfs:label "CRYSTALLISATION FABRIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/IGNPlanarStructureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Crystallisation fabric"@en ;
+    skos:inScheme ref:IGNPlanarStructureType ;
+    skos:notation "PC"@en ;
+    skos:prefLabel "CRYSTALLISATION FABRIC"@en ;
+    skos:topConceptOf ref:IGNPlanarStructureType ;
+.
+
+ignplanarstructuretype:PF
+    a skos:Concept ;
+    rdfs:label "FLOW FOLIATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/IGNPlanarStructureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Flow foliation"@en ;
+    skos:inScheme ref:IGNPlanarStructureType ;
+    skos:notation "PF"@en ;
+    skos:prefLabel "FLOW FOLIATION"@en ;
+    skos:topConceptOf ref:IGNPlanarStructureType ;
+.
+
+ignplanarstructuretype:PFJ
+    a skos:Concept ;
+    rdfs:label "FLOW JOINTING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/IGNPlanarStructureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Flow jointing"@en ;
+    skos:inScheme ref:IGNPlanarStructureType ;
+    skos:notation "PFJ"@en ;
+    skos:prefLabel "FLOW JOINTING"@en ;
+    skos:topConceptOf ref:IGNPlanarStructureType ;
+.
+
+ignplanarstructuretype:PL
+    a skos:Concept ;
+    rdfs:label "COMPOSITIONAL LAYERING, UNSPECIFIED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/IGNPlanarStructureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Compositional layering, unspecified"@en ;
+    skos:inScheme ref:IGNPlanarStructureType ;
+    skos:notation "PL"@en ;
+    skos:prefLabel "COMPOSITIONAL LAYERING, UNSPECIFIED"@en ;
+    skos:topConceptOf ref:IGNPlanarStructureType ;
+.
+
+ignplanarstructuretype:PLC
+    a skos:Concept ;
+    rdfs:label "COMPOSITIONAL LAYERING, CUMULATE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/IGNPlanarStructureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Compositional layering, cumulate"@en ;
+    skos:inScheme ref:IGNPlanarStructureType ;
+    skos:notation "PLC"@en ;
+    skos:prefLabel "COMPOSITIONAL LAYERING, CUMULATE"@en ;
+    skos:topConceptOf ref:IGNPlanarStructureType ;
+.
+
+ignplanarstructuretype:PR
+    a skos:Concept ;
+    rdfs:label "RELICT PLANAR FABRIC IN IGNEOUS ROCKS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/IGNPlanarStructureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Relict planar fabric in igneous rocks (schlieren, enclave, xenoliths)"@en ;
+    skos:inScheme ref:IGNPlanarStructureType ;
+    skos:notation "PR"@en ;
+    skos:prefLabel "RELICT PLANAR FABRIC IN IGNEOUS ROCKS"@en ;
+    skos:topConceptOf ref:IGNPlanarStructureType ;
+.
+
+ignplanarstructuretype:PW
+    a skos:Concept ;
+    rdfs:label "WELDING FOLIATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/IGNPlanarStructureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Welding foliation"@en ;
+    skos:inScheme ref:IGNPlanarStructureType ;
+    skos:notation "PW"@en ;
+    skos:prefLabel "WELDING FOLIATION"@en ;
+    skos:topConceptOf ref:IGNPlanarStructureType ;
+.
+
+ignplanarstructuretype:PWE
+    a skos:Concept ;
+    rdfs:label "WELDING FOLIATION, EUTAXITIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/IGNPlanarStructureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Welding foliation, eutaxitic"@en ;
+    skos:inScheme ref:IGNPlanarStructureType ;
+    skos:notation "PWE"@en ;
+    skos:prefLabel "WELDING FOLIATION, EUTAXITIC"@en ;
+    skos:topConceptOf ref:IGNPlanarStructureType ;
+.
+
+ignplanarstructuretype:PWP
+    a skos:Concept ;
+    rdfs:label "WELDING FOLIATION, PARATAXITIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/IGNPlanarStructureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Welding foliation, parataxitic"@en ;
+    skos:inScheme ref:IGNPlanarStructureType ;
+    skos:notation "PWP"@en ;
+    skos:prefLabel "WELDING FOLIATION, PARATAXITIC"@en ;
+    skos:topConceptOf ref:IGNPlanarStructureType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:IGNPlanarStructureType
+    a skos:ConceptScheme ;
+    dcterms:created "2004-06-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/IGNPlanarStructureType"^^xsd:anyURI ;
+    dcterms:modified "2005-11-25"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary describing type of primary planar igneous structure."@en ;
+    skos:hasTopConcept
+        ignplanarstructuretype:C ,
+        ignplanarstructuretype:CI ,
+        ignplanarstructuretype:IFB ,
+        ignplanarstructuretype:P ,
+        ignplanarstructuretype:PC ,
+        ignplanarstructuretype:PF ,
+        ignplanarstructuretype:PFJ ,
+        ignplanarstructuretype:PL ,
+        ignplanarstructuretype:PLC ,
+        ignplanarstructuretype:PR ,
+        ignplanarstructuretype:PW ,
+        ignplanarstructuretype:PWE ,
+        ignplanarstructuretype:PWP ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_IGN_PLANAR)"@en ;
+    skos:prefLabel "IGN Planar Structure Type"@en ;
+.

@@ -1,0 +1,171 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX stratigraphicsurfacetype: <http://data.bgs.ac.uk/id/StratigraphicSurfaceType/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+stratigraphicsurfacetype:B
+    a skos:Concept ;
+    rdfs:label "BIOSTRAT MARKER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StratigraphicSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BIOSTRAT MARKER"@en ;
+    skos:inScheme ref:StratigraphicSurfaceType ;
+    skos:notation "B"@en ;
+    skos:prefLabel "BIOSTRAT MARKER"@en ;
+    skos:topConceptOf ref:StratigraphicSurfaceType ;
+.
+
+stratigraphicsurfacetype:D
+    a skos:Concept ;
+    rdfs:label "DYKE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StratigraphicSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DYKE"@en ;
+    skos:inScheme ref:StratigraphicSurfaceType ;
+    skos:notation "D"@en ;
+    skos:prefLabel "DYKE"@en ;
+    skos:topConceptOf ref:StratigraphicSurfaceType ;
+.
+
+stratigraphicsurfacetype:F
+    a skos:Concept ;
+    rdfs:label "FAULTED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StratigraphicSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FAULTED"@en ;
+    skos:inScheme ref:StratigraphicSurfaceType ;
+    skos:notation "F"@en ;
+    skos:prefLabel "FAULTED"@en ;
+    skos:topConceptOf ref:StratigraphicSurfaceType ;
+.
+
+stratigraphicsurfacetype:I
+    a skos:Concept ;
+    rdfs:label "INTRUSION (UNDIFF)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StratigraphicSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INTRUSION (UNDIFF)"@en ;
+    skos:inScheme ref:StratigraphicSurfaceType ;
+    skos:notation "I"@en ;
+    skos:prefLabel "INTRUSION (UNDIFF)"@en ;
+    skos:topConceptOf ref:StratigraphicSurfaceType ;
+.
+
+stratigraphicsurfacetype:L
+    a skos:Concept ;
+    rdfs:label "SILL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StratigraphicSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SILL"@en ;
+    skos:inScheme ref:StratigraphicSurfaceType ;
+    skos:notation "L"@en ;
+    skos:prefLabel "SILL"@en ;
+    skos:topConceptOf ref:StratigraphicSurfaceType ;
+.
+
+stratigraphicsurfacetype:M
+    a skos:Concept ;
+    rdfs:label "SEISMIC MARKER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StratigraphicSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SEISMIC MARKER"@en ;
+    skos:inScheme ref:StratigraphicSurfaceType ;
+    skos:notation "M"@en ;
+    skos:prefLabel "SEISMIC MARKER"@en ;
+    skos:topConceptOf ref:StratigraphicSurfaceType ;
+.
+
+stratigraphicsurfacetype:N
+    a skos:Concept ;
+    rdfs:label "NORMAL, CONFORMABLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StratigraphicSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NORMAL, CONFORMABLE"@en ;
+    skos:inScheme ref:StratigraphicSurfaceType ;
+    skos:notation "N"@en ;
+    skos:prefLabel "NORMAL, CONFORMABLE"@en ;
+    skos:topConceptOf ref:StratigraphicSurfaceType ;
+.
+
+stratigraphicsurfacetype:S
+    a skos:Concept ;
+    rdfs:label "SPUDDED INTO"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StratigraphicSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SPUDDED INTO"@en ;
+    skos:inScheme ref:StratigraphicSurfaceType ;
+    skos:notation "S"@en ;
+    skos:prefLabel "SPUDDED INTO"@en ;
+    skos:topConceptOf ref:StratigraphicSurfaceType ;
+.
+
+stratigraphicsurfacetype:T
+    a skos:Concept ;
+    rdfs:label "TERMINAL DEPTH"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StratigraphicSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TERMINAL DEPTH"@en ;
+    skos:inScheme ref:StratigraphicSurfaceType ;
+    skos:notation "T"@en ;
+    skos:prefLabel "TERMINAL DEPTH"@en ;
+    skos:topConceptOf ref:StratigraphicSurfaceType ;
+.
+
+stratigraphicsurfacetype:U
+    a skos:Concept ;
+    rdfs:label "UNCONFORMABLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StratigraphicSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNCONFORMABLE"@en ;
+    skos:inScheme ref:StratigraphicSurfaceType ;
+    skos:notation "U"@en ;
+    skos:prefLabel "UNCONFORMABLE"@en ;
+    skos:topConceptOf ref:StratigraphicSurfaceType ;
+.
+
+stratigraphicsurfacetype:W
+    a skos:Concept ;
+    rdfs:label "SEA BED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StratigraphicSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SEA BED"@en ;
+    skos:inScheme ref:StratigraphicSurfaceType ;
+    skos:notation "W"@en ;
+    skos:prefLabel "SEA BED"@en ;
+    skos:topConceptOf ref:StratigraphicSurfaceType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:StratigraphicSurfaceType
+    a skos:ConceptScheme ;
+    dcterms:created "2010-08-04"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/StratigraphicSurfaceType"^^xsd:anyURI ;
+    dcterms:modified "2010-08-04"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A dictionary of types of geological surfaces that can be recorded for use in the Stratigraphic Surfaces Database (SSD). E.g. Silicized Zone, Faulted, Terminal Depth, Dyke."@en ;
+    skos:hasTopConcept
+        stratigraphicsurfacetype:B ,
+        stratigraphicsurfacetype:D ,
+        stratigraphicsurfacetype:F ,
+        stratigraphicsurfacetype:I ,
+        stratigraphicsurfacetype:L ,
+        stratigraphicsurfacetype:M ,
+        stratigraphicsurfacetype:N ,
+        stratigraphicsurfacetype:S ,
+        stratigraphicsurfacetype:T ,
+        stratigraphicsurfacetype:U ,
+        stratigraphicsurfacetype:W ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SSD_SURFACE_TYPE)"@en ;
+    skos:prefLabel "Stratigraphic Surface Type"@en ;
+.

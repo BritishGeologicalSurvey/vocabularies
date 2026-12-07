@@ -1,0 +1,54 @@
+<http://data.bgs.ac.uk/ref/SeismicLineDataFormat> <http://purl.org/dc/terms/created> "2005-03-24"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/SeismicLineDataFormat> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/SeismicLineDataFormat> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/SeismicLineDataFormat"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/SeismicLineDataFormat> <http://purl.org/dc/terms/modified> "2005-03-24"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/SeismicLineDataFormat> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/D> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SeismicLineDataFormat"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/N> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SeismicLineDataFormat"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/S> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SeismicLineDataFormat"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/V> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SeismicLineDataFormat"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/D> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/N> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/S> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/V> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/SeismicLineDataFormat> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/D> <http://www.w3.org/2000/01/rdf-schema#label> "Digital Format"@en .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/N> <http://www.w3.org/2000/01/rdf-schema#label> "No Digital Data"@en .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/S> <http://www.w3.org/2000/01/rdf-schema#label> "Scanned"@en .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/V> <http://www.w3.org/2000/01/rdf-schema#label> "Scanned and Vectorised"@en .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/D> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/N> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/S> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/V> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/SeismicLineDataFormat> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/D> <http://www.w3.org/2004/02/skos/core#definition> "RECEIVED IN DIGITAL FORMAT"@en .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/N> <http://www.w3.org/2004/02/skos/core#definition> "NO DIGITAL DATA"@en .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/S> <http://www.w3.org/2004/02/skos/core#definition> "SCANNED"@en .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/V> <http://www.w3.org/2004/02/skos/core#definition> "SCANNED AND VECTORISED"@en .
+<http://data.bgs.ac.uk/ref/SeismicLineDataFormat> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary which identifies whether digital data are available and if seismic data were received in digital format or if it was scanned or vectorised."@en .
+<http://data.bgs.ac.uk/ref/SeismicLineDataFormat> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SeismicLineDataFormat/D> .
+<http://data.bgs.ac.uk/ref/SeismicLineDataFormat> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SeismicLineDataFormat/N> .
+<http://data.bgs.ac.uk/ref/SeismicLineDataFormat> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SeismicLineDataFormat/S> .
+<http://data.bgs.ac.uk/ref/SeismicLineDataFormat> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SeismicLineDataFormat/V> .
+<http://data.bgs.ac.uk/ref/SeismicLineDataFormat> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_SLI_DATA_FRMT)"@en .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/D> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SeismicLineDataFormat> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/N> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SeismicLineDataFormat> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/S> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SeismicLineDataFormat> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/V> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SeismicLineDataFormat> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/D> <http://www.w3.org/2004/02/skos/core#notation> "D"@en .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/N> <http://www.w3.org/2004/02/skos/core#notation> "N"@en .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/S> <http://www.w3.org/2004/02/skos/core#notation> "S"@en .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/V> <http://www.w3.org/2004/02/skos/core#notation> "V"@en .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/D> <http://www.w3.org/2004/02/skos/core#prefLabel> "Digital Format"@en .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/N> <http://www.w3.org/2004/02/skos/core#prefLabel> "No Digital Data"@en .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/S> <http://www.w3.org/2004/02/skos/core#prefLabel> "Scanned"@en .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/V> <http://www.w3.org/2004/02/skos/core#prefLabel> "Scanned and Vectorised"@en .
+<http://data.bgs.ac.uk/ref/SeismicLineDataFormat> <http://www.w3.org/2004/02/skos/core#prefLabel> "Seismic Line Data Format"@en .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/D> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SeismicLineDataFormat> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/N> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SeismicLineDataFormat> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/S> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SeismicLineDataFormat> .
+<http://data.bgs.ac.uk/id/SeismicLineDataFormat/V> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SeismicLineDataFormat> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

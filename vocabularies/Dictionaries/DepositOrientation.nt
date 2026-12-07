@@ -1,0 +1,44 @@
+<http://data.bgs.ac.uk/ref/DepositOrientation> <http://purl.org/dc/terms/created> "1993-02-22"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/DepositOrientation> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/DepositOrientation> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/DepositOrientation"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/DepositOrientation> <http://purl.org/dc/terms/modified> "2005-08-11"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/DepositOrientation> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/DepositOrientation/N> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/DepositOrientation"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/DepositOrientation/NK> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/DepositOrientation"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/DepositOrientation/O> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/DepositOrientation"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/DepositOrientation/N> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/DepositOrientation/NK> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/DepositOrientation/O> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/DepositOrientation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/DepositOrientation/N> <http://www.w3.org/2000/01/rdf-schema#label> "RIGHT WAY UP"@en .
+<http://data.bgs.ac.uk/id/DepositOrientation/NK> <http://www.w3.org/2000/01/rdf-schema#label> "WAY UP NOT KNOWN"@en .
+<http://data.bgs.ac.uk/id/DepositOrientation/O> <http://www.w3.org/2000/01/rdf-schema#label> "OVERTURNED"@en .
+<http://data.bgs.ac.uk/id/DepositOrientation/N> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/DepositOrientation/NK> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/DepositOrientation/O> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/DepositOrientation> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/DepositOrientation/N> <http://www.w3.org/2004/02/skos/core#definition> "STRATA IN NORMAL ORDER OF SUPERPOSITION (RIGHT WAY UP)"@en .
+<http://data.bgs.ac.uk/id/DepositOrientation/NK> <http://www.w3.org/2004/02/skos/core#definition> "WAY UP NOT KNOWN"@en .
+<http://data.bgs.ac.uk/id/DepositOrientation/O> <http://www.w3.org/2004/02/skos/core#definition> "STRATA OVERTURNED (WRONG WAY UP)"@en .
+<http://data.bgs.ac.uk/ref/DepositOrientation> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary describing inferred direction of superposition of stratiform deposits, eg. overturned."@en .
+<http://data.bgs.ac.uk/ref/DepositOrientation> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/DepositOrientation/N> .
+<http://data.bgs.ac.uk/ref/DepositOrientation> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/DepositOrientation/NK> .
+<http://data.bgs.ac.uk/ref/DepositOrientation> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/DepositOrientation/O> .
+<http://data.bgs.ac.uk/ref/DepositOrientation> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_WAYUP)"@en .
+<http://data.bgs.ac.uk/id/DepositOrientation/N> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/DepositOrientation> .
+<http://data.bgs.ac.uk/id/DepositOrientation/NK> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/DepositOrientation> .
+<http://data.bgs.ac.uk/id/DepositOrientation/O> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/DepositOrientation> .
+<http://data.bgs.ac.uk/id/DepositOrientation/N> <http://www.w3.org/2004/02/skos/core#notation> "N"@en .
+<http://data.bgs.ac.uk/id/DepositOrientation/NK> <http://www.w3.org/2004/02/skos/core#notation> "NK"@en .
+<http://data.bgs.ac.uk/id/DepositOrientation/O> <http://www.w3.org/2004/02/skos/core#notation> "O"@en .
+<http://data.bgs.ac.uk/id/DepositOrientation/N> <http://www.w3.org/2004/02/skos/core#prefLabel> "RIGHT WAY UP"@en .
+<http://data.bgs.ac.uk/id/DepositOrientation/NK> <http://www.w3.org/2004/02/skos/core#prefLabel> "WAY UP NOT KNOWN"@en .
+<http://data.bgs.ac.uk/id/DepositOrientation/O> <http://www.w3.org/2004/02/skos/core#prefLabel> "OVERTURNED"@en .
+<http://data.bgs.ac.uk/ref/DepositOrientation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Deposit Orientation"@en .
+<http://data.bgs.ac.uk/id/DepositOrientation/N> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/DepositOrientation> .
+<http://data.bgs.ac.uk/id/DepositOrientation/NK> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/DepositOrientation> .
+<http://data.bgs.ac.uk/id/DepositOrientation/O> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/DepositOrientation> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

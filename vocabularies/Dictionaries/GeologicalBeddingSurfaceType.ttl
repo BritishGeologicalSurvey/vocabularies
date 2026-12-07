@@ -1,0 +1,93 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geologicalbeddingsurfacetype: <http://data.bgs.ac.uk/id/GeologicalBeddingSurfaceType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geologicalbeddingsurfacetype:B
+    a skos:Concept ;
+    rdfs:label "BEDDING SURFACE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalBeddingSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BEDDING SURFACE"@en ;
+    skos:inScheme ref:GeologicalBeddingSurfaceType ;
+    skos:notation "B"@en ;
+    skos:prefLabel "BEDDING SURFACE"@en ;
+    skos:topConceptOf ref:GeologicalBeddingSurfaceType ;
+.
+
+geologicalbeddingsurfacetype:CB
+    a skos:Concept ;
+    rdfs:label "CROSS-BEDDING SURFACE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalBeddingSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CROSS-BEDDING SURFACE"@en ;
+    skos:inScheme ref:GeologicalBeddingSurfaceType ;
+    skos:notation "CB"@en ;
+    skos:prefLabel "CROSS-BEDDING SURFACE"@en ;
+    skos:topConceptOf ref:GeologicalBeddingSurfaceType ;
+.
+
+geologicalbeddingsurfacetype:CBA
+    a skos:Concept ;
+    rdfs:label "ANTIDUNE BEDDING SURFACE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalBeddingSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition " ANTIDUNE BEDDING SURFACE"@en ;
+    skos:inScheme ref:GeologicalBeddingSurfaceType ;
+    skos:notation "CBA"@en ;
+    skos:prefLabel "ANTIDUNE BEDDING SURFACE"@en ;
+    skos:topConceptOf ref:GeologicalBeddingSurfaceType ;
+.
+
+geologicalbeddingsurfacetype:CBL
+    a skos:Concept ;
+    rdfs:label "LATERAL ACCRETION BEDDING SURFACE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalBeddingSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition " LATERAL ACCRETION BEDDING SURFACE"@en ;
+    skos:inScheme ref:GeologicalBeddingSurfaceType ;
+    skos:notation "CBL"@en ;
+    skos:prefLabel "LATERAL ACCRETION BEDDING SURFACE"@en ;
+    skos:topConceptOf ref:GeologicalBeddingSurfaceType ;
+.
+
+geologicalbeddingsurfacetype:GP
+    a skos:Concept ;
+    rdfs:label "GEOPETAL INFILL SURFACE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalBeddingSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition " GEOPETAL INFILL SURFACE"@en ;
+    skos:inScheme ref:GeologicalBeddingSurfaceType ;
+    skos:notation "GP"@en ;
+    skos:prefLabel "GEOPETAL INFILL SURFACE"@en ;
+    skos:topConceptOf ref:GeologicalBeddingSurfaceType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeologicalBeddingSurfaceType
+    a skos:ConceptScheme ;
+    dcterms:created "2004-11-16"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeologicalBeddingSurfaceType"^^xsd:anyURI ;
+    dcterms:modified "2004-11-16"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table to describe the type of primary sedimentary bedding where dip and dip azimuth are measured at a single point as part of geological survey. The type recorded will enable selection for display on a map, plotting on a stereonet or symbolisation on a map, as in the BGS digital geological mapping system."@en ;
+    skos:hasTopConcept
+        geologicalbeddingsurfacetype:B ,
+        geologicalbeddingsurfacetype:CB ,
+        geologicalbeddingsurfacetype:CBA ,
+        geologicalbeddingsurfacetype:CBL ,
+        geologicalbeddingsurfacetype:GP ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_BEDDING_TYPE)"@en ;
+    skos:prefLabel "Geological Bedding Surface Type"@en ;
+.

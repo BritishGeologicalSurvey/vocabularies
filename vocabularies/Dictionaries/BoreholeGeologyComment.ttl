@@ -1,0 +1,197 @@
+PREFIX boreholegeologycomment: <http://data.bgs.ac.uk/id/BoreholeGeologyComment/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+boreholegeologycomment:1
+    a skos:Concept ;
+    rdfs:label "Poor core recovery"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyComment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Poor core recovery"@en ;
+    skos:inScheme ref:BoreholeGeologyComment ;
+    skos:notation "1"@en ;
+    skos:prefLabel "Poor core recovery"@en ;
+    skos:topConceptOf ref:BoreholeGeologyComment ;
+.
+
+boreholegeologycomment:10
+    a skos:Concept ;
+    rdfs:label "Fault zone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyComment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fault zone"@en ;
+    skos:inScheme ref:BoreholeGeologyComment ;
+    skos:notation "10"@en ;
+    skos:prefLabel "Fault zone"@en ;
+    skos:topConceptOf ref:BoreholeGeologyComment ;
+.
+
+boreholegeologycomment:11
+    a skos:Concept ;
+    rdfs:label "Boundary based on geophysical interpretation"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyComment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Boundary based on geophysical interpretation"@en ;
+    skos:inScheme ref:BoreholeGeologyComment ;
+    skos:notation "11"@en ;
+    skos:prefLabel "Boundary based on geophysical interpretation"@en ;
+    skos:topConceptOf ref:BoreholeGeologyComment ;
+.
+
+boreholegeologycomment:12
+    a skos:Concept ;
+    rdfs:label "Interpretation of colloquial drillers term; e.g. CLUNCH"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyComment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Interpretation of colloquial drillers term; e.g. CLUNCH"@en ;
+    skos:inScheme ref:BoreholeGeologyComment ;
+    skos:notation "12"@en ;
+    skos:prefLabel "Interpretation of colloquial drillers term; e.g. CLUNCH"@en ;
+    skos:topConceptOf ref:BoreholeGeologyComment ;
+.
+
+boreholegeologycomment:13
+    a skos:Concept ;
+    rdfs:label "Open hole drilling; data from electric log"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyComment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Open hole drilling; data from electric log"@en ;
+    skos:inScheme ref:BoreholeGeologyComment ;
+    skos:notation "13"@en ;
+    skos:prefLabel "Open hole drilling; data from electric log"@en ;
+    skos:topConceptOf ref:BoreholeGeologyComment ;
+.
+
+boreholegeologycomment:2
+    a skos:Concept ;
+    rdfs:label "Highly fractured core"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyComment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Highly fractured core"@en ;
+    skos:inScheme ref:BoreholeGeologyComment ;
+    skos:notation "2"@en ;
+    skos:prefLabel "Highly fractured core"@en ;
+    skos:topConceptOf ref:BoreholeGeologyComment ;
+.
+
+boreholegeologycomment:3
+    a skos:Concept ;
+    rdfs:label "Hand specimen collected"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyComment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Hand specimen collected"@en ;
+    skos:inScheme ref:BoreholeGeologyComment ;
+    skos:notation "3"@en ;
+    skos:prefLabel "Hand specimen collected"@en ;
+    skos:topConceptOf ref:BoreholeGeologyComment ;
+.
+
+boreholegeologycomment:4
+    a skos:Concept ;
+    rdfs:label "Fossil collected"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyComment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fossil collected"@en ;
+    skos:inScheme ref:BoreholeGeologyComment ;
+    skos:notation "4"@en ;
+    skos:prefLabel "Fossil collected"@en ;
+    skos:topConceptOf ref:BoreholeGeologyComment ;
+.
+
+boreholegeologycomment:5
+    a skos:Concept ;
+    rdfs:label "Obstruction terminated borehole"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyComment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Obstruction terminated borehole"@en ;
+    skos:inScheme ref:BoreholeGeologyComment ;
+    skos:notation "5"@en ;
+    skos:prefLabel "Obstruction terminated borehole"@en ;
+    skos:topConceptOf ref:BoreholeGeologyComment ;
+.
+
+boreholegeologycomment:6
+    a skos:Concept ;
+    rdfs:label "Borehole diverted"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyComment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Borehole diverted"@en ;
+    skos:inScheme ref:BoreholeGeologyComment ;
+    skos:notation "6"@en ;
+    skos:prefLabel "Borehole diverted"@en ;
+    skos:topConceptOf ref:BoreholeGeologyComment ;
+.
+
+boreholegeologycomment:7
+    a skos:Concept ;
+    rdfs:label "Caved material in borehole"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyComment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Caved material in borehole"@en ;
+    skos:inScheme ref:BoreholeGeologyComment ;
+    skos:notation "7"@en ;
+    skos:prefLabel "Caved material in borehole"@en ;
+    skos:topConceptOf ref:BoreholeGeologyComment ;
+.
+
+boreholegeologycomment:8
+    a skos:Concept ;
+    rdfs:label "Loss of drilling fluid"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyComment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Loss of drilling fluid"@en ;
+    skos:inScheme ref:BoreholeGeologyComment ;
+    skos:notation "8"@en ;
+    skos:prefLabel "Loss of drilling fluid"@en ;
+    skos:topConceptOf ref:BoreholeGeologyComment ;
+.
+
+boreholegeologycomment:9
+    a skos:Concept ;
+    rdfs:label "End of cased section"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyComment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "End of cased section"@en ;
+    skos:inScheme ref:BoreholeGeologyComment ;
+    skos:notation "9"@en ;
+    skos:prefLabel "End of cased section"@en ;
+    skos:topConceptOf ref:BoreholeGeologyComment ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:BoreholeGeologyComment
+    a skos:ConceptScheme ;
+    dcterms:created "1999-11-22"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/BoreholeGeologyComment"^^xsd:anyURI ;
+    dcterms:modified "2001-05-03"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A dictionary table within the BOREHOLE GEOLOGY database that holds the approved comments for attaching to logs in BOREHOLE_GEOLOGY table."@en ;
+    skos:hasTopConcept
+        boreholegeologycomment:1 ,
+        boreholegeologycomment:10 ,
+        boreholegeologycomment:11 ,
+        boreholegeologycomment:12 ,
+        boreholegeologycomment:13 ,
+        boreholegeologycomment:2 ,
+        boreholegeologycomment:3 ,
+        boreholegeologycomment:4 ,
+        boreholegeologycomment:5 ,
+        boreholegeologycomment:6 ,
+        boreholegeologycomment:7 ,
+        boreholegeologycomment:8 ,
+        boreholegeologycomment:9 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table BH_GEOLOGY_COMMENT)"@en ;
+    skos:prefLabel "Borehole Geology Comment"@en ;
+.

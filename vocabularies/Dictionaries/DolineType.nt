@@ -1,0 +1,54 @@
+<http://data.bgs.ac.uk/ref/DolineType> <http://purl.org/dc/terms/created> "2004-06-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/DolineType> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/DolineType> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/DolineType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/DolineType> <http://purl.org/dc/terms/modified> "2004-06-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/DolineType> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/DolineType/COLAPS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/DolineType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/DolineType/COMPND> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/DolineType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/DolineType/SOLUTN> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/DolineType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/DolineType/SUFFOS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/DolineType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/DolineType/COLAPS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/DolineType/COMPND> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/DolineType/SOLUTN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/DolineType/SUFFOS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/DolineType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/DolineType/COLAPS> <http://www.w3.org/2000/01/rdf-schema#label> "COLLAPSE"@en .
+<http://data.bgs.ac.uk/id/DolineType/COMPND> <http://www.w3.org/2000/01/rdf-schema#label> "COMPOUND"@en .
+<http://data.bgs.ac.uk/id/DolineType/SOLUTN> <http://www.w3.org/2000/01/rdf-schema#label> "SOLUTION"@en .
+<http://data.bgs.ac.uk/id/DolineType/SUFFOS> <http://www.w3.org/2000/01/rdf-schema#label> "SUFFOSION"@en .
+<http://data.bgs.ac.uk/id/DolineType/COLAPS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/DolineType/COMPND> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/DolineType/SOLUTN> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/DolineType/SUFFOS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/DolineType> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/DolineType/COLAPS> <http://www.w3.org/2004/02/skos/core#definition> "Collapse"@en .
+<http://data.bgs.ac.uk/id/DolineType/COMPND> <http://www.w3.org/2004/02/skos/core#definition> "Compound"@en .
+<http://data.bgs.ac.uk/id/DolineType/SOLUTN> <http://www.w3.org/2004/02/skos/core#definition> "Solution"@en .
+<http://data.bgs.ac.uk/id/DolineType/SUFFOS> <http://www.w3.org/2004/02/skos/core#definition> "Suffosion"@en .
+<http://data.bgs.ac.uk/ref/DolineType> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary table which defines the terms for describing the type of doline and how it was formed."@en .
+<http://data.bgs.ac.uk/ref/DolineType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/DolineType/COLAPS> .
+<http://data.bgs.ac.uk/ref/DolineType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/DolineType/COMPND> .
+<http://data.bgs.ac.uk/ref/DolineType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/DolineType/SOLUTN> .
+<http://data.bgs.ac.uk/ref/DolineType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/DolineType/SUFFOS> .
+<http://data.bgs.ac.uk/ref/DolineType> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_DOLINE_TYPE)"@en .
+<http://data.bgs.ac.uk/id/DolineType/COLAPS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/DolineType> .
+<http://data.bgs.ac.uk/id/DolineType/COMPND> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/DolineType> .
+<http://data.bgs.ac.uk/id/DolineType/SOLUTN> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/DolineType> .
+<http://data.bgs.ac.uk/id/DolineType/SUFFOS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/DolineType> .
+<http://data.bgs.ac.uk/id/DolineType/COLAPS> <http://www.w3.org/2004/02/skos/core#notation> "COLAPS"@en .
+<http://data.bgs.ac.uk/id/DolineType/COMPND> <http://www.w3.org/2004/02/skos/core#notation> "COMPND"@en .
+<http://data.bgs.ac.uk/id/DolineType/SOLUTN> <http://www.w3.org/2004/02/skos/core#notation> "SOLUTN"@en .
+<http://data.bgs.ac.uk/id/DolineType/SUFFOS> <http://www.w3.org/2004/02/skos/core#notation> "SUFFOS"@en .
+<http://data.bgs.ac.uk/id/DolineType/COLAPS> <http://www.w3.org/2004/02/skos/core#prefLabel> "COLLAPSE"@en .
+<http://data.bgs.ac.uk/id/DolineType/COMPND> <http://www.w3.org/2004/02/skos/core#prefLabel> "COMPOUND"@en .
+<http://data.bgs.ac.uk/id/DolineType/SOLUTN> <http://www.w3.org/2004/02/skos/core#prefLabel> "SOLUTION"@en .
+<http://data.bgs.ac.uk/id/DolineType/SUFFOS> <http://www.w3.org/2004/02/skos/core#prefLabel> "SUFFOSION"@en .
+<http://data.bgs.ac.uk/ref/DolineType> <http://www.w3.org/2004/02/skos/core#prefLabel> "Doline Type"@en .
+<http://data.bgs.ac.uk/id/DolineType/COLAPS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/DolineType> .
+<http://data.bgs.ac.uk/id/DolineType/COMPND> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/DolineType> .
+<http://data.bgs.ac.uk/id/DolineType/SOLUTN> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/DolineType> .
+<http://data.bgs.ac.uk/id/DolineType/SUFFOS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/DolineType> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

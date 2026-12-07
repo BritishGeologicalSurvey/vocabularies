@@ -1,0 +1,64 @@
+<http://data.bgs.ac.uk/ref/Priority> <http://purl.org/dc/terms/created> "2002-11-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/Priority> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/Priority> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/Priority"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/Priority> <http://purl.org/dc/terms/modified> "2004-06-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/Priority> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/Priority/HI> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Priority"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Priority/LOW> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Priority"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Priority/MED> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Priority"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Priority/VHI> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Priority"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Priority/VLO> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Priority"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Priority/HI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/Priority/LOW> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/Priority/MED> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/Priority/VHI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/Priority/VLO> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/Priority> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/Priority/HI> <http://www.w3.org/2000/01/rdf-schema#label> "2"@en .
+<http://data.bgs.ac.uk/id/Priority/LOW> <http://www.w3.org/2000/01/rdf-schema#label> "4"@en .
+<http://data.bgs.ac.uk/id/Priority/MED> <http://www.w3.org/2000/01/rdf-schema#label> "3"@en .
+<http://data.bgs.ac.uk/id/Priority/VHI> <http://www.w3.org/2000/01/rdf-schema#label> "1"@en .
+<http://data.bgs.ac.uk/id/Priority/VLO> <http://www.w3.org/2000/01/rdf-schema#label> "5"@en .
+<http://data.bgs.ac.uk/id/Priority/HI> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Priority/LOW> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Priority/MED> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Priority/VHI> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Priority/VLO> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/Priority> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Priority/HI> <http://www.w3.org/2004/02/skos/core#definition> "High - fix ASAP"@en .
+<http://data.bgs.ac.uk/id/Priority/LOW> <http://www.w3.org/2004/02/skos/core#definition> "Low - fix within a week"@en .
+<http://data.bgs.ac.uk/id/Priority/MED> <http://www.w3.org/2004/02/skos/core#definition> "Medium - fix within two days"@en .
+<http://data.bgs.ac.uk/id/Priority/VHI> <http://www.w3.org/2004/02/skos/core#definition> "Very high - urgent, fix now"@en .
+<http://data.bgs.ac.uk/id/Priority/VLO> <http://www.w3.org/2004/02/skos/core#definition> "Very low - fix when possible"@en .
+<http://data.bgs.ac.uk/ref/Priority> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary table containing valid priorities for the software error reporting system (from very high to very low)."@en .
+<http://data.bgs.ac.uk/ref/Priority> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Priority/HI> .
+<http://data.bgs.ac.uk/ref/Priority> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Priority/LOW> .
+<http://data.bgs.ac.uk/ref/Priority> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Priority/MED> .
+<http://data.bgs.ac.uk/ref/Priority> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Priority/VHI> .
+<http://data.bgs.ac.uk/ref/Priority> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Priority/VLO> .
+<http://data.bgs.ac.uk/ref/Priority> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_PRIORITY)"@en .
+<http://data.bgs.ac.uk/id/Priority/HI> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Priority> .
+<http://data.bgs.ac.uk/id/Priority/LOW> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Priority> .
+<http://data.bgs.ac.uk/id/Priority/MED> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Priority> .
+<http://data.bgs.ac.uk/id/Priority/VHI> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Priority> .
+<http://data.bgs.ac.uk/id/Priority/VLO> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Priority> .
+<http://data.bgs.ac.uk/id/Priority/HI> <http://www.w3.org/2004/02/skos/core#notation> "HI"@en .
+<http://data.bgs.ac.uk/id/Priority/LOW> <http://www.w3.org/2004/02/skos/core#notation> "LOW"@en .
+<http://data.bgs.ac.uk/id/Priority/MED> <http://www.w3.org/2004/02/skos/core#notation> "MED"@en .
+<http://data.bgs.ac.uk/id/Priority/VHI> <http://www.w3.org/2004/02/skos/core#notation> "VHI"@en .
+<http://data.bgs.ac.uk/id/Priority/VLO> <http://www.w3.org/2004/02/skos/core#notation> "VLO"@en .
+<http://data.bgs.ac.uk/id/Priority/HI> <http://www.w3.org/2004/02/skos/core#prefLabel> "2"@en .
+<http://data.bgs.ac.uk/id/Priority/LOW> <http://www.w3.org/2004/02/skos/core#prefLabel> "4"@en .
+<http://data.bgs.ac.uk/id/Priority/MED> <http://www.w3.org/2004/02/skos/core#prefLabel> "3"@en .
+<http://data.bgs.ac.uk/id/Priority/VHI> <http://www.w3.org/2004/02/skos/core#prefLabel> "1"@en .
+<http://data.bgs.ac.uk/id/Priority/VLO> <http://www.w3.org/2004/02/skos/core#prefLabel> "5"@en .
+<http://data.bgs.ac.uk/ref/Priority> <http://www.w3.org/2004/02/skos/core#prefLabel> "Priority"@en .
+<http://data.bgs.ac.uk/id/Priority/HI> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Priority> .
+<http://data.bgs.ac.uk/id/Priority/LOW> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Priority> .
+<http://data.bgs.ac.uk/id/Priority/MED> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Priority> .
+<http://data.bgs.ac.uk/id/Priority/VHI> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Priority> .
+<http://data.bgs.ac.uk/id/Priority/VLO> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Priority> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

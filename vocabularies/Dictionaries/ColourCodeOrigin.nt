@@ -1,0 +1,34 @@
+<http://data.bgs.ac.uk/ref/ColourCodeOrigin> <http://purl.org/dc/terms/created> "2006-03-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/ColourCodeOrigin> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/ColourCodeOrigin> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/ColourCodeOrigin"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/ColourCodeOrigin> <http://purl.org/dc/terms/modified> "2022-06-23"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/ColourCodeOrigin> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/M> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/ColourCodeOrigin"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/U> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/ColourCodeOrigin"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/U> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/ColourCodeOrigin> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/M> <http://www.w3.org/2000/01/rdf-schema#label> "Munsell colour code"@en .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/U> <http://www.w3.org/2000/01/rdf-schema#label> "User-defined colour code"@en .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/M> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/U> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/ColourCodeOrigin> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/experimental> .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/M> <http://www.w3.org/2004/02/skos/core#definition> "Munsell colour code"@en .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/U> <http://www.w3.org/2004/02/skos/core#definition> "User-defined colour code"@en .
+<http://data.bgs.ac.uk/ref/ColourCodeOrigin> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary of the colour systems used for the columns COLOUR1 and COLOUR2 in LOIS_BOREHOLE_LITHOLOGYV2 . The column is referenced by and used to constrain COL_ORIGIN column in LOIS_BOREHOLE_LITHOLOGY_V2"@en .
+<http://data.bgs.ac.uk/ref/ColourCodeOrigin> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/ColourCodeOrigin/M> .
+<http://data.bgs.ac.uk/ref/ColourCodeOrigin> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/ColourCodeOrigin/U> .
+<http://data.bgs.ac.uk/ref/ColourCodeOrigin> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_COL_ORIG)"@en .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/M> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/ColourCodeOrigin> .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/U> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/ColourCodeOrigin> .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/M> <http://www.w3.org/2004/02/skos/core#notation> "M"@en .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/U> <http://www.w3.org/2004/02/skos/core#notation> "U"@en .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/M> <http://www.w3.org/2004/02/skos/core#prefLabel> "Munsell colour code"@en .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/U> <http://www.w3.org/2004/02/skos/core#prefLabel> "User-defined colour code"@en .
+<http://data.bgs.ac.uk/ref/ColourCodeOrigin> <http://www.w3.org/2004/02/skos/core#prefLabel> "Colour Code Origin"@en .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/M> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/ColourCodeOrigin> .
+<http://data.bgs.ac.uk/id/ColourCodeOrigin/U> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/ColourCodeOrigin> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

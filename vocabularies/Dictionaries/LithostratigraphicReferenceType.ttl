@@ -1,0 +1,54 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX lithostratigraphicreferencetype: <http://data.bgs.ac.uk/id/LithostratigraphicReferenceType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+lithostratigraphicreferencetype:A
+    a skos:Concept ;
+    rdfs:label "ADDITIONAL REFERENCE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicReferenceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ADDITIONAL REFERENCE"@en ;
+    skos:inScheme ref:LithostratigraphicReferenceType ;
+    skos:notation "A"@en ;
+    skos:prefLabel "ADDITIONAL REFERENCE"@en ;
+    skos:topConceptOf ref:LithostratigraphicReferenceType ;
+.
+
+lithostratigraphicreferencetype:P
+    a skos:Concept ;
+    rdfs:label "PRINCIPAL REFERENCE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicReferenceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PRINCIPAL REFERENCE"@en ;
+    skos:inScheme ref:LithostratigraphicReferenceType ;
+    skos:notation "P"@en ;
+    skos:prefLabel "PRINCIPAL REFERENCE"@en ;
+    skos:topConceptOf ref:LithostratigraphicReferenceType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LithostratigraphicReferenceType
+    a skos:ConceptScheme ;
+    dcterms:created "1992-11-12"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LithostratigraphicReferenceType"^^xsd:anyURI ;
+    dcterms:modified "1992-11-12"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table containing descriptions of reference types and their codes."@en ;
+    skos:hasTopConcept
+        lithostratigraphicreferencetype:A ,
+        lithostratigraphicreferencetype:P ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_REFERENCE_TYPE)"@en ;
+    skos:prefLabel "Lithostratigraphic Reference Type"@en ;
+.

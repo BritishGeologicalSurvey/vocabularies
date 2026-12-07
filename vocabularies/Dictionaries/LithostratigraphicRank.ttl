@@ -1,0 +1,1068 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX lithostratigraphicrank: <http://data.bgs.ac.uk/id/LithostratigraphicRank/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+lithostratigraphicrank:AF
+    a skos:Concept ;
+    rdfs:label "ALLOFORMATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ALLOFORMATION"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "AF"@en ;
+    skos:prefLabel "ALLOFORMATION"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:AG
+    a skos:Concept ;
+    rdfs:label "ALLOGROUP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ALLOGROUP"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "AG"@en ;
+    skos:prefLabel "ALLOGROUP"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:AM
+    a skos:Concept ;
+    rdfs:label "ALLOMEMBER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ALLOMEMBER"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "AM"@en ;
+    skos:prefLabel "ALLOMEMBER"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:AS
+    a skos:Concept ;
+    rdfs:label "ASSEMBLAGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ASSEMBLAGE"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "AS"@en ;
+    skos:prefLabel "ASSEMBLAGE"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:B
+    a skos:Concept ;
+    rdfs:label "BED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BED"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "B"@en ;
+    skos:prefLabel "BED"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:BK
+    a skos:Concept ;
+    rdfs:label "BLOCK"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BLOCK"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "BK"@en ;
+    skos:prefLabel "BLOCK"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:C
+    a skos:Concept ;
+    rdfs:label "COMPLEX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COMPLEX"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "C"@en ;
+    skos:prefLabel "COMPLEX"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:CC
+    a skos:Concept ;
+    rdfs:label "CENTRAL COMPLEX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CENTRAL COMPLEX"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "CC"@en ;
+    skos:prefLabel "CENTRAL COMPLEX"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:CE
+    a skos:Concept ;
+    rdfs:label "CENTRE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CENTRE"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "CE"@en ;
+    skos:prefLabel "CENTRE"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:CL
+    a skos:Concept ;
+    rdfs:label "CLASS [ARTIFICIAL]"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CLASS [ARTIFICIAL]"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "CL"@en ;
+    skos:prefLabel "CLASS [ARTIFICIAL]"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:CM
+    a skos:Concept ;
+    rdfs:label "CONE-SHEET-SWARM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CONE-SHEET-SWARM"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "CM"@en ;
+    skos:prefLabel "CONE-SHEET-SWARM"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:CS
+    a skos:Concept ;
+    rdfs:label "CLUSTER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CLUSTER"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "CS"@en ;
+    skos:prefLabel "CLUSTER"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:CT
+    a skos:Concept ;
+    rdfs:label "CONE-SHEET"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CONE-SHEET"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "CT"@en ;
+    skos:prefLabel "CONE-SHEET"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:DM
+    a skos:Concept ;
+    rdfs:label "DYKE-SWARM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DYKE-SWARM"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "DM"@en ;
+    skos:prefLabel "DYKE-SWARM"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:DY
+    a skos:Concept ;
+    rdfs:label "DYKE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DYKE"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "DY"@en ;
+    skos:prefLabel "DYKE"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:EE
+    a skos:Concept ;
+    rdfs:label "DIATREME"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DIATREME"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "EE"@en ;
+    skos:prefLabel "DIATREME"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:EM
+    a skos:Concept ;
+    rdfs:label "DIATREME-SWARM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DIATREME-SWARM"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "EM"@en ;
+    skos:prefLabel "DIATREME-SWARM"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:ES
+    a skos:Concept ;
+    rdfs:label "SUCCESSION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUCCESSION"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "ES"@en ;
+    skos:prefLabel "SUCCESSION"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:F
+    a skos:Concept ;
+    rdfs:label "FORMATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FORMATION"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "F"@en ;
+    skos:prefLabel "FORMATION"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:FL
+    a skos:Concept ;
+    rdfs:label "FLOW"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FLOW"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "FL"@en ;
+    skos:prefLabel "FLOW"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:G
+    a skos:Concept ;
+    rdfs:label "GROUP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GROUP"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "G"@en ;
+    skos:prefLabel "GROUP"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:HC
+    a skos:Concept ;
+    rdfs:label "SHEET-COMPLEX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SHEET-COMPLEX"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "HC"@en ;
+    skos:prefLabel "SHEET-COMPLEX"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:HM
+    a skos:Concept ;
+    rdfs:label "SHEET-SWARM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SHEET-SWARM"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "HM"@en ;
+    skos:prefLabel "SHEET-SWARM"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:I
+    a skos:Concept ;
+    rdfs:label "INTRUSION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INTRUSION"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "I"@en ;
+    skos:prefLabel "INTRUSION"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:IC
+    a skos:Concept ;
+    rdfs:label "INTRUSIVE-COMPLEX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INTRUSIVE-COMPLEX"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "IC"@en ;
+    skos:prefLabel "INTRUSIVE-COMPLEX"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:IN
+    a skos:Concept ;
+    rdfs:label "INTRUSION-SWARM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INTRUSION-SWARM"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "IN"@en ;
+    skos:prefLabel "INTRUSION-SWARM"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:LA
+    a skos:Concept ;
+    rdfs:label "LACCOLITH"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LACCOLITH"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "LA"@en ;
+    skos:prefLabel "LACCOLITH"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:LD
+    a skos:Concept ;
+    rdfs:label "LITHODEME"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LITHODEME"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "LD"@en ;
+    skos:prefLabel "LITHODEME"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:LM
+    a skos:Concept ;
+    rdfs:label "LACCOLITH-SWARM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LACCOLITH-SWARM"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "LM"@en ;
+    skos:prefLabel "LACCOLITH-SWARM"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:LN
+    a skos:Concept ;
+    rdfs:label "LENS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LENS"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "LN"@en ;
+    skos:prefLabel "LENS"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:LP
+    a skos:Concept ;
+    rdfs:label "LOPOLITH"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LOPOLITH"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "LP"@en ;
+    skos:prefLabel "LOPOLITH"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:LU
+    a skos:Concept ;
+    rdfs:label "LITHO-MORPHO-GENETIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LITHO-MORPHO-GENETIC"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "LU"@en ;
+    skos:prefLabel "LITHO-MORPHO-GENETIC"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:LY
+    a skos:Concept ;
+    rdfs:label "LAYER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LAYER"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "LY"@en ;
+    skos:prefLabel "LAYER"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:M
+    a skos:Concept ;
+    rdfs:label "MEMBER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MEMBER"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "M"@en ;
+    skos:prefLabel "MEMBER"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:MS
+    a skos:Concept ;
+    rdfs:label "MASS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MASS"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "MS"@en ;
+    skos:prefLabel "MASS"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:NK
+    a skos:Concept ;
+    rdfs:label "NECK"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NECK"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "NK"@en ;
+    skos:prefLabel "NECK"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:NM
+    a skos:Concept ;
+    rdfs:label "NECK-SWARM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NECK-SWARM"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "NM"@en ;
+    skos:prefLabel "NECK-SWARM"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:OC
+    a skos:Concept ;
+    rdfs:label "OPHIOLITE-COMPLEX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "OPHIOLITE-COMPLEX"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "OC"@en ;
+    skos:prefLabel "OPHIOLITE-COMPLEX"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:P
+    a skos:Concept ;
+    rdfs:label "PLUTON"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PLUTON"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "P"@en ;
+    skos:prefLabel "PLUTON"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:PG
+    a skos:Concept ;
+    rdfs:label "PLUG"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PLUG"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "PG"@en ;
+    skos:prefLabel "PLUG"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:PK
+    a skos:Concept ;
+    rdfs:label "PACKAGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PACKAGE"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "PK"@en ;
+    skos:prefLabel "PACKAGE"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:PM
+    a skos:Concept ;
+    rdfs:label "PLUG-SWARM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PLUG-SWARM"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "PM"@en ;
+    skos:prefLabel "PLUG-SWARM"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:PR
+    a skos:Concept ;
+    rdfs:label "PROVINCE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PROVINCE"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "PR"@en ;
+    skos:prefLabel "PROVINCE"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:QM
+    a skos:Concept ;
+    rdfs:label "PIPE-SWARM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PIPE-SWARM"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "QM"@en ;
+    skos:prefLabel "PIPE-SWARM"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:QP
+    a skos:Concept ;
+    rdfs:label "PIPE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PIPE"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "QP"@en ;
+    skos:prefLabel "PIPE"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:RC
+    a skos:Concept ;
+    rdfs:label "RING-COMPLEX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RING-COMPLEX"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "RC"@en ;
+    skos:prefLabel "RING-COMPLEX"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:RG
+    a skos:Concept ;
+    rdfs:label "RING-DYKE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RING-DYKE"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "RG"@en ;
+    skos:prefLabel "RING-DYKE"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:RI
+    a skos:Concept ;
+    rdfs:label "RING-INTRUSION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RING-INTRUSION"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "RI"@en ;
+    skos:prefLabel "RING-INTRUSION"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:RM
+    a skos:Concept ;
+    rdfs:label "RING-SWARM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RING-SWARM"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "RM"@en ;
+    skos:prefLabel "RING-SWARM"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:S
+    a skos:Concept ;
+    rdfs:label "SUITE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUITE"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "S"@en ;
+    skos:prefLabel "SUITE"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:SA
+    a skos:Concept ;
+    rdfs:label "SUPERASSEMBLAGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUPERASSEMBLAGE"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "SA"@en ;
+    skos:prefLabel "SUPERASSEMBLAGE"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:SC
+    a skos:Concept ;
+    rdfs:label "SILL-COMPLEX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SILL-COMPLEX"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "SC"@en ;
+    skos:prefLabel "SILL-COMPLEX"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:SE
+    a skos:Concept ;
+    rdfs:label "SUPERSUCCESSION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUPERSUCCESSION"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "SE"@en ;
+    skos:prefLabel "SUPERSUCCESSION"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:SG
+    a skos:Concept ;
+    rdfs:label "SUPERGROUP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUPERGROUP"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "SG"@en ;
+    skos:prefLabel "SUPERGROUP"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:SH
+    a skos:Concept ;
+    rdfs:label "SHEET"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SHEET"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "SH"@en ;
+    skos:prefLabel "SHEET"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:SI
+    a skos:Concept ;
+    rdfs:label "SILL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SILL"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "SI"@en ;
+    skos:prefLabel "SILL"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:SM
+    a skos:Concept ;
+    rdfs:label "SILL-SWARM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SILL-SWARM"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "SM"@en ;
+    skos:prefLabel "SILL-SWARM"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:SP
+    a skos:Concept ;
+    rdfs:label "SUPERPROVINCE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUPERPROVINCE"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "SP"@en ;
+    skos:prefLabel "SUPERPROVINCE"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:SS
+    a skos:Concept ;
+    rdfs:label "SUPERSUITE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUPERSUITE"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "SS"@en ;
+    skos:prefLabel "SUPERSUITE"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:ST
+    a skos:Concept ;
+    rdfs:label "SET"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SET"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "ST"@en ;
+    skos:prefLabel "SET"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:SW
+    a skos:Concept ;
+    rdfs:label "SWARM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SWARM"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "SW"@en ;
+    skos:prefLabel "SWARM"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:TN
+    a skos:Concept ;
+    rdfs:label "TRAIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TRAIN"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "TN"@en ;
+    skos:prefLabel "TRAIN"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:TY
+    a skos:Concept ;
+    rdfs:label "TYPE [ARTIFICIAL]"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TYPE [ARTIFICIAL]"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "TY"@en ;
+    skos:prefLabel "TYPE [ARTIFICIAL]"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:U
+    a skos:Concept ;
+    rdfs:label "UNCLASSIFIED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNCLASSIFIED"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "U"@en ;
+    skos:prefLabel "UNCLASSIFIED"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:UA
+    a skos:Concept ;
+    rdfs:label "SUBASSEMBLAGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUBASSEMBLAGE"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "UA"@en ;
+    skos:prefLabel "SUBASSEMBLAGE"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:UE
+    a skos:Concept ;
+    rdfs:label "SUBSUCCESSION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUBSUCCESSION"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "UE"@en ;
+    skos:prefLabel "SUBSUCCESSION"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:UG
+    a skos:Concept ;
+    rdfs:label "SUBGROUP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUBGROUP"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "UG"@en ;
+    skos:prefLabel "SUBGROUP"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:UN
+    a skos:Concept ;
+    rdfs:label "UNIT [ARTIFICIAL]"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNIT [ARTIFICIAL]"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "UN"@en ;
+    skos:prefLabel "UNIT [ARTIFICIAL]"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:US
+    a skos:Concept ;
+    rdfs:label "SUBSUITE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUBSUITE"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "US"@en ;
+    skos:prefLabel "SUBSUITE"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:UT
+    a skos:Concept ;
+    rdfs:label "UNIT [TECTONO-METAM]"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNIT [TECTONO-METAM]"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "UT"@en ;
+    skos:prefLabel "UNIT [TECTONO-METAM]"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:UW
+    a skos:Concept ;
+    rdfs:label "SUBSWARM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUBSWARM"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "UW"@en ;
+    skos:prefLabel "SUBSWARM"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:V
+    a skos:Concept ;
+    rdfs:label "VENT OR NECK"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VENT OR NECK"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "V"@en ;
+    skos:prefLabel "VENT OR NECK"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:VC
+    a skos:Concept ;
+    rdfs:label "VOLCANIC-COMPLEX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VOLCANIC-COMPLEX"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "VC"@en ;
+    skos:prefLabel "VOLCANIC-COMPLEX"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:VE
+    a skos:Concept ;
+    rdfs:label "VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VEIN"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "VE"@en ;
+    skos:prefLabel "VEIN"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:VM
+    a skos:Concept ;
+    rdfs:label "VEIN-SWARM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VEIN-SWARM"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "VM"@en ;
+    skos:prefLabel "VEIN-SWARM"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:VN
+    a skos:Concept ;
+    rdfs:label "VEIN-COMPLEX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VEIN-COMPLEX"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "VN"@en ;
+    skos:prefLabel "VEIN-COMPLEX"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:VS
+    a skos:Concept ;
+    rdfs:label "VENT-SYSTEM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VENT-SYSTEM"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "VS"@en ;
+    skos:prefLabel "VENT-SYSTEM"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:WM
+    a skos:Concept ;
+    rdfs:label "VENT-SWARM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VENT-SWARM"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "WM"@en ;
+    skos:prefLabel "VENT-SWARM"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:WT
+    a skos:Concept ;
+    rdfs:label "VENT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VENT"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "WT"@en ;
+    skos:prefLabel "VENT"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+lithostratigraphicrank:ZN
+    a skos:Concept ;
+    rdfs:label "ZONE (IG, MET, TECT)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ZONE (IG, MET, TECT)"@en ;
+    skos:inScheme ref:LithostratigraphicRank ;
+    skos:notation "ZN"@en ;
+    skos:prefLabel "ZONE (IG, MET, TECT)"@en ;
+    skos:topConceptOf ref:LithostratigraphicRank ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LithostratigraphicRank
+    a skos:ConceptScheme ;
+    dcterms:created "1992-03-25"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LithostratigraphicRank"^^xsd:anyURI ;
+    dcterms:modified "2023-02-23"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table containing codes and descriptions of the rank of lithostratigraphical units."@en ;
+    skos:hasTopConcept
+        lithostratigraphicrank:AF ,
+        lithostratigraphicrank:AG ,
+        lithostratigraphicrank:AM ,
+        lithostratigraphicrank:AS ,
+        lithostratigraphicrank:B ,
+        lithostratigraphicrank:BK ,
+        lithostratigraphicrank:C ,
+        lithostratigraphicrank:CC ,
+        lithostratigraphicrank:CE ,
+        lithostratigraphicrank:CL ,
+        lithostratigraphicrank:CM ,
+        lithostratigraphicrank:CS ,
+        lithostratigraphicrank:CT ,
+        lithostratigraphicrank:DM ,
+        lithostratigraphicrank:DY ,
+        lithostratigraphicrank:EE ,
+        lithostratigraphicrank:EM ,
+        lithostratigraphicrank:ES ,
+        lithostratigraphicrank:F ,
+        lithostratigraphicrank:FL ,
+        lithostratigraphicrank:G ,
+        lithostratigraphicrank:HC ,
+        lithostratigraphicrank:HM ,
+        lithostratigraphicrank:I ,
+        lithostratigraphicrank:IC ,
+        lithostratigraphicrank:IN ,
+        lithostratigraphicrank:LA ,
+        lithostratigraphicrank:LD ,
+        lithostratigraphicrank:LM ,
+        lithostratigraphicrank:LN ,
+        lithostratigraphicrank:LP ,
+        lithostratigraphicrank:LU ,
+        lithostratigraphicrank:LY ,
+        lithostratigraphicrank:M ,
+        lithostratigraphicrank:MS ,
+        lithostratigraphicrank:NK ,
+        lithostratigraphicrank:NM ,
+        lithostratigraphicrank:OC ,
+        lithostratigraphicrank:P ,
+        lithostratigraphicrank:PG ,
+        lithostratigraphicrank:PK ,
+        lithostratigraphicrank:PM ,
+        lithostratigraphicrank:PR ,
+        lithostratigraphicrank:QM ,
+        lithostratigraphicrank:QP ,
+        lithostratigraphicrank:RC ,
+        lithostratigraphicrank:RG ,
+        lithostratigraphicrank:RI ,
+        lithostratigraphicrank:RM ,
+        lithostratigraphicrank:S ,
+        lithostratigraphicrank:SA ,
+        lithostratigraphicrank:SC ,
+        lithostratigraphicrank:SE ,
+        lithostratigraphicrank:SG ,
+        lithostratigraphicrank:SH ,
+        lithostratigraphicrank:SI ,
+        lithostratigraphicrank:SM ,
+        lithostratigraphicrank:SP ,
+        lithostratigraphicrank:SS ,
+        lithostratigraphicrank:ST ,
+        lithostratigraphicrank:SW ,
+        lithostratigraphicrank:TN ,
+        lithostratigraphicrank:TY ,
+        lithostratigraphicrank:U ,
+        lithostratigraphicrank:UA ,
+        lithostratigraphicrank:UE ,
+        lithostratigraphicrank:UG ,
+        lithostratigraphicrank:UN ,
+        lithostratigraphicrank:US ,
+        lithostratigraphicrank:UT ,
+        lithostratigraphicrank:UW ,
+        lithostratigraphicrank:V ,
+        lithostratigraphicrank:VC ,
+        lithostratigraphicrank:VE ,
+        lithostratigraphicrank:VM ,
+        lithostratigraphicrank:VN ,
+        lithostratigraphicrank:VS ,
+        lithostratigraphicrank:WM ,
+        lithostratigraphicrank:WT ,
+        lithostratigraphicrank:ZN ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_LITHOSTRAT_RANK)"@en ;
+    skos:prefLabel "Lithostratigraphic Rank"@en ;
+.

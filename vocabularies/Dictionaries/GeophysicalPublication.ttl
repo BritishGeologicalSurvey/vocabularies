@@ -1,0 +1,93 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geophysicalpublication: <http://data.bgs.ac.uk/id/GeophysicalPublication/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geophysicalpublication:BOOK
+    a skos:Concept ;
+    rdfs:label "BOOK"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalPublication"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BOOK"@en ;
+    skos:inScheme ref:GeophysicalPublication ;
+    skos:notation "BOOK"@en ;
+    skos:prefLabel "BOOK"@en ;
+    skos:topConceptOf ref:GeophysicalPublication ;
+.
+
+geophysicalpublication:JOURNAL
+    a skos:Concept ;
+    rdfs:label "JOURNAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalPublication"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "JOURNAL"@en ;
+    skos:inScheme ref:GeophysicalPublication ;
+    skos:notation "JOURNAL"@en ;
+    skos:prefLabel "JOURNAL"@en ;
+    skos:topConceptOf ref:GeophysicalPublication ;
+.
+
+geophysicalpublication:NOTES
+    a skos:Concept ;
+    rdfs:label "NOTES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalPublication"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "No formal publication, just field notes or similar"@en ;
+    skos:inScheme ref:GeophysicalPublication ;
+    skos:notation "NOTES"@en ;
+    skos:prefLabel "NOTES"@en ;
+    skos:topConceptOf ref:GeophysicalPublication ;
+.
+
+geophysicalpublication:PhD_THESIS
+    a skos:Concept ;
+    rdfs:label "PhD THESIS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalPublication"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PhD THESIS"@en ;
+    skos:inScheme ref:GeophysicalPublication ;
+    skos:notation "PhD THESIS"@en ;
+    skos:prefLabel "PhD THESIS"@en ;
+    skos:topConceptOf ref:GeophysicalPublication ;
+.
+
+geophysicalpublication:REPORT
+    a skos:Concept ;
+    rdfs:label "REPORT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalPublication"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "REPORT"@en ;
+    skos:inScheme ref:GeophysicalPublication ;
+    skos:notation "REPORT"@en ;
+    skos:prefLabel "REPORT"@en ;
+    skos:topConceptOf ref:GeophysicalPublication ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeophysicalPublication
+    a skos:ConceptScheme ;
+    dcterms:created "2008-04-24"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeophysicalPublication"^^xsd:anyURI ;
+    dcterms:modified "2008-07-01"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of type of publications - used to constrain GEOP_PUBLICATION table."@en ;
+    skos:hasTopConcept
+        geophysicalpublication:BOOK ,
+        geophysicalpublication:JOURNAL ,
+        geophysicalpublication:NOTES ,
+        geophysicalpublication:PhD_THESIS ,
+        geophysicalpublication:REPORT ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GEOP_PUBLICATION)"@en ;
+    skos:prefLabel "Geophysical Publication"@en ;
+.

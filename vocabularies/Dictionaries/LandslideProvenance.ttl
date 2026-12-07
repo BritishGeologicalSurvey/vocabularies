@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX landslideprovenance: <http://data.bgs.ac.uk/id/LandslideProvenance/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+landslideprovenance:A
+    a skos:Concept ;
+    rdfs:label "AIR PHOTOGRAPH"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideProvenance"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Map Abstraction. Grid reference read from a base map."@en ;
+    skos:inScheme ref:LandslideProvenance ;
+    skos:notation "A"@en ;
+    skos:prefLabel "AIR PHOTOGRAPH"@en ;
+    skos:topConceptOf ref:LandslideProvenance ;
+.
+
+landslideprovenance:G
+    a skos:Concept ;
+    rdfs:label "GPS MEASUREMENT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideProvenance"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GPS Measurement. Grid reference from a GPS readout in the field."@en ;
+    skos:inScheme ref:LandslideProvenance ;
+    skos:notation "G"@en ;
+    skos:prefLabel "GPS MEASUREMENT"@en ;
+    skos:topConceptOf ref:LandslideProvenance ;
+.
+
+landslideprovenance:M
+    a skos:Concept ;
+    rdfs:label "MAP ABSTRACTION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideProvenance"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Map Abstraction. Grid reference read from a base map."@en ;
+    skos:inScheme ref:LandslideProvenance ;
+    skos:notation "M"@en ;
+    skos:prefLabel "MAP ABSTRACTION"@en ;
+    skos:topConceptOf ref:LandslideProvenance ;
+.
+
+landslideprovenance:R
+    a skos:Concept ;
+    rdfs:label "REPORTED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideProvenance"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Reported. Grid reference reported by a third party, eg site investigation report, press article, scientific paper or verbal communication."@en ;
+    skos:inScheme ref:LandslideProvenance ;
+    skos:notation "R"@en ;
+    skos:prefLabel "REPORTED"@en ;
+    skos:topConceptOf ref:LandslideProvenance ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LandslideProvenance
+    a skos:ConceptScheme ;
+    dcterms:created "2001-08-30"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LandslideProvenance"^^xsd:anyURI ;
+    dcterms:modified "2002-03-22"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary with descriptions of how the national grid reference of the landslide was measured - e.g. by GPS or from a map."@en ;
+    skos:hasTopConcept
+        landslideprovenance:A ,
+        landslideprovenance:G ,
+        landslideprovenance:M ,
+        landslideprovenance:R ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_LS_NGR_PROVENANCE)"@en ;
+    skos:prefLabel "Landslide Provenance"@en ;
+.

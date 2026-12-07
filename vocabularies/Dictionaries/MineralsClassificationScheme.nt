@@ -1,0 +1,54 @@
+<http://data.bgs.ac.uk/ref/MineralsClassificationScheme> <http://purl.org/dc/terms/created> "2008-07-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/MineralsClassificationScheme> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/MineralsClassificationScheme> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/MineralsClassificationScheme"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/MineralsClassificationScheme> <http://purl.org/dc/terms/modified> "2017-06-19"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/MineralsClassificationScheme> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/COUNTRY> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/MineralsClassificationScheme"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/HS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/MineralsClassificationScheme"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/SI> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/MineralsClassificationScheme"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/WM> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/MineralsClassificationScheme"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/COUNTRY> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/HS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/SI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/WM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/MineralsClassificationScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/COUNTRY> <http://www.w3.org/2000/01/rdf-schema#label> "Country name order"@en .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/HS> <http://www.w3.org/2000/01/rdf-schema#label> "HS"@en .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/SI> <http://www.w3.org/2000/01/rdf-schema#label> "SI"@en .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/WM> <http://www.w3.org/2000/01/rdf-schema#label> "World Mineral Statistic table order (show HS code)"@en .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/COUNTRY> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/HS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/SI> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/WM> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/MineralsClassificationScheme> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/experimental> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/COUNTRY> <http://www.w3.org/2004/02/skos/core#definition> "Country name order"@en .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/HS> <http://www.w3.org/2004/02/skos/core#definition> "HS"@en .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/SI> <http://www.w3.org/2004/02/skos/core#definition> "SI"@en .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/WM> <http://www.w3.org/2004/02/skos/core#definition> "World Mineral Statistic table order (show HS code)"@en .
+<http://data.bgs.ac.uk/ref/MineralsClassificationScheme> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary of International commodity classification scheme."@en .
+<http://data.bgs.ac.uk/ref/MineralsClassificationScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/MineralsClassificationScheme/COUNTRY> .
+<http://data.bgs.ac.uk/ref/MineralsClassificationScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/MineralsClassificationScheme/HS> .
+<http://data.bgs.ac.uk/ref/MineralsClassificationScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/MineralsClassificationScheme/SI> .
+<http://data.bgs.ac.uk/ref/MineralsClassificationScheme> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/MineralsClassificationScheme/WM> .
+<http://data.bgs.ac.uk/ref/MineralsClassificationScheme> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_UKWM_CLASS_SCHEME)"@en .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/COUNTRY> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/MineralsClassificationScheme> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/HS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/MineralsClassificationScheme> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/SI> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/MineralsClassificationScheme> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/WM> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/MineralsClassificationScheme> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/COUNTRY> <http://www.w3.org/2004/02/skos/core#notation> "COUNTRY"@en .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/HS> <http://www.w3.org/2004/02/skos/core#notation> "HS"@en .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/SI> <http://www.w3.org/2004/02/skos/core#notation> "SI"@en .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/WM> <http://www.w3.org/2004/02/skos/core#notation> "WM"@en .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/COUNTRY> <http://www.w3.org/2004/02/skos/core#prefLabel> "Country name order"@en .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/HS> <http://www.w3.org/2004/02/skos/core#prefLabel> "HS"@en .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/SI> <http://www.w3.org/2004/02/skos/core#prefLabel> "SI"@en .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/WM> <http://www.w3.org/2004/02/skos/core#prefLabel> "World Mineral Statistic table order (show HS code)"@en .
+<http://data.bgs.ac.uk/ref/MineralsClassificationScheme> <http://www.w3.org/2004/02/skos/core#prefLabel> "Minerals Classification Scheme"@en .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/COUNTRY> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/MineralsClassificationScheme> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/HS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/MineralsClassificationScheme> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/SI> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/MineralsClassificationScheme> .
+<http://data.bgs.ac.uk/id/MineralsClassificationScheme/WM> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/MineralsClassificationScheme> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

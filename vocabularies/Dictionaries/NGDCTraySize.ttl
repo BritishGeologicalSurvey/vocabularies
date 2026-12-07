@@ -1,0 +1,67 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX ngdctraysize: <http://data.bgs.ac.uk/id/NGDCTraySize/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+ngdctraysize:deep
+    a skos:Concept ;
+    rdfs:label "deep tray"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCTraySize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "deep tray"@en ;
+    skos:inScheme ref:NGDCTraySize ;
+    skos:notation "deep"@en ;
+    skos:prefLabel "deep tray"@en ;
+    skos:topConceptOf ref:NGDCTraySize ;
+.
+
+ngdctraysize:nonstd
+    a skos:Concept ;
+    rdfs:label "non standard"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCTraySize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "non-standard tray size"@en ;
+    skos:inScheme ref:NGDCTraySize ;
+    skos:notation "nonstd"@en ;
+    skos:prefLabel "non standard"@en ;
+    skos:topConceptOf ref:NGDCTraySize ;
+.
+
+ngdctraysize:shallow
+    a skos:Concept ;
+    rdfs:label "shallow tray"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCTraySize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "shallow tray"@en ;
+    skos:inScheme ref:NGDCTraySize ;
+    skos:notation "shallow"@en ;
+    skos:prefLabel "shallow tray"@en ;
+    skos:topConceptOf ref:NGDCTraySize ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:NGDCTraySize
+    a skos:ConceptScheme ;
+    dcterms:created "2004-09-01"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/NGDCTraySize"^^xsd:anyURI ;
+    dcterms:modified "2004-09-01"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary which lists different tray sizes (small, large etc.) in the NDGC tray store."@en ;
+    skos:hasTopConcept
+        ngdctraysize:deep ,
+        ngdctraysize:nonstd ,
+        ngdctraysize:shallow ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_TRAY_SIZE)"@en ;
+    skos:prefLabel "NGDC Tray Size"@en ;
+.

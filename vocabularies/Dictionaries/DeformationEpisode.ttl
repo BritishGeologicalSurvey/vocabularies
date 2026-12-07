@@ -1,0 +1,119 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX deformationepisode: <http://data.bgs.ac.uk/id/DeformationEpisode/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+deformationepisode:0
+    a skos:Concept ;
+    rdfs:label "PRIMARY SYNDEPOSITIONAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeformationEpisode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Primary Syndepositional"@en ;
+    skos:inScheme ref:DeformationEpisode ;
+    skos:notation "0"@en ;
+    skos:prefLabel "PRIMARY SYNDEPOSITIONAL"@en ;
+    skos:topConceptOf ref:DeformationEpisode ;
+.
+
+deformationepisode:1
+    a skos:Concept ;
+    rdfs:label "FIRST  DEFORMATION EPISODE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeformationEpisode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "First  Deformation Episode"@en ;
+    skos:inScheme ref:DeformationEpisode ;
+    skos:notation "1"@en ;
+    skos:prefLabel "FIRST  DEFORMATION EPISODE"@en ;
+    skos:topConceptOf ref:DeformationEpisode ;
+.
+
+deformationepisode:2
+    a skos:Concept ;
+    rdfs:label "SECOND DEFORMATION EPISODE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeformationEpisode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Second Deformation Episode"@en ;
+    skos:inScheme ref:DeformationEpisode ;
+    skos:notation "2"@en ;
+    skos:prefLabel "SECOND DEFORMATION EPISODE"@en ;
+    skos:topConceptOf ref:DeformationEpisode ;
+.
+
+deformationepisode:3
+    a skos:Concept ;
+    rdfs:label "THIRD  DEFORMATION EPISODE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeformationEpisode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Third  Deformation Episode"@en ;
+    skos:inScheme ref:DeformationEpisode ;
+    skos:notation "3"@en ;
+    skos:prefLabel "THIRD  DEFORMATION EPISODE"@en ;
+    skos:topConceptOf ref:DeformationEpisode ;
+.
+
+deformationepisode:4
+    a skos:Concept ;
+    rdfs:label "FOURTH DEFORMATION EPISODE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeformationEpisode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fourth Deformation Episode"@en ;
+    skos:inScheme ref:DeformationEpisode ;
+    skos:notation "4"@en ;
+    skos:prefLabel "FOURTH DEFORMATION EPISODE"@en ;
+    skos:topConceptOf ref:DeformationEpisode ;
+.
+
+deformationepisode:5
+    a skos:Concept ;
+    rdfs:label "FIFTH  DEFORMATION EPISODE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeformationEpisode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fifth  Deformation Episode"@en ;
+    skos:inScheme ref:DeformationEpisode ;
+    skos:notation "5"@en ;
+    skos:prefLabel "FIFTH  DEFORMATION EPISODE"@en ;
+    skos:topConceptOf ref:DeformationEpisode ;
+.
+
+deformationepisode:6
+    a skos:Concept ;
+    rdfs:label "SIXTH  DEFORMATION EPISODE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeformationEpisode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sixth  Deformation Episode"@en ;
+    skos:inScheme ref:DeformationEpisode ;
+    skos:notation "6"@en ;
+    skos:prefLabel "SIXTH  DEFORMATION EPISODE"@en ;
+    skos:topConceptOf ref:DeformationEpisode ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:DeformationEpisode
+    a skos:ConceptScheme ;
+    dcterms:created "1993-02-22"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/DeformationEpisode"^^xsd:anyURI ;
+    dcterms:modified "2004-05-17"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of the stages of deformation episodes during which a structure could be formed. "@en ;
+    skos:hasTopConcept
+        deformationepisode:0 ,
+        deformationepisode:1 ,
+        deformationepisode:2 ,
+        deformationepisode:3 ,
+        deformationepisode:4 ,
+        deformationepisode:5 ,
+        deformationepisode:6 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_DEFORMATION_EPISODE)"@en ;
+    skos:prefLabel "Deformation Episode"@en ;
+.

@@ -1,0 +1,106 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX landslidemovementstyle: <http://data.bgs.ac.uk/id/LandslideMovementStyle/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+landslidemovementstyle:C
+    a skos:Concept ;
+    rdfs:label "COMPOSITE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideMovementStyle"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Composite. A composite landslide exhibits at least two movements simultaneously in different parts of the displacing mass."@en ;
+    skos:inScheme ref:LandslideMovementStyle ;
+    skos:notation "C"@en ;
+    skos:prefLabel "COMPOSITE"@en ;
+    skos:topConceptOf ref:LandslideMovementStyle ;
+.
+
+landslidemovementstyle:G
+    a skos:Concept ;
+    rdfs:label "CLUSTER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideMovementStyle"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cluster or group of small landslides on a section of slope with similar characteristics."@en ;
+    skos:inScheme ref:LandslideMovementStyle ;
+    skos:notation "G"@en ;
+    skos:prefLabel "CLUSTER"@en ;
+    skos:topConceptOf ref:LandslideMovementStyle ;
+.
+
+landslidemovementstyle:M
+    a skos:Concept ;
+    rdfs:label "MULTIPLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideMovementStyle"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Multiple. A series of movements of the same type eg. a series of slices failing in  multiple rotational style."@en ;
+    skos:inScheme ref:LandslideMovementStyle ;
+    skos:notation "M"@en ;
+    skos:prefLabel "MULTIPLE"@en ;
+    skos:topConceptOf ref:LandslideMovementStyle ;
+.
+
+landslidemovementstyle:P
+    a skos:Concept ;
+    rdfs:label "SUCCESSIVE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideMovementStyle"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Successive. An assembly of individual rotational slips that form a stepped or mosaic pattern across a slope, with individual slips not sharing displaced material or a shear surface with its neighbour."@en ;
+    skos:inScheme ref:LandslideMovementStyle ;
+    skos:notation "+"@en ;
+    skos:prefLabel "SUCCESSIVE"@en ;
+    skos:topConceptOf ref:LandslideMovementStyle ;
+.
+
+landslidemovementstyle:S
+    a skos:Concept ;
+    rdfs:label "SINGLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideMovementStyle"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Single. A single event failure with no additional  movements of the same type."@en ;
+    skos:inScheme ref:LandslideMovementStyle ;
+    skos:notation "S"@en ;
+    skos:prefLabel "SINGLE"@en ;
+    skos:topConceptOf ref:LandslideMovementStyle ;
+.
+
+landslidemovementstyle:X
+    a skos:Concept ;
+    rdfs:label "COMPLEX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideMovementStyle"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Complex. A slide involving one of the five main types of movement followed by two or more of the other main types of movement."@en ;
+    skos:inScheme ref:LandslideMovementStyle ;
+    skos:notation "X"@en ;
+    skos:prefLabel "COMPLEX"@en ;
+    skos:topConceptOf ref:LandslideMovementStyle ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LandslideMovementStyle
+    a skos:ConceptScheme ;
+    dcterms:created "2001-08-30"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LandslideMovementStyle"^^xsd:anyURI ;
+    dcterms:modified "2014-03-03"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary table assigning unique codes to different styles (as opposed to types) of landslide movement."@en ;
+    skos:hasTopConcept
+        landslidemovementstyle:C ,
+        landslidemovementstyle:G ,
+        landslidemovementstyle:M ,
+        landslidemovementstyle:P ,
+        landslidemovementstyle:S ,
+        landslidemovementstyle:X ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MOVEMENT_STYLE)"@en ;
+    skos:prefLabel "Landslide Movement Style"@en ;
+.

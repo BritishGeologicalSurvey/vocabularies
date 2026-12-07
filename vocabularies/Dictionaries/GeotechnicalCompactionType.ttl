@@ -1,0 +1,119 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geotechnicalcompactiontype: <http://data.bgs.ac.uk/id/GeotechnicalCompactionType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geotechnicalcompactiontype:AASHO
+    a skos:Concept ;
+    rdfs:label "AASHO"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCompactionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AASHO"@en ;
+    skos:inScheme ref:GeotechnicalCompactionType ;
+    skos:notation "AASHO"@en ;
+    skos:prefLabel "AASHO"@en ;
+    skos:topConceptOf ref:GeotechnicalCompactionType ;
+.
+
+geotechnicalcompactiontype:H
+    a skos:Concept ;
+    rdfs:label "Heavy Rammer 4.5kg falling 450mm"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCompactionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Heavy Rammer 4.5kg falling 450mm"@en ;
+    skos:inScheme ref:GeotechnicalCompactionType ;
+    skos:notation "H"@en ;
+    skos:prefLabel "Heavy Rammer 4.5kg falling 450mm"@en ;
+    skos:topConceptOf ref:GeotechnicalCompactionType ;
+.
+
+geotechnicalcompactiontype:L
+    a skos:Concept ;
+    rdfs:label "Light Rammer 2.5kg falling 300mm (STANDARD)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCompactionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Light Rammer 2.5kg falling 300mm (STANDARD)"@en ;
+    skos:inScheme ref:GeotechnicalCompactionType ;
+    skos:notation "L"@en ;
+    skos:prefLabel "Light Rammer 2.5kg falling 300mm (STANDARD)"@en ;
+    skos:topConceptOf ref:GeotechnicalCompactionType ;
+.
+
+geotechnicalcompactiontype:MCV
+    a skos:Concept ;
+    rdfs:label "MCV"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCompactionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MCV"@en ;
+    skos:inScheme ref:GeotechnicalCompactionType ;
+    skos:notation "MCV"@en ;
+    skos:prefLabel "MCV"@en ;
+    skos:topConceptOf ref:GeotechnicalCompactionType ;
+.
+
+geotechnicalcompactiontype:P
+    a skos:Concept ;
+    rdfs:label "Proctor"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCompactionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Proctor"@en ;
+    skos:inScheme ref:GeotechnicalCompactionType ;
+    skos:notation "P"@en ;
+    skos:prefLabel "Proctor"@en ;
+    skos:topConceptOf ref:GeotechnicalCompactionType ;
+.
+
+geotechnicalcompactiontype:SID
+    a skos:Concept ;
+    rdfs:label "Static Compaction"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCompactionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Static Compaction"@en ;
+    skos:inScheme ref:GeotechnicalCompactionType ;
+    skos:notation "SID"@en ;
+    skos:prefLabel "Static Compaction"@en ;
+    skos:topConceptOf ref:GeotechnicalCompactionType ;
+.
+
+geotechnicalcompactiontype:V
+    a skos:Concept ;
+    rdfs:label "Vibrating Rammer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCompactionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Vibrating Rammer"@en ;
+    skos:inScheme ref:GeotechnicalCompactionType ;
+    skos:notation "V"@en ;
+    skos:prefLabel "Vibrating Rammer"@en ;
+    skos:topConceptOf ref:GeotechnicalCompactionType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeotechnicalCompactionType
+    a skos:ConceptScheme ;
+    dcterms:created "2008-09-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeotechnicalCompactionType"^^xsd:anyURI ;
+    dcterms:modified "2016-04-11"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Geotechnical Database Dictionary Table - Compaction Type"@en ;
+    skos:hasTopConcept
+        geotechnicalcompactiontype:AASHO ,
+        geotechnicalcompactiontype:H ,
+        geotechnicalcompactiontype:L ,
+        geotechnicalcompactiontype:MCV ,
+        geotechnicalcompactiontype:P ,
+        geotechnicalcompactiontype:SID ,
+        geotechnicalcompactiontype:V ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GTCH_CMPG_TYPE)"@en ;
+    skos:prefLabel "Geotechnical Compaction Type"@en ;
+.

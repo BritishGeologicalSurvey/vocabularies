@@ -1,0 +1,93 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX foldshape: <http://data.bgs.ac.uk/id/FoldShape/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+foldshape:C
+    a skos:Concept ;
+    rdfs:label "CLOSE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CLOSE"@en ;
+    skos:inScheme ref:FoldShape ;
+    skos:notation "C"@en ;
+    skos:prefLabel "CLOSE"@en ;
+    skos:topConceptOf ref:FoldShape ;
+.
+
+foldshape:G
+    a skos:Concept ;
+    rdfs:label "GENTLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GENTLE"@en ;
+    skos:inScheme ref:FoldShape ;
+    skos:notation "G"@en ;
+    skos:prefLabel "GENTLE"@en ;
+    skos:topConceptOf ref:FoldShape ;
+.
+
+foldshape:I
+    a skos:Concept ;
+    rdfs:label "ISOCLINAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ISOCLINAL"@en ;
+    skos:inScheme ref:FoldShape ;
+    skos:notation "I"@en ;
+    skos:prefLabel "ISOCLINAL"@en ;
+    skos:topConceptOf ref:FoldShape ;
+.
+
+foldshape:O
+    a skos:Concept ;
+    rdfs:label "OPEN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "OPEN"@en ;
+    skos:inScheme ref:FoldShape ;
+    skos:notation "O"@en ;
+    skos:prefLabel "OPEN"@en ;
+    skos:topConceptOf ref:FoldShape ;
+.
+
+foldshape:T
+    a skos:Concept ;
+    rdfs:label "TIGHT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TIGHT"@en ;
+    skos:inScheme ref:FoldShape ;
+    skos:notation "T"@en ;
+    skos:prefLabel "TIGHT"@en ;
+    skos:topConceptOf ref:FoldShape ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:FoldShape
+    a skos:ConceptScheme ;
+    dcterms:created "2004-06-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/FoldShape"^^xsd:anyURI ;
+    dcterms:modified "2005-05-18"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of the shape of fold in profile view, based on the intelimb angle. "@en ;
+    skos:hasTopConcept
+        foldshape:C ,
+        foldshape:G ,
+        foldshape:I ,
+        foldshape:O ,
+        foldshape:T ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_FOLD_SHAPE)"@en ;
+    skos:prefLabel "Fold Shape"@en ;
+.

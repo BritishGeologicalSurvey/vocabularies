@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX sinkflow: <http://data.bgs.ac.uk/id/SinkFlow/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+sinkflow:EPHMRL
+    a skos:Concept ;
+    rdfs:label "EPHEMERAL (FLOOD)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkFlow"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ephemeral (Flood)"@en ;
+    skos:inScheme ref:SinkFlow ;
+    skos:notation "EPHMRL"@en ;
+    skos:prefLabel "EPHEMERAL (FLOOD)"@en ;
+    skos:topConceptOf ref:SinkFlow ;
+.
+
+sinkflow:ESTAVL
+    a skos:Concept ;
+    rdfs:label "ESTAVELLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkFlow"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Estavelle"@en ;
+    skos:inScheme ref:SinkFlow ;
+    skos:notation "ESTAVL"@en ;
+    skos:prefLabel "ESTAVELLE"@en ;
+    skos:topConceptOf ref:SinkFlow ;
+.
+
+sinkflow:INTRMT
+    a skos:Concept ;
+    rdfs:label "INTERMITTENT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkFlow"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Intermittent"@en ;
+    skos:inScheme ref:SinkFlow ;
+    skos:notation "INTRMT"@en ;
+    skos:prefLabel "INTERMITTENT"@en ;
+    skos:topConceptOf ref:SinkFlow ;
+.
+
+sinkflow:PERENL
+    a skos:Concept ;
+    rdfs:label "PERENNIAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkFlow"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Perennial"@en ;
+    skos:inScheme ref:SinkFlow ;
+    skos:notation "PERENL"@en ;
+    skos:prefLabel "PERENNIAL"@en ;
+    skos:topConceptOf ref:SinkFlow ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SinkFlow
+    a skos:ConceptScheme ;
+    dcterms:created "2004-06-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SinkFlow"^^xsd:anyURI ;
+    dcterms:modified "2004-06-10"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary with codes for different types of fluid flow into a sinkhole, eg. intermittent, flood."@en ;
+    skos:hasTopConcept
+        sinkflow:EPHMRL ,
+        sinkflow:ESTAVL ,
+        sinkflow:INTRMT ,
+        sinkflow:PERENL ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SINK_FLOW)"@en ;
+    skos:prefLabel "Sink Flow"@en ;
+.

@@ -1,0 +1,44 @@
+<http://data.bgs.ac.uk/ref/TemporalPosition> <http://purl.org/dc/terms/created> "2003-07-28"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/TemporalPosition> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/TemporalPosition> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/TemporalPosition"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/TemporalPosition> <http://purl.org/dc/terms/modified> "2004-02-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/TemporalPosition> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/TemporalPosition/AFTER> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/TemporalPosition"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/TemporalPosition/BEFORE> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/TemporalPosition"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/TemporalPosition/EQUALS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/TemporalPosition"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/TemporalPosition/AFTER> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/TemporalPosition/BEFORE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/TemporalPosition/EQUALS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/TemporalPosition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/TemporalPosition/AFTER> <http://www.w3.org/2000/01/rdf-schema#label> "after"@en .
+<http://data.bgs.ac.uk/id/TemporalPosition/BEFORE> <http://www.w3.org/2000/01/rdf-schema#label> "before"@en .
+<http://data.bgs.ac.uk/id/TemporalPosition/EQUALS> <http://www.w3.org/2000/01/rdf-schema#label> "equals"@en .
+<http://data.bgs.ac.uk/id/TemporalPosition/AFTER> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/TemporalPosition/BEFORE> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/TemporalPosition/EQUALS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/TemporalPosition> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/TemporalPosition/AFTER> <http://www.w3.org/2004/02/skos/core#definition> "after"@en .
+<http://data.bgs.ac.uk/id/TemporalPosition/BEFORE> <http://www.w3.org/2004/02/skos/core#definition> "before"@en .
+<http://data.bgs.ac.uk/id/TemporalPosition/EQUALS> <http://www.w3.org/2004/02/skos/core#definition> "equals"@en .
+<http://data.bgs.ac.uk/ref/TemporalPosition> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary table of date comparison operators - before, after, equals."@en .
+<http://data.bgs.ac.uk/ref/TemporalPosition> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/TemporalPosition/AFTER> .
+<http://data.bgs.ac.uk/ref/TemporalPosition> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/TemporalPosition/BEFORE> .
+<http://data.bgs.ac.uk/ref/TemporalPosition> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/TemporalPosition/EQUALS> .
+<http://data.bgs.ac.uk/ref/TemporalPosition> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_DATETIME_RELPOS)"@en .
+<http://data.bgs.ac.uk/id/TemporalPosition/AFTER> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/TemporalPosition> .
+<http://data.bgs.ac.uk/id/TemporalPosition/BEFORE> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/TemporalPosition> .
+<http://data.bgs.ac.uk/id/TemporalPosition/EQUALS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/TemporalPosition> .
+<http://data.bgs.ac.uk/id/TemporalPosition/AFTER> <http://www.w3.org/2004/02/skos/core#notation> "AFTER"@en .
+<http://data.bgs.ac.uk/id/TemporalPosition/BEFORE> <http://www.w3.org/2004/02/skos/core#notation> "BEFORE"@en .
+<http://data.bgs.ac.uk/id/TemporalPosition/EQUALS> <http://www.w3.org/2004/02/skos/core#notation> "EQUALS"@en .
+<http://data.bgs.ac.uk/id/TemporalPosition/AFTER> <http://www.w3.org/2004/02/skos/core#prefLabel> "after"@en .
+<http://data.bgs.ac.uk/id/TemporalPosition/BEFORE> <http://www.w3.org/2004/02/skos/core#prefLabel> "before"@en .
+<http://data.bgs.ac.uk/id/TemporalPosition/EQUALS> <http://www.w3.org/2004/02/skos/core#prefLabel> "equals"@en .
+<http://data.bgs.ac.uk/ref/TemporalPosition> <http://www.w3.org/2004/02/skos/core#prefLabel> "Temporal Position"@en .
+<http://data.bgs.ac.uk/id/TemporalPosition/AFTER> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/TemporalPosition> .
+<http://data.bgs.ac.uk/id/TemporalPosition/BEFORE> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/TemporalPosition> .
+<http://data.bgs.ac.uk/id/TemporalPosition/EQUALS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/TemporalPosition> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

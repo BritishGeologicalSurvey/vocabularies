@@ -1,0 +1,44 @@
+<http://data.bgs.ac.uk/ref/CodeStatus> <http://purl.org/dc/terms/created> "1993-03-23"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/CodeStatus> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/CodeStatus> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/CodeStatus"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/CodeStatus> <http://purl.org/dc/terms/modified> "1993-03-23"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/CodeStatus> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/CodeStatus/C> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/CodeStatus"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/CodeStatus/D> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/CodeStatus"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/CodeStatus/O> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/CodeStatus"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/CodeStatus/C> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/CodeStatus/D> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/CodeStatus/O> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/CodeStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/CodeStatus/C> <http://www.w3.org/2000/01/rdf-schema#label> "CURRENT"@en .
+<http://data.bgs.ac.uk/id/CodeStatus/D> <http://www.w3.org/2000/01/rdf-schema#label> "DEVELOPMENT"@en .
+<http://data.bgs.ac.uk/id/CodeStatus/O> <http://www.w3.org/2000/01/rdf-schema#label> "OBSOLETE"@en .
+<http://data.bgs.ac.uk/id/CodeStatus/C> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/CodeStatus/D> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/CodeStatus/O> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/CodeStatus> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/CodeStatus/C> <http://www.w3.org/2004/02/skos/core#definition> "THIS DICTIONARY CODE'S STATUS IS CURRENT"@en .
+<http://data.bgs.ac.uk/id/CodeStatus/D> <http://www.w3.org/2004/02/skos/core#definition> "THIS DICTIONARY CODE'S STATUS IS DEVELOPMENTAL"@en .
+<http://data.bgs.ac.uk/id/CodeStatus/O> <http://www.w3.org/2004/02/skos/core#definition> "THIS DICTIONARY CODE'S STATUS IS OBSOLETE"@en .
+<http://data.bgs.ac.uk/ref/CodeStatus> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary table containing dictionary code status descriptions, eg. Current."@en .
+<http://data.bgs.ac.uk/ref/CodeStatus> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/CodeStatus/C> .
+<http://data.bgs.ac.uk/ref/CodeStatus> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/CodeStatus/D> .
+<http://data.bgs.ac.uk/ref/CodeStatus> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/CodeStatus/O> .
+<http://data.bgs.ac.uk/ref/CodeStatus> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_CODE_STAT)"@en .
+<http://data.bgs.ac.uk/id/CodeStatus/C> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/CodeStatus> .
+<http://data.bgs.ac.uk/id/CodeStatus/D> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/CodeStatus> .
+<http://data.bgs.ac.uk/id/CodeStatus/O> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/CodeStatus> .
+<http://data.bgs.ac.uk/id/CodeStatus/C> <http://www.w3.org/2004/02/skos/core#notation> "C"@en .
+<http://data.bgs.ac.uk/id/CodeStatus/D> <http://www.w3.org/2004/02/skos/core#notation> "D"@en .
+<http://data.bgs.ac.uk/id/CodeStatus/O> <http://www.w3.org/2004/02/skos/core#notation> "O"@en .
+<http://data.bgs.ac.uk/id/CodeStatus/C> <http://www.w3.org/2004/02/skos/core#prefLabel> "CURRENT"@en .
+<http://data.bgs.ac.uk/id/CodeStatus/D> <http://www.w3.org/2004/02/skos/core#prefLabel> "DEVELOPMENT"@en .
+<http://data.bgs.ac.uk/id/CodeStatus/O> <http://www.w3.org/2004/02/skos/core#prefLabel> "OBSOLETE"@en .
+<http://data.bgs.ac.uk/ref/CodeStatus> <http://www.w3.org/2004/02/skos/core#prefLabel> "Code Status"@en .
+<http://data.bgs.ac.uk/id/CodeStatus/C> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/CodeStatus> .
+<http://data.bgs.ac.uk/id/CodeStatus/D> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/CodeStatus> .
+<http://data.bgs.ac.uk/id/CodeStatus/O> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/CodeStatus> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

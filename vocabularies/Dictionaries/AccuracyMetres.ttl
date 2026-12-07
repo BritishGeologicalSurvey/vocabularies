@@ -1,0 +1,158 @@
+PREFIX accuracymetres: <http://data.bgs.ac.uk/id/AccuracyMetres/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+accuracymetres:1
+    a skos:Concept ;
+    rdfs:label "Known or measured to nearest 100 kilometres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/AccuracyMetres"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Known or measured to nearest 100 kilometres"@en ;
+    skos:inScheme ref:AccuracyMetres ;
+    skos:notation "1"@en ;
+    skos:prefLabel "Known or measured to nearest 100 kilometres"@en ;
+    skos:topConceptOf ref:AccuracyMetres ;
+.
+
+accuracymetres:10
+    a skos:Concept ;
+    rdfs:label "Known or measured to the nearest 50 metres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/AccuracyMetres"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Known or measured to the nearest 50 metres"@en ;
+    skos:inScheme ref:AccuracyMetres ;
+    skos:notation "10"@en ;
+    skos:prefLabel "Known or measured to the nearest 50 metres"@en ;
+    skos:topConceptOf ref:AccuracyMetres ;
+.
+
+accuracymetres:2
+    a skos:Concept ;
+    rdfs:label "Known or measured to nearest 10 kilometres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/AccuracyMetres"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Known or measured to nearest 10 kilometres"@en ;
+    skos:inScheme ref:AccuracyMetres ;
+    skos:notation "2"@en ;
+    skos:prefLabel "Known or measured to nearest 10 kilometres"@en ;
+    skos:topConceptOf ref:AccuracyMetres ;
+.
+
+accuracymetres:3
+    a skos:Concept ;
+    rdfs:label "Known or measured to nearest 1 kilometre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/AccuracyMetres"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Known or measured to nearest 1 kilometre"@en ;
+    skos:inScheme ref:AccuracyMetres ;
+    skos:notation "3"@en ;
+    skos:prefLabel "Known or measured to nearest 1 kilometre"@en ;
+    skos:topConceptOf ref:AccuracyMetres ;
+.
+
+accuracymetres:4
+    a skos:Concept ;
+    rdfs:label "Known or measured to nearest 100 metres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/AccuracyMetres"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Known or measured to nearest 100 metres"@en ;
+    skos:inScheme ref:AccuracyMetres ;
+    skos:notation "4"@en ;
+    skos:prefLabel "Known or measured to nearest 100 metres"@en ;
+    skos:topConceptOf ref:AccuracyMetres ;
+.
+
+accuracymetres:5
+    a skos:Concept ;
+    rdfs:label "Known or measured to nearest 10 metres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/AccuracyMetres"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Known or measured to nearest 10 metres"@en ;
+    skos:inScheme ref:AccuracyMetres ;
+    skos:notation "5"@en ;
+    skos:prefLabel "Known or measured to nearest 10 metres"@en ;
+    skos:topConceptOf ref:AccuracyMetres ;
+.
+
+accuracymetres:6
+    a skos:Concept ;
+    rdfs:label "Known or measured to nearest 1 metre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/AccuracyMetres"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Known or measured to nearest 1 metre"@en ;
+    skos:inScheme ref:AccuracyMetres ;
+    skos:notation "6"@en ;
+    skos:prefLabel "Known or measured to nearest 1 metre"@en ;
+    skos:topConceptOf ref:AccuracyMetres ;
+.
+
+accuracymetres:7
+    a skos:Concept ;
+    rdfs:label "Known or measured to nearest 0.1 metre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/AccuracyMetres"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Known or measured to nearest 0.1 metre"@en ;
+    skos:inScheme ref:AccuracyMetres ;
+    skos:notation "7"@en ;
+    skos:prefLabel "Known or measured to nearest 0.1 metre"@en ;
+    skos:topConceptOf ref:AccuracyMetres ;
+.
+
+accuracymetres:8
+    a skos:Concept ;
+    rdfs:label "Known or measured to nearest 0.01 metre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/AccuracyMetres"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Known or measured to nearest 0.01 metre"@en ;
+    skos:inScheme ref:AccuracyMetres ;
+    skos:notation "8"@en ;
+    skos:prefLabel "Known or measured to nearest 0.01 metre"@en ;
+    skos:topConceptOf ref:AccuracyMetres ;
+.
+
+accuracymetres:9
+    a skos:Concept ;
+    rdfs:label "Known or measured to nearest 0.001 metre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/AccuracyMetres"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Known or measured to nearest 0.001 metre"@en ;
+    skos:inScheme ref:AccuracyMetres ;
+    skos:notation "9"@en ;
+    skos:prefLabel "Known or measured to nearest 0.001 metre"@en ;
+    skos:topConceptOf ref:AccuracyMetres ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:AccuracyMetres
+    a skos:ConceptScheme ;
+    dcterms:created "2007-05-24"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/AccuracyMetres"^^xsd:anyURI ;
+    dcterms:modified "2025-02-12"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A dictionary of metre exactness.  It can be used for recording precision and/or accuracy."@en ;
+    skos:hasTopConcept
+        accuracymetres:1 ,
+        accuracymetres:10 ,
+        accuracymetres:2 ,
+        accuracymetres:3 ,
+        accuracymetres:4 ,
+        accuracymetres:5 ,
+        accuracymetres:6 ,
+        accuracymetres:7 ,
+        accuracymetres:8 ,
+        accuracymetres:9 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_METRE_EXACTNESS)"@en ;
+    skos:prefLabel "Accuracy Metres"@en ;
+.

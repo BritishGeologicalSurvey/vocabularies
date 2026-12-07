@@ -1,0 +1,314 @@
+PREFIX beddingsurfacestructure: <http://data.bgs.ac.uk/id/BeddingSurfaceStructure/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+beddingsurfacestructure:CRACKDES
+    a skos:Concept ;
+    rdfs:label "Shrinkage (Desiccation) Cracks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SHRINKAGE (DESICCATION) CRACKS"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "CRACKDES"@en ;
+    skos:prefLabel "Shrinkage (Desiccation) Cracks"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:CRACKSYN
+    a skos:Concept ;
+    rdfs:label "Synaeresis Cracks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SYNAERESIS CRACKS"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "CRACKSYN"@en ;
+    skos:prefLabel "Synaeresis Cracks"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:PART
+    a skos:Concept ;
+    rdfs:label "Parting Lineation (Primary Current Lineation)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PARTING LINEATION (PRIMARY CURRENT LINEATION)"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "PART"@en ;
+    skos:prefLabel "Parting Lineation (Primary Current Lineation)"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:RAIN
+    a skos:Concept ;
+    rdfs:label "Rainspots"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RAINSPOTS"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "RAIN"@en ;
+    skos:prefLabel "Rainspots"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:RIP
+    a skos:Concept ;
+    rdfs:label "Ripples"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RIPPLES, TYPE UNDEFINED"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "RIP"@en ;
+    skos:prefLabel "Ripples"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:RIPCUR
+    a skos:Concept ;
+    rdfs:label "     Current Ripples"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CURRENT RIPPLES"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "RIPCUR"@en ;
+    skos:prefLabel "     Current Ripples"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:RIPCURLIN
+    a skos:Concept ;
+    rdfs:label "          Linguoid Current Ripples"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LINGUOID CURRENT RIPPLES"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "RIPCURLIN"@en ;
+    skos:prefLabel "          Linguoid Current Ripples"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:RIPCURSIN
+    a skos:Concept ;
+    rdfs:label "          Sinuous-Crested Current Rippled"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SINUOUS-CRESTED CURRENT RIPPLED"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "RIPCURSIN"@en ;
+    skos:prefLabel "          Sinuous-Crested Current Rippled"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:RIPCURSTR
+    a skos:Concept ;
+    rdfs:label "          Straight-Crested Current Ripples"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "STRAIGHT-CRESTED CURRENT RIPPLES"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "RIPCURSTR"@en ;
+    skos:prefLabel "          Straight-Crested Current Ripples"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:RIPWAV
+    a skos:Concept ;
+    rdfs:label "     Wave-Formed Ripples"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WAVE-FORMED RIPPLES"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "RIPWAV"@en ;
+    skos:prefLabel "     Wave-Formed Ripples"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:RIPWAVINT
+    a skos:Concept ;
+    rdfs:label "          Interference Wave-Formed Ripples"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INTERFERENCE WAVE-FORMED RIPPLES"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "RIPWAVINT"@en ;
+    skos:prefLabel "          Interference Wave-Formed Ripples"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:RIPWAVMOD
+    a skos:Concept ;
+    rdfs:label "          Modified Wave-Formed Ripples"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MODIFIED WAVE-FORMED RIPPLES"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "RIPWAVMOD"@en ;
+    skos:prefLabel "          Modified Wave-Formed Ripples"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:RIPWIN
+    a skos:Concept ;
+    rdfs:label "     Wind Ripples"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WIND RIPPLES"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "RIPWIN"@en ;
+    skos:prefLabel "     Wind Ripples"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:S
+    a skos:Concept ;
+    rdfs:label "Not Applicable"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NOT APPLICABLE"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "*"@en ;
+    skos:prefLabel "Not Applicable"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:TF
+    a skos:Concept ;
+    rdfs:label "Trace Fossils"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TRACE FOSSILS, TYPE UNDEFINED"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "TF"@en ;
+    skos:prefLabel "Trace Fossils"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:TFCR
+    a skos:Concept ;
+    rdfs:label "     Crawling / Walking Tracks and Trails"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CRAWLING / WALKING TRACKS AND TRAILS"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "TFCR"@en ;
+    skos:prefLabel "     Crawling / Walking Tracks and Trails"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:TFCRFOOT
+    a skos:Concept ;
+    rdfs:label "          Foot Prints"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FOOT PRINTS"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "TFCRFOOT"@en ;
+    skos:prefLabel "          Foot Prints"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:TFGRZ
+    a skos:Concept ;
+    rdfs:label "     Grazing Traces"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GRAZING TRACES"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "TFGRZ"@en ;
+    skos:prefLabel "     Grazing Traces"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:TFGRZCOIL
+    a skos:Concept ;
+    rdfs:label "          Coiled Grazing Traces"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COILED GRAZING TRACES"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "TFGRZCOIL"@en ;
+    skos:prefLabel "          Coiled Grazing Traces"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:TFGRZMEAND
+    a skos:Concept ;
+    rdfs:label "          Meandering Grazing Traces"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MEANDERING GRAZING TRACES"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "TFGRZMEAND"@en ;
+    skos:prefLabel "          Meandering Grazing Traces"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:TFGRZRAD
+    a skos:Concept ;
+    rdfs:label "          Radial Grazing Traces"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RADIAL GRAZING TRACES"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "TFGRZRAD"@en ;
+    skos:prefLabel "          Radial Grazing Traces"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+beddingsurfacestructure:TFREST
+    a skos:Concept ;
+    rdfs:label "     Resting Traces"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RESTING TRACES"@en ;
+    skos:inScheme ref:BeddingSurfaceStructure ;
+    skos:notation "TFREST"@en ;
+    skos:prefLabel "     Resting Traces"@en ;
+    skos:topConceptOf ref:BeddingSurfaceStructure ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:BeddingSurfaceStructure
+    a skos:ConceptScheme ;
+    dcterms:created "2003-06-04"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/BeddingSurfaceStructure"^^xsd:anyURI ;
+    dcterms:modified "2003-06-04"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "A dictionary of bed surface structures, eg. ripples, dessication cracks."@en ;
+    skos:hasTopConcept
+        beddingsurfacestructure:CRACKDES ,
+        beddingsurfacestructure:CRACKSYN ,
+        beddingsurfacestructure:PART ,
+        beddingsurfacestructure:RAIN ,
+        beddingsurfacestructure:RIP ,
+        beddingsurfacestructure:RIPCUR ,
+        beddingsurfacestructure:RIPCURLIN ,
+        beddingsurfacestructure:RIPCURSIN ,
+        beddingsurfacestructure:RIPCURSTR ,
+        beddingsurfacestructure:RIPWAV ,
+        beddingsurfacestructure:RIPWAVINT ,
+        beddingsurfacestructure:RIPWAVMOD ,
+        beddingsurfacestructure:RIPWIN ,
+        beddingsurfacestructure:S ,
+        beddingsurfacestructure:TF ,
+        beddingsurfacestructure:TFCR ,
+        beddingsurfacestructure:TFCRFOOT ,
+        beddingsurfacestructure:TFGRZ ,
+        beddingsurfacestructure:TFGRZCOIL ,
+        beddingsurfacestructure:TFGRZMEAND ,
+        beddingsurfacestructure:TFGRZRAD ,
+        beddingsurfacestructure:TFREST ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_BED_SURFACE_STRUCT)"@en ;
+    skos:prefLabel "Bedding Surface Structure"@en ;
+.

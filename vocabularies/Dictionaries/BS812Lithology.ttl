@@ -1,0 +1,1172 @@
+PREFIX bs812lithology: <http://data.bgs.ac.uk/id/BS812Lithology/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+bs812lithology:1000
+    a skos:Concept ;
+    rdfs:label "Geological"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geological"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1000"@en ;
+    skos:prefLabel "Geological"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1100
+    a skos:Concept ;
+    rdfs:label "igneous rocks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "igneous rocks"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1100"@en ;
+    skos:prefLabel "igneous rocks"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1101
+    a skos:Concept ;
+    rdfs:label "igneous rock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "igneous rock"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1101"@en ;
+    skos:prefLabel "igneous rock"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1102
+    a skos:Concept ;
+    rdfs:label "acidic rock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "acidic rock"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1102"@en ;
+    skos:prefLabel "acidic rock"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1103
+    a skos:Concept ;
+    rdfs:label "intermediate rock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "intermediate rock"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1103"@en ;
+    skos:prefLabel "intermediate rock"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1104
+    a skos:Concept ;
+    rdfs:label "basic rock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "basic rock"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1104"@en ;
+    skos:prefLabel "basic rock"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1105
+    a skos:Concept ;
+    rdfs:label "ultrabasic rock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ultrabasic rock"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1105"@en ;
+    skos:prefLabel "ultrabasic rock"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1106
+    a skos:Concept ;
+    rdfs:label "plutonic rock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "plutonic rock"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1106"@en ;
+    skos:prefLabel "plutonic rock"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1107
+    a skos:Concept ;
+    rdfs:label "volcanic rock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "volcanic rock"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1107"@en ;
+    skos:prefLabel "volcanic rock"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1108
+    a skos:Concept ;
+    rdfs:label "gabbro"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "gabbro"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1108"@en ;
+    skos:prefLabel "gabbro"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1109
+    a skos:Concept ;
+    rdfs:label "basalt"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "basalt"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1109"@en ;
+    skos:prefLabel "basalt"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1110
+    a skos:Concept ;
+    rdfs:label "dolerite (microgabbro)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "dolerite (microgabbro)"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1110"@en ;
+    skos:prefLabel "dolerite (microgabbro)"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1111
+    a skos:Concept ;
+    rdfs:label "granite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "granite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1111"@en ;
+    skos:prefLabel "granite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1112
+    a skos:Concept ;
+    rdfs:label "rhyolite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "rhyolite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1112"@en ;
+    skos:prefLabel "rhyolite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1113
+    a skos:Concept ;
+    rdfs:label "syenite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "syenite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1113"@en ;
+    skos:prefLabel "syenite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1114
+    a skos:Concept ;
+    rdfs:label "diorite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "diorite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1114"@en ;
+    skos:prefLabel "diorite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1115
+    a skos:Concept ;
+    rdfs:label "tuff"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "tuff"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1115"@en ;
+    skos:prefLabel "tuff"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1116
+    a skos:Concept ;
+    rdfs:label "pegmatite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "pegmatite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1116"@en ;
+    skos:prefLabel "pegmatite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1117
+    a skos:Concept ;
+    rdfs:label "porphyry"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "porphyry"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1117"@en ;
+    skos:prefLabel "porphyry"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1119
+    a skos:Concept ;
+    rdfs:label "andesite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "andesite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1119"@en ;
+    skos:prefLabel "andesite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1120
+    a skos:Concept ;
+    rdfs:label "microgranite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "microgranite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1120"@en ;
+    skos:prefLabel "microgranite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1121
+    a skos:Concept ;
+    rdfs:label "trachyte"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "trachyte"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1121"@en ;
+    skos:prefLabel "trachyte"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1200
+    a skos:Concept ;
+    rdfs:label "metamorphic rocks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "metamorphic rocks"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1200"@en ;
+    skos:prefLabel "metamorphic rocks"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1201
+    a skos:Concept ;
+    rdfs:label "metamorphic rock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "metamorphic rock"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1201"@en ;
+    skos:prefLabel "metamorphic rock"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1202
+    a skos:Concept ;
+    rdfs:label "gneiss"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "gneiss"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1202"@en ;
+    skos:prefLabel "gneiss"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1203
+    a skos:Concept ;
+    rdfs:label "schist"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "schist"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1203"@en ;
+    skos:prefLabel "schist"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1204
+    a skos:Concept ;
+    rdfs:label "hornfels"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "hornfels"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1204"@en ;
+    skos:prefLabel "hornfels"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1205
+    a skos:Concept ;
+    rdfs:label "marble"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "marble"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1205"@en ;
+    skos:prefLabel "marble"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1206
+    a skos:Concept ;
+    rdfs:label "quartzite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "quartzite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1206"@en ;
+    skos:prefLabel "quartzite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1207
+    a skos:Concept ;
+    rdfs:label "slate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "slate"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1207"@en ;
+    skos:prefLabel "slate"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1208
+    a skos:Concept ;
+    rdfs:label "granulite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "granulite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1208"@en ;
+    skos:prefLabel "granulite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1300
+    a skos:Concept ;
+    rdfs:label "sedimentary rocks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "sedimentary rocks"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1300"@en ;
+    skos:prefLabel "sedimentary rocks"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1301
+    a skos:Concept ;
+    rdfs:label "sedimentary rock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "sedimentary rock"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1301"@en ;
+    skos:prefLabel "sedimentary rock"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1302
+    a skos:Concept ;
+    rdfs:label "shale"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "shale"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1302"@en ;
+    skos:prefLabel "shale"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1303
+    a skos:Concept ;
+    rdfs:label "sandstone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "sandstone"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1303"@en ;
+    skos:prefLabel "sandstone"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1304
+    a skos:Concept ;
+    rdfs:label "gritstone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "gritstone"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1304"@en ;
+    skos:prefLabel "gritstone"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1305
+    a skos:Concept ;
+    rdfs:label "arkose"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "arkose"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1305"@en ;
+    skos:prefLabel "arkose"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1306
+    a skos:Concept ;
+    rdfs:label "breccia"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "breccia"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1306"@en ;
+    skos:prefLabel "breccia"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1307
+    a skos:Concept ;
+    rdfs:label "conglomerate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "conglomerate"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1307"@en ;
+    skos:prefLabel "conglomerate"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1308
+    a skos:Concept ;
+    rdfs:label "greywacke"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "greywacke"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1308"@en ;
+    skos:prefLabel "greywacke"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1309
+    a skos:Concept ;
+    rdfs:label "chert"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "chert"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1309"@en ;
+    skos:prefLabel "chert"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1310
+    a skos:Concept ;
+    rdfs:label "flint"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "flint"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1310"@en ;
+    skos:prefLabel "flint"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1312
+    a skos:Concept ;
+    rdfs:label "calcareous rock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "calcareous rock"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1312"@en ;
+    skos:prefLabel "calcareous rock"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1313
+    a skos:Concept ;
+    rdfs:label "limestone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "limestone"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1313"@en ;
+    skos:prefLabel "limestone"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1314
+    a skos:Concept ;
+    rdfs:label "chalk"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "chalk"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1314"@en ;
+    skos:prefLabel "chalk"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1315
+    a skos:Concept ;
+    rdfs:label "dolomite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "dolomite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1315"@en ;
+    skos:prefLabel "dolomite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1316
+    a skos:Concept ;
+    rdfs:label "magnesian limestone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "magnesian limestone"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1316"@en ;
+    skos:prefLabel "magnesian limestone"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1317
+    a skos:Concept ;
+    rdfs:label "oolite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "oolite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1317"@en ;
+    skos:prefLabel "oolite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1318
+    a skos:Concept ;
+    rdfs:label "tufa"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "tufa"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1318"@en ;
+    skos:prefLabel "tufa"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1319
+    a skos:Concept ;
+    rdfs:label "travertine"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "travertine"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1319"@en ;
+    skos:prefLabel "travertine"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1330
+    a skos:Concept ;
+    rdfs:label "Uncemented sedimentary rocks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Uncemented sedimentary rocks"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1330"@en ;
+    skos:prefLabel "Uncemented sedimentary rocks"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1331
+    a skos:Concept ;
+    rdfs:label "sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "sand"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1331"@en ;
+    skos:prefLabel "sand"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1332
+    a skos:Concept ;
+    rdfs:label "sand and gravel"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "sand and gravel"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1332"@en ;
+    skos:prefLabel "sand and gravel"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1333
+    a skos:Concept ;
+    rdfs:label "gravel"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "gravel"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1333"@en ;
+    skos:prefLabel "gravel"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1340
+    a skos:Concept ;
+    rdfs:label "mudrocks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "mudrocks"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1340"@en ;
+    skos:prefLabel "mudrocks"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1341
+    a skos:Concept ;
+    rdfs:label "clay"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "clay"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1341"@en ;
+    skos:prefLabel "clay"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1342
+    a skos:Concept ;
+    rdfs:label "mudstone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "mudstone"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1342"@en ;
+    skos:prefLabel "mudstone"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1343
+    a skos:Concept ;
+    rdfs:label "marl"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "marl"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1343"@en ;
+    skos:prefLabel "marl"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1400
+    a skos:Concept ;
+    rdfs:label "minerals"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "minerals"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1400"@en ;
+    skos:prefLabel "minerals"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1401
+    a skos:Concept ;
+    rdfs:label "calcite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "calcite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1401"@en ;
+    skos:prefLabel "calcite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1402
+    a skos:Concept ;
+    rdfs:label "alabaster"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "alabaster"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1402"@en ;
+    skos:prefLabel "alabaster"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1403
+    a skos:Concept ;
+    rdfs:label "quartz"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "quartz"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1403"@en ;
+    skos:prefLabel "quartz"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1404
+    a skos:Concept ;
+    rdfs:label "tourmaline"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "tourmaline"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1404"@en ;
+    skos:prefLabel "tourmaline"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1405
+    a skos:Concept ;
+    rdfs:label "mica"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "mica"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1405"@en ;
+    skos:prefLabel "mica"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1406
+    a skos:Concept ;
+    rdfs:label "biotite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "biotite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1406"@en ;
+    skos:prefLabel "biotite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1407
+    a skos:Concept ;
+    rdfs:label "muscovite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "muscovite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1407"@en ;
+    skos:prefLabel "muscovite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1408
+    a skos:Concept ;
+    rdfs:label "olivine"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "olivine"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1408"@en ;
+    skos:prefLabel "olivine"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1409
+    a skos:Concept ;
+    rdfs:label "pyroxene"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "pyroxene"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1409"@en ;
+    skos:prefLabel "pyroxene"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1410
+    a skos:Concept ;
+    rdfs:label "augite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "augite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1410"@en ;
+    skos:prefLabel "augite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1411
+    a skos:Concept ;
+    rdfs:label "amphibole"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "amphibole"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1411"@en ;
+    skos:prefLabel "amphibole"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1412
+    a skos:Concept ;
+    rdfs:label "hornblende"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "hornblende"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1412"@en ;
+    skos:prefLabel "hornblende"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1413
+    a skos:Concept ;
+    rdfs:label "feldspar"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "feldspar"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1413"@en ;
+    skos:prefLabel "feldspar"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1414
+    a skos:Concept ;
+    rdfs:label "plagioclase"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "plagioclase"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1414"@en ;
+    skos:prefLabel "plagioclase"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1415
+    a skos:Concept ;
+    rdfs:label "alkali feldspar"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "alkali feldspar"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1415"@en ;
+    skos:prefLabel "alkali feldspar"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1416
+    a skos:Concept ;
+    rdfs:label "serpentine"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "serpentine"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1416"@en ;
+    skos:prefLabel "serpentine"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1417
+    a skos:Concept ;
+    rdfs:label "chlorite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "chlorite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1417"@en ;
+    skos:prefLabel "chlorite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1418
+    a skos:Concept ;
+    rdfs:label "glauconite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "glauconite"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1418"@en ;
+    skos:prefLabel "glauconite"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1601
+    a skos:Concept ;
+    rdfs:label "Stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stone"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1601"@en ;
+    skos:prefLabel "Stone"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1602
+    a skos:Concept ;
+    rdfs:label "Cement (raw)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cement (raw)"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1602"@en ;
+    skos:prefLabel "Cement (raw)"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1603
+    a skos:Concept ;
+    rdfs:label "Cement"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cement"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1603"@en ;
+    skos:prefLabel "Cement"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1604
+    a skos:Concept ;
+    rdfs:label "Mortar (raw)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mortar (raw)"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1604"@en ;
+    skos:prefLabel "Mortar (raw)"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1605
+    a skos:Concept ;
+    rdfs:label "Mortar"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mortar"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1605"@en ;
+    skos:prefLabel "Mortar"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1606
+    a skos:Concept ;
+    rdfs:label "Concrete"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Concrete"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1606"@en ;
+    skos:prefLabel "Concrete"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1607
+    a skos:Concept ;
+    rdfs:label "Artificial Stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Artificial Stone"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1607"@en ;
+    skos:prefLabel "Artificial Stone"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1608
+    a skos:Concept ;
+    rdfs:label "Reconstituted Stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Reconstituted Stone"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1608"@en ;
+    skos:prefLabel "Reconstituted Stone"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1609
+    a skos:Concept ;
+    rdfs:label "Ceramics"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ceramics"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1609"@en ;
+    skos:prefLabel "Ceramics"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1610
+    a skos:Concept ;
+    rdfs:label "Brick"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Brick"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1610"@en ;
+    skos:prefLabel "Brick"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+bs812lithology:1611
+    a skos:Concept ;
+    rdfs:label "Tile"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Tile"@en ;
+    skos:inScheme ref:BS812Lithology ;
+    skos:notation "1611"@en ;
+    skos:prefLabel "Tile"@en ;
+    skos:topConceptOf ref:BS812Lithology ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:BS812Lithology
+    a skos:ConceptScheme ;
+    dcterms:created "2004-10-08"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/BS812Lithology"^^xsd:anyURI ;
+    dcterms:modified "2025-07-29"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of British Standard 812 simple rock lithology names and their BS812 short codes."@en ;
+    skos:hasTopConcept
+        bs812lithology:1000 ,
+        bs812lithology:1100 ,
+        bs812lithology:1101 ,
+        bs812lithology:1102 ,
+        bs812lithology:1103 ,
+        bs812lithology:1104 ,
+        bs812lithology:1105 ,
+        bs812lithology:1106 ,
+        bs812lithology:1107 ,
+        bs812lithology:1108 ,
+        bs812lithology:1109 ,
+        bs812lithology:1110 ,
+        bs812lithology:1111 ,
+        bs812lithology:1112 ,
+        bs812lithology:1113 ,
+        bs812lithology:1114 ,
+        bs812lithology:1115 ,
+        bs812lithology:1116 ,
+        bs812lithology:1117 ,
+        bs812lithology:1119 ,
+        bs812lithology:1120 ,
+        bs812lithology:1121 ,
+        bs812lithology:1200 ,
+        bs812lithology:1201 ,
+        bs812lithology:1202 ,
+        bs812lithology:1203 ,
+        bs812lithology:1204 ,
+        bs812lithology:1205 ,
+        bs812lithology:1206 ,
+        bs812lithology:1207 ,
+        bs812lithology:1208 ,
+        bs812lithology:1300 ,
+        bs812lithology:1301 ,
+        bs812lithology:1302 ,
+        bs812lithology:1303 ,
+        bs812lithology:1304 ,
+        bs812lithology:1305 ,
+        bs812lithology:1306 ,
+        bs812lithology:1307 ,
+        bs812lithology:1308 ,
+        bs812lithology:1309 ,
+        bs812lithology:1310 ,
+        bs812lithology:1312 ,
+        bs812lithology:1313 ,
+        bs812lithology:1314 ,
+        bs812lithology:1315 ,
+        bs812lithology:1316 ,
+        bs812lithology:1317 ,
+        bs812lithology:1318 ,
+        bs812lithology:1319 ,
+        bs812lithology:1330 ,
+        bs812lithology:1331 ,
+        bs812lithology:1332 ,
+        bs812lithology:1333 ,
+        bs812lithology:1340 ,
+        bs812lithology:1341 ,
+        bs812lithology:1342 ,
+        bs812lithology:1343 ,
+        bs812lithology:1400 ,
+        bs812lithology:1401 ,
+        bs812lithology:1402 ,
+        bs812lithology:1403 ,
+        bs812lithology:1404 ,
+        bs812lithology:1405 ,
+        bs812lithology:1406 ,
+        bs812lithology:1407 ,
+        bs812lithology:1408 ,
+        bs812lithology:1409 ,
+        bs812lithology:1410 ,
+        bs812lithology:1411 ,
+        bs812lithology:1412 ,
+        bs812lithology:1413 ,
+        bs812lithology:1414 ,
+        bs812lithology:1415 ,
+        bs812lithology:1416 ,
+        bs812lithology:1417 ,
+        bs812lithology:1418 ,
+        bs812lithology:1601 ,
+        bs812lithology:1602 ,
+        bs812lithology:1603 ,
+        bs812lithology:1604 ,
+        bs812lithology:1605 ,
+        bs812lithology:1606 ,
+        bs812lithology:1607 ,
+        bs812lithology:1608 ,
+        bs812lithology:1609 ,
+        bs812lithology:1610 ,
+        bs812lithology:1611 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_BS812_LITHOLOGY)"@en ;
+    skos:prefLabel "BS812 Lithology"@en ;
+.

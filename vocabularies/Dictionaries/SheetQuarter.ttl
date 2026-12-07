@@ -1,0 +1,93 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX sheetquarter: <http://data.bgs.ac.uk/id/SheetQuarter/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+sheetquarter:FS
+    a skos:Concept ;
+    rdfs:label "FULL SHEET"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SheetQuarter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FULL SHEET"@en ;
+    skos:inScheme ref:SheetQuarter ;
+    skos:notation "FS"@en ;
+    skos:prefLabel "FULL SHEET"@en ;
+    skos:topConceptOf ref:SheetQuarter ;
+.
+
+sheetquarter:NE
+    a skos:Concept ;
+    rdfs:label "NORTH EAST"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SheetQuarter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NORTH EAST"@en ;
+    skos:inScheme ref:SheetQuarter ;
+    skos:notation "NE"@en ;
+    skos:prefLabel "NORTH EAST"@en ;
+    skos:topConceptOf ref:SheetQuarter ;
+.
+
+sheetquarter:NW
+    a skos:Concept ;
+    rdfs:label "NORTH WEST"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SheetQuarter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NORTH WEST"@en ;
+    skos:inScheme ref:SheetQuarter ;
+    skos:notation "NW"@en ;
+    skos:prefLabel "NORTH WEST"@en ;
+    skos:topConceptOf ref:SheetQuarter ;
+.
+
+sheetquarter:SE
+    a skos:Concept ;
+    rdfs:label "SOUTH EAST"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SheetQuarter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SOUTH EAST"@en ;
+    skos:inScheme ref:SheetQuarter ;
+    skos:notation "SE"@en ;
+    skos:prefLabel "SOUTH EAST"@en ;
+    skos:topConceptOf ref:SheetQuarter ;
+.
+
+sheetquarter:SW
+    a skos:Concept ;
+    rdfs:label "SOUTH WEST"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SheetQuarter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SOUTH WEST"@en ;
+    skos:inScheme ref:SheetQuarter ;
+    skos:notation "SW"@en ;
+    skos:prefLabel "SOUTH WEST"@en ;
+    skos:topConceptOf ref:SheetQuarter ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SheetQuarter
+    a skos:ConceptScheme ;
+    dcterms:created "2003-10-13"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SheetQuarter"^^xsd:anyURI ;
+    dcterms:modified "2003-10-13"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary; used as a foreign key constraint to control values input to the field QUARTER - meaning, the National Grid Quarter Sheet quadrant. This input was previously validated via trigger checks - these being removed as bad practice."@en ;
+    skos:hasTopConcept
+        sheetquarter:FS ,
+        sheetquarter:NE ,
+        sheetquarter:NW ,
+        sheetquarter:SE ,
+        sheetquarter:SW ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_QUARTER)"@en ;
+    skos:prefLabel "Sheet Quarter"@en ;
+.

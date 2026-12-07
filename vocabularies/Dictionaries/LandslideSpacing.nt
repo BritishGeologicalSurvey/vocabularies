@@ -1,0 +1,44 @@
+<http://data.bgs.ac.uk/ref/LandslideSpacing> <http://purl.org/dc/terms/created> "2001-10-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/LandslideSpacing> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/LandslideSpacing> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/LandslideSpacing"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/LandslideSpacing> <http://purl.org/dc/terms/modified> "2003-12-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/LandslideSpacing> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/LandslideSpacing/C> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideSpacing"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideSpacing/M> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideSpacing"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideSpacing/W> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideSpacing"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideSpacing/C> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/LandslideSpacing/M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/LandslideSpacing/W> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/LandslideSpacing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/LandslideSpacing/C> <http://www.w3.org/2000/01/rdf-schema#label> "CLOSE"@en .
+<http://data.bgs.ac.uk/id/LandslideSpacing/M> <http://www.w3.org/2000/01/rdf-schema#label> "MEDIUM"@en .
+<http://data.bgs.ac.uk/id/LandslideSpacing/W> <http://www.w3.org/2000/01/rdf-schema#label> "WIDE"@en .
+<http://data.bgs.ac.uk/id/LandslideSpacing/C> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/LandslideSpacing/M> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/LandslideSpacing/W> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/LandslideSpacing> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/experimental> .
+<http://data.bgs.ac.uk/id/LandslideSpacing/C> <http://www.w3.org/2004/02/skos/core#definition> "Between 0.2 and 0.06m between discontinuities"@en .
+<http://data.bgs.ac.uk/id/LandslideSpacing/M> <http://www.w3.org/2004/02/skos/core#definition> "Between 0.2 and 0.6m between discontinuities"@en .
+<http://data.bgs.ac.uk/id/LandslideSpacing/W> <http://www.w3.org/2004/02/skos/core#definition> "Between 0.6m and 2m  between discontinuities"@en .
+<http://data.bgs.ac.uk/ref/LandslideSpacing> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary of distances between discontinuities - anything between 0.2m and 2.0m ."@en .
+<http://data.bgs.ac.uk/ref/LandslideSpacing> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideSpacing/C> .
+<http://data.bgs.ac.uk/ref/LandslideSpacing> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideSpacing/M> .
+<http://data.bgs.ac.uk/ref/LandslideSpacing> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideSpacing/W> .
+<http://data.bgs.ac.uk/ref/LandslideSpacing> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_LS_SPACING)"@en .
+<http://data.bgs.ac.uk/id/LandslideSpacing/C> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideSpacing> .
+<http://data.bgs.ac.uk/id/LandslideSpacing/M> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideSpacing> .
+<http://data.bgs.ac.uk/id/LandslideSpacing/W> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideSpacing> .
+<http://data.bgs.ac.uk/id/LandslideSpacing/C> <http://www.w3.org/2004/02/skos/core#notation> "C"@en .
+<http://data.bgs.ac.uk/id/LandslideSpacing/M> <http://www.w3.org/2004/02/skos/core#notation> "M"@en .
+<http://data.bgs.ac.uk/id/LandslideSpacing/W> <http://www.w3.org/2004/02/skos/core#notation> "W"@en .
+<http://data.bgs.ac.uk/id/LandslideSpacing/C> <http://www.w3.org/2004/02/skos/core#prefLabel> "CLOSE"@en .
+<http://data.bgs.ac.uk/id/LandslideSpacing/M> <http://www.w3.org/2004/02/skos/core#prefLabel> "MEDIUM"@en .
+<http://data.bgs.ac.uk/id/LandslideSpacing/W> <http://www.w3.org/2004/02/skos/core#prefLabel> "WIDE"@en .
+<http://data.bgs.ac.uk/ref/LandslideSpacing> <http://www.w3.org/2004/02/skos/core#prefLabel> "Landslide Spacing"@en .
+<http://data.bgs.ac.uk/id/LandslideSpacing/C> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideSpacing> .
+<http://data.bgs.ac.uk/id/LandslideSpacing/M> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideSpacing> .
+<http://data.bgs.ac.uk/id/LandslideSpacing/W> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideSpacing> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

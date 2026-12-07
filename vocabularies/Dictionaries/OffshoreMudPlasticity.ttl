@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX offshoremudplasticity: <http://data.bgs.ac.uk/id/OffshoreMudPlasticity/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+offshoremudplasticity:H
+    a skos:Concept ;
+    rdfs:label "Highly plastic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMudPlasticity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Highly plastic, smooth and buttery to touch, highly compressible, usually only clays."@en ;
+    skos:inScheme ref:OffshoreMudPlasticity ;
+    skos:notation "H"@en ;
+    skos:prefLabel "Highly plastic"@en ;
+    skos:topConceptOf ref:OffshoreMudPlasticity ;
+.
+
+offshoremudplasticity:I
+    a skos:Concept ;
+    rdfs:label "Intermediate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMudPlasticity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Intermediate, dry lump can be broken but not powdered, medium compressibility, usually silty clays."@en ;
+    skos:inScheme ref:OffshoreMudPlasticity ;
+    skos:notation "I"@en ;
+    skos:prefLabel "Intermediate"@en ;
+    skos:topConceptOf ref:OffshoreMudPlasticity ;
+.
+
+offshoremudplasticity:L
+    a skos:Concept ;
+    rdfs:label "Low plasticity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMudPlasticity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Low plasticity, dry lump can be broken, low compressibility."@en ;
+    skos:inScheme ref:OffshoreMudPlasticity ;
+    skos:notation "L"@en ;
+    skos:prefLabel "Low plasticity"@en ;
+    skos:topConceptOf ref:OffshoreMudPlasticity ;
+.
+
+offshoremudplasticity:N
+    a skos:Concept ;
+    rdfs:label "Non-plastic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreMudPlasticity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Non-plastic, solid or semi-solid, non malleable."@en ;
+    skos:inScheme ref:OffshoreMudPlasticity ;
+    skos:notation "N"@en ;
+    skos:prefLabel "Non-plastic"@en ;
+    skos:topConceptOf ref:OffshoreMudPlasticity ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:OffshoreMudPlasticity
+    a skos:ConceptScheme ;
+    dcterms:created "2010-07-20"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/OffshoreMudPlasticity"^^xsd:anyURI ;
+    dcterms:modified "2011-03-30"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of mud plasticity for use with samples in the Coastal and Marine Database."@en ;
+    skos:hasTopConcept
+        offshoremudplasticity:H ,
+        offshoremudplasticity:I ,
+        offshoremudplasticity:L ,
+        offshoremudplasticity:N ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_CMD_MUD_PLASTICITY)"@en ;
+    skos:prefLabel "Offshore Mud Plasticity"@en ;
+.

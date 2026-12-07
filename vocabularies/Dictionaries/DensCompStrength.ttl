@@ -1,0 +1,366 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX denscompstrength: <http://data.bgs.ac.uk/id/DensCompStrength/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+denscompstrength:COM
+    a skos:Concept ;
+    rdfs:label "Compact"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COMPACT."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "COM"@en ;
+    skos:prefLabel "Compact"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:COMV
+    a skos:Concept ;
+    rdfs:label "Very Compact"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VERY COMPACT."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "COMV"@en ;
+    skos:prefLabel "Very Compact"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:DEN
+    a skos:Concept ;
+    rdfs:label "Dense"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DENSE."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "DEN"@en ;
+    skos:prefLabel "Dense"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:DENM
+    a skos:Concept ;
+    rdfs:label "Medium Dense"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MEDIUM DENSE."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "DENM"@en ;
+    skos:prefLabel "Medium Dense"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:DENV
+    a skos:Concept ;
+    rdfs:label "Very Dense"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VERY DENSE."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "DENV"@en ;
+    skos:prefLabel "Very Dense"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:FRI
+    a skos:Concept ;
+    rdfs:label "Friable"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FRIABLE."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "FRI"@en ;
+    skos:prefLabel "Friable"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:FRM
+    a skos:Concept ;
+    rdfs:label "Firm"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FIRM."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "FRM"@en ;
+    skos:prefLabel "Firm"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:HD
+    a skos:Concept ;
+    rdfs:label "Hard"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HARD"@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "HD"@en ;
+    skos:prefLabel "Hard"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:IND
+    a skos:Concept ;
+    rdfs:label "Indurated"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INDURATED."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "IND"@en ;
+    skos:prefLabel "Indurated"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:LS
+    a skos:Concept ;
+    rdfs:label "Loose"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LOOSE."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "LS"@en ;
+    skos:prefLabel "Loose"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:LSV
+    a skos:Concept ;
+    rdfs:label "Very Loose"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VERY LOOSE."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "LSV"@en ;
+    skos:prefLabel "Very Loose"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:PLAST
+    a skos:Concept ;
+    rdfs:label "Plastic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PLASTIC"@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "PLAST"@en ;
+    skos:prefLabel "Plastic"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:S
+    a skos:Concept ;
+    rdfs:label "Not Applicable"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NOT APPLICABLE"@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "*"@en ;
+    skos:prefLabel "Not Applicable"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:SFT
+    a skos:Concept ;
+    rdfs:label "Soft"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SOFT."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "SFT"@en ;
+    skos:prefLabel "Soft"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:SFTV
+    a skos:Concept ;
+    rdfs:label "Very Soft"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VERY SOFT."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "SFTV"@en ;
+    skos:prefLabel "Very Soft"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:SPNGY
+    a skos:Concept ;
+    rdfs:label "Spongy"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SPONGY"@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "SPNGY"@en ;
+    skos:prefLabel "Spongy"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:STI
+    a skos:Concept ;
+    rdfs:label "Stiff"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "STIFF."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "STI"@en ;
+    skos:prefLabel "Stiff"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:STIV
+    a skos:Concept ;
+    rdfs:label "Very Stiff"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VERY STIFF."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "STIV"@en ;
+    skos:prefLabel "Very Stiff"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:STR
+    a skos:Concept ;
+    rdfs:label "Strong"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "STRONG."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "STR"@en ;
+    skos:prefLabel "Strong"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:STRE
+    a skos:Concept ;
+    rdfs:label "Extremely Strong"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "EXTREMELY STRONG."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "STRE"@en ;
+    skos:prefLabel "Extremely Strong"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:STRM
+    a skos:Concept ;
+    rdfs:label "Moderately Strong"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MODERATELY STRONG."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "STRM"@en ;
+    skos:prefLabel "Moderately Strong"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:STRV
+    a skos:Concept ;
+    rdfs:label "Very Strong"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VERY STRONG."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "STRV"@en ;
+    skos:prefLabel "Very Strong"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:UCOM
+    a skos:Concept ;
+    rdfs:label "Uncompact"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNCOMPACT."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "UCOM"@en ;
+    skos:prefLabel "Uncompact"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:WK
+    a skos:Concept ;
+    rdfs:label "Weak"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WEAK."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "WK"@en ;
+    skos:prefLabel "Weak"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:WKM
+    a skos:Concept ;
+    rdfs:label "Moderately Weak"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MODERATELY WEAK."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "WKM"@en ;
+    skos:prefLabel "Moderately Weak"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+denscompstrength:WKV
+    a skos:Concept ;
+    rdfs:label "Very Weak"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VERY WEAK."@en ;
+    skos:inScheme ref:DensCompStrength ;
+    skos:notation "WKV"@en ;
+    skos:prefLabel "Very Weak"@en ;
+    skos:topConceptOf ref:DensCompStrength ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:DensCompStrength
+    a skos:ConceptScheme ;
+    dcterms:created "2003-07-28"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/DensCompStrength"^^xsd:anyURI ;
+    dcterms:modified "2003-11-12"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A dictionary of rock density, compactness, strength and hardness terms."@en ;
+    skos:hasTopConcept
+        denscompstrength:COM ,
+        denscompstrength:COMV ,
+        denscompstrength:DEN ,
+        denscompstrength:DENM ,
+        denscompstrength:DENV ,
+        denscompstrength:FRI ,
+        denscompstrength:FRM ,
+        denscompstrength:HD ,
+        denscompstrength:IND ,
+        denscompstrength:LS ,
+        denscompstrength:LSV ,
+        denscompstrength:PLAST ,
+        denscompstrength:S ,
+        denscompstrength:SFT ,
+        denscompstrength:SFTV ,
+        denscompstrength:SPNGY ,
+        denscompstrength:STI ,
+        denscompstrength:STIV ,
+        denscompstrength:STR ,
+        denscompstrength:STRE ,
+        denscompstrength:STRM ,
+        denscompstrength:STRV ,
+        denscompstrength:UCOM ,
+        denscompstrength:WK ,
+        denscompstrength:WKM ,
+        denscompstrength:WKV ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_DENS_COMP_STR)"@en ;
+    skos:prefLabel "Dens Comp Strength"@en ;
+.

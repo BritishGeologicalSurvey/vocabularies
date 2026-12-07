@@ -1,0 +1,67 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX hydrocarbontype: <http://data.bgs.ac.uk/id/HydrocarbonType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+hydrocarbontype:COND
+    a skos:Concept ;
+    rdfs:label "Condensate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/HydrocarbonType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Condensate"@en ;
+    skos:inScheme ref:HydrocarbonType ;
+    skos:notation "COND"@en ;
+    skos:prefLabel "Condensate"@en ;
+    skos:topConceptOf ref:HydrocarbonType ;
+.
+
+hydrocarbontype:GAS
+    a skos:Concept ;
+    rdfs:label "Gas"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/HydrocarbonType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Gas"@en ;
+    skos:inScheme ref:HydrocarbonType ;
+    skos:notation "GAS"@en ;
+    skos:prefLabel "Gas"@en ;
+    skos:topConceptOf ref:HydrocarbonType ;
+.
+
+hydrocarbontype:OIL
+    a skos:Concept ;
+    rdfs:label "Oil"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/HydrocarbonType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Oil"@en ;
+    skos:inScheme ref:HydrocarbonType ;
+    skos:notation "OIL"@en ;
+    skos:prefLabel "Oil"@en ;
+    skos:topConceptOf ref:HydrocarbonType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:HydrocarbonType
+    a skos:ConceptScheme ;
+    dcterms:created "2005-04-28"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/HydrocarbonType"^^xsd:anyURI ;
+    dcterms:modified "2005-04-28"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of the types of hydrocarbon. E.g. Gas, oil, condensate"@en ;
+    skos:hasTopConcept
+        hydrocarbontype:COND ,
+        hydrocarbontype:GAS ,
+        hydrocarbontype:OIL ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_HYDROCARB_TYPE)"@en ;
+    skos:prefLabel "Hydrocarbon Type"@en ;
+.

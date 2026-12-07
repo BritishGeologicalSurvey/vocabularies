@@ -1,0 +1,54 @@
+PREFIX boreholemineralworkingsencountered: <http://data.bgs.ac.uk/id/BoreholeMineralWorkingsEncountered/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+boreholemineralworkingsencountered:U
+    a skos:Concept ;
+    rdfs:label "UNKNOWN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeMineralWorkingsEncountered"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "UNKNOWN"@en ;
+    skos:inScheme ref:BoreholeMineralWorkingsEncountered ;
+    skos:notation "U"@en ;
+    skos:prefLabel "UNKNOWN"@en ;
+    skos:topConceptOf ref:BoreholeMineralWorkingsEncountered ;
+.
+
+boreholemineralworkingsencountered:W
+    a skos:Concept ;
+    rdfs:label "EVIDENCE OF MINERAL WORKING (COAL,IRST,LMST ETC)eg.WASTE,VOID etc."@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeMineralWorkingsEncountered"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "EVIDENCE OF MINERAL WORKING (COAL,IRST,LMST ETC)eg.WASTE,VOID etc."@en ;
+    skos:inScheme ref:BoreholeMineralWorkingsEncountered ;
+    skos:notation "W"@en ;
+    skos:prefLabel "EVIDENCE OF MINERAL WORKING (COAL,IRST,LMST ETC)eg.WASTE,VOID etc."@en ;
+    skos:topConceptOf ref:BoreholeMineralWorkingsEncountered ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:BoreholeMineralWorkingsEncountered
+    a skos:ConceptScheme ;
+    dcterms:created "1900-01-01"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/BoreholeMineralWorkingsEncountered"^^xsd:anyURI ;
+    dcterms:modified "1988-03-16"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary containing information about mineral workings encountered by a borehole."@en ;
+    skos:hasTopConcept
+        boreholemineralworkingsencountered:U ,
+        boreholemineralworkingsencountered:W ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_WOBE)"@en ;
+    skos:prefLabel "Borehole Mineral Workings Encountered"@en ;
+.

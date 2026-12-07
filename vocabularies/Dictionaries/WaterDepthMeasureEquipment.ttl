@@ -1,0 +1,93 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX waterdepthmeasureequipment: <http://data.bgs.ac.uk/id/WaterDepthMeasureEquipment/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+waterdepthmeasureequipment:MBANCV01
+    a skos:Concept ;
+    rdfs:label "Echo sounder and correction based on measured SVP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WaterDepthMeasureEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sea-floor depth by echo sounder and correction based on measured sound velocity profile"@en ;
+    skos:inScheme ref:WaterDepthMeasureEquipment ;
+    skos:notation "MBANCV01"@en ;
+    skos:prefLabel "Echo sounder and correction based on measured SVP"@en ;
+    skos:topConceptOf ref:WaterDepthMeasureEquipment ;
+.
+
+waterdepthmeasureequipment:MBANNV01
+    a skos:Concept ;
+    rdfs:label "Low-precision navigational echo sounder"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WaterDepthMeasureEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sea-floor depth by low-precision navigational echo sounder"@en ;
+    skos:inScheme ref:WaterDepthMeasureEquipment ;
+    skos:notation "MBANNV01"@en ;
+    skos:prefLabel "Low-precision navigational echo sounder"@en ;
+    skos:topConceptOf ref:WaterDepthMeasureEquipment ;
+.
+
+waterdepthmeasureequipment:MBANUV01
+    a skos:Concept ;
+    rdfs:label "Underwater vehicle with pressure sensor/altimeter"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WaterDepthMeasureEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sea-floor depth by underwater vehicle with pressure sensor and altimeter and summation of vehicle depth below water column surface and height above bed"@en ;
+    skos:inScheme ref:WaterDepthMeasureEquipment ;
+    skos:notation "MBANUV01"@en ;
+    skos:prefLabel "Underwater vehicle with pressure sensor/altimeter"@en ;
+    skos:topConceptOf ref:WaterDepthMeasureEquipment ;
+.
+
+waterdepthmeasureequipment:MBANZZ01
+    a skos:Concept ;
+    rdfs:label "Echo sounder"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WaterDepthMeasureEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sea-floor depth by echo sounder"@en ;
+    skos:inScheme ref:WaterDepthMeasureEquipment ;
+    skos:notation "MBANZZ01"@en ;
+    skos:prefLabel "Echo sounder"@en ;
+    skos:topConceptOf ref:WaterDepthMeasureEquipment ;
+.
+
+waterdepthmeasureequipment:MBANZZZZ
+    a skos:Concept ;
+    rdfs:label "Sea-floor depth (below instantaneous sea level)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WaterDepthMeasureEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sea-floor depth (below instantaneous sea level)"@en ;
+    skos:inScheme ref:WaterDepthMeasureEquipment ;
+    skos:notation "MBANZZZZ"@en ;
+    skos:prefLabel "Sea-floor depth (below instantaneous sea level)"@en ;
+    skos:topConceptOf ref:WaterDepthMeasureEquipment ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:WaterDepthMeasureEquipment
+    a skos:ConceptScheme ;
+    dcterms:created "2005-08-17"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/WaterDepthMeasureEquipment"^^xsd:anyURI ;
+    dcterms:modified "2012-01-16"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "dictionary of equipment types which are used for measuring water depth."@en ;
+    skos:hasTopConcept
+        waterdepthmeasureequipment:MBANCV01 ,
+        waterdepthmeasureequipment:MBANNV01 ,
+        waterdepthmeasureequipment:MBANUV01 ,
+        waterdepthmeasureequipment:MBANZZ01 ,
+        waterdepthmeasureequipment:MBANZZZZ ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_CMD_DEPTH_SOURCE)"@en ;
+    skos:prefLabel "Water Depth Measure Equipment"@en ;
+.

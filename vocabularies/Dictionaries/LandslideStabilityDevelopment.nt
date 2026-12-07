@@ -1,0 +1,44 @@
+<http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> <http://purl.org/dc/terms/created> "2001-08-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> <http://purl.org/dc/terms/modified> "2001-08-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/A> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/D> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/I> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/A> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/D> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/I> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/A> <http://www.w3.org/2000/01/rdf-schema#label> "ADVANCED"@en .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/D> <http://www.w3.org/2000/01/rdf-schema#label> "DEGRADED"@en .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/I> <http://www.w3.org/2000/01/rdf-schema#label> "INCIPIENT"@en .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/A> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/D> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/I> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/experimental> .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/A> <http://www.w3.org/2004/02/skos/core#definition> "Advanced. Major landslide featutes such as scarps, falls,  rotated blocks and flows are well developed."@en .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/D> <http://www.w3.org/2004/02/skos/core#definition> "Degraded. Landslide features are eroded, smoothed and vegetated with little, if any signs, of recent activity."@en .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/I> <http://www.w3.org/2004/02/skos/core#definition> "Incipient.  Fresh, small, landslide features are present such as scarplets, open cracks and bulges and conditions indicate that movement will progress and increase unless conditions change to enhance stability."@en .
+<http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary for the condition of a landslide's features, e.g. fresh, advanced or eroded."@en .
+<http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/A> .
+<http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/D> .
+<http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/I> .
+<http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_LS_STABILITY_DEV)"@en .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/A> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/D> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/I> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/A> <http://www.w3.org/2004/02/skos/core#notation> "A"@en .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/D> <http://www.w3.org/2004/02/skos/core#notation> "D"@en .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/I> <http://www.w3.org/2004/02/skos/core#notation> "I"@en .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/A> <http://www.w3.org/2004/02/skos/core#prefLabel> "ADVANCED"@en .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/D> <http://www.w3.org/2004/02/skos/core#prefLabel> "DEGRADED"@en .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/I> <http://www.w3.org/2004/02/skos/core#prefLabel> "INCIPIENT"@en .
+<http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> <http://www.w3.org/2004/02/skos/core#prefLabel> "Landslide Stability Development"@en .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/A> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/D> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> .
+<http://data.bgs.ac.uk/id/LandslideStabilityDevelopment/I> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideStabilityDevelopment> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

@@ -1,0 +1,119 @@
+PREFIX datestatus: <http://data.bgs.ac.uk/id/DateStatus/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+datestatus:CD
+    a skos:Concept ;
+    rdfs:label "CONTINUOUSLY UPDATED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DateStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CONTINUOUSLY UPDATED"@en ;
+    skos:inScheme ref:DateStatus ;
+    skos:notation "CD"@en ;
+    skos:prefLabel "CONTINUOUSLY UPDATED"@en ;
+    skos:topConceptOf ref:DateStatus ;
+.
+
+datestatus:CM
+    a skos:Concept ;
+    rdfs:label "COMPLETED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DateStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COMPLETED"@en ;
+    skos:inScheme ref:DateStatus ;
+    skos:notation "CM"@en ;
+    skos:prefLabel "COMPLETED"@en ;
+    skos:topConceptOf ref:DateStatus ;
+.
+
+datestatus:CU
+    a skos:Concept ;
+    rdfs:label "CURRENT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DateStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CURRENT"@en ;
+    skos:inScheme ref:DateStatus ;
+    skos:notation "CU"@en ;
+    skos:prefLabel "CURRENT"@en ;
+    skos:topConceptOf ref:DateStatus ;
+.
+
+datestatus:KN
+    a skos:Concept ;
+    rdfs:label "KNOWN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DateStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "KNOWN"@en ;
+    skos:inScheme ref:DateStatus ;
+    skos:notation "KN"@en ;
+    skos:prefLabel "KNOWN"@en ;
+    skos:topConceptOf ref:DateStatus ;
+.
+
+datestatus:NA
+    a skos:Concept ;
+    rdfs:label "NOT APPLICABLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DateStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NOT APPLICABLE"@en ;
+    skos:inScheme ref:DateStatus ;
+    skos:notation "NA"@en ;
+    skos:prefLabel "NOT APPLICABLE"@en ;
+    skos:topConceptOf ref:DateStatus ;
+.
+
+datestatus:NK
+    a skos:Concept ;
+    rdfs:label "NOT KNOWN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DateStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NOT KNOWN"@en ;
+    skos:inScheme ref:DateStatus ;
+    skos:notation "NK"@en ;
+    skos:prefLabel "NOT KNOWN"@en ;
+    skos:topConceptOf ref:DateStatus ;
+.
+
+datestatus:ON
+    a skos:Concept ;
+    rdfs:label "ONGOING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DateStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ONGOING"@en ;
+    skos:inScheme ref:DateStatus ;
+    skos:notation "ON"@en ;
+    skos:prefLabel "ONGOING"@en ;
+    skos:topConceptOf ref:DateStatus ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:DateStatus
+    a skos:ConceptScheme ;
+    dcterms:created "1999-01-21"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/DateStatus"^^xsd:anyURI ;
+    dcterms:modified "2001-07-11"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A dictionary of valid Date Statuses for beginning/ending of Dataset data capture"@en ;
+    skos:hasTopConcept
+        datestatus:CD ,
+        datestatus:CM ,
+        datestatus:CU ,
+        datestatus:KN ,
+        datestatus:NA ,
+        datestatus:NK ,
+        datestatus:ON ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_DATE_STATUS)"@en ;
+    skos:prefLabel "Date Status"@en ;
+.

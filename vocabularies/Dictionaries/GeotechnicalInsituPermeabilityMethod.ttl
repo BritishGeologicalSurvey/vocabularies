@@ -1,0 +1,184 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geotechnicalinsitupermeabilitymethod: <http://data.bgs.ac.uk/id/GeotechnicalInsituPermeabilityMethod/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geotechnicalinsitupermeabilitymethod:C
+    a skos:Concept ;
+    rdfs:label "Constant Head"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalInsituPermeabilityMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Constant Head"@en ;
+    skos:inScheme ref:GeotechnicalInsituPermeabilityMethod ;
+    skos:notation "C"@en ;
+    skos:prefLabel "Constant Head"@en ;
+    skos:topConceptOf ref:GeotechnicalInsituPermeabilityMethod ;
+.
+
+geotechnicalinsitupermeabilitymethod:DP
+    a skos:Concept ;
+    rdfs:label "Double Packer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalInsituPermeabilityMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Double Packer"@en ;
+    skos:inScheme ref:GeotechnicalInsituPermeabilityMethod ;
+    skos:notation "DP"@en ;
+    skos:prefLabel "Double Packer"@en ;
+    skos:topConceptOf ref:GeotechnicalInsituPermeabilityMethod ;
+.
+
+geotechnicalinsitupermeabilitymethod:F
+    a skos:Concept ;
+    rdfs:label "Falling Head"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalInsituPermeabilityMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Falling Head"@en ;
+    skos:inScheme ref:GeotechnicalInsituPermeabilityMethod ;
+    skos:notation "F"@en ;
+    skos:prefLabel "Falling Head"@en ;
+    skos:topConceptOf ref:GeotechnicalInsituPermeabilityMethod ;
+.
+
+geotechnicalinsitupermeabilitymethod:KFH
+    a skos:Concept ;
+    rdfs:label "Falling Head (AGS - KFH)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalInsituPermeabilityMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Falling Head (AGS - KFH)"@en ;
+    skos:inScheme ref:GeotechnicalInsituPermeabilityMethod ;
+    skos:notation "KFH"@en ;
+    skos:prefLabel "Falling Head (AGS - KFH)"@en ;
+    skos:topConceptOf ref:GeotechnicalInsituPermeabilityMethod ;
+.
+
+geotechnicalinsitupermeabilitymethod:KPI
+    a skos:Concept ;
+    rdfs:label "(AGS - KPI)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalInsituPermeabilityMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "(AGS - KPI)"@en ;
+    skos:inScheme ref:GeotechnicalInsituPermeabilityMethod ;
+    skos:notation "KPI"@en ;
+    skos:prefLabel "(AGS - KPI)"@en ;
+    skos:topConceptOf ref:GeotechnicalInsituPermeabilityMethod ;
+.
+
+geotechnicalinsitupermeabilitymethod:KRH
+    a skos:Concept ;
+    rdfs:label "Falling Head (AGS - KRH)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalInsituPermeabilityMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Falling Head (AGS - KRH)"@en ;
+    skos:inScheme ref:GeotechnicalInsituPermeabilityMethod ;
+    skos:notation "KRH"@en ;
+    skos:prefLabel "Falling Head (AGS - KRH)"@en ;
+    skos:topConceptOf ref:GeotechnicalInsituPermeabilityMethod ;
+.
+
+geotechnicalinsitupermeabilitymethod:KVH
+    a skos:Concept ;
+    rdfs:label "Variable Head"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalInsituPermeabilityMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Variable Head"@en ;
+    skos:inScheme ref:GeotechnicalInsituPermeabilityMethod ;
+    skos:notation "KVH"@en ;
+    skos:prefLabel "Variable Head"@en ;
+    skos:topConceptOf ref:GeotechnicalInsituPermeabilityMethod ;
+.
+
+geotechnicalinsitupermeabilitymethod:P
+    a skos:Concept ;
+    rdfs:label "Packer Test"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalInsituPermeabilityMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Packer Test"@en ;
+    skos:inScheme ref:GeotechnicalInsituPermeabilityMethod ;
+    skos:notation "P"@en ;
+    skos:prefLabel "Packer Test"@en ;
+    skos:topConceptOf ref:GeotechnicalInsituPermeabilityMethod ;
+.
+
+geotechnicalinsitupermeabilitymethod:R
+    a skos:Concept ;
+    rdfs:label "Rising Head"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalInsituPermeabilityMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Rising Head"@en ;
+    skos:inScheme ref:GeotechnicalInsituPermeabilityMethod ;
+    skos:notation "R"@en ;
+    skos:prefLabel "Rising Head"@en ;
+    skos:topConceptOf ref:GeotechnicalInsituPermeabilityMethod ;
+.
+
+geotechnicalinsitupermeabilitymethod:S
+    a skos:Concept ;
+    rdfs:label "Soakaway"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalInsituPermeabilityMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Soakaway"@en ;
+    skos:inScheme ref:GeotechnicalInsituPermeabilityMethod ;
+    skos:notation "S"@en ;
+    skos:prefLabel "Soakaway"@en ;
+    skos:topConceptOf ref:GeotechnicalInsituPermeabilityMethod ;
+.
+
+geotechnicalinsitupermeabilitymethod:SP
+    a skos:Concept ;
+    rdfs:label "Single Packer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalInsituPermeabilityMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Single Packer"@en ;
+    skos:inScheme ref:GeotechnicalInsituPermeabilityMethod ;
+    skos:notation "SP"@en ;
+    skos:prefLabel "Single Packer"@en ;
+    skos:topConceptOf ref:GeotechnicalInsituPermeabilityMethod ;
+.
+
+geotechnicalinsitupermeabilitymethod:SWIP
+    a skos:Concept ;
+    rdfs:label "Single Water Injection Packer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalInsituPermeabilityMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Single Water Injection Packer"@en ;
+    skos:inScheme ref:GeotechnicalInsituPermeabilityMethod ;
+    skos:notation "SWIP"@en ;
+    skos:prefLabel "Single Water Injection Packer"@en ;
+    skos:topConceptOf ref:GeotechnicalInsituPermeabilityMethod ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeotechnicalInsituPermeabilityMethod
+    a skos:ConceptScheme ;
+    dcterms:created "2008-09-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeotechnicalInsituPermeabilityMethod"^^xsd:anyURI ;
+    dcterms:modified "2022-04-05"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Geotechnical Database Dictionary Table - Insitu permeability method"@en ;
+    skos:hasTopConcept
+        geotechnicalinsitupermeabilitymethod:C ,
+        geotechnicalinsitupermeabilitymethod:DP ,
+        geotechnicalinsitupermeabilitymethod:F ,
+        geotechnicalinsitupermeabilitymethod:KFH ,
+        geotechnicalinsitupermeabilitymethod:KPI ,
+        geotechnicalinsitupermeabilitymethod:KRH ,
+        geotechnicalinsitupermeabilitymethod:KVH ,
+        geotechnicalinsitupermeabilitymethod:P ,
+        geotechnicalinsitupermeabilitymethod:R ,
+        geotechnicalinsitupermeabilitymethod:S ,
+        geotechnicalinsitupermeabilitymethod:SP ,
+        geotechnicalinsitupermeabilitymethod:SWIP ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GTCH_IPRM_TYPE)"@en ;
+    skos:prefLabel "Geotechnical Insitu Permeability Method"@en ;
+.

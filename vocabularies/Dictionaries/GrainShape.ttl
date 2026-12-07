@@ -1,0 +1,158 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX grainshape: <http://data.bgs.ac.uk/id/GrainShape/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+grainshape:AN
+    a skos:Concept ;
+    rdfs:label "Angular"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ANGULAR"@en ;
+    skos:inScheme ref:GrainShape ;
+    skos:notation "AN"@en ;
+    skos:prefLabel "Angular"@en ;
+    skos:topConceptOf ref:GrainShape ;
+.
+
+grainshape:ANS
+    a skos:Concept ;
+    rdfs:label "Subangular"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUBANGULAR"@en ;
+    skos:inScheme ref:GrainShape ;
+    skos:notation "ANS"@en ;
+    skos:prefLabel "Subangular"@en ;
+    skos:topConceptOf ref:GrainShape ;
+.
+
+grainshape:ANV
+    a skos:Concept ;
+    rdfs:label "Very Angular"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VERY ANGULAR"@en ;
+    skos:inScheme ref:GrainShape ;
+    skos:notation "ANV"@en ;
+    skos:prefLabel "Very Angular"@en ;
+    skos:topConceptOf ref:GrainShape ;
+.
+
+grainshape:EL
+    a skos:Concept ;
+    rdfs:label "Elongate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ELONGATE"@en ;
+    skos:inScheme ref:GrainShape ;
+    skos:notation "EL"@en ;
+    skos:prefLabel "Elongate"@en ;
+    skos:topConceptOf ref:GrainShape ;
+.
+
+grainshape:FL
+    a skos:Concept ;
+    rdfs:label "Flat or Tabulate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FLAT OR TABULATE"@en ;
+    skos:inScheme ref:GrainShape ;
+    skos:notation "FL"@en ;
+    skos:prefLabel "Flat or Tabulate"@en ;
+    skos:topConceptOf ref:GrainShape ;
+.
+
+grainshape:RN
+    a skos:Concept ;
+    rdfs:label "Rounded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ROUNDED"@en ;
+    skos:inScheme ref:GrainShape ;
+    skos:notation "RN"@en ;
+    skos:prefLabel "Rounded"@en ;
+    skos:topConceptOf ref:GrainShape ;
+.
+
+grainshape:RNS
+    a skos:Concept ;
+    rdfs:label "Subrounded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUBROUNDED"@en ;
+    skos:inScheme ref:GrainShape ;
+    skos:notation "RNS"@en ;
+    skos:prefLabel "Subrounded"@en ;
+    skos:topConceptOf ref:GrainShape ;
+.
+
+grainshape:RNW
+    a skos:Concept ;
+    rdfs:label "Well-Rounded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WELL-ROUNDED"@en ;
+    skos:inScheme ref:GrainShape ;
+    skos:notation "RNW"@en ;
+    skos:prefLabel "Well-Rounded"@en ;
+    skos:topConceptOf ref:GrainShape ;
+.
+
+grainshape:RT
+    a skos:Concept ;
+    rdfs:label "Rough Surface Texture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ROUGH SURFACE TEXTURE"@en ;
+    skos:inScheme ref:GrainShape ;
+    skos:notation "RT"@en ;
+    skos:prefLabel "Rough Surface Texture"@en ;
+    skos:topConceptOf ref:GrainShape ;
+.
+
+grainshape:ST
+    a skos:Concept ;
+    rdfs:label "Smooth Surface Texture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SMOOTH SURFACE TEXTURE"@en ;
+    skos:inScheme ref:GrainShape ;
+    skos:notation "ST"@en ;
+    skos:prefLabel "Smooth Surface Texture"@en ;
+    skos:topConceptOf ref:GrainShape ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GrainShape
+    a skos:ConceptScheme ;
+    dcterms:created "2003-07-28"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GrainShape"^^xsd:anyURI ;
+    dcterms:modified "2003-07-28"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A dictionary of grain shapes."@en ;
+    skos:hasTopConcept
+        grainshape:AN ,
+        grainshape:ANS ,
+        grainshape:ANV ,
+        grainshape:EL ,
+        grainshape:FL ,
+        grainshape:RN ,
+        grainshape:RNS ,
+        grainshape:RNW ,
+        grainshape:RT ,
+        grainshape:ST ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GRAIN_SHAPE)"@en ;
+    skos:prefLabel "Grain Shape"@en ;
+.

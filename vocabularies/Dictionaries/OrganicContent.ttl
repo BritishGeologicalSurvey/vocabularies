@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX organiccontent: <http://data.bgs.ac.uk/id/OrganicContent/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+organiccontent:H
+    a skos:Concept ;
+    rdfs:label "High"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OrganicContent"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "High"@en ;
+    skos:inScheme ref:OrganicContent ;
+    skos:notation "H"@en ;
+    skos:prefLabel "High"@en ;
+    skos:topConceptOf ref:OrganicContent ;
+.
+
+organiccontent:L
+    a skos:Concept ;
+    rdfs:label "Low"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OrganicContent"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Low"@en ;
+    skos:inScheme ref:OrganicContent ;
+    skos:notation "L"@en ;
+    skos:prefLabel "Low"@en ;
+    skos:topConceptOf ref:OrganicContent ;
+.
+
+organiccontent:M
+    a skos:Concept ;
+    rdfs:label "Medium"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OrganicContent"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Medium"@en ;
+    skos:inScheme ref:OrganicContent ;
+    skos:notation "M"@en ;
+    skos:prefLabel "Medium"@en ;
+    skos:topConceptOf ref:OrganicContent ;
+.
+
+organiccontent:P
+    a skos:Concept ;
+    rdfs:label "Present"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OrganicContent"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Present"@en ;
+    skos:inScheme ref:OrganicContent ;
+    skos:notation "P"@en ;
+    skos:prefLabel "Present"@en ;
+    skos:topConceptOf ref:OrganicContent ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:OrganicContent
+    a skos:ConceptScheme ;
+    dcterms:created "2006-03-08"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/OrganicContent"^^xsd:anyURI ;
+    dcterms:modified "2011-12-13"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of codes for the organic content of a particular lithological unit. Used for the coding of LOIS boreholes."@en ;
+    skos:hasTopConcept
+        organiccontent:H ,
+        organiccontent:L ,
+        organiccontent:M ,
+        organiccontent:P ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_ORG_CON)"@en ;
+    skos:prefLabel "Organic Content"@en ;
+.

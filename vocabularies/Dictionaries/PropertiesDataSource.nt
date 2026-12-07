@@ -1,0 +1,634 @@
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://purl.org/dc/terms/created> "2008-01-11"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://purl.org/dc/terms/modified> "2018-01-12"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQLITH> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPERM> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPORO> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPUMP> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQTNDS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BHGEOL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BOGE> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECHEM> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECORE> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBG> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBM> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANG> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANM> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDG> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDM> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLG> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLM> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPG> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPM> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATG> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATM> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRG> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRM> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPBASE> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDENS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDHMS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPMAGS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPTHER> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPVEL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCLSS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCORE> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTDISC> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTFRAC> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGEOL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGRAD> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTIPRM> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTLOAD> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPOBS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPRES> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTROCK> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTTRXL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/HYDRO> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/MDGEOL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECCRV> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECLOG> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECWEL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIBHI> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFICAL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIDST> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIFIT> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIHFR> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFILOT> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIOVC> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIRFT> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SSRNET> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRAQR> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCHM> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRHAR> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRMNL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRRWL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRSWL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PropertiesDataSource"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQLITH> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPERM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPORO> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPUMP> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQTNDS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BHGEOL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BOGE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECHEM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECORE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPBASE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDENS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDHMS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPMAGS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPTHER> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPVEL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCLSS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCORE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTDISC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTFRAC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGEOL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGRAD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTIPRM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTLOAD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPOBS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPRES> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTROCK> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTTRXL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/HYDRO> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/MDGEOL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECCRV> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECLOG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECWEL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIBHI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFICAL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIDST> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIFIT> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIHFR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFILOT> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIOVC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIRFT> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SSRNET> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRAQR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCHM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRHAR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRMNL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRRWL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRSWL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQLITH> <http://www.w3.org/2000/01/rdf-schema#label> "Aquifer sample lithology"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPERM> <http://www.w3.org/2000/01/rdf-schema#label> "Aquifer sample permeability"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPORO> <http://www.w3.org/2000/01/rdf-schema#label> "Aquifer sample porosity"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPUMP> <http://www.w3.org/2000/01/rdf-schema#label> "Aquifer pump test"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQTNDS> <http://www.w3.org/2000/01/rdf-schema#label> "Aquifer transmissivity and storage coefficient"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BHGEOL> <http://www.w3.org/2000/01/rdf-schema#label> "Borehole Geology Property / BoreholeGeology / SOBI"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BOGE> <http://www.w3.org/2000/01/rdf-schema#label> "Borehole Geology / SOBI"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECHEM> <http://www.w3.org/2000/01/rdf-schema#label> "Geochemical Analyses"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECORE> <http://www.w3.org/2000/01/rdf-schema#label> "Geochemical Borehole Analyses"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBG> <http://www.w3.org/2000/01/rdf-schema#label> "Geochemical GBASE Overburden Sample Properties"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBM> <http://www.w3.org/2000/01/rdf-schema#label> "Geochemical MRP Overburden Sample Properties"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANG> <http://www.w3.org/2000/01/rdf-schema#label> "Geochemical GBASE Panned Concentrate Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANM> <http://www.w3.org/2000/01/rdf-schema#label> "Geochemical MRP Panned Concentrate Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDG> <http://www.w3.org/2000/01/rdf-schema#label> "Geochemical GBASE Sediment Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDM> <http://www.w3.org/2000/01/rdf-schema#label> "Geochemical MRP Sediment Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLG> <http://www.w3.org/2000/01/rdf-schema#label> "Geochemical GBASE Soil Overburden Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLM> <http://www.w3.org/2000/01/rdf-schema#label> "Geochemical MRP Soil Overburden Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPG> <http://www.w3.org/2000/01/rdf-schema#label> "Geochemical GBASE Overburden Sample Sediment Props"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPM> <http://www.w3.org/2000/01/rdf-schema#label> "Geochem MRP Overburden Sample Sediment Properties"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATG> <http://www.w3.org/2000/01/rdf-schema#label> "Geochemical GBASE Water Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATM> <http://www.w3.org/2000/01/rdf-schema#label> "Geochemical MRP Water Analytes\r\n"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRG> <http://www.w3.org/2000/01/rdf-schema#label> "Geochemical GBASE Water Sample Properties"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRM> <http://www.w3.org/2000/01/rdf-schema#label> "Geochemical MRP Water Sample Properties"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPBASE> <http://www.w3.org/2000/01/rdf-schema#label> "Geophysical sample base data"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDENS> <http://www.w3.org/2000/01/rdf-schema#label> "Geophysical rock density"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDHMS> <http://www.w3.org/2000/01/rdf-schema#label> "Geophysical magnetic susceptibility (DH Project)"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPMAGS> <http://www.w3.org/2000/01/rdf-schema#label> "Geophysical magnetic susceptibility"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPTHER> <http://www.w3.org/2000/01/rdf-schema#label> "Geophysical thermal conductivity (TC Project)"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPVEL> <http://www.w3.org/2000/01/rdf-schema#label> "Geophysical pressure wave velocity"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCLSS> <http://www.w3.org/2000/01/rdf-schema#label> "Geotechnical classification testing"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCORE> <http://www.w3.org/2000/01/rdf-schema#label> "Geotechnical core recovery"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTDISC> <http://www.w3.org/2000/01/rdf-schema#label> "Geotechnical discontinuity"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTFRAC> <http://www.w3.org/2000/01/rdf-schema#label> "Geotechnical fractures"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGEOL> <http://www.w3.org/2000/01/rdf-schema#label> "Geotechnical geology"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGRAD> <http://www.w3.org/2000/01/rdf-schema#label> "Geotechnical particle size distribution analysis"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTIPRM> <http://www.w3.org/2000/01/rdf-schema#label> "Geotechnical permeability"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTLOAD> <http://www.w3.org/2000/01/rdf-schema#label> "Geotechnical point load testing"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPOBS> <http://www.w3.org/2000/01/rdf-schema#label> "Geotechnical piezometer observations"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPRES> <http://www.w3.org/2000/01/rdf-schema#label> "Geotechnical pressure"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTROCK> <http://www.w3.org/2000/01/rdf-schema#label> "Geotechnical rock testing"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTTRXL> <http://www.w3.org/2000/01/rdf-schema#label> "Geotechnical triaxial testing"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/HYDRO> <http://www.w3.org/2000/01/rdf-schema#label> "Wellmaster Water Data"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/MDGEOL> <http://www.w3.org/2000/01/rdf-schema#label> "Medical geology"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECCRV> <http://www.w3.org/2000/01/rdf-schema#label> "Recall well curve information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECLOG> <http://www.w3.org/2000/01/rdf-schema#label> "Recall well log information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECWEL> <http://www.w3.org/2000/01/rdf-schema#label> "Recall well information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIBHI> <http://www.w3.org/2000/01/rdf-schema#label> "Stress Field Information: Borehole Image"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFICAL> <http://www.w3.org/2000/01/rdf-schema#label> "Stress Field Information: Calculation"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIDST> <http://www.w3.org/2000/01/rdf-schema#label> "Stress Field Information: Drill Stem Test"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIFIT> <http://www.w3.org/2000/01/rdf-schema#label> "Stress Field Information: Formation Integrity Test"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIHFR> <http://www.w3.org/2000/01/rdf-schema#label> "Stress Field Information: Hydraulic Fracture"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFILOT> <http://www.w3.org/2000/01/rdf-schema#label> "Stress Field Information: Leak Off Test"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIOVC> <http://www.w3.org/2000/01/rdf-schema#label> "Stress Field Information: Overcoring"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIRFT> <http://www.w3.org/2000/01/rdf-schema#label> "Stress Field Information: Repeat Formation Test"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SSRNET> <http://www.w3.org/2000/01/rdf-schema#label> "Sensornet measurements"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRAQR> <http://www.w3.org/2000/01/rdf-schema#label> "Wellmaster aquifer information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCHM> <http://www.w3.org/2000/01/rdf-schema#label> "Wellmaster general chemistry information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCL> <http://www.w3.org/2000/01/rdf-schema#label> "Wellmaster chloride information\r\n"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRHAR> <http://www.w3.org/2000/01/rdf-schema#label> "Wellmaster hardness information\r\n"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRMNL> <http://www.w3.org/2000/01/rdf-schema#label> "Wellmaster mineral analysis information\r\n"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRRWL> <http://www.w3.org/2000/01/rdf-schema#label> "Wellmaster rest water level information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRSWL> <http://www.w3.org/2000/01/rdf-schema#label> "Wellmaster strike water level information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQLITH> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPERM> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPORO> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPUMP> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQTNDS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BHGEOL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BOGE> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECHEM> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECORE> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBG> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBM> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANG> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANM> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDG> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDM> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLG> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLM> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPG> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPM> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATG> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATM> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRG> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRM> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPBASE> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDENS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDHMS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPMAGS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPTHER> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPVEL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCLSS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCORE> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTDISC> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTFRAC> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGEOL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGRAD> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTIPRM> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTLOAD> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPOBS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPRES> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTROCK> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTTRXL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/HYDRO> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/deprecated> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/MDGEOL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECCRV> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECLOG> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECWEL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIBHI> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFICAL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIDST> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIFIT> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIHFR> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFILOT> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIOVC> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIRFT> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SSRNET> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRAQR> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCHM> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRHAR> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRMNL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRRWL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRSWL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQLITH> <http://www.w3.org/2004/02/skos/core#definition> "Aquifer sample lithological information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPERM> <http://www.w3.org/2004/02/skos/core#definition> "Aquifer sample permeability information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPORO> <http://www.w3.org/2004/02/skos/core#definition> "Aquifer sample porosity information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPUMP> <http://www.w3.org/2004/02/skos/core#definition> "Aquifer pump test information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQTNDS> <http://www.w3.org/2004/02/skos/core#definition> "Aquifer transmissivity and storage coefficient information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BHGEOL> <http://www.w3.org/2004/02/skos/core#definition> "Property from Borehole Geology Property / Depths from Borehole Geology / X, Y data from SOBI"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BOGE> <http://www.w3.org/2004/02/skos/core#definition> "Downhole data from Borehole Geology / X, Y data from SOBI"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECHEM> <http://www.w3.org/2004/02/skos/core#definition> "Geochemical Analyses"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECORE> <http://www.w3.org/2004/02/skos/core#definition> "Geochemical Borehole Analyses"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBG> <http://www.w3.org/2004/02/skos/core#definition> "Surface Geochemical G-BASE (Geochemical Baseline Survey of the Environment) Overburden Sample Properties"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBM> <http://www.w3.org/2004/02/skos/core#definition> "Surface Geochemical MRP (Mineral Reconnaissance Programme) Overburden Sample Properties"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANG> <http://www.w3.org/2004/02/skos/core#definition> "Surface Geochemical G-BASE (Geochemical Baseline Survey of the Environment) Panned Concentrate Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANM> <http://www.w3.org/2004/02/skos/core#definition> "Surface Geochemical MRP (Mineral Reconnaissance Programme) Panned Concentrate Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDG> <http://www.w3.org/2004/02/skos/core#definition> "Surface Geochemical G-BASE (Geochemical Baseline Survey of the Environment) Sediment Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDM> <http://www.w3.org/2004/02/skos/core#definition> "Surface Geochemical MRP (Mineral Reconnaissance Programme) Sediment Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLG> <http://www.w3.org/2004/02/skos/core#definition> "Surface Geochemical G-BASE (Geochemical Baseline Survey of the Environment) Soil (Overburden) Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLM> <http://www.w3.org/2004/02/skos/core#definition> "Surface Geochemical MRP (Mineral Reconnaissance Programme) Soil (Overburden) Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPG> <http://www.w3.org/2004/02/skos/core#definition> "Surface Geochemical G-BASE (Geochemical Baseline Survey of the Environment) Overburden Sample Sediment Properties"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPM> <http://www.w3.org/2004/02/skos/core#definition> "Surface Geochemical MRP (Mineral Reconnaissance Programme) Overburden Sample Sediment Properties"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATG> <http://www.w3.org/2004/02/skos/core#definition> "Surface Geochemical G-BASE (Geochemical Baseline Survey of the Environment) Water Analytes\r\n"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATM> <http://www.w3.org/2004/02/skos/core#definition> "Surface Geochemical MRP (Mineral Reconnaissance Programme) Water Analytes\r\n"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRG> <http://www.w3.org/2004/02/skos/core#definition> "Surface Geochemical G-BASE (Geochemical Baseline Survey of the Environment) Water Sample Properties"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRM> <http://www.w3.org/2004/02/skos/core#definition> "Surface Geochemical MRP (Mineral Reconnaissance Programme) Water Sample Properties"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPBASE> <http://www.w3.org/2004/02/skos/core#definition> "Sample Base Data related Geophysical Information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDENS> <http://www.w3.org/2004/02/skos/core#definition> "Rock Density related Geophysical Information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDHMS> <http://www.w3.org/2004/02/skos/core#definition> "Magnetic Susceptibility related Geophysical Information from Project Table PP2000_DH_MAG_SAMPLES"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPMAGS> <http://www.w3.org/2004/02/skos/core#definition> "Magnetic Susceptibility related Geophysical Information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPTHER> <http://www.w3.org/2004/02/skos/core#definition> "Thermal Conductivity related Geophysical Information from Project Table PP2000_TC_SAMPLES"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPVEL> <http://www.w3.org/2004/02/skos/core#definition> "Pressue Wave Velocity related Geophysical Information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCLSS> <http://www.w3.org/2004/02/skos/core#definition> "Classification Testing related Geotechnical/Engineering Geology Information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCORE> <http://www.w3.org/2004/02/skos/core#definition> "Core Recovery related Geotechnical/Engineering Geology Information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTDISC> <http://www.w3.org/2004/02/skos/core#definition> "Discontinuity related Geotechnical/Engineering Geology Information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTFRAC> <http://www.w3.org/2004/02/skos/core#definition> "Fracture related Geotechnical/Engineering Geology Information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGEOL> <http://www.w3.org/2004/02/skos/core#definition> "Geotechnical/Engineering related Geology Information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGRAD> <http://www.w3.org/2004/02/skos/core#definition> "Particle Size Distribution Analysis related Geotechnical/Engineering Geology Information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTIPRM> <http://www.w3.org/2004/02/skos/core#definition> "In-Situ Permeability related Geotechnical/Engineering Geology Information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTLOAD> <http://www.w3.org/2004/02/skos/core#definition> "In-Laboratory Point Load Testing related Geotechnical/Engineering Geology Information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPOBS> <http://www.w3.org/2004/02/skos/core#definition> "Piezometer related Geotechnical/Engineering Geology Observations"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPRES> <http://www.w3.org/2004/02/skos/core#definition> "Pressure Meter related Geotechnical/Engineering Geology Information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTROCK> <http://www.w3.org/2004/02/skos/core#definition> "In-Laboratory Rock Testing related Geotechnical/Engineering Geology Information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTTRXL> <http://www.w3.org/2004/02/skos/core#definition> "In-Laboratory Triaxial Testing related Geotechnical/Engineering Geology Information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/HYDRO> <http://www.w3.org/2004/02/skos/core#definition> "Water Level Data from the Wellmaster system"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/MDGEOL> <http://www.w3.org/2004/02/skos/core#definition> "Medical geology information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECCRV> <http://www.w3.org/2004/02/skos/core#definition> "Well curve information from the PetrisWINDS Recall system"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECLOG> <http://www.w3.org/2004/02/skos/core#definition> "Well log information from the PetrisWINDS Recall system"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECWEL> <http://www.w3.org/2004/02/skos/core#definition> "Well information from the PetrisWINDS Recall system"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIBHI> <http://www.w3.org/2004/02/skos/core#definition> "Stress Field Information: Borehole Image"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFICAL> <http://www.w3.org/2004/02/skos/core#definition> "Stress Field Information: Calculation"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIDST> <http://www.w3.org/2004/02/skos/core#definition> "Stress Field Information: Drill Stem Test"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIFIT> <http://www.w3.org/2004/02/skos/core#definition> "Stress Field Information: Formation Integrity Test"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIHFR> <http://www.w3.org/2004/02/skos/core#definition> "Stress Field Information: Hydraulic Fracture"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFILOT> <http://www.w3.org/2004/02/skos/core#definition> "Stress Field Information: Leak Off Test"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIOVC> <http://www.w3.org/2004/02/skos/core#definition> "Stress Field Information: Overcoring"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIRFT> <http://www.w3.org/2004/02/skos/core#definition> "Stress Field Information: Repeat Formation Test"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SSRNET> <http://www.w3.org/2004/02/skos/core#definition> "Sensornet measurements from a Hollin Hill Research landslip"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRAQR> <http://www.w3.org/2004/02/skos/core#definition> "Aquifer information from the Wellmaster system"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCHM> <http://www.w3.org/2004/02/skos/core#definition> "General chemistry information from the Wellmaster system\r\n"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCL> <http://www.w3.org/2004/02/skos/core#definition> "Chloride information from the Wellmaster system\r\n"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRHAR> <http://www.w3.org/2004/02/skos/core#definition> "Hardness information from the Wellmaster system\r\n"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRMNL> <http://www.w3.org/2004/02/skos/core#definition> "Mineral analysis information from the Wellmaster system\r\n"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRRWL> <http://www.w3.org/2004/02/skos/core#definition> "Rest water level information from the Wellmaster system"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRSWL> <http://www.w3.org/2004/02/skos/core#definition> "Strike water level information from the Wellmaster system"@en .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary of original source of information for the PropBase database."@en .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/AQLITH> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/AQPERM> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/AQPORO> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/AQPUMP> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/AQTNDS> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/BHGEOL> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/BOGE> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GECHEM> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GECORE> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBG> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBM> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANG> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANM> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDG> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDM> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLG> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLM> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GESPG> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GESPM> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATG> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATM> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRG> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRM> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GPBASE> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GPDENS> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GPDHMS> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GPMAGS> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GPTHER> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GPVEL> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GTCLSS> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GTCORE> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GTDISC> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GTFRAC> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GTGEOL> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GTGRAD> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GTIPRM> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GTLOAD> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GTPOBS> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GTPRES> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GTROCK> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/GTTRXL> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/HYDRO> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/MDGEOL> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/RECCRV> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/RECLOG> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/RECWEL> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/SFIBHI> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/SFICAL> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/SFIDST> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/SFIFIT> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/SFIHFR> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/SFILOT> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/SFIOVC> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/SFIRFT> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/SSRNET> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/WMRAQR> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCHM> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCL> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/WMRHAR> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/WMRMNL> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/WMRRWL> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PropertiesDataSource/WMRSWL> .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_PRB_DATA_SOURCE)"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQLITH> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPERM> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPORO> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPUMP> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQTNDS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BHGEOL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BOGE> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECHEM> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECORE> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBG> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBM> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANG> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANM> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDG> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDM> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLG> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLM> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPG> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPM> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATG> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATM> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRG> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRM> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPBASE> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDENS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDHMS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPMAGS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPTHER> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPVEL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCLSS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCORE> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTDISC> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTFRAC> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGEOL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGRAD> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTIPRM> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTLOAD> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPOBS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPRES> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTROCK> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTTRXL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/HYDRO> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/MDGEOL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECCRV> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECLOG> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECWEL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIBHI> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFICAL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIDST> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIFIT> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIHFR> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFILOT> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIOVC> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIRFT> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SSRNET> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRAQR> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCHM> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRHAR> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRMNL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRRWL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRSWL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQLITH> <http://www.w3.org/2004/02/skos/core#notation> "AQLITH"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPERM> <http://www.w3.org/2004/02/skos/core#notation> "AQPERM"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPORO> <http://www.w3.org/2004/02/skos/core#notation> "AQPORO"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPUMP> <http://www.w3.org/2004/02/skos/core#notation> "AQPUMP"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQTNDS> <http://www.w3.org/2004/02/skos/core#notation> "AQTNDS"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BHGEOL> <http://www.w3.org/2004/02/skos/core#notation> "BHGEOL"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BOGE> <http://www.w3.org/2004/02/skos/core#notation> "BOGE"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECHEM> <http://www.w3.org/2004/02/skos/core#notation> "GECHEM"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECORE> <http://www.w3.org/2004/02/skos/core#notation> "GECORE"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBG> <http://www.w3.org/2004/02/skos/core#notation> "GEOVBG"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBM> <http://www.w3.org/2004/02/skos/core#notation> "GEOVBM"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANG> <http://www.w3.org/2004/02/skos/core#notation> "GEPANG"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANM> <http://www.w3.org/2004/02/skos/core#notation> "GEPANM"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDG> <http://www.w3.org/2004/02/skos/core#notation> "GESEDG"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDM> <http://www.w3.org/2004/02/skos/core#notation> "GESEDM"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLG> <http://www.w3.org/2004/02/skos/core#notation> "GESOLG"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLM> <http://www.w3.org/2004/02/skos/core#notation> "GESOLM"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPG> <http://www.w3.org/2004/02/skos/core#notation> "GESPG"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPM> <http://www.w3.org/2004/02/skos/core#notation> "GESPM"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATG> <http://www.w3.org/2004/02/skos/core#notation> "GEWATG"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATM> <http://www.w3.org/2004/02/skos/core#notation> "GEWATM"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRG> <http://www.w3.org/2004/02/skos/core#notation> "GEWTRG"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRM> <http://www.w3.org/2004/02/skos/core#notation> "GEWTRM"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPBASE> <http://www.w3.org/2004/02/skos/core#notation> "GPBASE"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDENS> <http://www.w3.org/2004/02/skos/core#notation> "GPDENS"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDHMS> <http://www.w3.org/2004/02/skos/core#notation> "GPDHMS"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPMAGS> <http://www.w3.org/2004/02/skos/core#notation> "GPMAGS"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPTHER> <http://www.w3.org/2004/02/skos/core#notation> "GPTHER"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPVEL> <http://www.w3.org/2004/02/skos/core#notation> "GPVEL"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCLSS> <http://www.w3.org/2004/02/skos/core#notation> "GTCLSS"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCORE> <http://www.w3.org/2004/02/skos/core#notation> "GTCORE"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTDISC> <http://www.w3.org/2004/02/skos/core#notation> "GTDISC"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTFRAC> <http://www.w3.org/2004/02/skos/core#notation> "GTFRAC"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGEOL> <http://www.w3.org/2004/02/skos/core#notation> "GTGEOL"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGRAD> <http://www.w3.org/2004/02/skos/core#notation> "GTGRAD"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTIPRM> <http://www.w3.org/2004/02/skos/core#notation> "GTIPRM"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTLOAD> <http://www.w3.org/2004/02/skos/core#notation> "GTLOAD"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPOBS> <http://www.w3.org/2004/02/skos/core#notation> "GTPOBS"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPRES> <http://www.w3.org/2004/02/skos/core#notation> "GTPRES"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTROCK> <http://www.w3.org/2004/02/skos/core#notation> "GTROCK"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTTRXL> <http://www.w3.org/2004/02/skos/core#notation> "GTTRXL"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/HYDRO> <http://www.w3.org/2004/02/skos/core#notation> "HYDRO"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/MDGEOL> <http://www.w3.org/2004/02/skos/core#notation> "MDGEOL"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECCRV> <http://www.w3.org/2004/02/skos/core#notation> "RECCRV"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECLOG> <http://www.w3.org/2004/02/skos/core#notation> "RECLOG"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECWEL> <http://www.w3.org/2004/02/skos/core#notation> "RECWEL"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIBHI> <http://www.w3.org/2004/02/skos/core#notation> "SFIBHI"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFICAL> <http://www.w3.org/2004/02/skos/core#notation> "SFICAL"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIDST> <http://www.w3.org/2004/02/skos/core#notation> "SFIDST"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIFIT> <http://www.w3.org/2004/02/skos/core#notation> "SFIFIT"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIHFR> <http://www.w3.org/2004/02/skos/core#notation> "SFIHFR"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFILOT> <http://www.w3.org/2004/02/skos/core#notation> "SFILOT"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIOVC> <http://www.w3.org/2004/02/skos/core#notation> "SFIOVC"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIRFT> <http://www.w3.org/2004/02/skos/core#notation> "SFIRFT"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SSRNET> <http://www.w3.org/2004/02/skos/core#notation> "SSRNET"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRAQR> <http://www.w3.org/2004/02/skos/core#notation> "WMRAQR"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCHM> <http://www.w3.org/2004/02/skos/core#notation> "WMRCHM"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCL> <http://www.w3.org/2004/02/skos/core#notation> "WMRCL"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRHAR> <http://www.w3.org/2004/02/skos/core#notation> "WMRHAR"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRMNL> <http://www.w3.org/2004/02/skos/core#notation> "WMRMNL"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRRWL> <http://www.w3.org/2004/02/skos/core#notation> "WMRRWL"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRSWL> <http://www.w3.org/2004/02/skos/core#notation> "WMRSWL"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQLITH> <http://www.w3.org/2004/02/skos/core#prefLabel> "Aquifer sample lithology"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPERM> <http://www.w3.org/2004/02/skos/core#prefLabel> "Aquifer sample permeability"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPORO> <http://www.w3.org/2004/02/skos/core#prefLabel> "Aquifer sample porosity"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPUMP> <http://www.w3.org/2004/02/skos/core#prefLabel> "Aquifer pump test"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQTNDS> <http://www.w3.org/2004/02/skos/core#prefLabel> "Aquifer transmissivity and storage coefficient"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BHGEOL> <http://www.w3.org/2004/02/skos/core#prefLabel> "Borehole Geology Property / BoreholeGeology / SOBI"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BOGE> <http://www.w3.org/2004/02/skos/core#prefLabel> "Borehole Geology / SOBI"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECHEM> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geochemical Analyses"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECORE> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geochemical Borehole Analyses"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBG> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geochemical GBASE Overburden Sample Properties"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBM> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geochemical MRP Overburden Sample Properties"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANG> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geochemical GBASE Panned Concentrate Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANM> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geochemical MRP Panned Concentrate Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDG> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geochemical GBASE Sediment Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDM> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geochemical MRP Sediment Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLG> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geochemical GBASE Soil Overburden Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLM> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geochemical MRP Soil Overburden Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPG> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geochemical GBASE Overburden Sample Sediment Props"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPM> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geochem MRP Overburden Sample Sediment Properties"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATG> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geochemical GBASE Water Analytes"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATM> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geochemical MRP Water Analytes\r\n"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRG> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geochemical GBASE Water Sample Properties"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRM> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geochemical MRP Water Sample Properties"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPBASE> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geophysical sample base data"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDENS> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geophysical rock density"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDHMS> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geophysical magnetic susceptibility (DH Project)"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPMAGS> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geophysical magnetic susceptibility"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPTHER> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geophysical thermal conductivity (TC Project)"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPVEL> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geophysical pressure wave velocity"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCLSS> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geotechnical classification testing"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCORE> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geotechnical core recovery"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTDISC> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geotechnical discontinuity"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTFRAC> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geotechnical fractures"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGEOL> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geotechnical geology"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGRAD> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geotechnical particle size distribution analysis"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTIPRM> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geotechnical permeability"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTLOAD> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geotechnical point load testing"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPOBS> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geotechnical piezometer observations"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPRES> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geotechnical pressure"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTROCK> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geotechnical rock testing"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTTRXL> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geotechnical triaxial testing"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/HYDRO> <http://www.w3.org/2004/02/skos/core#prefLabel> "Wellmaster Water Data"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/MDGEOL> <http://www.w3.org/2004/02/skos/core#prefLabel> "Medical geology"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECCRV> <http://www.w3.org/2004/02/skos/core#prefLabel> "Recall well curve information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECLOG> <http://www.w3.org/2004/02/skos/core#prefLabel> "Recall well log information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECWEL> <http://www.w3.org/2004/02/skos/core#prefLabel> "Recall well information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIBHI> <http://www.w3.org/2004/02/skos/core#prefLabel> "Stress Field Information: Borehole Image"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFICAL> <http://www.w3.org/2004/02/skos/core#prefLabel> "Stress Field Information: Calculation"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIDST> <http://www.w3.org/2004/02/skos/core#prefLabel> "Stress Field Information: Drill Stem Test"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIFIT> <http://www.w3.org/2004/02/skos/core#prefLabel> "Stress Field Information: Formation Integrity Test"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIHFR> <http://www.w3.org/2004/02/skos/core#prefLabel> "Stress Field Information: Hydraulic Fracture"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFILOT> <http://www.w3.org/2004/02/skos/core#prefLabel> "Stress Field Information: Leak Off Test"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIOVC> <http://www.w3.org/2004/02/skos/core#prefLabel> "Stress Field Information: Overcoring"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIRFT> <http://www.w3.org/2004/02/skos/core#prefLabel> "Stress Field Information: Repeat Formation Test"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SSRNET> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sensornet measurements"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRAQR> <http://www.w3.org/2004/02/skos/core#prefLabel> "Wellmaster aquifer information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCHM> <http://www.w3.org/2004/02/skos/core#prefLabel> "Wellmaster general chemistry information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCL> <http://www.w3.org/2004/02/skos/core#prefLabel> "Wellmaster chloride information\r\n"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRHAR> <http://www.w3.org/2004/02/skos/core#prefLabel> "Wellmaster hardness information\r\n"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRMNL> <http://www.w3.org/2004/02/skos/core#prefLabel> "Wellmaster mineral analysis information\r\n"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRRWL> <http://www.w3.org/2004/02/skos/core#prefLabel> "Wellmaster rest water level information"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRSWL> <http://www.w3.org/2004/02/skos/core#prefLabel> "Wellmaster strike water level information"@en .
+<http://data.bgs.ac.uk/ref/PropertiesDataSource> <http://www.w3.org/2004/02/skos/core#prefLabel> "Properties Data Source"@en .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQLITH> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPERM> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPORO> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQPUMP> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/AQTNDS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BHGEOL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/BOGE> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECHEM> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GECORE> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBG> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEOVBM> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANG> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEPANM> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDG> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESEDM> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLG> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESOLM> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPG> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GESPM> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATG> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWATM> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRG> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GEWTRM> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPBASE> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDENS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPDHMS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPMAGS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPTHER> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GPVEL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCLSS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTCORE> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTDISC> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTFRAC> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGEOL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTGRAD> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTIPRM> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTLOAD> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPOBS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTPRES> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTROCK> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/GTTRXL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/HYDRO> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/MDGEOL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECCRV> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECLOG> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/RECWEL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIBHI> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFICAL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIDST> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIFIT> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIHFR> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFILOT> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIOVC> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SFIRFT> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/SSRNET> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRAQR> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCHM> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRCL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRHAR> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRMNL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRRWL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/PropertiesDataSource/WMRSWL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PropertiesDataSource> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

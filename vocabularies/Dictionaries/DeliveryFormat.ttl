@@ -1,0 +1,1484 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX deliveryformat: <http://data.bgs.ac.uk/id/DeliveryFormat/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+deliveryformat:AC
+    a skos:Concept ;
+    rdfs:label "MS ACCESS DATABASE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MS ACCESS DATABASE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "AC"@en ;
+    skos:prefLabel "MS ACCESS DATABASE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:AF
+    a skos:Concept ;
+    rdfs:label "ARTIFACT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ARTIFACT"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "AF"@en ;
+    skos:prefLabel "ARTIFACT"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:AP
+    a skos:Concept ;
+    rdfs:label "APPLICATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "APPLICATION"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "AP"@en ;
+    skos:prefLabel "APPLICATION"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:AR
+    a skos:Concept ;
+    rdfs:label "ACCESS REPORT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ACCESS REPORT"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "AR"@en ;
+    skos:prefLabel "ACCESS REPORT"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:AS
+    a skos:Concept ;
+    rdfs:label "ASCII GRID"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ASCII GRID"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "AS"@en ;
+    skos:prefLabel "ASCII GRID"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:AT
+    a skos:Concept ;
+    rdfs:label "ATLAS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ATLAS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "AT"@en ;
+    skos:prefLabel "ATLAS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:AV
+    a skos:Concept ;
+    rdfs:label "ARCVIEW"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ARCVIEW"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "AV"@en ;
+    skos:prefLabel "ARCVIEW"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:BK
+    a skos:Concept ;
+    rdfs:label "BULK SAMPLES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BULK SAMPLES"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "BK"@en ;
+    skos:prefLabel "BULK SAMPLES"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:BO
+    a skos:Concept ;
+    rdfs:label "BOOKS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BOOKS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "BO"@en ;
+    skos:prefLabel "BOOKS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:BR
+    a skos:Concept ;
+    rdfs:label "BOREHOLE RECORDS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BOREHOLE RECORDS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "BR"@en ;
+    skos:prefLabel "BOREHOLE RECORDS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:CD
+    a skos:Concept ;
+    rdfs:label "CD ROM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CD ROM"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "CD"@en ;
+    skos:prefLabel "CD ROM"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:CH
+    a skos:Concept ;
+    rdfs:label "CHART"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CHART"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "CH"@en ;
+    skos:prefLabel "CHART"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:CI
+    a skos:Concept ;
+    rdfs:label "CARD INDEX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CARD INDEX"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "CI"@en ;
+    skos:prefLabel "CARD INDEX"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:CM
+    a skos:Concept ;
+    rdfs:label "CORE MATERIAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CORE MATERIAL"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "CM"@en ;
+    skos:prefLabel "CORE MATERIAL"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:CO
+    a skos:Concept ;
+    rdfs:label "COLLECTION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COLLECTION"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "CO"@en ;
+    skos:prefLabel "COLLECTION"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:CR
+    a skos:Concept ;
+    rdfs:label "CARDS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CARDS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "CR"@en ;
+    skos:prefLabel "CARDS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:CS
+    a skos:Concept ;
+    rdfs:label "COLLECTOR'S SHEETS."@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COLLECTOR'S SHEETS."@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "CS"@en ;
+    skos:prefLabel "COLLECTOR'S SHEETS."@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:CT
+    a skos:Concept ;
+    rdfs:label "COMPUTER RECORDS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COMPUTER RECORDS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "CT"@en ;
+    skos:prefLabel "COMPUTER RECORDS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:CU
+    a skos:Concept ;
+    rdfs:label "CUTTINGS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CUTTINGS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "CU"@en ;
+    skos:prefLabel "CUTTINGS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:CV
+    a skos:Concept ;
+    rdfs:label "COMMA SEPARATED VARIABLE TEXT "@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COMMA SEPARATED VARIABLE TEXT "@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "CV"@en ;
+    skos:prefLabel "COMMA SEPARATED VARIABLE TEXT "@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:D
+    a skos:Concept ;
+    rdfs:label "DM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DM"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "D"@en ;
+    skos:prefLabel "DM"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:DC
+    a skos:Concept ;
+    rdfs:label "DRILLCORE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DRILLCORE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "DC"@en ;
+    skos:prefLabel "DRILLCORE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:DG
+    a skos:Concept ;
+    rdfs:label "DIAGRAM/FIGURE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DIAGRAM/FIGURE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "DG"@en ;
+    skos:prefLabel "DIAGRAM/FIGURE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:DI
+    a skos:Concept ;
+    rdfs:label "DELIMITED ASCII"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DELIMITED ASCII"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "DI"@en ;
+    skos:prefLabel "DELIMITED ASCII"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:DL
+    a skos:Concept ;
+    rdfs:label "DLT CARTRIDGES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DLT CARTRIDGES"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "DL"@en ;
+    skos:prefLabel "DLT CARTRIDGES"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:DM
+    a skos:Concept ;
+    rdfs:label "DIGITAL MAP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DIGITAL MAP"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "DM"@en ;
+    skos:prefLabel "DIGITAL MAP"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:DN
+    a skos:Concept ;
+    rdfs:label "DGN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DGN"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "DN"@en ;
+    skos:prefLabel "DGN"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:DO
+    a skos:Concept ;
+    rdfs:label "DOCUMENTS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DOCUMENTS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "DO"@en ;
+    skos:prefLabel "DOCUMENTS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:DR
+    a skos:Concept ;
+    rdfs:label "DATABASE RECORDS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DATABASE RECORDS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "DR"@en ;
+    skos:prefLabel "DATABASE RECORDS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:DS
+    a skos:Concept ;
+    rdfs:label "DATASHEETS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DATASHEETS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "DS"@en ;
+    skos:prefLabel "DATASHEETS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:DT
+    a skos:Concept ;
+    rdfs:label "DIGITAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DIGITAL"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "DT"@en ;
+    skos:prefLabel "DIGITAL"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:DW
+    a skos:Concept ;
+    rdfs:label "DRAWING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DRAWING"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "DW"@en ;
+    skos:prefLabel "DRAWING"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:EM
+    a skos:Concept ;
+    rdfs:label "EMAIL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "EMAIL"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "EM"@en ;
+    skos:prefLabel "EMAIL"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:EX
+    a skos:Concept ;
+    rdfs:label "MS EXCEL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MS EXCEL"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "EX"@en ;
+    skos:prefLabel "MS EXCEL"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:FL
+    a skos:Concept ;
+    rdfs:label "FILM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FILM"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "FL"@en ;
+    skos:prefLabel "FILM"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:FM
+    a skos:Concept ;
+    rdfs:label "FORM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FORM"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "FM"@en ;
+    skos:prefLabel "FORM"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:FX
+    a skos:Concept ;
+    rdfs:label "FAX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FAX"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "FX"@en ;
+    skos:prefLabel "FAX"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:GB
+    a skos:Concept ;
+    rdfs:label "GLOBE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GLOBE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "GB"@en ;
+    skos:prefLabel "GLOBE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:GC
+    a skos:Concept ;
+    rdfs:label "GIS COVERAGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GIS COVERAGE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "GC"@en ;
+    skos:prefLabel "GIS COVERAGE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:GP
+    a skos:Concept ;
+    rdfs:label "GRAPH/PLOT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GRAPH/PLOT"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "GP"@en ;
+    skos:prefLabel "GRAPH/PLOT"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:GS
+    a skos:Concept ;
+    rdfs:label "GEOGRAPHIC INFROMATION SYSTEMS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GEOGRAPHIC INFROMATION SYSTEMS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "GS"@en ;
+    skos:prefLabel "GEOGRAPHIC INFROMATION SYSTEMS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:HS
+    a skos:Concept ;
+    rdfs:label "HAND SAMPLES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HAND SAMPLES"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "HS"@en ;
+    skos:prefLabel "HAND SAMPLES"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:I
+    a skos:Concept ;
+    rdfs:label "IM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "IM"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "I"@en ;
+    skos:prefLabel "IM"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:IM
+    a skos:Concept ;
+    rdfs:label "IMAGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "IMAGE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "IM"@en ;
+    skos:prefLabel "IMAGE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:JL
+    a skos:Concept ;
+    rdfs:label "JOURNELS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "JOURNELS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "JL"@en ;
+    skos:prefLabel "JOURNELS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:MA
+    a skos:Concept ;
+    rdfs:label "MICROFILM APERTURE CARDS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MICROFILM APERTURE CARDS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "MA"@en ;
+    skos:prefLabel "MICROFILM APERTURE CARDS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:MD
+    a skos:Concept ;
+    rdfs:label "MODEL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MODEL"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "MD"@en ;
+    skos:prefLabel "MODEL"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:MF
+    a skos:Concept ;
+    rdfs:label "MICROFILM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MICROFILM"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "MF"@en ;
+    skos:prefLabel "MICROFILM"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:MG
+    a skos:Concept ;
+    rdfs:label "PAPER MAGNETOGRAMS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PAPER MAGNETOGRAMS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "MG"@en ;
+    skos:prefLabel "PAPER MAGNETOGRAMS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:MH
+    a skos:Concept ;
+    rdfs:label "MICROFISCHE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MICROFISCHE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "MH"@en ;
+    skos:prefLabel "MICROFISCHE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:MI
+    a skos:Concept ;
+    rdfs:label "MAPINFO"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAPINFO"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "MI"@en ;
+    skos:prefLabel "MAPINFO"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:MM
+    a skos:Concept ;
+    rdfs:label "MASTER MODELLER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MASTER MODELLER"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "MM"@en ;
+    skos:prefLabel "MASTER MODELLER"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:MP
+    a skos:Concept ;
+    rdfs:label "MAP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAP"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "MP"@en ;
+    skos:prefLabel "MAP"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:MS
+    a skos:Concept ;
+    rdfs:label "MICROSTATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MICROSTATION"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "MS"@en ;
+    skos:prefLabel "MICROSTATION"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:MT
+    a skos:Concept ;
+    rdfs:label "MATERIAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MATERIAL"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "MT"@en ;
+    skos:prefLabel "MATERIAL"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:NB
+    a skos:Concept ;
+    rdfs:label "NUMBER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NUMBER"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "NB"@en ;
+    skos:prefLabel "NUMBER"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:NC
+    a skos:Concept ;
+    rdfs:label "NAUTICAL CHART"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NAUTICAL CHART"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "NC"@en ;
+    skos:prefLabel "NAUTICAL CHART"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:ND
+    a skos:Concept ;
+    rdfs:label "NUMERICAL COVERAGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NUMERICAL COVERAGE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "ND"@en ;
+    skos:prefLabel "NUMERICAL COVERAGE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:NM
+    a skos:Concept ;
+    rdfs:label "NUMERIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NUMERIC"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "NM"@en ;
+    skos:prefLabel "NUMERIC"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:OR
+    a skos:Concept ;
+    rdfs:label "ORACLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ORACLE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "OR"@en ;
+    skos:prefLabel "ORACLE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:OT
+    a skos:Concept ;
+    rdfs:label "OTHER, UNKNOWN OR OBSCURE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "OTHER, UNKNOWN OR OBSCURE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "OT"@en ;
+    skos:prefLabel "OTHER, UNKNOWN OR OBSCURE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:PA
+    a skos:Concept ;
+    rdfs:label "PAPER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PAPER"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "PA"@en ;
+    skos:prefLabel "PAPER"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:PD
+    a skos:Concept ;
+    rdfs:label "PHD THESES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PHD THESES"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "PD"@en ;
+    skos:prefLabel "PHD THESES"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:PF
+    a skos:Concept ;
+    rdfs:label "PDF FILES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PDF FILES"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "PF"@en ;
+    skos:prefLabel "PDF FILES"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:PG
+    a skos:Concept ;
+    rdfs:label "PAPER REGISTRATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PAPER REGISTRATION"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "PG"@en ;
+    skos:prefLabel "PAPER REGISTRATION"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:PH
+    a skos:Concept ;
+    rdfs:label "PHONE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PHONE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "PH"@en ;
+    skos:prefLabel "PHONE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:PI
+    a skos:Concept ;
+    rdfs:label "PHOTOGRAPHIC IMAGE (ANALOGUE)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PHOTOGRAPHIC IMAGE (ANALOGUE)"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "PI"@en ;
+    skos:prefLabel "PHOTOGRAPHIC IMAGE (ANALOGUE)"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:PL
+    a skos:Concept ;
+    rdfs:label "PLANS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PLANS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "PL"@en ;
+    skos:prefLabel "PLANS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:PM
+    a skos:Concept ;
+    rdfs:label "PAPER MAP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PAPER MAP"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "PM"@en ;
+    skos:prefLabel "PAPER MAP"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:PO
+    a skos:Concept ;
+    rdfs:label "PAPER RECORD"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PAPER RECORD"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "PO"@en ;
+    skos:prefLabel "PAPER RECORD"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:PR
+    a skos:Concept ;
+    rdfs:label "PROFILE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PROFILE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "PR"@en ;
+    skos:prefLabel "PROFILE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:PS
+    a skos:Concept ;
+    rdfs:label "PHYSICAL HAND SPECIMENS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PHYSICAL HAND SPECIMENS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "PS"@en ;
+    skos:prefLabel "PHYSICAL HAND SPECIMENS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:PT
+    a skos:Concept ;
+    rdfs:label "PHOTOGRAPHS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PHOTOGRAPHS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "PT"@en ;
+    skos:prefLabel "PHOTOGRAPHS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:PU
+    a skos:Concept ;
+    rdfs:label "PAPER FORMS UNBOUND."@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PAPER FORMS UNBOUND."@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "PU"@en ;
+    skos:prefLabel "PAPER FORMS UNBOUND."@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:PV
+    a skos:Concept ;
+    rdfs:label "PIMAVIEW .DSP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PIMAVIEW .DSP"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "PV"@en ;
+    skos:prefLabel "PIMAVIEW .DSP"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:PY
+    a skos:Concept ;
+    rdfs:label "PHOTOCOPY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PHOTOCOPY"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "PY"@en ;
+    skos:prefLabel "PHOTOCOPY"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:QK
+    a skos:Concept ;
+    rdfs:label "BOOKS AND ARCHIVE (QUARKXPRESS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BOOKS AND ARCHIVE (QUARKXPRESS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "QK"@en ;
+    skos:prefLabel "BOOKS AND ARCHIVE (QUARKXPRESS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:RA
+    a skos:Concept ;
+    rdfs:label "RASTER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RASTER"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "RA"@en ;
+    skos:prefLabel "RASTER"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:RD
+    a skos:Concept ;
+    rdfs:label "RELATIONAL DATABASE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RELATIONAL DATABASE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "RD"@en ;
+    skos:prefLabel "RELATIONAL DATABASE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:RE
+    a skos:Concept ;
+    rdfs:label "REPORT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "REPORT"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "RE"@en ;
+    skos:prefLabel "REPORT"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:RG
+    a skos:Concept ;
+    rdfs:label "REGISTERS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "REGISTERS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "RG"@en ;
+    skos:prefLabel "REGISTERS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:RS
+    a skos:Concept ;
+    rdfs:label "ROCK SAMPLES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ROCK SAMPLES"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "RS"@en ;
+    skos:prefLabel "ROCK SAMPLES"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:SA
+    a skos:Concept ;
+    rdfs:label "SATELLITE IMAGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SATELLITE IMAGE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "SA"@en ;
+    skos:prefLabel "SATELLITE IMAGE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:SC
+    a skos:Concept ;
+    rdfs:label "SECTION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SECTION"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "SC"@en ;
+    skos:prefLabel "SECTION"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:SD
+    a skos:Concept ;
+    rdfs:label "SCREEN DISPLAY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SCREEN DISPLAY"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "SD"@en ;
+    skos:prefLabel "SCREEN DISPLAY"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:SF
+    a skos:Concept ;
+    rdfs:label "SEPIA FILM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SEPIA FILM"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "SF"@en ;
+    skos:prefLabel "SEPIA FILM"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:SG
+    a skos:Concept ;
+    rdfs:label "SPECTRA GEOLOGIST .REF"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SPECTRA GEOLOGIST .REF"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "SG"@en ;
+    skos:prefLabel "SPECTRA GEOLOGIST .REF"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:SM
+    a skos:Concept ;
+    rdfs:label "SAMPLES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SAMPLES"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "SM"@en ;
+    skos:prefLabel "SAMPLES"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:SP
+    a skos:Concept ;
+    rdfs:label "SPECIMENS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SPECIMENS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "SP"@en ;
+    skos:prefLabel "SPECIMENS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:SS
+    a skos:Concept ;
+    rdfs:label "SOFTWARE SYSTEMS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SOFTWARE SYSTEMS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "SS"@en ;
+    skos:prefLabel "SOFTWARE SYSTEMS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:ST
+    a skos:Concept ;
+    rdfs:label "SITE PLANS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SITE PLANS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "ST"@en ;
+    skos:prefLabel "SITE PLANS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:T
+    a skos:Concept ;
+    rdfs:label "TX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TX"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "T"@en ;
+    skos:prefLabel "TX"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:TA
+    a skos:Concept ;
+    rdfs:label "TRANSPARENT FILM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TRANSPARENT FILM"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "TA"@en ;
+    skos:prefLabel "TRANSPARENT FILM"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:TB
+    a skos:Concept ;
+    rdfs:label "TABLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TABLE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "TB"@en ;
+    skos:prefLabel "TABLE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:TP
+    a skos:Concept ;
+    rdfs:label "TAPE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TAPE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "TP"@en ;
+    skos:prefLabel "TAPE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:TR
+    a skos:Concept ;
+    rdfs:label "TECHNICAL REPORTS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TECHNICAL REPORTS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "TR"@en ;
+    skos:prefLabel "TECHNICAL REPORTS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:TS
+    a skos:Concept ;
+    rdfs:label "THIN SECTIONS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "THIN SECTIONS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "TS"@en ;
+    skos:prefLabel "THIN SECTIONS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:TT
+    a skos:Concept ;
+    rdfs:label ".TXT FILES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition ".TXT FILES"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "TT"@en ;
+    skos:prefLabel ".TXT FILES"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:TX
+    a skos:Concept ;
+    rdfs:label "TEXT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TEXT"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "TX"@en ;
+    skos:prefLabel "TEXT"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:UP
+    a skos:Concept ;
+    rdfs:label "UNPUBLISHED FILED PAPERS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNPUBLISHED FILED PAPERS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "UP"@en ;
+    skos:prefLabel "UNPUBLISHED FILED PAPERS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:UR
+    a skos:Concept ;
+    rdfs:label "UNPUBLISHED REPORTS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNPUBLISHED REPORTS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "UR"@en ;
+    skos:prefLabel "UNPUBLISHED REPORTS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:VA
+    a skos:Concept ;
+    rdfs:label "VARIOUS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VARIOUS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "VA"@en ;
+    skos:prefLabel "VARIOUS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:VB
+    a skos:Concept ;
+    rdfs:label "VERBAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VERBAL"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "VB"@en ;
+    skos:prefLabel "VERBAL"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:VC
+    a skos:Concept ;
+    rdfs:label "VECTOR"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VECTOR"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "VC"@en ;
+    skos:prefLabel "VECTOR"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:VO
+    a skos:Concept ;
+    rdfs:label "VOLUMES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VOLUMES"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "VO"@en ;
+    skos:prefLabel "VOLUMES"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:VT
+    a skos:Concept ;
+    rdfs:label "VIDEO TAPE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VIDEO TAPE"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "VT"@en ;
+    skos:prefLabel "VIDEO TAPE"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:VW
+    a skos:Concept ;
+    rdfs:label "VIEW"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VIEW"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "VW"@en ;
+    skos:prefLabel "VIEW"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:WB
+    a skos:Concept ;
+    rdfs:label "INTRANET WEB PAGES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INTRANET WEB PAGES"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "WB"@en ;
+    skos:prefLabel "INTRANET WEB PAGES"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:WD
+    a skos:Concept ;
+    rdfs:label "MS WORD"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MS WORD"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "WD"@en ;
+    skos:prefLabel "MS WORD"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:WW
+    a skos:Concept ;
+    rdfs:label "WEB PAGES (INTERNET)."@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WEB PAGES (INTERNET)."@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "WW"@en ;
+    skos:prefLabel "WEB PAGES (INTERNET)."@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:XG
+    a skos:Concept ;
+    rdfs:label "XGEO FILE FORMATS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "XGEO FILE FORMATS"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "XG"@en ;
+    skos:prefLabel "XGEO FILE FORMATS"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+deliveryformat:XS
+    a skos:Concept ;
+    rdfs:label "CROSS SECTION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CROSS SECTION"@en ;
+    skos:inScheme ref:DeliveryFormat ;
+    skos:notation "XS"@en ;
+    skos:prefLabel "CROSS SECTION"@en ;
+    skos:topConceptOf ref:DeliveryFormat ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:DeliveryFormat
+    a skos:ConceptScheme ;
+    dcterms:created "1999-01-21"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/DeliveryFormat"^^xsd:anyURI ;
+    dcterms:modified "2004-01-22"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A dictionary listing various formats that a dataset to be delivered could have."@en ;
+    skos:hasTopConcept
+        deliveryformat:AC ,
+        deliveryformat:AF ,
+        deliveryformat:AP ,
+        deliveryformat:AR ,
+        deliveryformat:AS ,
+        deliveryformat:AT ,
+        deliveryformat:AV ,
+        deliveryformat:BK ,
+        deliveryformat:BO ,
+        deliveryformat:BR ,
+        deliveryformat:CD ,
+        deliveryformat:CH ,
+        deliveryformat:CI ,
+        deliveryformat:CM ,
+        deliveryformat:CO ,
+        deliveryformat:CR ,
+        deliveryformat:CS ,
+        deliveryformat:CT ,
+        deliveryformat:CU ,
+        deliveryformat:CV ,
+        deliveryformat:D ,
+        deliveryformat:DC ,
+        deliveryformat:DG ,
+        deliveryformat:DI ,
+        deliveryformat:DL ,
+        deliveryformat:DM ,
+        deliveryformat:DN ,
+        deliveryformat:DO ,
+        deliveryformat:DR ,
+        deliveryformat:DS ,
+        deliveryformat:DT ,
+        deliveryformat:DW ,
+        deliveryformat:EM ,
+        deliveryformat:EX ,
+        deliveryformat:FL ,
+        deliveryformat:FM ,
+        deliveryformat:FX ,
+        deliveryformat:GB ,
+        deliveryformat:GC ,
+        deliveryformat:GP ,
+        deliveryformat:GS ,
+        deliveryformat:HS ,
+        deliveryformat:I ,
+        deliveryformat:IM ,
+        deliveryformat:JL ,
+        deliveryformat:MA ,
+        deliveryformat:MD ,
+        deliveryformat:MF ,
+        deliveryformat:MG ,
+        deliveryformat:MH ,
+        deliveryformat:MI ,
+        deliveryformat:MM ,
+        deliveryformat:MP ,
+        deliveryformat:MS ,
+        deliveryformat:MT ,
+        deliveryformat:NB ,
+        deliveryformat:NC ,
+        deliveryformat:ND ,
+        deliveryformat:NM ,
+        deliveryformat:OR ,
+        deliveryformat:OT ,
+        deliveryformat:PA ,
+        deliveryformat:PD ,
+        deliveryformat:PF ,
+        deliveryformat:PG ,
+        deliveryformat:PH ,
+        deliveryformat:PI ,
+        deliveryformat:PL ,
+        deliveryformat:PM ,
+        deliveryformat:PO ,
+        deliveryformat:PR ,
+        deliveryformat:PS ,
+        deliveryformat:PT ,
+        deliveryformat:PU ,
+        deliveryformat:PV ,
+        deliveryformat:PY ,
+        deliveryformat:QK ,
+        deliveryformat:RA ,
+        deliveryformat:RD ,
+        deliveryformat:RE ,
+        deliveryformat:RG ,
+        deliveryformat:RS ,
+        deliveryformat:SA ,
+        deliveryformat:SC ,
+        deliveryformat:SD ,
+        deliveryformat:SF ,
+        deliveryformat:SG ,
+        deliveryformat:SM ,
+        deliveryformat:SP ,
+        deliveryformat:SS ,
+        deliveryformat:ST ,
+        deliveryformat:T ,
+        deliveryformat:TA ,
+        deliveryformat:TB ,
+        deliveryformat:TP ,
+        deliveryformat:TR ,
+        deliveryformat:TS ,
+        deliveryformat:TT ,
+        deliveryformat:TX ,
+        deliveryformat:UP ,
+        deliveryformat:UR ,
+        deliveryformat:VA ,
+        deliveryformat:VB ,
+        deliveryformat:VC ,
+        deliveryformat:VO ,
+        deliveryformat:VT ,
+        deliveryformat:VW ,
+        deliveryformat:WB ,
+        deliveryformat:WD ,
+        deliveryformat:WW ,
+        deliveryformat:XG ,
+        deliveryformat:XS ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_DELIVERY_FORMAT)"@en ;
+    skos:prefLabel "Delivery Format"@en ;
+.

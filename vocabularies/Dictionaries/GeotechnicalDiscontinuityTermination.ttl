@@ -1,0 +1,171 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geotechnicaldiscontinuitytermination: <http://data.bgs.ac.uk/id/GeotechnicalDiscontinuityTermination/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geotechnicaldiscontinuitytermination:D
+    a skos:Concept ;
+    rdfs:label "Terminates against another discontinuity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuityTermination"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Terminates against another discontinuity"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuityTermination ;
+    skos:notation "D"@en ;
+    skos:prefLabel "Terminates against another discontinuity"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuityTermination ;
+.
+
+geotechnicaldiscontinuitytermination:DD
+    a skos:Concept ;
+    rdfs:label "Both ends of disc. terminate against other discontinuities"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuityTermination"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Both ends of disc. terminate against other discontinuities"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuityTermination ;
+    skos:notation "DD"@en ;
+    skos:prefLabel "Both ends of disc. terminate against other discontinuities"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuityTermination ;
+.
+
+geotechnicaldiscontinuitytermination:DR
+    a skos:Concept ;
+    rdfs:label "Lower terminates against disc.-Upper extends beyond exposure"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuityTermination"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lower terminates against disc.-Upper extends beyond exposure"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuityTermination ;
+    skos:notation "DR"@en ;
+    skos:prefLabel "Lower terminates against disc.-Upper extends beyond exposure"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuityTermination ;
+.
+
+geotechnicaldiscontinuitytermination:DX
+    a skos:Concept ;
+    rdfs:label "Lower terminates against discontinuity-Upper within rock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuityTermination"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lower terminates against discontinuity-Upper within rock"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuityTermination ;
+    skos:notation "DX"@en ;
+    skos:prefLabel "Lower terminates against discontinuity-Upper within rock"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuityTermination ;
+.
+
+geotechnicaldiscontinuitytermination:R
+    a skos:Concept ;
+    rdfs:label "Terminates within rock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuityTermination"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Terminates within rock"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuityTermination ;
+    skos:notation "R"@en ;
+    skos:prefLabel "Terminates within rock"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuityTermination ;
+.
+
+geotechnicaldiscontinuitytermination:RD
+    a skos:Concept ;
+    rdfs:label "Lower extends beyond exposure-Upper against discontinuity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuityTermination"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lower extends beyond exposure-Upper against discontinuity"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuityTermination ;
+    skos:notation "RD"@en ;
+    skos:prefLabel "Lower extends beyond exposure-Upper against discontinuity"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuityTermination ;
+.
+
+geotechnicaldiscontinuitytermination:RR
+    a skos:Concept ;
+    rdfs:label "Both ends of discontinuity extend beyond exposure"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuityTermination"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Both ends of discontinuity extend beyond exposure"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuityTermination ;
+    skos:notation "RR"@en ;
+    skos:prefLabel "Both ends of discontinuity extend beyond exposure"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuityTermination ;
+.
+
+geotechnicaldiscontinuitytermination:RX
+    a skos:Concept ;
+    rdfs:label "Lower extends beyond exposure-Upper terminates within rock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuityTermination"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lower extends beyond exposure-Upper terminates within rock"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuityTermination ;
+    skos:notation "RX"@en ;
+    skos:prefLabel "Lower extends beyond exposure-Upper terminates within rock"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuityTermination ;
+.
+
+geotechnicaldiscontinuitytermination:X
+    a skos:Concept ;
+    rdfs:label "Extends beyond exposure"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuityTermination"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Extends beyond exposure"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuityTermination ;
+    skos:notation "X"@en ;
+    skos:prefLabel "Extends beyond exposure"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuityTermination ;
+.
+
+geotechnicaldiscontinuitytermination:XD
+    a skos:Concept ;
+    rdfs:label "Lower terminates within rock-Upper against discontinuity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuityTermination"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lower terminates within rock-Upper against discontinuity"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuityTermination ;
+    skos:notation "XD"@en ;
+    skos:prefLabel "Lower terminates within rock-Upper against discontinuity"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuityTermination ;
+.
+
+geotechnicaldiscontinuitytermination:XX
+    a skos:Concept ;
+    rdfs:label "Both ends of discontinuity terminate within exposure"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuityTermination"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Both ends of discontinuity terminate within exposure"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuityTermination ;
+    skos:notation "XX"@en ;
+    skos:prefLabel "Both ends of discontinuity terminate within exposure"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuityTermination ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeotechnicalDiscontinuityTermination
+    a skos:ConceptScheme ;
+    dcterms:created "2008-09-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuityTermination"^^xsd:anyURI ;
+    dcterms:modified "2022-03-02"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Geotechnical Database Dictionary Table - Discontiniuty termination"@en ;
+    skos:hasTopConcept
+        geotechnicaldiscontinuitytermination:D ,
+        geotechnicaldiscontinuitytermination:DD ,
+        geotechnicaldiscontinuitytermination:DR ,
+        geotechnicaldiscontinuitytermination:DX ,
+        geotechnicaldiscontinuitytermination:R ,
+        geotechnicaldiscontinuitytermination:RD ,
+        geotechnicaldiscontinuitytermination:RR ,
+        geotechnicaldiscontinuitytermination:RX ,
+        geotechnicaldiscontinuitytermination:X ,
+        geotechnicaldiscontinuitytermination:XD ,
+        geotechnicaldiscontinuitytermination:XX ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GTCH_DISC_TERM)"@en ;
+    skos:prefLabel "Geotechnical Discontinuity Termination"@en ;
+.

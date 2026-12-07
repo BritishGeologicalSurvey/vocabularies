@@ -1,0 +1,275 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX metadatameasureofquality: <http://data.bgs.ac.uk/id/MetadataMeasureOfQuality/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+metadatameasureofquality:1
+    a skos:Concept ;
+    rdfs:label "Spurious data check"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Checks carried out for spurious data"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "1"@en ;
+    skos:prefLabel "Spurious data check"@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:109
+    a skos:Concept ;
+    rdfs:label "excess data check"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "excess data present in the dataset as described by the scope"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "109"@en ;
+    skos:prefLabel "excess data check"@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:110
+    a skos:Concept ;
+    rdfs:label "missing data check"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "data absent from the dataset as described by the scope"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "110"@en ;
+    skos:prefLabel "missing data check"@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:112
+    a skos:Concept ;
+    rdfs:label "conceptual consistency check"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "degree of adherence to the rules of the conceptual data structure, attribution and relationships"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "112"@en ;
+    skos:prefLabel "conceptual consistency check"@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:113
+    a skos:Concept ;
+    rdfs:label "value range check"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "degree of adherence of values to the value domains"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "113"@en ;
+    skos:prefLabel "value range check"@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:114
+    a skos:Concept ;
+    rdfs:label "data format check "@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "degree to which data is stored in accordance with the physical structure of the dataset"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "114"@en ;
+    skos:prefLabel "data format check "@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:115
+    a skos:Concept ;
+    rdfs:label "topological consistency check "@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "correctness of the explicitly encoded topological characteristics of the dataset"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "115"@en ;
+    skos:prefLabel "topological consistency check "@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:117
+    a skos:Concept ;
+    rdfs:label "absolute positional accuracy check "@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "closeness of reported coordinate values to values accepted as or being true"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "117"@en ;
+    skos:prefLabel "absolute positional accuracy check "@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:118
+    a skos:Concept ;
+    rdfs:label "gridded positional accuracy check "@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "closeness of gridded data position values to values accepted as or being true"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "118"@en ;
+    skos:prefLabel "gridded positional accuracy check "@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:119
+    a skos:Concept ;
+    rdfs:label "relative positional accuracy check "@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "closeness of the relative positions of features in the scope to their respective relative positions accepted as or being true"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "119"@en ;
+    skos:prefLabel "relative positional accuracy check "@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:121
+    a skos:Concept ;
+    rdfs:label "time attribute accuracy check"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "correctness of the temporal references of an item (reporting of error in time measurement)"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "121"@en ;
+    skos:prefLabel "time attribute accuracy check"@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:122
+    a skos:Concept ;
+    rdfs:label "time attribute consistency check"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "correctness of ordered events or sequences, if reported"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "122"@en ;
+    skos:prefLabel "time attribute consistency check"@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:123
+    a skos:Concept ;
+    rdfs:label "time validty check"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "validity of data specified by the scope with respect to time"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "123"@en ;
+    skos:prefLabel "time validty check"@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:125
+    a skos:Concept ;
+    rdfs:label "thematic classification check"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "comparison of the classes assigned to features or their attributes to a universe of discourse"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "125"@en ;
+    skos:prefLabel "thematic classification check"@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:126
+    a skos:Concept ;
+    rdfs:label "non-quantitative attribute accuracy check"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "accuracy of non-quantitative attributes"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "126"@en ;
+    skos:prefLabel "non-quantitative attribute accuracy check"@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:127
+    a skos:Concept ;
+    rdfs:label "quantitative attribute accuracy check"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "accuracy of quantitative attributes"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "127"@en ;
+    skos:prefLabel "quantitative attribute accuracy check"@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:2
+    a skos:Concept ;
+    rdfs:label "Sufficiency of the data density"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Statement of the sufficiency of the data density for the model being created"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "2"@en ;
+    skos:prefLabel "Sufficiency of the data density"@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:3
+    a skos:Concept ;
+    rdfs:label "Interpolation or modelling check"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Checks carried out on the interpolation/modelling methods"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "3"@en ;
+    skos:prefLabel "Interpolation or modelling check"@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+metadatameasureofquality:4
+    a skos:Concept ;
+    rdfs:label "Fitness for purpose"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "An assessment of the 'Fitness for purpose'"@en ;
+    skos:inScheme ref:MetadataMeasureOfQuality ;
+    skos:notation "4"@en ;
+    skos:prefLabel "Fitness for purpose"@en ;
+    skos:topConceptOf ref:MetadataMeasureOfQuality ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MetadataMeasureOfQuality
+    a skos:ConceptScheme ;
+    dcterms:created "2004-05-13"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality"^^xsd:anyURI ;
+    dcterms:modified "2007-05-22"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metadata dictionary of types of quality assessments that can be applied to a data or model resource. Provides controlled values for ISO element number 100 DQ_Element.nameOfMeasure and the sub classes of ISO element DQ_Element."@en ;
+    skos:hasTopConcept
+        metadatameasureofquality:1 ,
+        metadatameasureofquality:109 ,
+        metadatameasureofquality:110 ,
+        metadatameasureofquality:112 ,
+        metadatameasureofquality:113 ,
+        metadatameasureofquality:114 ,
+        metadatameasureofquality:115 ,
+        metadatameasureofquality:117 ,
+        metadatameasureofquality:118 ,
+        metadatameasureofquality:119 ,
+        metadatameasureofquality:121 ,
+        metadatameasureofquality:122 ,
+        metadatameasureofquality:123 ,
+        metadatameasureofquality:125 ,
+        metadatameasureofquality:126 ,
+        metadatameasureofquality:127 ,
+        metadatameasureofquality:2 ,
+        metadatameasureofquality:3 ,
+        metadatameasureofquality:4 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MET_QUALITY_MEAS)"@en ;
+    skos:prefLabel "Metadata Measure Of Quality"@en ;
+.

@@ -1,0 +1,587 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX landformtype: <http://data.bgs.ac.uk/id/LandformType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+landformtype:BACKFC
+    a skos:Concept ;
+    rdfs:label "BACK FEATURE OF FORMER COAST"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BACK FEATURE OF FORMER COAST"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "BACKFC"@en ;
+    skos:prefLabel "BACK FEATURE OF FORMER COAST"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:BACKLM
+    a skos:Concept ;
+    rdfs:label "BACK FEATURE OF LAKE MARGIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BACK FEATURE OF LAKE MARGIN"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "BACKLM"@en ;
+    skos:prefLabel "BACK FEATURE OF LAKE MARGIN"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:BACKTE
+    a skos:Concept ;
+    rdfs:label "BACK FEATURE OF TERRACE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BACK FEATURE OF TERRACE"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "BACKTE"@en ;
+    skos:prefLabel "BACK FEATURE OF TERRACE"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:BCMARG
+    a skos:Concept ;
+    rdfs:label "BURIED CHANNEL MARGIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BURIED CHANNEL MARGIN"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "BCMARG"@en ;
+    skos:prefLabel "BURIED CHANNEL MARGIN"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:BUCHCL
+    a skos:Concept ;
+    rdfs:label "BURIED CHANNEL (CENTRE LINE)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BURIED CHANNEL (CENTRE LINE)"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "BUCHCL"@en ;
+    skos:prefLabel "BURIED CHANNEL (CENTRE LINE)"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:COSRSM
+    a skos:Concept ;
+    rdfs:label "COASTAL RECLAMATION SCHEME"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COASTAL RECLAMATION SCHEME"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "COSRSM"@en ;
+    skos:prefLabel "COASTAL RECLAMATION SCHEME"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:COVRLF
+    a skos:Concept ;
+    rdfs:label "COVER OR VENEER  (LANDFORM)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COVER OR VENEER  (LANDFORM)"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "COVRLF"@en ;
+    skos:prefLabel "COVER OR VENEER  (LANDFORM)"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:CPLXLF
+    a skos:Concept ;
+    rdfs:label "COMPLEX LANDFORM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COMPLEX LANDFORM"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "CPLXLF"@en ;
+    skos:prefLabel "COMPLEX LANDFORM"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:CRAGTL
+    a skos:Concept ;
+    rdfs:label "CRAG AND TAIL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CRAG AND TAIL"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "CRAGTL"@en ;
+    skos:prefLabel "CRAG AND TAIL"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:CRESDR
+    a skos:Concept ;
+    rdfs:label "CRESTLINE OF DRUMLIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CRESTLINE OF DRUMLIN"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "CRESDR"@en ;
+    skos:prefLabel "CRESTLINE OF DRUMLIN"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:CRESDU
+    a skos:Concept ;
+    rdfs:label "CRESTLINE OF DUNE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CRESTLINE OF DUNE"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "CRESDU"@en ;
+    skos:prefLabel "CRESTLINE OF DUNE"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:CRESEM
+    a skos:Concept ;
+    rdfs:label "CRESTLINE OF ELONGATE MOUND (UNDIFFERENTIATED)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CRESTLINE OF ELONGATE MOUND (UNDIFFERENTIATED)"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "CRESEM"@en ;
+    skos:prefLabel "CRESTLINE OF ELONGATE MOUND (UNDIFFERENTIATED)"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:CRESES
+    a skos:Concept ;
+    rdfs:label "CRESTLINE OF ESKER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CRESTLINE OF ESKER"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "CRESES"@en ;
+    skos:prefLabel "CRESTLINE OF ESKER"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:CRESLF
+    a skos:Concept ;
+    rdfs:label "CRESTLINE OF LINEAR FEATURE (UNDIFFERENTIATED)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CRESTLINE OF LINEAR FEATURE (UNDIFFERENTIATED)"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "CRESLF"@en ;
+    skos:prefLabel "CRESTLINE OF LINEAR FEATURE (UNDIFFERENTIATED)"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:DRFHOL
+    a skos:Concept ;
+    rdfs:label "DRIFT FILLED HOLLOW"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DRIFT FILLED HOLLOW"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "DRFHOL"@en ;
+    skos:prefLabel "DRIFT FILLED HOLLOW"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:DRUMLN
+    a skos:Concept ;
+    rdfs:label "DRUMLIN (FORM LINE AT BASE OF MOUND)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DRUMLIN (FORM LINE AT BASE OF MOUND)"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "DRUMLN"@en ;
+    skos:prefLabel "DRUMLIN (FORM LINE AT BASE OF MOUND)"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:DUNEFL
+    a skos:Concept ;
+    rdfs:label "DUNE (FORM LINE AT BASE OF MOUND)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DUNE (FORM LINE AT BASE OF MOUND)"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "DUNEFL"@en ;
+    skos:prefLabel "DUNE (FORM LINE AT BASE OF MOUND)"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:ESKELN
+    a skos:Concept ;
+    rdfs:label "ESKER (FORM LINE AT BASE OF FEATURE)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ESKER (FORM LINE AT BASE OF FEATURE)"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "ESKELN"@en ;
+    skos:prefLabel "ESKER (FORM LINE AT BASE OF FEATURE)"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:ESKER
+    a skos:Concept ;
+    rdfs:label "ESKER (LANDFORM)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ESKER (LANDFORM)"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "ESKER"@en ;
+    skos:prefLabel "ESKER (LANDFORM)"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:FAN
+    a skos:Concept ;
+    rdfs:label "FAN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FAN"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "FAN"@en ;
+    skos:prefLabel "FAN"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:GCMARG
+    a skos:Concept ;
+    rdfs:label "GLACIAL MELTWATER CHANNEL MARGIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GLACIAL MELTWATER CHANNEL MARGIN"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "GCMARG"@en ;
+    skos:prefLabel "GLACIAL MELTWATER CHANNEL MARGIN"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:GLMWCL
+    a skos:Concept ;
+    rdfs:label "GLACIAL MELTWATER CHANNEL (CENTRE LINE)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GLACIAL MELTWATER CHANNEL (CENTRE LINE)"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "GLMWCL"@en ;
+    skos:prefLabel "GLACIAL MELTWATER CHANNEL (CENTRE LINE)"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:HMGD
+    a skos:Concept ;
+    rdfs:label "HUMMOCKY (MOUNDY) GLACIAL DEPOSITS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HUMMOCKY (MOUNDY) GLACIAL DEPOSITS"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "HMGD"@en ;
+    skos:prefLabel "HUMMOCKY (MOUNDY) GLACIAL DEPOSITS"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:HOLLOW
+    a skos:Concept ;
+    rdfs:label "HOLLOW [UNDIFFERENTIATED]"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HOLLOW [UNDIFFERENTIATED]"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "HOLLOW"@en ;
+    skos:prefLabel "HOLLOW [UNDIFFERENTIATED]"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:HUM
+    a skos:Concept ;
+    rdfs:label "HUMMOCKY (MOUNDY) TERRAIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HUMMOCKY (MOUNDY) TERRAIN"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "HUM"@en ;
+    skos:prefLabel "HUMMOCKY (MOUNDY) TERRAIN"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:HUMMOR
+    a skos:Concept ;
+    rdfs:label "HUMMOCKY MORAINE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HUMMOCKY MORAINE"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "HUMMOR"@en ;
+    skos:prefLabel "HUMMOCKY MORAINE"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:KAME
+    a skos:Concept ;
+    rdfs:label "KAME"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "KAME"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "KAME"@en ;
+    skos:prefLabel "KAME"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:KETTLE
+    a skos:Concept ;
+    rdfs:label "KETTLE HOLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "KETTLE HOLE"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "KETTLE"@en ;
+    skos:prefLabel "KETTLE HOLE"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:LNDFMU
+    a skos:Concept ;
+    rdfs:label "LANDFORM OF UNKNOWN/UNCLASSIFIED ORIGIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LANDFORM OF UNKNOWN/UNCLASSIFIED ORIGIN"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "LNDFMU"@en ;
+    skos:prefLabel "LANDFORM OF UNKNOWN/UNCLASSIFIED ORIGIN"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:MDBKSL
+    a skos:Concept ;
+    rdfs:label "MARKED BREAK IN SLOPE (ARROWHEADS ON UPHILL SIDE)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MARKED BREAK IN SLOPE (ARROWHEADS ON UPHILL SIDE)"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "MDBKSL"@en ;
+    skos:prefLabel "MARKED BREAK IN SLOPE (ARROWHEADS ON UPHILL SIDE)"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:MEGRPF
+    a skos:Concept ;
+    rdfs:label "MEGA-RIPPLE FIELD (MARINE BEDFORM)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MEGA-RIPPLE FIELD (MARINE BEDFORM)"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "MEGRPF"@en ;
+    skos:prefLabel "MEGA-RIPPLE FIELD (MARINE BEDFORM)"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:MOUND
+    a skos:Concept ;
+    rdfs:label "MOUND [UNDIFFERENTIATED]"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MOUND [UNDIFFERENTIATED]"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "MOUND"@en ;
+    skos:prefLabel "MOUND [UNDIFFERENTIATED]"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:PLAIN
+    a skos:Concept ;
+    rdfs:label "PLAIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PLAIN"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "PLAIN"@en ;
+    skos:prefLabel "PLAIN"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:PUSHMO
+    a skos:Concept ;
+    rdfs:label "PUSH MORAINE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PUSH MORAINE"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "PUSHMO"@en ;
+    skos:prefLabel "PUSH MORAINE"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:RIDGE
+    a skos:Concept ;
+    rdfs:label "RIDGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RIDGE"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "RIDGE"@en ;
+    skos:prefLabel "RIDGE"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:RKDRLN
+    a skos:Concept ;
+    rdfs:label "ROCK DRUMLIN (FORM LINE AT BASE OF MOUND)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ROCK DRUMLIN (FORM LINE AT BASE OF MOUND)"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "RKDRLN"@en ;
+    skos:prefLabel "ROCK DRUMLIN (FORM LINE AT BASE OF MOUND)"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:ROCHEM
+    a skos:Concept ;
+    rdfs:label "ROCHE MOUTONNEE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ROCHE MOUTONNEE"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "ROCHEM"@en ;
+    skos:prefLabel "ROCHE MOUTONNEE"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:SNDBNK
+    a skos:Concept ;
+    rdfs:label "SAND BANKS (MARINE BEDFORM)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SAND BANKS (MARINE BEDFORM)"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "SNDBNK"@en ;
+    skos:prefLabel "SAND BANKS (MARINE BEDFORM)"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:SNDPTC
+    a skos:Concept ;
+    rdfs:label "SAND PATCHES (MARINE BEDFORM)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SAND PATCHES (MARINE BEDFORM)"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "SNDPTC"@en ;
+    skos:prefLabel "SAND PATCHES (MARINE BEDFORM)"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:SNDRIB
+    a skos:Concept ;
+    rdfs:label "SAND RIBBONS (MARINE BEDFORM)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SAND RIBBONS (MARINE BEDFORM)"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "SNDRIB"@en ;
+    skos:prefLabel "SAND RIBBONS (MARINE BEDFORM)"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:SNDWVF
+    a skos:Concept ;
+    rdfs:label "SANDWAVE FIELD (MARINE BEDFORM)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SANDWAVE FIELD (MARINE BEDFORM)"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "SNDWVF"@en ;
+    skos:prefLabel "SANDWAVE FIELD (MARINE BEDFORM)"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:TERR
+    a skos:Concept ;
+    rdfs:label "TERRACE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TERRACE"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "TERR"@en ;
+    skos:prefLabel "TERRACE"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+landformtype:VALBUL
+    a skos:Concept ;
+    rdfs:label "VALLEY BULGING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VALLEY BULGING"@en ;
+    skos:inScheme ref:LandformType ;
+    skos:notation "VALBUL"@en ;
+    skos:prefLabel "VALLEY BULGING"@en ;
+    skos:topConceptOf ref:LandformType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LandformType
+    a skos:ConceptScheme ;
+    dcterms:created "1992-10-28"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LandformType"^^xsd:anyURI ;
+    dcterms:modified "2001-06-20"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of various types of landform, eg kettlehole, roche moutonee."@en ;
+    skos:hasTopConcept
+        landformtype:BACKFC ,
+        landformtype:BACKLM ,
+        landformtype:BACKTE ,
+        landformtype:BCMARG ,
+        landformtype:BUCHCL ,
+        landformtype:COSRSM ,
+        landformtype:COVRLF ,
+        landformtype:CPLXLF ,
+        landformtype:CRAGTL ,
+        landformtype:CRESDR ,
+        landformtype:CRESDU ,
+        landformtype:CRESEM ,
+        landformtype:CRESES ,
+        landformtype:CRESLF ,
+        landformtype:DRFHOL ,
+        landformtype:DRUMLN ,
+        landformtype:DUNEFL ,
+        landformtype:ESKELN ,
+        landformtype:ESKER ,
+        landformtype:FAN ,
+        landformtype:GCMARG ,
+        landformtype:GLMWCL ,
+        landformtype:HMGD ,
+        landformtype:HOLLOW ,
+        landformtype:HUM ,
+        landformtype:HUMMOR ,
+        landformtype:KAME ,
+        landformtype:KETTLE ,
+        landformtype:LNDFMU ,
+        landformtype:MDBKSL ,
+        landformtype:MEGRPF ,
+        landformtype:MOUND ,
+        landformtype:PLAIN ,
+        landformtype:PUSHMO ,
+        landformtype:RIDGE ,
+        landformtype:RKDRLN ,
+        landformtype:ROCHEM ,
+        landformtype:SNDBNK ,
+        landformtype:SNDPTC ,
+        landformtype:SNDRIB ,
+        landformtype:SNDWVF ,
+        landformtype:TERR ,
+        landformtype:VALBUL ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_LANDFRM_TYPE)"@en ;
+    skos:prefLabel "Landform Type"@en ;
+.

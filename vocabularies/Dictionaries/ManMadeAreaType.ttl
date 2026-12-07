@@ -1,0 +1,119 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX manmadeareatype: <http://data.bgs.ac.uk/id/ManMadeAreaType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+manmadeareatype:DIGR
+    a skos:Concept ;
+    rdfs:label "DISTURBED GROUND"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ManMadeAreaType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DISTURBED GROUND"@en ;
+    skos:inScheme ref:ManMadeAreaType ;
+    skos:notation "DIGR"@en ;
+    skos:prefLabel "DISTURBED GROUND"@en ;
+    skos:topConceptOf ref:ManMadeAreaType ;
+.
+
+manmadeareatype:INFILL
+    a skos:Concept ;
+    rdfs:label "INFILLED GROUND"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ManMadeAreaType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INFILLED GROUND"@en ;
+    skos:inScheme ref:ManMadeAreaType ;
+    skos:notation "INFILL"@en ;
+    skos:prefLabel "INFILLED GROUND"@en ;
+    skos:topConceptOf ref:ManMadeAreaType ;
+.
+
+manmadeareatype:LSGR
+    a skos:Concept ;
+    rdfs:label "LANDSCAPED GROUND"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ManMadeAreaType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LANDSCAPED GROUND"@en ;
+    skos:inScheme ref:ManMadeAreaType ;
+    skos:notation "LSGR"@en ;
+    skos:prefLabel "LANDSCAPED GROUND"@en ;
+    skos:topConceptOf ref:ManMadeAreaType ;
+.
+
+manmadeareatype:MADE
+    a skos:Concept ;
+    rdfs:label "MADE GROUND"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ManMadeAreaType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MADE GROUND"@en ;
+    skos:inScheme ref:ManMadeAreaType ;
+    skos:notation "MADE"@en ;
+    skos:prefLabel "MADE GROUND"@en ;
+    skos:topConceptOf ref:ManMadeAreaType ;
+.
+
+manmadeareatype:MANABS
+    a skos:Concept ;
+    rdfs:label "MAN MADE DEPOSITS ABSENT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ManMadeAreaType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAN MADE DEPOSITS ABSENT"@en ;
+    skos:inScheme ref:ManMadeAreaType ;
+    skos:notation "MANABS"@en ;
+    skos:prefLabel "MAN MADE DEPOSITS ABSENT"@en ;
+    skos:topConceptOf ref:ManMadeAreaType ;
+.
+
+manmadeareatype:MANWKD
+    a skos:Concept ;
+    rdfs:label "MAN MADE AND WORKED GROUND"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ManMadeAreaType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAN MADE AND WORKED GROUND"@en ;
+    skos:inScheme ref:ManMadeAreaType ;
+    skos:notation "MANWKD"@en ;
+    skos:prefLabel "MAN MADE AND WORKED GROUND"@en ;
+    skos:topConceptOf ref:ManMadeAreaType ;
+.
+
+manmadeareatype:WORKED
+    a skos:Concept ;
+    rdfs:label "WORKED GROUND"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ManMadeAreaType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WORKED GROUND"@en ;
+    skos:inScheme ref:ManMadeAreaType ;
+    skos:notation "WORKED"@en ;
+    skos:prefLabel "WORKED GROUND"@en ;
+    skos:topConceptOf ref:ManMadeAreaType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:ManMadeAreaType
+    a skos:ConceptScheme ;
+    dcterms:created "1992-10-28"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/ManMadeAreaType"^^xsd:anyURI ;
+    dcterms:modified "1994-07-14"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table describing different types of man-made areas, eg. worked ground, infilled ground."@en ;
+    skos:hasTopConcept
+        manmadeareatype:DIGR ,
+        manmadeareatype:INFILL ,
+        manmadeareatype:LSGR ,
+        manmadeareatype:MADE ,
+        manmadeareatype:MANABS ,
+        manmadeareatype:MANWKD ,
+        manmadeareatype:WORKED ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MAN_MDE_AR_T)"@en ;
+    skos:prefLabel "Man Made Area Type"@en ;
+.

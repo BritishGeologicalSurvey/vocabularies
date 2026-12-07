@@ -1,0 +1,106 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX vegetablematter: <http://data.bgs.ac.uk/id/VegetableMatter/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+vegetablematter:AMORPH
+    a skos:Concept ;
+    rdfs:label "Amorphous"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VegetableMatter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AMORPHOUS"@en ;
+    skos:inScheme ref:VegetableMatter ;
+    skos:notation "AMORPH"@en ;
+    skos:prefLabel "Amorphous"@en ;
+    skos:topConceptOf ref:VegetableMatter ;
+.
+
+vegetablematter:LEAF
+    a skos:Concept ;
+    rdfs:label "Leaves"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VegetableMatter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LEAVES"@en ;
+    skos:inScheme ref:VegetableMatter ;
+    skos:notation "LEAF"@en ;
+    skos:prefLabel "Leaves"@en ;
+    skos:topConceptOf ref:VegetableMatter ;
+.
+
+vegetablematter:PLANT
+    a skos:Concept ;
+    rdfs:label "Plants"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VegetableMatter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PLANTS"@en ;
+    skos:inScheme ref:VegetableMatter ;
+    skos:notation "PLANT"@en ;
+    skos:prefLabel "Plants"@en ;
+    skos:topConceptOf ref:VegetableMatter ;
+.
+
+vegetablematter:ROOT
+    a skos:Concept ;
+    rdfs:label "Roots"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VegetableMatter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ROOTS"@en ;
+    skos:inScheme ref:VegetableMatter ;
+    skos:notation "ROOT"@en ;
+    skos:prefLabel "Roots"@en ;
+    skos:topConceptOf ref:VegetableMatter ;
+.
+
+vegetablematter:STEM
+    a skos:Concept ;
+    rdfs:label "Stems"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VegetableMatter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "STEMS"@en ;
+    skos:inScheme ref:VegetableMatter ;
+    skos:notation "STEM"@en ;
+    skos:prefLabel "Stems"@en ;
+    skos:topConceptOf ref:VegetableMatter ;
+.
+
+vegetablematter:WOOD
+    a skos:Concept ;
+    rdfs:label "Wood"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VegetableMatter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WOOD"@en ;
+    skos:inScheme ref:VegetableMatter ;
+    skos:notation "WOOD"@en ;
+    skos:prefLabel "Wood"@en ;
+    skos:topConceptOf ref:VegetableMatter ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:VegetableMatter
+    a skos:ConceptScheme ;
+    dcterms:created "2003-06-04"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/VegetableMatter"^^xsd:anyURI ;
+    dcterms:modified "2003-06-04"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table renamed from DIC_VEGETATION to ratify with DMG(mln,07/04/08). Dictionary of matter produced by plants or growing in the manner of a plant."@en ;
+    skos:hasTopConcept
+        vegetablematter:AMORPH ,
+        vegetablematter:LEAF ,
+        vegetablematter:PLANT ,
+        vegetablematter:ROOT ,
+        vegetablematter:STEM ,
+        vegetablematter:WOOD ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_VEGETABLE_MATTER)"@en ;
+    skos:prefLabel "Vegetable Matter"@en ;
+.

@@ -1,0 +1,54 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX stageequivalent2: <http://data.bgs.ac.uk/id/StageEquivalent2/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+stageequivalent2:JI
+    a skos:Concept ;
+    rdfs:label "TITHONIAN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StageEquivalent2"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TITHONIAN"@en ;
+    skos:inScheme ref:StageEquivalent2 ;
+    skos:notation "JI"@en ;
+    skos:prefLabel "TITHONIAN"@en ;
+    skos:topConceptOf ref:StageEquivalent2 ;
+.
+
+stageequivalent2:KR
+    a skos:Concept ;
+    rdfs:label "BERRIAISIAN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StageEquivalent2"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BERRIAISIAN"@en ;
+    skos:inScheme ref:StageEquivalent2 ;
+    skos:notation "KR"@en ;
+    skos:prefLabel "BERRIAISIAN"@en ;
+    skos:topConceptOf ref:StageEquivalent2 ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:StageEquivalent2
+    a skos:ConceptScheme ;
+    dcterms:created "1993-04-28"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/StageEquivalent2"^^xsd:anyURI ;
+    dcterms:modified "1993-04-28"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of equivalent chronostratigraphic stages, eg. Tithonian."@en ;
+    skos:hasTopConcept
+        stageequivalent2:JI ,
+        stageequivalent2:KR ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_STAGE_EQV_02)"@en ;
+    skos:prefLabel "Stage Equivalent2"@en ;
+.

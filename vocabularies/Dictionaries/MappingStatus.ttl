@@ -1,0 +1,67 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX mappingstatus: <http://data.bgs.ac.uk/id/MappingStatus/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+mappingstatus:C
+    a skos:Concept ;
+    rdfs:label "CURRENT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MappingStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAPPING STATUS IS CURRENT"@en ;
+    skos:inScheme ref:MappingStatus ;
+    skos:notation "C"@en ;
+    skos:prefLabel "CURRENT"@en ;
+    skos:topConceptOf ref:MappingStatus ;
+.
+
+mappingstatus:D
+    a skos:Concept ;
+    rdfs:label "DEVELOPMENTAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MappingStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAPPING STATUS IS DEVELOPMENTAL"@en ;
+    skos:inScheme ref:MappingStatus ;
+    skos:notation "D"@en ;
+    skos:prefLabel "DEVELOPMENTAL"@en ;
+    skos:topConceptOf ref:MappingStatus ;
+.
+
+mappingstatus:P
+    a skos:Concept ;
+    rdfs:label "PENDING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MappingStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAPPING STATUS IS PENDING"@en ;
+    skos:inScheme ref:MappingStatus ;
+    skos:notation "P"@en ;
+    skos:prefLabel "PENDING"@en ;
+    skos:topConceptOf ref:MappingStatus ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MappingStatus
+    a skos:ConceptScheme ;
+    dcterms:created "1993-03-23"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MappingStatus"^^xsd:anyURI ;
+    dcterms:modified "1993-03-23"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table with codes for mapping status (stage in preparation), eg. pending. Used for DIGMAPGB Index."@en ;
+    skos:hasTopConcept
+        mappingstatus:C ,
+        mappingstatus:D ,
+        mappingstatus:P ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MAPPING_STAT)"@en ;
+    skos:prefLabel "Mapping Status"@en ;
+.

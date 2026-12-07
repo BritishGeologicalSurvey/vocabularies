@@ -1,0 +1,2072 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX ngdcaccessioncollection: <http://data.bgs.ac.uk/id/NGDCAccessionCollection/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+ngdcaccessioncollection:10000
+    a skos:Concept ;
+    rdfs:label "Sheet Files - 1:10,000"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sheet Files - 1:10,000"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "10000"@en ;
+    skos:prefLabel "Sheet Files - 1:10,000"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:50000
+    a skos:Concept ;
+    rdfs:label "Sheet Files - 1:50,000"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sheet Files - 1:50,000"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "50000"@en ;
+    skos:prefLabel "Sheet Files - 1:50,000"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:AED
+    a skos:Concept ;
+    rdfs:label "Atomic Energy Division Files"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Atomic Energy Division Files"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "AED"@en ;
+    skos:prefLabel "Atomic Energy Division Files"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:AERIAL
+    a skos:Concept ;
+    rdfs:label "Aerial Photographs"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Aerial Photographs"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "AERIAL"@en ;
+    skos:prefLabel "Aerial Photographs"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:AGG
+    a skos:Concept ;
+    rdfs:label "Applied Geology Group"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Applied Geology Group Records"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "AGG"@en ;
+    skos:prefLabel "Applied Geology Group"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:AGM
+    a skos:Concept ;
+    rdfs:label "Applied Geology Maps and Sections"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Applied Geology Maps and Sections"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "AGM"@en ;
+    skos:prefLabel "Applied Geology Maps and Sections"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:AGSC
+    a skos:Concept ;
+    rdfs:label "Airborne Geophysiscal Survey"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Airborne Geophysical Survey"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "AGSC"@en ;
+    skos:prefLabel "Airborne Geophysiscal Survey"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:BASS
+    a skos:Concept ;
+    rdfs:label "BASS Photographic Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British Association for the Advancement of Science (BASS) Photographic Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "BASS"@en ;
+    skos:prefLabel "BASS Photographic Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:BC
+    a skos:Concept ;
+    rdfs:label "British Coal"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British Coal"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "BC"@en ;
+    skos:prefLabel "British Coal"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:BC-1
+    a skos:Concept ;
+    rdfs:label "'Deep Mines' Maps & Plans"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "'Deep Mines' Maps & Plans"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "BC-1"@en ;
+    skos:prefLabel "'Deep Mines' Maps & Plans"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:BC-2
+    a skos:Concept ;
+    rdfs:label "Prime Geological Data: Interpretative & Misc"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Prime Geological Data: Interpretative & Miscellaneous (incl  Deep Mine and Opencast)"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "BC-2"@en ;
+    skos:prefLabel "Prime Geological Data: Interpretative & Misc"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:BC-3
+    a skos:Concept ;
+    rdfs:label "Opencast Coal Executive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Opencast Coal Executive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "BC-3"@en ;
+    skos:prefLabel "Opencast Coal Executive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:BCRA
+    a skos:Concept ;
+    rdfs:label "British Cave Research Association Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British Cave Research Association Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "BCRA"@en ;
+    skos:prefLabel "British Cave Research Association Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:BGAA
+    a skos:Concept ;
+    rdfs:label "British Geophysical Association Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British Geophysical Association Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "BGAA"@en ;
+    skos:prefLabel "British Geophysical Association Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:BIRPS
+    a skos:Concept ;
+    rdfs:label "BIRPS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The British Institutions Reflection Profiling Syndicate (BIRPS) "@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "BIRPS"@en ;
+    skos:prefLabel "BIRPS"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:BIRPS-1
+    a skos:Concept ;
+    rdfs:label "BIRPS geophysical (seismic) records"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BIRPS geophysical (seismic) records"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "BIRPS-1"@en ;
+    skos:prefLabel "BIRPS geophysical (seismic) records"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:BIRPS-2
+    a skos:Concept ;
+    rdfs:label "BIRPS Survey documentation & track charts"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BIRPS Survey documentation & track charts"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "BIRPS-2"@en ;
+    skos:prefLabel "BIRPS Survey documentation & track charts"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:BIRPS-3
+    a skos:Concept ;
+    rdfs:label "BIRPS Seismic Digital Data"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BIRPS Seismic Digital Data"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "BIRPS-3"@en ;
+    skos:prefLabel "BIRPS Seismic Digital Data"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:BIRPS-4
+    a skos:Concept ;
+    rdfs:label "BIRPS Survey Information"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BIRPS Survey Information"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "BIRPS-4"@en ;
+    skos:prefLabel "BIRPS Survey Information"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:BORES
+    a skos:Concept ;
+    rdfs:label "Bores"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Borehole Records"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "BORES"@en ;
+    skos:prefLabel "Bores"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:CISC
+    a skos:Concept ;
+    rdfs:label "Channel Islands Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Channel Islands Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "CISC"@en ;
+    skos:prefLabel "Channel Islands Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:COAL
+    a skos:Concept ;
+    rdfs:label "Coal Seam Maps"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coal Seam Maps"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "COAL"@en ;
+    skos:prefLabel "Coal Seam Maps"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:CREST
+    a skos:Concept ;
+    rdfs:label "Crown Estates Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Crown Estates Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "CREST"@en ;
+    skos:prefLabel "Crown Estates Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:CSMAP
+    a skos:Concept ;
+    rdfs:label "County Maps (Geological Standards)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "County Maps (Geological Standards)"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "CSMAP"@en ;
+    skos:prefLabel "County Maps (Geological Standards)"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:CSR
+    a skos:Concept ;
+    rdfs:label "NGR Core Sample Analysis"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NGR Core Sample Analysis"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "CSR"@en ;
+    skos:prefLabel "NGR Core Sample Analysis"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:CTRL
+    a skos:Concept ;
+    rdfs:label "Channel Tunnel Rail Link Company Archive (CTRL)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Channel Tunnel Rail Link Company Archive (CTRL)"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "CTRL"@en ;
+    skos:prefLabel "Channel Tunnel Rail Link Company Archive (CTRL)"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:DGPC
+    a skos:Concept ;
+    rdfs:label "Deep Geology project files"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Deep Geology project files"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "DGPC"@en ;
+    skos:prefLabel "Deep Geology project files"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:DTILOG
+    a skos:Concept ;
+    rdfs:label "DTI Well Logs"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DTI Well Logs"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "DTILOG"@en ;
+    skos:prefLabel "DTI Well Logs"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:ENGGEO
+    a skos:Concept ;
+    rdfs:label "Engineering Geology"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Engineering Geology Records"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "ENGGEO"@en ;
+    skos:prefLabel "Engineering Geology"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:ENQC
+    a skos:Concept ;
+    rdfs:label "Enquiries Land Survey (EE) pre 1970"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Economic Enquiries"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "ENQC"@en ;
+    skos:prefLabel "Enquiries Land Survey (EE) pre 1970"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:ESAA
+    a skos:Concept ;
+    rdfs:label "Earth Science Academic Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition """Earth Science Academic Archive
+"""@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "ESAA"@en ;
+    skos:prefLabel "Earth Science Academic Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:ESTA
+    a skos:Concept ;
+    rdfs:label "Earth Science Teachers Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Earth Science Teachers Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "ESTA"@en ;
+    skos:prefLabel "Earth Science Teachers Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:FALK
+    a skos:Concept ;
+    rdfs:label "Falkland Islands Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Falkland Islands Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "FALK"@en ;
+    skos:prefLabel "Falkland Islands Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:FDSLIP
+    a skos:Concept ;
+    rdfs:label "Field Slips"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Field Slips"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "FDSLIP"@en ;
+    skos:prefLabel "Field Slips"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:FNCC
+    a skos:Concept ;
+    rdfs:label "Field Notecards"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Field Notecards"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "FNCC"@en ;
+    skos:prefLabel "Field Notecards"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GBASE
+    a skos:Concept ;
+    rdfs:label "Geochemical Baseline Survey of the Environment"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geochemical Baseline Survey of the Environment (G-BASE)"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GBASE"@en ;
+    skos:prefLabel "Geochemical Baseline Survey of the Environment"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GEOMC
+    a skos:Concept ;
+    rdfs:label "Geological Maps (1\", 1:50k and 1:25k)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "Geological Maps (1\", 1:50k and 1:25k)"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GEOMC"@en ;
+    skos:prefLabel "Geological Maps (1\", 1:50k and 1:25k)"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GEOMC_1
+    a skos:Concept ;
+    rdfs:label "Geological Maps - 1\" Corrections"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geological Maps - 1\" Corrections"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GEOMC_1"@en ;
+    skos:prefLabel "Geological Maps - 1\" Corrections"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GEOMC_2
+    a skos:Concept ;
+    rdfs:label "Geological Maps - 1\" Old Series"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geological Maps - 1\" Old Series"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GEOMC_2"@en ;
+    skos:prefLabel "Geological Maps - 1\" Old Series"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GEOMC_3
+    a skos:Concept ;
+    rdfs:label "Geological Maps - 1: 25k"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geological Maps - 1: 25,000"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GEOMC_3"@en ;
+    skos:prefLabel "Geological Maps - 1: 25k"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GEOMC_4
+    a skos:Concept ;
+    rdfs:label "Geological Maps - 1:50k & 1\" Published New Series"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geological Maps - 1:50k & 1\" Published New Series"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GEOMC_4"@en ;
+    skos:prefLabel "Geological Maps - 1:50k & 1\" Published New Series"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GMAG
+    a skos:Concept ;
+    rdfs:label "Geomagnetism Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geomagnetism Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GMAG"@en ;
+    skos:prefLabel "Geomagnetism Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GMAG-1
+    a skos:Concept ;
+    rdfs:label "Magnetograms"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Magnetograms"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GMAG-1"@en ;
+    skos:prefLabel "Magnetograms"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GMAG-2
+    a skos:Concept ;
+    rdfs:label "Geomagnetism Ships Archives"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geomagnetism Ships Archives"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GMAG-2"@en ;
+    skos:prefLabel "Geomagnetism Ships Archives"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GMAG-3
+    a skos:Concept ;
+    rdfs:label "UK Observatories Archives"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UK Observatories Archives"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GMAG-3"@en ;
+    skos:prefLabel "UK Observatories Archives"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GMAG-4
+    a skos:Concept ;
+    rdfs:label "Colonial Observatories Archives"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Colonial Observatories Archives"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GMAG-4"@en ;
+    skos:prefLabel "Colonial Observatories Archives"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GMAG-5
+    a skos:Concept ;
+    rdfs:label "Overseas Observatories Archives"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Overseas Observatories Archives"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GMAG-5"@en ;
+    skos:prefLabel "Overseas Observatories Archives"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GMAG-6
+    a skos:Concept ;
+    rdfs:label "UK Magnetic Observatories Yearbooks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UK Magnetic Observatories Yearbooks"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GMAG-6"@en ;
+    skos:prefLabel "UK Magnetic Observatories Yearbooks"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GMAG-7
+    a skos:Concept ;
+    rdfs:label "Colonial Magnetic Observatories Yearbooks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Colonial Magnetic Observatories Yearbooks"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GMAG-7"@en ;
+    skos:prefLabel "Colonial Magnetic Observatories Yearbooks"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GMAG-8
+    a skos:Concept ;
+    rdfs:label "Overseas Magnetic Observatories Yearbooks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Overseas Magnetic Observatories Yearbooks"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GMAG-8"@en ;
+    skos:prefLabel "Overseas Magnetic Observatories Yearbooks"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GMAG-9
+    a skos:Concept ;
+    rdfs:label "Magnetic Survey Data"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Magnetic Survey Data"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GMAG-9"@en ;
+    skos:prefLabel "Magnetic Survey Data"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GMAG10
+    a skos:Concept ;
+    rdfs:label "Geomagnetism tracts and offprints"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geomagnetism tracts and offprints"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GMAG10"@en ;
+    skos:prefLabel "Geomagnetism tracts and offprints"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GPHYS
+    a skos:Concept ;
+    rdfs:label "Hydrocarbon Records (Non DECC Licenced) "@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Hydrocarbon Records (Non DECC Licenced) "@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GPHYS"@en ;
+    skos:prefLabel "Hydrocarbon Records (Non DECC Licenced) "@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GPHYS-1
+    a skos:Concept ;
+    rdfs:label "Non DECC Collection Offshore Well Records"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Non DECC Collection Offshore Well Records"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GPHYS-1"@en ;
+    skos:prefLabel "Non DECC Collection Offshore Well Records"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GPHYS-2
+    a skos:Concept ;
+    rdfs:label "Non DECC Onshore Well Records"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Non DECC Onshore Well Records"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GPHYS-2"@en ;
+    skos:prefLabel "Non DECC Onshore Well Records"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:GPHYS-3
+    a skos:Concept ;
+    rdfs:label "Non DECC Collection Onshore 2d Seismic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Non DECC Collection Onshore 2d Seismic"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "GPHYS-3"@en ;
+    skos:prefLabel "Non DECC Collection Onshore 2d Seismic"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:HSF
+    a skos:Concept ;
+    rdfs:label "Hydrogeology Sheet Files"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Hydrogeology Sheet Files"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "HSF"@en ;
+    skos:prefLabel "Hydrogeology Sheet Files"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:ICI
+    a skos:Concept ;
+    rdfs:label "ICI UK Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ICI UK Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "ICI"@en ;
+    skos:prefLabel "ICI UK Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:IMAU
+    a skos:Concept ;
+    rdfs:label "Industrial Mineral Assesssment Unit (IMAU) "@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Industrial Mineral Assesssment Unit (IMAU) "@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "IMAU"@en ;
+    skos:prefLabel "Industrial Mineral Assesssment Unit (IMAU) "@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:LEX
+    a skos:Concept ;
+    rdfs:label "Lexicon Administrative Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lexicon Administrative Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "LEX"@en ;
+    skos:prefLabel "Lexicon Administrative Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:LOCM
+    a skos:Concept ;
+    rdfs:label "Location Maps"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Location Maps"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "LOCM"@en ;
+    skos:prefLabel "Location Maps"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:LOCM-1
+    a skos:Concept ;
+    rdfs:label "Borehole Site Maps"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Borehole Site Maps"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "LOCM-1"@en ;
+    skos:prefLabel "Borehole Site Maps"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:LOCM-2
+    a skos:Concept ;
+    rdfs:label "Palaeontology Site Maps"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Palaeontology Site Maps"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "LOCM-2"@en ;
+    skos:prefLabel "Palaeontology Site Maps"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:LOCM-3
+    a skos:Concept ;
+    rdfs:label "Petrology Site Maps"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Petrology Site Maps"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "LOCM-3"@en ;
+    skos:prefLabel "Petrology Site Maps"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:LSA
+    a skos:Concept ;
+    rdfs:label "Land Survey Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Land Survey Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "LSA"@en ;
+    skos:prefLabel "Land Survey Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MAGA
+    a skos:Concept ;
+    rdfs:label "Marine Geophysical Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Geophysical Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MAGA"@en ;
+    skos:prefLabel "Marine Geophysical Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MAGA-2
+    a skos:Concept ;
+    rdfs:label "Marine Geophysical Magnetic Data"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Geophysical Magnetic Data"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MAGA-2"@en ;
+    skos:prefLabel "Marine Geophysical Magnetic Data"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MAGA-3
+    a skos:Concept ;
+    rdfs:label "Marine Geophysics Microfilm"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Geophysics Microfilm"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MAGA-3"@en ;
+    skos:prefLabel "Marine Geophysics Microfilm"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MARA
+    a skos:Concept ;
+    rdfs:label "Marine Records Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Records Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MARA"@en ;
+    skos:prefLabel "Marine Records Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MARA-1
+    a skos:Concept ;
+    rdfs:label "Marine Commercial Geophysical Records Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Commercial Geophysical records Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MARA-1"@en ;
+    skos:prefLabel "Marine Commercial Geophysical Records Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MARA-2
+    a skos:Concept ;
+    rdfs:label "Marine Commercial Maps Archive  (non-BGS)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Commercial Maps Archive  (non-BGS)"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MARA-2"@en ;
+    skos:prefLabel "Marine Commercial Maps Archive  (non-BGS)"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MARA-3
+    a skos:Concept ;
+    rdfs:label "Marine Commercial Reports Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Commercial Reports Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MARA-3"@en ;
+    skos:prefLabel "Marine Commercial Reports Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MARINE
+    a skos:Concept ;
+    rdfs:label "Marine Sample Records"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Sample Records"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MARINE"@en ;
+    skos:prefLabel "Marine Sample Records"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MARMAP
+    a skos:Concept ;
+    rdfs:label "Marine Maps"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Maps"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MARMAP"@en ;
+    skos:prefLabel "Marine Maps"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MARRPT
+    a skos:Concept ;
+    rdfs:label "Marine Reports"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Reports"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MARRPT"@en ;
+    skos:prefLabel "Marine Reports"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MEIGA
+    a skos:Concept ;
+    rdfs:label "MEIGA Records"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MEIGA (Mineral Exploration & Investigation Grants Act 1972) Records"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MEIGA"@en ;
+    skos:prefLabel "MEIGA Records"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MGMA
+    a skos:Concept ;
+    rdfs:label "Marine Gravity and Magnetics Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Gravity and Magnetics Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MGMA"@en ;
+    skos:prefLabel "Marine Gravity and Magnetics Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MIN
+    a skos:Concept ;
+    rdfs:label "Mineral Resource Records and Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mineral Resources Records and Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MIN"@en ;
+    skos:prefLabel "Mineral Resource Records and Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MIN-1
+    a skos:Concept ;
+    rdfs:label "Mineral Resource Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mineral Resource Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MIN-1"@en ;
+    skos:prefLabel "Mineral Resource Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MIN-2
+    a skos:Concept ;
+    rdfs:label "Mineral Resource Records"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mineral Resource Records"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MIN-2"@en ;
+    skos:prefLabel "Mineral Resource Records"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MINR
+    a skos:Concept ;
+    rdfs:label "Mining Records"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mining Records"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MINR"@en ;
+    skos:prefLabel "Mining Records"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MINR-1
+    a skos:Concept ;
+    rdfs:label "Dines Metalliferous Mining Files and Plans"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition """Dines Metalliferous Mining Files and Plans
+"""@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MINR-1"@en ;
+    skos:prefLabel "Dines Metalliferous Mining Files and Plans"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MINR-2
+    a skos:Concept ;
+    rdfs:label "Lake District & S.Cumbria Mining files"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lake District & S.Cumbria Mining files"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MINR-2"@en ;
+    skos:prefLabel "Lake District & S.Cumbria Mining files"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MINR-3
+    a skos:Concept ;
+    rdfs:label "Non Ferrous Metallic Ores Committee"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Non Ferrous Metallic Ores Committee"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MINR-3"@en ;
+    skos:prefLabel "Non Ferrous Metallic Ores Committee"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MMCA
+    a skos:Concept ;
+    rdfs:label "Marine Maps and Charts Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Maps and Charts Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MMCA"@en ;
+    skos:prefLabel "Marine Maps and Charts Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MMCA-1
+    a skos:Concept ;
+    rdfs:label "Marine Admiralty/UKHO map archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Admiralty/UKHO map archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MMCA-1"@en ;
+    skos:prefLabel "Marine Admiralty/UKHO map archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MMCA-2
+    a skos:Concept ;
+    rdfs:label "Marine Track Chart Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition """Marine Track Chart Archive
+"""@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MMCA-2"@en ;
+    skos:prefLabel "Marine Track Chart Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MPRA
+    a skos:Concept ;
+    rdfs:label "Marine Petroleum Records Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Petroleum Records Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MPRA"@en ;
+    skos:prefLabel "Marine Petroleum Records Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MRP
+    a skos:Concept ;
+    rdfs:label "MRP Files"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mineral Reconnaissance Programme (MRP) Files"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MRP"@en ;
+    skos:prefLabel "MRP Files"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MSDA
+    a skos:Concept ;
+    rdfs:label "Marine Survey Documentation Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Survey Documentation Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MSDA"@en ;
+    skos:prefLabel "Marine Survey Documentation Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:MTEL
+    a skos:Concept ;
+    rdfs:label "Mineral Intelligence"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mineral Intelligence"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "MTEL"@en ;
+    skos:prefLabel "Mineral Intelligence"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NCAV
+    a skos:Concept ;
+    rdfs:label "Nottingham Caves Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Nottingham Caves Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NCAV"@en ;
+    skos:prefLabel "Nottingham Caves Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NGMAP
+    a skos:Concept ;
+    rdfs:label "National Grid Maps (Geological Standards)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "National Grid Maps (Geological Standards)"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NGMAP"@en ;
+    skos:prefLabel "National Grid Maps (Geological Standards)"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NIREX
+    a skos:Concept ;
+    rdfs:label "UK NIREX Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UK NIREX Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NIREX"@en ;
+    skos:prefLabel "UK NIREX Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NOTEBK
+    a skos:Concept ;
+    rdfs:label "Field Notebooks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Field Notebooks"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NOTEBK"@en ;
+    skos:prefLabel "Field Notebooks"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NSA
+    a skos:Concept ;
+    rdfs:label "National Seismological Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "National Seismological Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NSA"@en ;
+    skos:prefLabel "National Seismological Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NSA-1
+    a skos:Concept ;
+    rdfs:label "UK Phase Data"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UK Phase Data"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NSA-1"@en ;
+    skos:prefLabel "UK Phase Data"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NSA-10
+    a skos:Concept ;
+    rdfs:label "BAASSCA"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British Association for the Advancement of Science Seismological Committee Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NSA-10"@en ;
+    skos:prefLabel "BAASSCA"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NSA-11
+    a skos:Concept ;
+    rdfs:label "World Seismological Publications Collection"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "World Seismological Publications Collection"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NSA-11"@en ;
+    skos:prefLabel "World Seismological Publications Collection"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NSA-12
+    a skos:Concept ;
+    rdfs:label "UK Seismological Observatories Collection"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UK Seismological Observatories Collection"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NSA-12"@en ;
+    skos:prefLabel "UK Seismological Observatories Collection"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NSA-3
+    a skos:Concept ;
+    rdfs:label "Willmore Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Willmore Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NSA-3"@en ;
+    skos:prefLabel "Willmore Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NSA-4
+    a skos:Concept ;
+    rdfs:label "Tillotson Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Tillotson Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NSA-4"@en ;
+    skos:prefLabel "Tillotson Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NSA-5
+    a skos:Concept ;
+    rdfs:label "Ambraseys Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ambraseys Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NSA-5"@en ;
+    skos:prefLabel "Ambraseys Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NSA-6
+    a skos:Concept ;
+    rdfs:label "Wartnaby Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Wartnaby Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NSA-6"@en ;
+    skos:prefLabel "Wartnaby Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NSA-7
+    a skos:Concept ;
+    rdfs:label "WWSSN Microfilm"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "World-Wide Standard Seismograph Network (WWSSN) Microfilm"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NSA-7"@en ;
+    skos:prefLabel "WWSSN Microfilm"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NSA-8
+    a skos:Concept ;
+    rdfs:label "Seismograms"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Seismograms"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NSA-8"@en ;
+    skos:prefLabel "Seismograms"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NSA-9
+    a skos:Concept ;
+    rdfs:label "Soil Mechanics Collection"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Soil Mechanics Collection"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NSA-9"@en ;
+    skos:prefLabel "Soil Mechanics Collection"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NSA_2
+    a skos:Concept ;
+    rdfs:label "Macroseismic Data for British Earthquakes"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Macroseismic Data for British Earthquakes"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NSA_2"@en ;
+    skos:prefLabel "Macroseismic Data for British Earthquakes"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NTBK
+    a skos:Concept ;
+    rdfs:label "Notebooks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Notebooks"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NTBK"@en ;
+    skos:prefLabel "Notebooks"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NWA
+    a skos:Concept ;
+    rdfs:label "National Well Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "National Well Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NWA"@en ;
+    skos:prefLabel "National Well Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NWA-1
+    a skos:Concept ;
+    rdfs:label "Water Records"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Water Records"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NWA-1"@en ;
+    skos:prefLabel "Water Records"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:NWA-2
+    a skos:Concept ;
+    rdfs:label "Well Records"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Well Records"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "NWA-2"@en ;
+    skos:prefLabel "Well Records"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:OFFREC
+    a skos:Concept ;
+    rdfs:label "Marine Geophysical Records"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Geophysical Records"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "OFFREC"@en ;
+    skos:prefLabel "Marine Geophysical Records"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:OGMAP
+    a skos:Concept ;
+    rdfs:label "Overseas Geological Maps"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Overseas Geological Maps"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "OGMAP"@en ;
+    skos:prefLabel "Overseas Geological Maps"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:ONLOGS
+    a skos:Concept ;
+    rdfs:label "Onshore Geophysical Logs"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Onshore Geophysical Logs"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "ONLOGS"@en ;
+    skos:prefLabel "Onshore Geophysical Logs"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:OSSM
+    a skos:Concept ;
+    rdfs:label "Oil Shale and Seam Maps"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Oil Shale and Seam Maps"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "OSSM"@en ;
+    skos:prefLabel "Oil Shale and Seam Maps"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:OVER
+    a skos:Concept ;
+    rdfs:label "Overseas Geoscience Archive "@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Overseas Geoscience Archive "@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "OVER"@en ;
+    skos:prefLabel "Overseas Geoscience Archive "@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PALR
+    a skos:Concept ;
+    rdfs:label "Palaeontology"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Palaeontology"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PALR"@en ;
+    skos:prefLabel "Palaeontology"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PALR-1
+    a skos:Concept ;
+    rdfs:label "Palaeontology (PAL) Collectors Sheets"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Palaeontology (PAL) Collectors Sheets"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PALR-1"@en ;
+    skos:prefLabel "Palaeontology (PAL) Collectors Sheets"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PALR-2
+    a skos:Concept ;
+    rdfs:label "Palaeontology (PAL) Registers"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Palaeontology (PAL) Registers"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PALR-2"@en ;
+    skos:prefLabel "Palaeontology (PAL) Registers"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PALR-3
+    a skos:Concept ;
+    rdfs:label "Palaeontology Sheet files"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Palaeontology Sheet files"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PALR-3"@en ;
+    skos:prefLabel "Palaeontology Sheet files"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PALR-4
+    a skos:Concept ;
+    rdfs:label "Palaeontology Annotated Logs"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Palaeontology Annotated Logs"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PALR-4"@en ;
+    skos:prefLabel "Palaeontology Annotated Logs"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PET
+    a skos:Concept ;
+    rdfs:label "Petrology "@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Petrology "@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PET"@en ;
+    skos:prefLabel "Petrology "@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PET-1
+    a skos:Concept ;
+    rdfs:label "Petrology Day Books"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Petrology Day Books"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PET-1"@en ;
+    skos:prefLabel "Petrology Day Books"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PET-2
+    a skos:Concept ;
+    rdfs:label "Petrology Collection Registers"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Petrology Collection Registers"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PET-2"@en ;
+    skos:prefLabel "Petrology Collection Registers"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PET-3
+    a skos:Concept ;
+    rdfs:label "Petrology files "@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Petrology files "@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PET-3"@en ;
+    skos:prefLabel "Petrology files "@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PHOTO
+    a skos:Concept ;
+    rdfs:label "BGS Photographic Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BGS Photographic Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PHOTO"@en ;
+    skos:prefLabel "BGS Photographic Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PHOTO-1
+    a skos:Concept ;
+    rdfs:label "Photographic Collections "@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Photographic Collections (Land Survey Collections of Photographs)"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PHOTO-1"@en ;
+    skos:prefLabel "Photographic Collections "@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PHOTO-2
+    a skos:Concept ;
+    rdfs:label "Photographic Portraits of Geologists"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Photographic Portraits of Geologists"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PHOTO-2"@en ;
+    skos:prefLabel "Photographic Portraits of Geologists"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PHOTO-3
+    a skos:Concept ;
+    rdfs:label "Photographic Collections (Marine)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Photographic Collections (Marine)"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PHOTO-3"@en ;
+    skos:prefLabel "Photographic Collections (Marine)"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PLANS
+    a skos:Concept ;
+    rdfs:label "Plans"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mine and other plans"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PLANS"@en ;
+    skos:prefLabel "Plans"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PLANS-1
+    a skos:Concept ;
+    rdfs:label "Keyworth Plans"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Keyworth Plans"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PLANS-1"@en ;
+    skos:prefLabel "Keyworth Plans"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PLANS-2
+    a skos:Concept ;
+    rdfs:label "Abandonment Plans"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Abandonment Plans"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PLANS-2"@en ;
+    skos:prefLabel "Abandonment Plans"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PLANS-3
+    a skos:Concept ;
+    rdfs:label "Non - Abandonment Plans"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Non - Abandonment Plans"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PLANS-3"@en ;
+    skos:prefLabel "Non - Abandonment Plans"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PLANS-4
+    a skos:Concept ;
+    rdfs:label "Mine Survey Notes (HSE non-coal mine plans) "@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mine Survey Notes (HSE non-coal mine plans) "@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PLANS-4"@en ;
+    skos:prefLabel "Mine Survey Notes (HSE non-coal mine plans) "@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PMAP
+    a skos:Concept ;
+    rdfs:label "Printed/Published Geological Maps"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Printed_Published Geological Maps"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PMAP"@en ;
+    skos:prefLabel "Printed/Published Geological Maps"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:PROJM
+    a skos:Concept ;
+    rdfs:label "Project Specific Maps"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Project Specific Maps"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "PROJM"@en ;
+    skos:prefLabel "Project Specific Maps"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:RADN
+    a skos:Concept ;
+    rdfs:label "Radon Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Radon Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "RADN"@en ;
+    skos:prefLabel "Radon Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:RADN-1
+    a skos:Concept ;
+    rdfs:label "Radon Records"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Radon Records"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "RADN-1"@en ;
+    skos:prefLabel "Radon Records"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:RADN-2
+    a skos:Concept ;
+    rdfs:label "Radon Maps"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Radon Maps"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "RADN-2"@en ;
+    skos:prefLabel "Radon Maps"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:RTZ
+    a skos:Concept ;
+    rdfs:label "RTZ UK Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RTZ UK Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "RTZ"@en ;
+    skos:prefLabel "RTZ UK Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:SEAS
+    a skos:Concept ;
+    rdfs:label "Marine SEAS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Strategic Environment Assessment Archive (SEAS) "@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "SEAS"@en ;
+    skos:prefLabel "Marine SEAS"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:SECDRY
+    a skos:Concept ;
+    rdfs:label "Secondary Series"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Assigned to a series that is not one of the \"main series\" currently in the dictionary"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "SECDRY"@en ;
+    skos:prefLabel "Secondary Series"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:SEIS
+    a skos:Concept ;
+    rdfs:label "Onshore Geophysical Seismic Data"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Onshore Geophysical Seismic Data"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "SEIS"@en ;
+    skos:prefLabel "Onshore Geophysical Seismic Data"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:SITINV
+    a skos:Concept ;
+    rdfs:label "Site Investigation Reports"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Site Investigation Reports"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "SITINV"@en ;
+    skos:prefLabel "Site Investigation Reports"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:SURDAT
+    a skos:Concept ;
+    rdfs:label "Marine Survey Data"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Survey Data"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "SURDAT"@en ;
+    skos:prefLabel "Marine Survey Data"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:SURDOC
+    a skos:Concept ;
+    rdfs:label "Marine Survey Documentation"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Marine Survey Documentation"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "SURDOC"@en ;
+    skos:prefLabel "Marine Survey Documentation"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:TAM
+    a skos:Concept ;
+    rdfs:label "Turner Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Turner Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "TAM"@en ;
+    skos:prefLabel "Turner Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:TCAC
+    a skos:Concept ;
+    rdfs:label "Coal Authority"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coal Authority"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "TCAC"@en ;
+    skos:prefLabel "Coal Authority"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:TCAC-1
+    a skos:Concept ;
+    rdfs:label "Coal Authority - Open Cast Maps"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coal Authority - Open Cast Maps"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "TCAC-1"@en ;
+    skos:prefLabel "Coal Authority - Open Cast Maps"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:TCAC-2
+    a skos:Concept ;
+    rdfs:label "Coal Authority Plans"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coal Authority Plans"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "TCAC-2"@en ;
+    skos:prefLabel "Coal Authority Plans"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:TCAC-3
+    a skos:Concept ;
+    rdfs:label "Coal Authority Prime Geological Data - Deep Mine"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coal Authority Prime Geological Data - Deep Mine"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "TCAC-3"@en ;
+    skos:prefLabel "Coal Authority Prime Geological Data - Deep Mine"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:TCAC-4
+    a skos:Concept ;
+    rdfs:label "Coal Authority Prime Geological Data - Open Cast"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coal Authority Prime Geological Data - Open Cast"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "TCAC-4"@en ;
+    skos:prefLabel "Coal Authority Prime Geological Data - Open Cast"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:TECH
+    a skos:Concept ;
+    rdfs:label "BGS Technical Reports"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BGS Technical Reports"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "TECH"@en ;
+    skos:prefLabel "BGS Technical Reports"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:TUNN
+    a skos:Concept ;
+    rdfs:label "Tunnel Sections"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Tunnel Sections"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "TUNN"@en ;
+    skos:prefLabel "Tunnel Sections"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:UKHO
+    a skos:Concept ;
+    rdfs:label "UKHO Archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UKHO Archive"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "UKHO"@en ;
+    skos:prefLabel "UKHO Archive"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+ngdcaccessioncollection:WAST
+    a skos:Concept ;
+    rdfs:label "Waste Site Survey"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Waste Site Survey"@en ;
+    skos:inScheme ref:NGDCAccessionCollection ;
+    skos:notation "WAST"@en ;
+    skos:prefLabel "Waste Site Survey"@en ;
+    skos:topConceptOf ref:NGDCAccessionCollection ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:NGDCAccessionCollection
+    a skos:ConceptScheme ;
+    dcterms:created "2008-08-05"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/NGDCAccessionCollection"^^xsd:anyURI ;
+    dcterms:modified "2018-09-07"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A dictionary of BGS Collections (e.g. \"Boreholes\", \"Site Investigations\"). Friendly Name: BGS Collections Dictionary."@en ;
+    skos:hasTopConcept
+        ngdcaccessioncollection:10000 ,
+        ngdcaccessioncollection:50000 ,
+        ngdcaccessioncollection:AED ,
+        ngdcaccessioncollection:AERIAL ,
+        ngdcaccessioncollection:AGG ,
+        ngdcaccessioncollection:AGM ,
+        ngdcaccessioncollection:AGSC ,
+        ngdcaccessioncollection:BASS ,
+        ngdcaccessioncollection:BC ,
+        ngdcaccessioncollection:BC-1 ,
+        ngdcaccessioncollection:BC-2 ,
+        ngdcaccessioncollection:BC-3 ,
+        ngdcaccessioncollection:BCRA ,
+        ngdcaccessioncollection:BGAA ,
+        ngdcaccessioncollection:BIRPS ,
+        ngdcaccessioncollection:BIRPS-1 ,
+        ngdcaccessioncollection:BIRPS-2 ,
+        ngdcaccessioncollection:BIRPS-3 ,
+        ngdcaccessioncollection:BIRPS-4 ,
+        ngdcaccessioncollection:BORES ,
+        ngdcaccessioncollection:CISC ,
+        ngdcaccessioncollection:COAL ,
+        ngdcaccessioncollection:CREST ,
+        ngdcaccessioncollection:CSMAP ,
+        ngdcaccessioncollection:CSR ,
+        ngdcaccessioncollection:CTRL ,
+        ngdcaccessioncollection:DGPC ,
+        ngdcaccessioncollection:DTILOG ,
+        ngdcaccessioncollection:ENGGEO ,
+        ngdcaccessioncollection:ENQC ,
+        ngdcaccessioncollection:ESAA ,
+        ngdcaccessioncollection:ESTA ,
+        ngdcaccessioncollection:FALK ,
+        ngdcaccessioncollection:FDSLIP ,
+        ngdcaccessioncollection:FNCC ,
+        ngdcaccessioncollection:GBASE ,
+        ngdcaccessioncollection:GEOMC ,
+        ngdcaccessioncollection:GEOMC_1 ,
+        ngdcaccessioncollection:GEOMC_2 ,
+        ngdcaccessioncollection:GEOMC_3 ,
+        ngdcaccessioncollection:GEOMC_4 ,
+        ngdcaccessioncollection:GMAG ,
+        ngdcaccessioncollection:GMAG-1 ,
+        ngdcaccessioncollection:GMAG-2 ,
+        ngdcaccessioncollection:GMAG-3 ,
+        ngdcaccessioncollection:GMAG-4 ,
+        ngdcaccessioncollection:GMAG-5 ,
+        ngdcaccessioncollection:GMAG-6 ,
+        ngdcaccessioncollection:GMAG-7 ,
+        ngdcaccessioncollection:GMAG-8 ,
+        ngdcaccessioncollection:GMAG-9 ,
+        ngdcaccessioncollection:GMAG10 ,
+        ngdcaccessioncollection:GPHYS ,
+        ngdcaccessioncollection:GPHYS-1 ,
+        ngdcaccessioncollection:GPHYS-2 ,
+        ngdcaccessioncollection:GPHYS-3 ,
+        ngdcaccessioncollection:HSF ,
+        ngdcaccessioncollection:ICI ,
+        ngdcaccessioncollection:IMAU ,
+        ngdcaccessioncollection:LEX ,
+        ngdcaccessioncollection:LOCM ,
+        ngdcaccessioncollection:LOCM-1 ,
+        ngdcaccessioncollection:LOCM-2 ,
+        ngdcaccessioncollection:LOCM-3 ,
+        ngdcaccessioncollection:LSA ,
+        ngdcaccessioncollection:MAGA ,
+        ngdcaccessioncollection:MAGA-2 ,
+        ngdcaccessioncollection:MAGA-3 ,
+        ngdcaccessioncollection:MARA ,
+        ngdcaccessioncollection:MARA-1 ,
+        ngdcaccessioncollection:MARA-2 ,
+        ngdcaccessioncollection:MARA-3 ,
+        ngdcaccessioncollection:MARINE ,
+        ngdcaccessioncollection:MARMAP ,
+        ngdcaccessioncollection:MARRPT ,
+        ngdcaccessioncollection:MEIGA ,
+        ngdcaccessioncollection:MGMA ,
+        ngdcaccessioncollection:MIN ,
+        ngdcaccessioncollection:MIN-1 ,
+        ngdcaccessioncollection:MIN-2 ,
+        ngdcaccessioncollection:MINR ,
+        ngdcaccessioncollection:MINR-1 ,
+        ngdcaccessioncollection:MINR-2 ,
+        ngdcaccessioncollection:MINR-3 ,
+        ngdcaccessioncollection:MMCA ,
+        ngdcaccessioncollection:MMCA-1 ,
+        ngdcaccessioncollection:MMCA-2 ,
+        ngdcaccessioncollection:MPRA ,
+        ngdcaccessioncollection:MRP ,
+        ngdcaccessioncollection:MSDA ,
+        ngdcaccessioncollection:MTEL ,
+        ngdcaccessioncollection:NCAV ,
+        ngdcaccessioncollection:NGMAP ,
+        ngdcaccessioncollection:NIREX ,
+        ngdcaccessioncollection:NOTEBK ,
+        ngdcaccessioncollection:NSA ,
+        ngdcaccessioncollection:NSA-1 ,
+        ngdcaccessioncollection:NSA-10 ,
+        ngdcaccessioncollection:NSA-11 ,
+        ngdcaccessioncollection:NSA-12 ,
+        ngdcaccessioncollection:NSA-3 ,
+        ngdcaccessioncollection:NSA-4 ,
+        ngdcaccessioncollection:NSA-5 ,
+        ngdcaccessioncollection:NSA-6 ,
+        ngdcaccessioncollection:NSA-7 ,
+        ngdcaccessioncollection:NSA-8 ,
+        ngdcaccessioncollection:NSA-9 ,
+        ngdcaccessioncollection:NSA_2 ,
+        ngdcaccessioncollection:NTBK ,
+        ngdcaccessioncollection:NWA ,
+        ngdcaccessioncollection:NWA-1 ,
+        ngdcaccessioncollection:NWA-2 ,
+        ngdcaccessioncollection:OFFREC ,
+        ngdcaccessioncollection:OGMAP ,
+        ngdcaccessioncollection:ONLOGS ,
+        ngdcaccessioncollection:OSSM ,
+        ngdcaccessioncollection:OVER ,
+        ngdcaccessioncollection:PALR ,
+        ngdcaccessioncollection:PALR-1 ,
+        ngdcaccessioncollection:PALR-2 ,
+        ngdcaccessioncollection:PALR-3 ,
+        ngdcaccessioncollection:PALR-4 ,
+        ngdcaccessioncollection:PET ,
+        ngdcaccessioncollection:PET-1 ,
+        ngdcaccessioncollection:PET-2 ,
+        ngdcaccessioncollection:PET-3 ,
+        ngdcaccessioncollection:PHOTO ,
+        ngdcaccessioncollection:PHOTO-1 ,
+        ngdcaccessioncollection:PHOTO-2 ,
+        ngdcaccessioncollection:PHOTO-3 ,
+        ngdcaccessioncollection:PLANS ,
+        ngdcaccessioncollection:PLANS-1 ,
+        ngdcaccessioncollection:PLANS-2 ,
+        ngdcaccessioncollection:PLANS-3 ,
+        ngdcaccessioncollection:PLANS-4 ,
+        ngdcaccessioncollection:PMAP ,
+        ngdcaccessioncollection:PROJM ,
+        ngdcaccessioncollection:RADN ,
+        ngdcaccessioncollection:RADN-1 ,
+        ngdcaccessioncollection:RADN-2 ,
+        ngdcaccessioncollection:RTZ ,
+        ngdcaccessioncollection:SEAS ,
+        ngdcaccessioncollection:SECDRY ,
+        ngdcaccessioncollection:SEIS ,
+        ngdcaccessioncollection:SITINV ,
+        ngdcaccessioncollection:SURDAT ,
+        ngdcaccessioncollection:SURDOC ,
+        ngdcaccessioncollection:TAM ,
+        ngdcaccessioncollection:TCAC ,
+        ngdcaccessioncollection:TCAC-1 ,
+        ngdcaccessioncollection:TCAC-2 ,
+        ngdcaccessioncollection:TCAC-3 ,
+        ngdcaccessioncollection:TCAC-4 ,
+        ngdcaccessioncollection:TECH ,
+        ngdcaccessioncollection:TUNN ,
+        ngdcaccessioncollection:UKHO ,
+        ngdcaccessioncollection:WAST ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_ACS_COLLECTION)"@en ;
+    skos:prefLabel "NGDC Accession Collection"@en ;
+.

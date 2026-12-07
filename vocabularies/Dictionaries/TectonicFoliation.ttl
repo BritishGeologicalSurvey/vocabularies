@@ -1,0 +1,249 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX tectonicfoliation: <http://data.bgs.ac.uk/id/TectonicFoliation/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+tectonicfoliation:C
+    a skos:Concept ;
+    rdfs:label "SECONDARY COMPOSITIONAL LAYERING, UNSPECIFIED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Secondary Compositional Layering"@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "C"@en ;
+    skos:prefLabel "SECONDARY COMPOSITIONAL LAYERING, UNSPECIFIED"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+tectonicfoliation:CGN
+    a skos:Concept ;
+    rdfs:label "GNEISSIC LAYERING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Gneissosity"@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "CGN"@en ;
+    skos:prefLabel "GNEISSIC LAYERING"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+tectonicfoliation:CSL
+    a skos:Concept ;
+    rdfs:label "STROMATIC LAYERING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Specifically to be used for a stromatic layering in rocks other than gneisses; otherwise use gneissosity"@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "CSL"@en ;
+    skos:prefLabel "STROMATIC LAYERING"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+tectonicfoliation:CTB
+    a skos:Concept ;
+    rdfs:label "TRANSPOSED BEDDING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A compositional layering, that comprises highly transposed bedding and a strong,  bedding parallel foliation.  If even a small angle between foliation and bedding can be seen, use another term. "@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "CTB"@en ;
+    skos:prefLabel "TRANSPOSED BEDDING"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+tectonicfoliation:L
+    a skos:Concept ;
+    rdfs:label "LOCALISED FOLIATION, UNSPECIFIED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Localised Foliation"@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "L"@en ;
+    skos:prefLabel "LOCALISED FOLIATION, UNSPECIFIED"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+tectonicfoliation:LMY
+    a skos:Concept ;
+    rdfs:label "MYLONITIC AND PHYLLONITIC FOLIATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mylonitic and Phyllonitic Foliation"@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "LMY"@en ;
+    skos:prefLabel "MYLONITIC AND PHYLLONITIC FOLIATION"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+tectonicfoliation:LSC
+    a skos:Concept ;
+    rdfs:label "S-C FABRIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Measure and note the S fabric in the S-C fabric"@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "LSC"@en ;
+    skos:prefLabel "S-C FABRIC"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+tectonicfoliation:LSZ
+    a skos:Concept ;
+    rdfs:label "SHEAR ZONE FOLIATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Any foliation associated with shear zones that is not a mylonitic or phyllonitic foliation"@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "LSZ"@en ;
+    skos:prefLabel "SHEAR ZONE FOLIATION"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+tectonicfoliation:P
+    a skos:Concept ;
+    rdfs:label "PENETRATIVE FOLIATION, UNSPECIFIED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Any foliation that involves all the grains in the rock (with exception to a distinct layered foliation)"@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "P"@en ;
+    skos:prefLabel "PENETRATIVE FOLIATION, UNSPECIFIED"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+tectonicfoliation:PGF
+    a skos:Concept ;
+    rdfs:label "GRAIN FLATTENING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Grain Flattening"@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "PGF"@en ;
+    skos:prefLabel "GRAIN FLATTENING"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+tectonicfoliation:PSH
+    a skos:Concept ;
+    rdfs:label "SCHISTOSITY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Schistosity"@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "PSH"@en ;
+    skos:prefLabel "SCHISTOSITY"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+tectonicfoliation:PSL
+    a skos:Concept ;
+    rdfs:label "SLATY CLEAVAGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Slaty Cleavage"@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "PSL"@en ;
+    skos:prefLabel "SLATY CLEAVAGE"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+tectonicfoliation:S
+    a skos:Concept ;
+    rdfs:label "SPACED CLEAVAGE, UNSPECIFIED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Spaced Cleavage"@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "S"@en ;
+    skos:prefLabel "SPACED CLEAVAGE, UNSPECIFIED"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+tectonicfoliation:SCR
+    a skos:Concept ;
+    rdfs:label "CRENULATION CLEAVAGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Crenulation Cleavage"@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "SCR"@en ;
+    skos:prefLabel "CRENULATION CLEAVAGE"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+tectonicfoliation:SFR
+    a skos:Concept ;
+    rdfs:label "FRACTURE CLEAVAGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fracture Cleavage"@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "SFR"@en ;
+    skos:prefLabel "FRACTURE CLEAVAGE"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+tectonicfoliation:SPS
+    a skos:Concept ;
+    rdfs:label "PRESSURE SOLUTION CLEAVAGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Pressure Solution Cleavage"@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "SPS"@en ;
+    skos:prefLabel "PRESSURE SOLUTION CLEAVAGE"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+tectonicfoliation:SST
+    a skos:Concept ;
+    rdfs:label "STYLOLITIC  CLEAVAGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stylolitic Cleavage"@en ;
+    skos:inScheme ref:TectonicFoliation ;
+    skos:notation "SST"@en ;
+    skos:prefLabel "STYLOLITIC  CLEAVAGE"@en ;
+    skos:topConceptOf ref:TectonicFoliation ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:TectonicFoliation
+    a skos:ConceptScheme ;
+    dcterms:created "2004-06-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/TectonicFoliation"^^xsd:anyURI ;
+    dcterms:modified "2005-11-25"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of types of secondary (tectonic or metamorphic)  foliation, layering or cleavage."@en ;
+    skos:hasTopConcept
+        tectonicfoliation:C ,
+        tectonicfoliation:CGN ,
+        tectonicfoliation:CSL ,
+        tectonicfoliation:CTB ,
+        tectonicfoliation:L ,
+        tectonicfoliation:LMY ,
+        tectonicfoliation:LSC ,
+        tectonicfoliation:LSZ ,
+        tectonicfoliation:P ,
+        tectonicfoliation:PGF ,
+        tectonicfoliation:PSH ,
+        tectonicfoliation:PSL ,
+        tectonicfoliation:S ,
+        tectonicfoliation:SCR ,
+        tectonicfoliation:SFR ,
+        tectonicfoliation:SPS ,
+        tectonicfoliation:SST ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_TECT_FOLIATION)"@en ;
+    skos:prefLabel "Tectonic Foliation"@en ;
+.

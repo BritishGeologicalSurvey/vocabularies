@@ -1,0 +1,405 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX glosfiletype: <http://data.bgs.ac.uk/id/GLOSFileType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+glosfiletype:AN
+    a skos:Concept ;
+    rdfs:label "Annotation"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Annotation"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "AN"@en ;
+    skos:prefLabel "Annotation"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:AU
+    a skos:Concept ;
+    rdfs:label "Audio file"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Audio file"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "AU"@en ;
+    skos:prefLabel "Audio file"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:AV
+    a skos:Concept ;
+    rdfs:label "Animation file"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Animation file"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "AV"@en ;
+    skos:prefLabel "Animation file"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:CA
+    a skos:Concept ;
+    rdfs:label "Compressed archive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Compressed archive"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "CA"@en ;
+    skos:prefLabel "Compressed archive"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:CO
+    a skos:Concept ;
+    rdfs:label "Software Configuration"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Software Configuration"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "CO"@en ;
+    skos:prefLabel "Software Configuration"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:DB
+    a skos:Concept ;
+    rdfs:label "Database file"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Database file"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "DB"@en ;
+    skos:prefLabel "Database file"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:DE
+    a skos:Concept ;
+    rdfs:label "Source data points (exported)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "Source data points (exported)"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "DE"@en ;
+    skos:prefLabel "Source data points (exported)"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:DO
+    a skos:Concept ;
+    rdfs:label "Document"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Document"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "DO"@en ;
+    skos:prefLabel "Document"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:DT
+    a skos:Concept ;
+    rdfs:label "Topographic Surface - Digital Terrian"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Topographic Surface - Digital Terrian"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "DT"@en ;
+    skos:prefLabel "Topographic Surface - Digital Terrian"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:ER
+    a skos:Concept ;
+    rdfs:label "Error Log"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Error Log"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "ER"@en ;
+    skos:prefLabel "Error Log"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:GP
+    a skos:Concept ;
+    rdfs:label "Grid Source data points (exported)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Grid Source data points (exported)"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "GP"@en ;
+    skos:prefLabel "Grid Source data points (exported)"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:IM
+    a skos:Concept ;
+    rdfs:label "Image File"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Image File"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "IM"@en ;
+    skos:prefLabel "Image File"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:LE
+    a skos:Concept ;
+    rdfs:label "Legend file"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Legend file"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "LE"@en ;
+    skos:prefLabel "Legend file"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:LG
+    a skos:Concept ;
+    rdfs:label "Log file"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Log file"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "LG"@en ;
+    skos:prefLabel "Log file"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:ML
+    a skos:Concept ;
+    rdfs:label "Xtensible Markup Language file"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Xtensible Markup Language file"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "ML"@en ;
+    skos:prefLabel "Xtensible Markup Language file"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:MS
+    a skos:Concept ;
+    rdfs:label "Source Data points (exported) "@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Source Data points (exported) "@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "MS"@en ;
+    skos:prefLabel "Source Data points (exported) "@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:OL
+    a skos:Concept ;
+    rdfs:label "Operating System Library file"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Operating System Library file"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "OL"@en ;
+    skos:prefLabel "Operating System Library file"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:OS
+    a skos:Concept ;
+    rdfs:label "Operating System batch/command  file"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Operating System batch/command  file"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "OS"@en ;
+    skos:prefLabel "Operating System batch/command  file"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:OT
+    a skos:Concept ;
+    rdfs:label "Other"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Other"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "OT"@en ;
+    skos:prefLabel "Other"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:PN
+    a skos:Concept ;
+    rdfs:label "Presentation file"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Presentation file"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "PN"@en ;
+    skos:prefLabel "Presentation file"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:PR
+    a skos:Concept ;
+    rdfs:label "Project Internal control"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Project Internal control"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "PR"@en ;
+    skos:prefLabel "Project Internal control"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:PS
+    a skos:Concept ;
+    rdfs:label "Program Source code"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Program Source code"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "PS"@en ;
+    skos:prefLabel "Program Source code"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:RE
+    a skos:Concept ;
+    rdfs:label "ReadMe descriptive"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ReadMe descriptive"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "RE"@en ;
+    skos:prefLabel "ReadMe descriptive"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:SP
+    a skos:Concept ;
+    rdfs:label "Spreadsheet"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Spreadsheet"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "SP"@en ;
+    skos:prefLabel "Spreadsheet"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:TO
+    a skos:Concept ;
+    rdfs:label "Topographic Surface"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Topographic Surface"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "TO"@en ;
+    skos:prefLabel "Topographic Surface"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:TR
+    a skos:Concept ;
+    rdfs:label "Triangulation (TIN) (data export)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Triangulation (TIN) (data export)"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "TR"@en ;
+    skos:prefLabel "Triangulation (TIN) (data export)"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:TX
+    a skos:Concept ;
+    rdfs:label "Descriptive Text file (non-specific)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Descriptive Text file (non-specific)"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "TX"@en ;
+    skos:prefLabel "Descriptive Text file (non-specific)"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:VE
+    a skos:Concept ;
+    rdfs:label "Vector Graphics file"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Vector Graphics file"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "VE"@en ;
+    skos:prefLabel "Vector Graphics file"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+glosfiletype:VI
+    a skos:Concept ;
+    rdfs:label "Video file"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Video file"@en ;
+    skos:inScheme ref:GLOSFileType ;
+    skos:notation "VI"@en ;
+    skos:prefLabel "Video file"@en ;
+    skos:topConceptOf ref:GLOSFileType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GLOSFileType
+    a skos:ConceptScheme ;
+    dcterms:created "2003-09-01"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GLOSFileType"^^xsd:anyURI ;
+    dcterms:modified "2009-02-26"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A Dictionary of GLOS (Geoscience Large Object Store) file types in the broadest sense. Eg: Log File, Software Configuration, Spreadsheet."@en ;
+    skos:hasTopConcept
+        glosfiletype:AN ,
+        glosfiletype:AU ,
+        glosfiletype:AV ,
+        glosfiletype:CA ,
+        glosfiletype:CO ,
+        glosfiletype:DB ,
+        glosfiletype:DE ,
+        glosfiletype:DO ,
+        glosfiletype:DT ,
+        glosfiletype:ER ,
+        glosfiletype:GP ,
+        glosfiletype:IM ,
+        glosfiletype:LE ,
+        glosfiletype:LG ,
+        glosfiletype:ML ,
+        glosfiletype:MS ,
+        glosfiletype:OL ,
+        glosfiletype:OS ,
+        glosfiletype:OT ,
+        glosfiletype:PN ,
+        glosfiletype:PR ,
+        glosfiletype:PS ,
+        glosfiletype:RE ,
+        glosfiletype:SP ,
+        glosfiletype:TO ,
+        glosfiletype:TR ,
+        glosfiletype:TX ,
+        glosfiletype:VE ,
+        glosfiletype:VI ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GLOS_FILETYPE)"@en ;
+    skos:prefLabel "GLOS File Type"@en ;
+.

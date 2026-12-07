@@ -1,0 +1,44 @@
+<http://data.bgs.ac.uk/ref/HydrocarbonType> <http://purl.org/dc/terms/created> "2005-04-28"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/HydrocarbonType> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/HydrocarbonType> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/HydrocarbonType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/HydrocarbonType> <http://purl.org/dc/terms/modified> "2005-04-28"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/HydrocarbonType> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/HydrocarbonType/COND> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/HydrocarbonType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/HydrocarbonType/GAS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/HydrocarbonType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/HydrocarbonType/OIL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/HydrocarbonType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/HydrocarbonType/COND> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/HydrocarbonType/GAS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/HydrocarbonType/OIL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/HydrocarbonType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/HydrocarbonType/COND> <http://www.w3.org/2000/01/rdf-schema#label> "Condensate"@en .
+<http://data.bgs.ac.uk/id/HydrocarbonType/GAS> <http://www.w3.org/2000/01/rdf-schema#label> "Gas"@en .
+<http://data.bgs.ac.uk/id/HydrocarbonType/OIL> <http://www.w3.org/2000/01/rdf-schema#label> "Oil"@en .
+<http://data.bgs.ac.uk/id/HydrocarbonType/COND> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/HydrocarbonType/GAS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/HydrocarbonType/OIL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/HydrocarbonType> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/HydrocarbonType/COND> <http://www.w3.org/2004/02/skos/core#definition> "Condensate"@en .
+<http://data.bgs.ac.uk/id/HydrocarbonType/GAS> <http://www.w3.org/2004/02/skos/core#definition> "Gas"@en .
+<http://data.bgs.ac.uk/id/HydrocarbonType/OIL> <http://www.w3.org/2004/02/skos/core#definition> "Oil"@en .
+<http://data.bgs.ac.uk/ref/HydrocarbonType> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary of the types of hydrocarbon. E.g. Gas, oil, condensate"@en .
+<http://data.bgs.ac.uk/ref/HydrocarbonType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/HydrocarbonType/COND> .
+<http://data.bgs.ac.uk/ref/HydrocarbonType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/HydrocarbonType/GAS> .
+<http://data.bgs.ac.uk/ref/HydrocarbonType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/HydrocarbonType/OIL> .
+<http://data.bgs.ac.uk/ref/HydrocarbonType> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_HYDROCARB_TYPE)"@en .
+<http://data.bgs.ac.uk/id/HydrocarbonType/COND> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/HydrocarbonType> .
+<http://data.bgs.ac.uk/id/HydrocarbonType/GAS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/HydrocarbonType> .
+<http://data.bgs.ac.uk/id/HydrocarbonType/OIL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/HydrocarbonType> .
+<http://data.bgs.ac.uk/id/HydrocarbonType/COND> <http://www.w3.org/2004/02/skos/core#notation> "COND"@en .
+<http://data.bgs.ac.uk/id/HydrocarbonType/GAS> <http://www.w3.org/2004/02/skos/core#notation> "GAS"@en .
+<http://data.bgs.ac.uk/id/HydrocarbonType/OIL> <http://www.w3.org/2004/02/skos/core#notation> "OIL"@en .
+<http://data.bgs.ac.uk/id/HydrocarbonType/COND> <http://www.w3.org/2004/02/skos/core#prefLabel> "Condensate"@en .
+<http://data.bgs.ac.uk/id/HydrocarbonType/GAS> <http://www.w3.org/2004/02/skos/core#prefLabel> "Gas"@en .
+<http://data.bgs.ac.uk/id/HydrocarbonType/OIL> <http://www.w3.org/2004/02/skos/core#prefLabel> "Oil"@en .
+<http://data.bgs.ac.uk/ref/HydrocarbonType> <http://www.w3.org/2004/02/skos/core#prefLabel> "Hydrocarbon Type"@en .
+<http://data.bgs.ac.uk/id/HydrocarbonType/COND> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/HydrocarbonType> .
+<http://data.bgs.ac.uk/id/HydrocarbonType/GAS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/HydrocarbonType> .
+<http://data.bgs.ac.uk/id/HydrocarbonType/OIL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/HydrocarbonType> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

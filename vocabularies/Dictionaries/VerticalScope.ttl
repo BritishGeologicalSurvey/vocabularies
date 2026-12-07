@@ -1,0 +1,366 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX verticalscope: <http://data.bgs.ac.uk/id/VerticalScope/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+verticalscope:001
+    a skos:Concept ;
+    rdfs:label "Superficial"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The youngest and nearest surface geological deposits formed during the most recent period of geological time, the Quaternary. They rest on older deposits or rocks referred to as bedrock. They are mostly unconsolidated sediments such as gravel, sand, silt and clay.. Formally known as Drift. Close match to http://sweet.jpl.nasa.gov/2.2/realmGeol.owl#Cover"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "001"@en ;
+    skos:prefLabel "Superficial"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:002
+    a skos:Concept ;
+    rdfs:label "Deep buried basement"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Deposits at depth with little or no surface representation/outcrop"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "002"@en ;
+    skos:prefLabel "Deep buried basement"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:003
+    a skos:Concept ;
+    rdfs:label "Surface and sub-superficial bedrock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Solid Geology at Moderate depths - outcropping over large areas"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "003"@en ;
+    skos:prefLabel "Surface and sub-superficial bedrock"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:10095
+    a skos:Concept ;
+    rdfs:label "Composite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "Deposits both above and below rockhead"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "10095"@en ;
+    skos:prefLabel "Composite"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:10096
+    a skos:Concept ;
+    rdfs:label "Bedrock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bedrock"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "10096"@en ;
+    skos:prefLabel "Bedrock"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:12
+    a skos:Concept ;
+    rdfs:label "Core"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The central most structure inside the earth. The core does not allow shear waves to pass through it, while the speed of travel (seismic velocity) is different in the other layers. [Wikipedia]"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "12"@en ;
+    skos:prefLabel "Core"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:13
+    a skos:Concept ;
+    rdfs:label "Crust"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The crust is the outermost solid shell of a rocky planet or moon, which is chemically distinct from the underlying mantle. [Wikipedia]. Equivalent to  http://sweet.jpl.nasa.gov/2.2/realmGeol.owl#SkinLayer. Equivalent to  http://sweet.jpl.nasa.gov/2.2/realmGeol.owl#SkinLayer"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "13"@en ;
+    skos:prefLabel "Crust"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:14
+    a skos:Concept ;
+    rdfs:label "ContinentalCrust"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The continental crust is typically from 30 km (20 mi) to 50 km (30 mi) thick, and it is mostly composed of less dense rocks, such as granite, than is the oceanic crust. The continental crust has an average composition similar to that of the igneous rock, andesite.[Wikipedia]"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "14"@en ;
+    skos:prefLabel "ContinentalCrust"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:15
+    a skos:Concept ;
+    rdfs:label "Oceanic crust"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Oceanic crust is the part of Earth's lithosphere that surfaces in the ocean basins. Oceanic crust is primarily composed of mafic rocks, or sima, which is rich in iron and magnesium. It is thinner than continental crust, or sial, generally less than 10 kilometers thick, however it is denser, having a mean density of about 3.3 grams per cubic centimeter.[Wikipedia]"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "15"@en ;
+    skos:prefLabel "Oceanic crust"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:16
+    a skos:Concept ;
+    rdfs:label "TransitionalCrust"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Transitional crust is crust that is thinned by the upwelling of mantle. [Wikipedia]"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "16"@en ;
+    skos:prefLabel "TransitionalCrust"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:17
+    a skos:Concept ;
+    rdfs:label "Lithosphere"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "In the Earth, the lithosphere includes the crust and the uppermost mantle, which constitute the hard and rigid outer layer of the planet. The division of Earth's outer layers into lithosphere and asthenosphere should not be confused with the chemical subdivision of the outer Earth into mantle, and crust. All crust is in the lithosphere, but lithosphere generally contains more mantle than crust. [Wikipedia]"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "17"@en ;
+    skos:prefLabel "Lithosphere"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:18
+    a skos:Concept ;
+    rdfs:label "Mantle"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The mantle is a highly viscous layer between the crust and the outer core. Earth's mantle is an approximately 2,970 km thick (~1,800 mi) rocky shell that constitutes approximately 84 percent of Earth's volume. [Wikipedia]"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "18"@en ;
+    skos:prefLabel "Mantle"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:19
+    a skos:Concept ;
+    rdfs:label "Dlayer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "D`` layer is the layer which separates the mantle from the core. D`` may consist of material from subducted slabs that descended and came to rest at the core-mantle boundary and/or from a new mineral polymorph discovered in perovskite called post-perovskite.[Wikipedia]"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "19"@en ;
+    skos:prefLabel "Dlayer"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:20
+    a skos:Concept ;
+    rdfs:label "InnerCore"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The solid inner core was discovered in 1936 by Inge Lehmann and is generally believed to be composed primarily of iron and some nickel.[Wikipedia]"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "20"@en ;
+    skos:prefLabel "InnerCore"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:21
+    a skos:Concept ;
+    rdfs:label "LowerMantle"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Very little is known about the lower mantle apart from that it appears to be relatively seismically homogeneous. The lower mantle is under tremendous pressure and therefore has a higher viscosity than the upper mantle.[Wikipedia]"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "21"@en ;
+    skos:prefLabel "LowerMantle"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:22
+    a skos:Concept ;
+    rdfs:label "OuterCore"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The liquid outer core surrounds the inner core and is believed to be composed of iron mixed with nickel and trace amounts of lighter elements. [Wikipedia]"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "22"@en ;
+    skos:prefLabel "OuterCore"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:23
+    a skos:Concept ;
+    rdfs:label "UpperMantle"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The mantle is divided into sections based upon results from seismology. The upper mantle is the region from 33–410 km (20 to 254 miles). The upper part of the mantle is composed mostly of peridotite, a rock denser than rocks common in the overlying crust. [Wikipedia]"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "23"@en ;
+    skos:prefLabel "UpperMantle"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:24
+    a skos:Concept ;
+    rdfs:label "Asthenosphere"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The asthenosphere is a portion of the upper mantle just below the lithosphere. Seismic waves pass relatively slowly through the asthenosphere, compared to the overlying lithospheric mantle, thus it has been called the low-velocity zone. [Wikipedia]. Equivalent to http://sweet.jpl.nasa.gov/2.2/realmGeol.owl#UpperMantleFlowing. Equivalent to http://sweet.jpl.nasa.gov/2.2/realmGeol.owl#UpperMantleFlowing. Equivalent to http://sweet.jpl.nasa.gov/2.2/realmGeol.owl#UpperMantleFlowing"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "24"@en ;
+    skos:prefLabel "Asthenosphere"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:25
+    a skos:Concept ;
+    rdfs:label "UpperMantleRigid"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The uppermost mantle plus overlying crust are relatively rigid and form the lithosphere, an irregular layer with a maximum thickness of perhaps 200 km. [Wikipedia]. Also called Lithospheric Mantle. Also called Lithospheric Mantle. Also called Lithospheric Mantle"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "25"@en ;
+    skos:prefLabel "UpperMantleRigid"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:26
+    a skos:Concept ;
+    rdfs:label "Mesosphere"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The mesosphere refers to the mantle in the region between the asthenosphere and the outer core. The upper boundary is defined as the sharp increase in seismic wave velocities and density at a depth of 660 km. [Wikipedia]"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "26"@en ;
+    skos:prefLabel "Mesosphere"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:4
+    a skos:Concept ;
+    rdfs:label "SolidEarth"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "All of the earth beneath the soil layer"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "4"@en ;
+    skos:prefLabel "SolidEarth"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:5
+    a skos:Concept ;
+    rdfs:label "GuttenburgDiscontinuity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The core-mantle boundary. This discontinuity is due to the differences between the acoustic impedances of the solid mantle and the molten outer core. P-wave velocities are much slower in the outer core than in the deep mantle while S-waves do not exist at all in the liquid portion of the core. Corresponds to top of D\"\". [Wikipedia]. Equivalent to http://sweet.jpl.nasa.gov/2.2/realmGeol.owl#CoreMantleBoundary. Equivalent to http://sweet.jpl.nasa.gov/2.2/realmGeol.owl#CoreMantleBoundary. Equivalent to http://sweet.jpl.nasa.gov/2.2/realmGeol.owl#CoreMantleBoundary"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "5"@en ;
+    skos:prefLabel "GuttenburgDiscontinuity"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:6
+    a skos:Concept ;
+    rdfs:label "LehmannDiscontinuity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Boundary between Asthenosphere and Lithosphere. It is the discontinuity in seismic velocity near a depth of 220 km. It appears beneath continents, but not usually beneath oceans, and does not readily appear in globally-averaged studies [Wikipedia]"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "6"@en ;
+    skos:prefLabel "LehmannDiscontinuity"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:7
+    a skos:Concept ;
+    rdfs:label "Moho"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The boundary between the crust and mantle is conventionally placed at the Mohorovi_i_ discontinuity, a boundary defined by a contrast in seismic velocity. [Wikipedia]. Equivalent to http://sweet.jpl.nasa.gov/2.2/realmGeol.owl#CrustMantleBoundary. Equivalent to http://sweet.jpl.nasa.gov/2.2/realmGeol.owl#Mohorovi_i_Discontinuity. Equivalent to http://sweet.jpl.nasa.gov/2.2/realmGeol.owl#CrustMantleBoundary. Equivalent to http://sweet.jpl.nasa.gov/2.2/realmGeol.owl#Mohorovi_i_Discontinuity. Equivalent to http://sweet.jpl.nasa.gov/2.2/realmGeol.owl#CrustMantleBoundary. Equivalent to http://sweet.jpl.nasa.gov/2.2/realmGeol.owl#Mohorovi_i_Discontinuity"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "7"@en ;
+    skos:prefLabel "Moho"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:8
+    a skos:Concept ;
+    rdfs:label "Rockhead"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The top of the solid bedrock or basement rock, above which are superficial deposits"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "8"@en ;
+    skos:prefLabel "Rockhead"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+verticalscope:9
+    a skos:Concept ;
+    rdfs:label "SoilLayer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The soil layer, the topmost layer of the earth's land surface"@en ;
+    skos:inScheme ref:VerticalScope ;
+    skos:notation "9"@en ;
+    skos:prefLabel "SoilLayer"@en ;
+    skos:topConceptOf ref:VerticalScope ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:VerticalScope
+    a skos:ConceptScheme ;
+    dcterms:created "2004-01-09"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/VerticalScope"^^xsd:anyURI ;
+    dcterms:modified "2011-08-08"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of qualitative vertical extents, used to describe the vertical extent of geological information in a map, section, dataset, model etc."@en ;
+    skos:hasTopConcept
+        verticalscope:001 ,
+        verticalscope:002 ,
+        verticalscope:003 ,
+        verticalscope:10095 ,
+        verticalscope:10096 ,
+        verticalscope:12 ,
+        verticalscope:13 ,
+        verticalscope:14 ,
+        verticalscope:15 ,
+        verticalscope:16 ,
+        verticalscope:17 ,
+        verticalscope:18 ,
+        verticalscope:19 ,
+        verticalscope:20 ,
+        verticalscope:21 ,
+        verticalscope:22 ,
+        verticalscope:23 ,
+        verticalscope:24 ,
+        verticalscope:25 ,
+        verticalscope:26 ,
+        verticalscope:4 ,
+        verticalscope:5 ,
+        verticalscope:6 ,
+        verticalscope:7 ,
+        verticalscope:8 ,
+        verticalscope:9 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_VERTICAL_SCOPE)"@en ;
+    skos:prefLabel "Vertical Scope"@en ;
+.

@@ -1,0 +1,106 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX springuses: <http://data.bgs.ac.uk/id/SpringUses/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+springuses:AGRIC
+    a skos:Concept ;
+    rdfs:label "Agricultural"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringUses"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Agricultural"@en ;
+    skos:inScheme ref:SpringUses ;
+    skos:notation "AGRIC"@en ;
+    skos:prefLabel "Agricultural"@en ;
+    skos:topConceptOf ref:SpringUses ;
+.
+
+springuses:INDUST
+    a skos:Concept ;
+    rdfs:label "Industrial"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringUses"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Industrial"@en ;
+    skos:inScheme ref:SpringUses ;
+    skos:notation "INDUST"@en ;
+    skos:prefLabel "Industrial"@en ;
+    skos:topConceptOf ref:SpringUses ;
+.
+
+springuses:NODATA
+    a skos:Concept ;
+    rdfs:label "No data"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringUses"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "No data"@en ;
+    skos:inScheme ref:SpringUses ;
+    skos:notation "NODATA"@en ;
+    skos:prefLabel "No data"@en ;
+    skos:topConceptOf ref:SpringUses ;
+.
+
+springuses:NONE
+    a skos:Concept ;
+    rdfs:label "None"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringUses"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "None"@en ;
+    skos:inScheme ref:SpringUses ;
+    skos:notation "NONE"@en ;
+    skos:prefLabel "None"@en ;
+    skos:topConceptOf ref:SpringUses ;
+.
+
+springuses:OTHER
+    a skos:Concept ;
+    rdfs:label "Other"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringUses"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Other"@en ;
+    skos:inScheme ref:SpringUses ;
+    skos:notation "OTHER"@en ;
+    skos:prefLabel "Other"@en ;
+    skos:topConceptOf ref:SpringUses ;
+.
+
+springuses:PUBLIC
+    a skos:Concept ;
+    rdfs:label "Public"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringUses"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Public"@en ;
+    skos:inScheme ref:SpringUses ;
+    skos:notation "PUBLIC"@en ;
+    skos:prefLabel "Public"@en ;
+    skos:topConceptOf ref:SpringUses ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SpringUses
+    a skos:ConceptScheme ;
+    dcterms:created "2003-12-22"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SpringUses"^^xsd:anyURI ;
+    dcterms:modified "2003-12-22"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of spring water uses (eg. agricultural), used to generate entries in the database GH_SPRING_VERSION2."@en ;
+    skos:hasTopConcept
+        springuses:AGRIC ,
+        springuses:INDUST ,
+        springuses:NODATA ,
+        springuses:NONE ,
+        springuses:OTHER ,
+        springuses:PUBLIC ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SPRING_USES)"@en ;
+    skos:prefLabel "Spring Uses"@en ;
+.

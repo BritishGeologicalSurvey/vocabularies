@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX seismiclinestore: <http://data.bgs.ac.uk/id/SeismicLineStore/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+seismiclinestore:BCSM
+    a skos:Concept ;
+    rdfs:label "BELOW CORE STORE MEZZANINE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicLineStore"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BELOW CORE STORE MEZZANINE"@en ;
+    skos:inScheme ref:SeismicLineStore ;
+    skos:notation "BCSM"@en ;
+    skos:prefLabel "BELOW CORE STORE MEZZANINE"@en ;
+    skos:topConceptOf ref:SeismicLineStore ;
+.
+
+seismiclinestore:CSM
+    a skos:Concept ;
+    rdfs:label "CORE STORE MEZZANINE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicLineStore"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CORE STORE MEZZANINE"@en ;
+    skos:inScheme ref:SeismicLineStore ;
+    skos:notation "CSM"@en ;
+    skos:prefLabel "CORE STORE MEZZANINE"@en ;
+    skos:topConceptOf ref:SeismicLineStore ;
+.
+
+seismiclinestore:H208
+    a skos:Concept ;
+    rdfs:label "RECORDS RM, TOP FLR H-BLK"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicLineStore"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RECORDS RM, TOP FLR H-BLK"@en ;
+    skos:inScheme ref:SeismicLineStore ;
+    skos:notation "H208"@en ;
+    skos:prefLabel "RECORDS RM, TOP FLR H-BLK"@en ;
+    skos:topConceptOf ref:SeismicLineStore ;
+.
+
+seismiclinestore:J042
+    a skos:Concept ;
+    rdfs:label "SNS COMPUTER RM, J-BLK"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicLineStore"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SNS COMPUTER RM, J-BLK"@en ;
+    skos:inScheme ref:SeismicLineStore ;
+    skos:notation "J042"@en ;
+    skos:prefLabel "SNS COMPUTER RM, J-BLK"@en ;
+    skos:topConceptOf ref:SeismicLineStore ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SeismicLineStore
+    a skos:ConceptScheme ;
+    dcterms:created "2005-03-24"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SeismicLineStore"^^xsd:anyURI ;
+    dcterms:modified "2005-03-24"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary which identifies the area where seismic data is stored."@en ;
+    skos:hasTopConcept
+        seismiclinestore:BCSM ,
+        seismiclinestore:CSM ,
+        seismiclinestore:H208 ,
+        seismiclinestore:J042 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SLI_STORE)"@en ;
+    skos:prefLabel "Seismic Line Store"@en ;
+.

@@ -1,0 +1,509 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX offshoresitesurveyequipment: <http://data.bgs.ac.uk/id/OffshoreSiteSurveyEquipment/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+offshoresitesurveyequipment:AG
+    a skos:Concept ;
+    rdfs:label "Airgun"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Airgun"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "AG"@en ;
+    skos:prefLabel "Airgun"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:AP
+    a skos:Concept ;
+    rdfs:label "Acoustic velocity probe"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Acoustic velocity probe"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "AP"@en ;
+    skos:prefLabel "Acoustic velocity probe"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:AV
+    a skos:Concept ;
+    rdfs:label "AUV mounted chirp"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AUV mounted chirp"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "AV"@en ;
+    skos:prefLabel "AUV mounted chirp"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:BC
+    a skos:Concept ;
+    rdfs:label "Box corer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Box corer"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "BC"@en ;
+    skos:prefLabel "Box corer"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:CH
+    a skos:Concept ;
+    rdfs:label "Hull-mounted chirp"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Hull-mounted chirp"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "CH"@en ;
+    skos:prefLabel "Hull-mounted chirp"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:CP
+    a skos:Concept ;
+    rdfs:label "Cone penetrometer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cone penetrometer"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "CP"@en ;
+    skos:prefLabel "Cone penetrometer"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:DB
+    a skos:Concept ;
+    rdfs:label "Deep tow boomer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Deep tow boomer"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "DB"@en ;
+    skos:prefLabel "Deep tow boomer"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:DS
+    a skos:Concept ;
+    rdfs:label "Deep tow sparker"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Deep tow sparker"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "DS"@en ;
+    skos:prefLabel "Deep tow sparker"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:GB
+    a skos:Concept ;
+    rdfs:label "Geotechnical borehole"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geotechnical borehole"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "GB"@en ;
+    skos:prefLabel "Geotechnical borehole"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:GC
+    a skos:Concept ;
+    rdfs:label "Gravity/Piston cores"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Gravity/Piston cores"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "GC"@en ;
+    skos:prefLabel "Gravity/Piston cores"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:GS
+    a skos:Concept ;
+    rdfs:label "Grab samples"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Grab samples"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "GS"@en ;
+    skos:prefLabel "Grab samples"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:HP
+    a skos:Concept ;
+    rdfs:label "Hull-mounted pinger"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Hull-mounted pinger"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "HP"@en ;
+    skos:prefLabel "Hull-mounted pinger"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:HR
+    a skos:Concept ;
+    rdfs:label "High resolution seismic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "High resolution seismic"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "HR"@en ;
+    skos:prefLabel "High resolution seismic"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:MA
+    a skos:Concept ;
+    rdfs:label "Mini airgun"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mini airgun"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "MA"@en ;
+    skos:prefLabel "Mini airgun"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:ME
+    a skos:Concept ;
+    rdfs:label "Multibeam echo sounder"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Multibeam echo sounder"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "ME"@en ;
+    skos:prefLabel "Multibeam echo sounder"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:MG
+    a skos:Concept ;
+    rdfs:label "Magnetometer/Gradiometer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Magnetometer/Gradiometer"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "MG"@en ;
+    skos:prefLabel "Magnetometer/Gradiometer"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:MI
+    a skos:Concept ;
+    rdfs:label "Mini-G gun"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mini-G gun"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "MI"@en ;
+    skos:prefLabel "Mini-G gun"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:OT
+    a skos:Concept ;
+    rdfs:label "Other, unspecified"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Other, unspecified"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "OT"@en ;
+    skos:prefLabel "Other, unspecified"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:PA
+    a skos:Concept ;
+    rdfs:label "Passive acoustic monitoring"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Passive acoustic monitoring"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "PA"@en ;
+    skos:prefLabel "Passive acoustic monitoring"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:PG
+    a skos:Concept ;
+    rdfs:label "Pinger"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Pinger"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "PG"@en ;
+    skos:prefLabel "Pinger"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:RV
+    a skos:Concept ;
+    rdfs:label "ROV, anvil cutter"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ROV, anvil cutter"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "RV"@en ;
+    skos:prefLabel "ROV, anvil cutter"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:SB
+    a skos:Concept ;
+    rdfs:label "Sub bottom profiler"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sub bottom profiler"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "SB"@en ;
+    skos:prefLabel "Sub bottom profiler"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:SE
+    a skos:Concept ;
+    rdfs:label "Single beam echo sounder"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Single beam echo sounder"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "SE"@en ;
+    skos:prefLabel "Single beam echo sounder"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:SK
+    a skos:Concept ;
+    rdfs:label "Sparker"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sparker"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "SK"@en ;
+    skos:prefLabel "Sparker"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:SP
+    a skos:Concept ;
+    rdfs:label "Seabed photography"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Seabed photography"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "SP"@en ;
+    skos:prefLabel "Seabed photography"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:SS
+    a skos:Concept ;
+    rdfs:label "Side scan sonar"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Side scan sonar"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "SS"@en ;
+    skos:prefLabel "Side scan sonar"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:ST
+    a skos:Concept ;
+    rdfs:label "Surface tow sparker"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Surface tow sparker"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "ST"@en ;
+    skos:prefLabel "Surface tow sparker"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:SV
+    a skos:Concept ;
+    rdfs:label "Seabed video"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Seabed video"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "SV"@en ;
+    skos:prefLabel "Seabed video"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:SW
+    a skos:Concept ;
+    rdfs:label "Sea water samples"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sea water samples"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "SW"@en ;
+    skos:prefLabel "Sea water samples"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:TB
+    a skos:Concept ;
+    rdfs:label "Surface tow boomer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Surface tow boomer"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "TB"@en ;
+    skos:prefLabel "Surface tow boomer"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:TI
+    a skos:Concept ;
+    rdfs:label "TI sleeve gun"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TI sleeve gun"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "TI"@en ;
+    skos:prefLabel "TI sleeve gun"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:TP
+    a skos:Concept ;
+    rdfs:label "Towed pinger"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Towed pinger"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "TP"@en ;
+    skos:prefLabel "Towed pinger"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:TR
+    a skos:Concept ;
+    rdfs:label "Trailing wire CP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Trailing wire CP"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "TR"@en ;
+    skos:prefLabel "Trailing wire CP"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:TW
+    a skos:Concept ;
+    rdfs:label "Tide gauge, wind/wave data etc"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Tide gauge, wind/wave data etc"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "TW"@en ;
+    skos:prefLabel "Tide gauge, wind/wave data etc"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:UR
+    a skos:Concept ;
+    rdfs:label "Ultra-high resolution seismic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ultra-high resolution seismic"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "UR"@en ;
+    skos:prefLabel "Ultra-high resolution seismic"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:VC
+    a skos:Concept ;
+    rdfs:label "Vibrocores"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Vibrocores"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "VC"@en ;
+    skos:prefLabel "Vibrocores"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+offshoresitesurveyequipment:WT
+    a skos:Concept ;
+    rdfs:label "Water temperature/Salinity measurements"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Water temperature/Salinity measurements"@en ;
+    skos:inScheme ref:OffshoreSiteSurveyEquipment ;
+    skos:notation "WT"@en ;
+    skos:prefLabel "Water temperature/Salinity measurements"@en ;
+    skos:topConceptOf ref:OffshoreSiteSurveyEquipment ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:OffshoreSiteSurveyEquipment
+    a skos:ConceptScheme ;
+    dcterms:created "2010-02-04"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/OffshoreSiteSurveyEquipment"^^xsd:anyURI ;
+    dcterms:modified "2023-04-25"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of equipment types for use with site surveys in the Coastal and Marine database."@en ;
+    skos:hasTopConcept
+        offshoresitesurveyequipment:AG ,
+        offshoresitesurveyequipment:AP ,
+        offshoresitesurveyequipment:AV ,
+        offshoresitesurveyequipment:BC ,
+        offshoresitesurveyequipment:CH ,
+        offshoresitesurveyequipment:CP ,
+        offshoresitesurveyequipment:DB ,
+        offshoresitesurveyequipment:DS ,
+        offshoresitesurveyequipment:GB ,
+        offshoresitesurveyequipment:GC ,
+        offshoresitesurveyequipment:GS ,
+        offshoresitesurveyequipment:HP ,
+        offshoresitesurveyequipment:HR ,
+        offshoresitesurveyequipment:MA ,
+        offshoresitesurveyequipment:ME ,
+        offshoresitesurveyequipment:MG ,
+        offshoresitesurveyequipment:MI ,
+        offshoresitesurveyequipment:OT ,
+        offshoresitesurveyequipment:PA ,
+        offshoresitesurveyequipment:PG ,
+        offshoresitesurveyequipment:RV ,
+        offshoresitesurveyequipment:SB ,
+        offshoresitesurveyequipment:SE ,
+        offshoresitesurveyequipment:SK ,
+        offshoresitesurveyequipment:SP ,
+        offshoresitesurveyequipment:SS ,
+        offshoresitesurveyequipment:ST ,
+        offshoresitesurveyequipment:SV ,
+        offshoresitesurveyequipment:SW ,
+        offshoresitesurveyequipment:TB ,
+        offshoresitesurveyequipment:TI ,
+        offshoresitesurveyequipment:TP ,
+        offshoresitesurveyequipment:TR ,
+        offshoresitesurveyequipment:TW ,
+        offshoresitesurveyequipment:UR ,
+        offshoresitesurveyequipment:VC ,
+        offshoresitesurveyequipment:WT ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_CMD_SITE_SVY_EQUIP)"@en ;
+    skos:prefLabel "Offshore Site Survey Equipment"@en ;
+.

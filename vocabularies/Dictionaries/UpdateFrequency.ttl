@@ -1,0 +1,145 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX updatefrequency: <http://data.bgs.ac.uk/id/UpdateFrequency/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+updatefrequency:AN
+    a skos:Concept ;
+    rdfs:label "ANNUALLY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/UpdateFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ANNUALLY"@en ;
+    skos:inScheme ref:UpdateFrequency ;
+    skos:notation "AN"@en ;
+    skos:prefLabel "ANNUALLY"@en ;
+    skos:topConceptOf ref:UpdateFrequency ;
+.
+
+updatefrequency:DA
+    a skos:Concept ;
+    rdfs:label "DAILY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/UpdateFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DAILY"@en ;
+    skos:inScheme ref:UpdateFrequency ;
+    skos:notation "DA"@en ;
+    skos:prefLabel "DAILY"@en ;
+    skos:topConceptOf ref:UpdateFrequency ;
+.
+
+updatefrequency:HO
+    a skos:Concept ;
+    rdfs:label "HOURLY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/UpdateFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HOURLY"@en ;
+    skos:inScheme ref:UpdateFrequency ;
+    skos:notation "HO"@en ;
+    skos:prefLabel "HOURLY"@en ;
+    skos:topConceptOf ref:UpdateFrequency ;
+.
+
+updatefrequency:IR
+    a skos:Concept ;
+    rdfs:label "IRREGULARLY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/UpdateFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "IRREGULARLY"@en ;
+    skos:inScheme ref:UpdateFrequency ;
+    skos:notation "IR"@en ;
+    skos:prefLabel "IRREGULARLY"@en ;
+    skos:topConceptOf ref:UpdateFrequency ;
+.
+
+updatefrequency:MI
+    a skos:Concept ;
+    rdfs:label "CONTINUOUSLY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/UpdateFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CONTINUOUSLY"@en ;
+    skos:inScheme ref:UpdateFrequency ;
+    skos:notation "MI"@en ;
+    skos:prefLabel "CONTINUOUSLY"@en ;
+    skos:topConceptOf ref:UpdateFrequency ;
+.
+
+updatefrequency:MO
+    a skos:Concept ;
+    rdfs:label "MONTHLY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/UpdateFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MONTHLY"@en ;
+    skos:inScheme ref:UpdateFrequency ;
+    skos:notation "MO"@en ;
+    skos:prefLabel "MONTHLY"@en ;
+    skos:topConceptOf ref:UpdateFrequency ;
+.
+
+updatefrequency:NA
+    a skos:Concept ;
+    rdfs:label "NOT APPLICABLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/UpdateFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NOT APPLICABLE"@en ;
+    skos:inScheme ref:UpdateFrequency ;
+    skos:notation "NA"@en ;
+    skos:prefLabel "NOT APPLICABLE"@en ;
+    skos:topConceptOf ref:UpdateFrequency ;
+.
+
+updatefrequency:NE
+    a skos:Concept ;
+    rdfs:label "NEVER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/UpdateFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NEVER"@en ;
+    skos:inScheme ref:UpdateFrequency ;
+    skos:notation "NE"@en ;
+    skos:prefLabel "NEVER"@en ;
+    skos:topConceptOf ref:UpdateFrequency ;
+.
+
+updatefrequency:WE
+    a skos:Concept ;
+    rdfs:label "WEEKLY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/UpdateFrequency"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WEEKLY"@en ;
+    skos:inScheme ref:UpdateFrequency ;
+    skos:notation "WE"@en ;
+    skos:prefLabel "WEEKLY"@en ;
+    skos:topConceptOf ref:UpdateFrequency ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:UpdateFrequency
+    a skos:ConceptScheme ;
+    dcterms:created "1999-01-21"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/UpdateFrequency"^^xsd:anyURI ;
+    dcterms:modified "2001-06-12"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of valid Frequencies of Update of Datasets, eg. hourly, daily, weekly."@en ;
+    skos:hasTopConcept
+        updatefrequency:AN ,
+        updatefrequency:DA ,
+        updatefrequency:HO ,
+        updatefrequency:IR ,
+        updatefrequency:MI ,
+        updatefrequency:MO ,
+        updatefrequency:NA ,
+        updatefrequency:NE ,
+        updatefrequency:WE ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_UPDATE_FREQUENCY)"@en ;
+    skos:prefLabel "Update Frequency"@en ;
+.

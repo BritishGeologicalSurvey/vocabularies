@@ -1,0 +1,119 @@
+PREFIX coalpropertysamplepreparationtype: <http://data.bgs.ac.uk/id/CoalPropertySamplePreparationType/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+coalpropertysamplepreparationtype:ADC
+    a skos:Concept ;
+    rdfs:label "AIR DRIED COAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/CoalPropertySamplePreparationType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AIR DRIED COAL"@en ;
+    skos:inScheme ref:CoalPropertySamplePreparationType ;
+    skos:notation "ADC"@en ;
+    skos:prefLabel "AIR DRIED COAL"@en ;
+    skos:topConceptOf ref:CoalPropertySamplePreparationType ;
+.
+
+coalpropertysamplepreparationtype:DAF
+    a skos:Concept ;
+    rdfs:label "DRY COAL ASH FREE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/CoalPropertySamplePreparationType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DRY COAL ASH FREE"@en ;
+    skos:inScheme ref:CoalPropertySamplePreparationType ;
+    skos:notation "DAF"@en ;
+    skos:prefLabel "DRY COAL ASH FREE"@en ;
+    skos:topConceptOf ref:CoalPropertySamplePreparationType ;
+.
+
+coalpropertysamplepreparationtype:DC
+    a skos:Concept ;
+    rdfs:label "DRY COAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/CoalPropertySamplePreparationType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DRY COAL"@en ;
+    skos:inScheme ref:CoalPropertySamplePreparationType ;
+    skos:notation "DC"@en ;
+    skos:prefLabel "DRY COAL"@en ;
+    skos:topConceptOf ref:CoalPropertySamplePreparationType ;
+.
+
+coalpropertysamplepreparationtype:DMF
+    a skos:Concept ;
+    rdfs:label "DRY MINERAL MATTER FREE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/CoalPropertySamplePreparationType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DRY MINERAL MATTER FREE"@en ;
+    skos:inScheme ref:CoalPropertySamplePreparationType ;
+    skos:notation "DMF"@en ;
+    skos:prefLabel "DRY MINERAL MATTER FREE"@en ;
+    skos:topConceptOf ref:CoalPropertySamplePreparationType ;
+.
+
+coalpropertysamplepreparationtype:OX
+    a skos:Concept ;
+    rdfs:label "OXIDISING ATMOSPHERE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/CoalPropertySamplePreparationType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "OXIDISING ATMOSPHERE"@en ;
+    skos:inScheme ref:CoalPropertySamplePreparationType ;
+    skos:notation "OX"@en ;
+    skos:prefLabel "OXIDISING ATMOSPHERE"@en ;
+    skos:topConceptOf ref:CoalPropertySamplePreparationType ;
+.
+
+coalpropertysamplepreparationtype:RED
+    a skos:Concept ;
+    rdfs:label "REDUCING ATMOSPHERE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/CoalPropertySamplePreparationType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "REDUCING ATMOSPHERE"@en ;
+    skos:inScheme ref:CoalPropertySamplePreparationType ;
+    skos:notation "RED"@en ;
+    skos:prefLabel "REDUCING ATMOSPHERE"@en ;
+    skos:topConceptOf ref:CoalPropertySamplePreparationType ;
+.
+
+coalpropertysamplepreparationtype:STD
+    a skos:Concept ;
+    rdfs:label "STANDARD VALUE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/CoalPropertySamplePreparationType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "STANDARD VALUE"@en ;
+    skos:inScheme ref:CoalPropertySamplePreparationType ;
+    skos:notation "STD"@en ;
+    skos:prefLabel "STANDARD VALUE"@en ;
+    skos:topConceptOf ref:CoalPropertySamplePreparationType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:CoalPropertySamplePreparationType
+    a skos:ConceptScheme ;
+    dcterms:created "2011-01-31"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/CoalPropertySamplePreparationType"^^xsd:anyURI ;
+    dcterms:modified "2011-01-31"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of preparation methods which are used in the analysis of coal samples."@en ;
+    skos:hasTopConcept
+        coalpropertysamplepreparationtype:ADC ,
+        coalpropertysamplepreparationtype:DAF ,
+        coalpropertysamplepreparationtype:DC ,
+        coalpropertysamplepreparationtype:DMF ,
+        coalpropertysamplepreparationtype:OX ,
+        coalpropertysamplepreparationtype:RED ,
+        coalpropertysamplepreparationtype:STD ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_NCP_SAMPLE_PREP_TYPE)"@en ;
+    skos:prefLabel "Coal Property Sample Preparation Type"@en ;
+.

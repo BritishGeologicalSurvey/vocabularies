@@ -1,0 +1,288 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX standardsbody: <http://data.bgs.ac.uk/id/StandardsBody/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+standardsbody:API
+    a skos:Concept ;
+    rdfs:label "API: American Petroleum Institute"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "API: AMERICAN PETROLEUM INSTITUTE"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "API"@en ;
+    skos:prefLabel "API: American Petroleum Institute"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:BERR
+    a skos:Concept ;
+    rdfs:label "BERR/DTI"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BERR/DTI"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "BERR"@en ;
+    skos:prefLabel "BERR/DTI"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:BGS
+    a skos:Concept ;
+    rdfs:label "BGS: British Geological Survey"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BGS: BRITISH GEOLOGICAL SURVEY"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "BGS"@en ;
+    skos:prefLabel "BGS: British Geological Survey"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:BSI
+    a skos:Concept ;
+    rdfs:label "BSI: British Standards Institute"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BSI: BRITISH STANDARDS INSTITUTE"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "BSI"@en ;
+    skos:prefLabel "BSI: British Standards Institute"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:CDA
+    a skos:Concept ;
+    rdfs:label "CDA: Common Data Access"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CDA: COMMON DATA ACCESS"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "CDA"@en ;
+    skos:prefLabel "CDA: Common Data Access"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:CGI
+    a skos:Concept ;
+    rdfs:label "CGI: Commission on Management & Application of Geoscience Info."@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CGI: COMMISSION ON THE MANAGEMENT & APPLICATION OF GEOSCIENCE INFORMATION"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "CGI"@en ;
+    skos:prefLabel "CGI: Commission on Management & Application of Geoscience Info."@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:CT
+    a skos:Concept ;
+    rdfs:label "Collections Trust"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COLLECTIONS TRUST"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "CT"@en ;
+    skos:prefLabel "Collections Trust"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:CWLS
+    a skos:Concept ;
+    rdfs:label "Canadian Well Logging Society"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CANADIAN WELL LOGGING SOCIETY"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "CWLS"@en ;
+    skos:prefLabel "Canadian Well Logging Society"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:EA
+    a skos:Concept ;
+    rdfs:label "Environmental Agency"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ENVIRONMENTAL AGENCY"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "EA"@en ;
+    skos:prefLabel "Environmental Agency"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:ICS
+    a skos:Concept ;
+    rdfs:label "International Commission on Stratigraphy"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INTERNATIONAL COMMISSION ON STRATIGRAPHY"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "ICS"@en ;
+    skos:prefLabel "International Commission on Stratigraphy"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:ISRM
+    a skos:Concept ;
+    rdfs:label "ISRM: International Society for Rock Mechanics"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ISRM: INTERNATIONAL SOCIETY FOR ROCK MECHANICS"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "ISRM"@en ;
+    skos:prefLabel "ISRM: International Society for Rock Mechanics"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:MLA
+    a skos:Concept ;
+    rdfs:label "MLA: Museums, Libraries & Archives Council"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MLA: MUSEUMS, LIBRARIES & ARCHIVES COUNCIL"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "MLA"@en ;
+    skos:prefLabel "MLA: Museums, Libraries & Archives Council"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:NASC
+    a skos:Concept ;
+    rdfs:label "North American Stratigraphic Commission"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NORTH AMERICAN STRATIGRAPHIC COMMISSION"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "NASC"@en ;
+    skos:prefLabel "North American Stratigraphic Commission"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:NSRI
+    a skos:Concept ;
+    rdfs:label "NSRI: National Soil Resources Institute, Cranfield University"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NSRI: NATIONAL SOIL RESOURCES INSTITUTE, CRANFIELD UNIVERSITY"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "NSRI"@en ;
+    skos:prefLabel "NSRI: National Soil Resources Institute, Cranfield University"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:OGC
+    a skos:Concept ;
+    rdfs:label "OGC: Open Geospatial Consortium"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "OGC: OPEN GEOSPATIAL CONSORTIUM"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "OGC"@en ;
+    skos:prefLabel "OGC: Open Geospatial Consortium"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:POSC
+    a skos:Concept ;
+    rdfs:label "Energistics (formerly POSC)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ENERGISTICS (FORMERLY POSC)"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "POSC"@en ;
+    skos:prefLabel "Energistics (formerly POSC)"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:SCHLMB
+    a skos:Concept ;
+    rdfs:label "Schlumberger"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SCHLUMBERGER"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "SCHLMB"@en ;
+    skos:prefLabel "Schlumberger"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:SEG
+    a skos:Concept ;
+    rdfs:label "SEG: Society of Exploration Geophysicists"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SEG: SOCIETY OF EXPLORATION GEOPHYSICISTS"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "SEG"@en ;
+    skos:prefLabel "SEG: Society of Exploration Geophysicists"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:UKOOA
+    a skos:Concept ;
+    rdfs:label "Oil and Gas UK (formerly UKOOA)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "OIL AND GAS UK (FORMERLY UKOOA)"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "UKOOA"@en ;
+    skos:prefLabel "Oil and Gas UK (formerly UKOOA)"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+standardsbody:W3C
+    a skos:Concept ;
+    rdfs:label "W3C: World Wide Consortium"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "W3C: WORLD WIDE CONSORTIUM"@en ;
+    skos:inScheme ref:StandardsBody ;
+    skos:notation "W3C"@en ;
+    skos:prefLabel "W3C: World Wide Consortium"@en ;
+    skos:topConceptOf ref:StandardsBody ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:StandardsBody
+    a skos:ConceptScheme ;
+    dcterms:created "2006-06-02"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/StandardsBody"^^xsd:anyURI ;
+    dcterms:modified "2008-12-17"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of standards bodies, eg. British Standards Institute (BSI)."@en ;
+    skos:hasTopConcept
+        standardsbody:API ,
+        standardsbody:BERR ,
+        standardsbody:BGS ,
+        standardsbody:BSI ,
+        standardsbody:CDA ,
+        standardsbody:CGI ,
+        standardsbody:CT ,
+        standardsbody:CWLS ,
+        standardsbody:EA ,
+        standardsbody:ICS ,
+        standardsbody:ISRM ,
+        standardsbody:MLA ,
+        standardsbody:NASC ,
+        standardsbody:NSRI ,
+        standardsbody:OGC ,
+        standardsbody:POSC ,
+        standardsbody:SCHLMB ,
+        standardsbody:SEG ,
+        standardsbody:UKOOA ,
+        standardsbody:W3C ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_STANDARDS_BODY)"@en ;
+    skos:prefLabel "Standards Body"@en ;
+.

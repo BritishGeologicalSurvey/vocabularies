@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geophysicalsurveyconfidentiality: <http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geophysicalsurveyconfidentiality:COMMERCIAL
+    a skos:Concept ;
+    rdfs:label "COMMERCIAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COMMERCIAL SURVEY - NOT FOR PUBLIC USE"@en ;
+    skos:inScheme ref:GeophysicalSurveyConfidentiality ;
+    skos:notation "COMMERCIAL"@en ;
+    skos:prefLabel "COMMERCIAL"@en ;
+    skos:topConceptOf ref:GeophysicalSurveyConfidentiality ;
+.
+
+geophysicalsurveyconfidentiality:CONFIDENTIAL
+    a skos:Concept ;
+    rdfs:label "CONFIDENTIAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CONFIDENTIAL - NOT FOR PUBLIC USE"@en ;
+    skos:inScheme ref:GeophysicalSurveyConfidentiality ;
+    skos:notation "CONFIDENTIAL"@en ;
+    skos:prefLabel "CONFIDENTIAL"@en ;
+    skos:topConceptOf ref:GeophysicalSurveyConfidentiality ;
+.
+
+geophysicalsurveyconfidentiality:PUBLIC
+    a skos:Concept ;
+    rdfs:label "PUBLIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SURVEY  DATA FREELY AVAILABLE (at admin cost)"@en ;
+    skos:inScheme ref:GeophysicalSurveyConfidentiality ;
+    skos:notation "PUBLIC"@en ;
+    skos:prefLabel "PUBLIC"@en ;
+    skos:topConceptOf ref:GeophysicalSurveyConfidentiality ;
+.
+
+geophysicalsurveyconfidentiality:TRADABLE
+    a skos:Concept ;
+    rdfs:label "TRADABLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SURVEY DATA FOR SALE FROM BGS"@en ;
+    skos:inScheme ref:GeophysicalSurveyConfidentiality ;
+    skos:notation "TRADABLE"@en ;
+    skos:prefLabel "TRADABLE"@en ;
+    skos:topConceptOf ref:GeophysicalSurveyConfidentiality ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeophysicalSurveyConfidentiality
+    a skos:ConceptScheme ;
+    dcterms:created "2008-03-25"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality"^^xsd:anyURI ;
+    dcterms:modified "2008-07-01"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of geophysical survey visibilities (eg commercial-in-confidence, public) used to constrain GEOP_SURVEY table."@en ;
+    skos:hasTopConcept
+        geophysicalsurveyconfidentiality:COMMERCIAL ,
+        geophysicalsurveyconfidentiality:CONFIDENTIAL ,
+        geophysicalsurveyconfidentiality:PUBLIC ,
+        geophysicalsurveyconfidentiality:TRADABLE ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GEOP_SURV_VISIBILITY)"@en ;
+    skos:prefLabel "Geophysical Survey Confidentiality"@en ;
+.

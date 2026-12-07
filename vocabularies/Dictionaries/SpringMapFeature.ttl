@@ -1,0 +1,93 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX springmapfeature: <http://data.bgs.ac.uk/id/SpringMapFeature/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+springmapfeature:BOURNE
+    a skos:Concept ;
+    rdfs:label "Bourne"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringMapFeature"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Bourne (streams that flow when the water table is high)"@en ;
+    skos:inScheme ref:SpringMapFeature ;
+    skos:notation "BOURNE"@en ;
+    skos:prefLabel "Bourne"@en ;
+    skos:topConceptOf ref:SpringMapFeature ;
+.
+
+springmapfeature:ISSUES
+    a skos:Concept ;
+    rdfs:label "Issues"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringMapFeature"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Issues"@en ;
+    skos:inScheme ref:SpringMapFeature ;
+    skos:notation "ISSUES"@en ;
+    skos:prefLabel "Issues"@en ;
+    skos:topConceptOf ref:SpringMapFeature ;
+.
+
+springmapfeature:RISES
+    a skos:Concept ;
+    rdfs:label "Rises"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringMapFeature"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Rises"@en ;
+    skos:inScheme ref:SpringMapFeature ;
+    skos:notation "RISES"@en ;
+    skos:prefLabel "Rises"@en ;
+    skos:topConceptOf ref:SpringMapFeature ;
+.
+
+springmapfeature:SPRING
+    a skos:Concept ;
+    rdfs:label "Spring"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringMapFeature"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Spring"@en ;
+    skos:inScheme ref:SpringMapFeature ;
+    skos:notation "SPRING"@en ;
+    skos:prefLabel "Spring"@en ;
+    skos:topConceptOf ref:SpringMapFeature ;
+.
+
+springmapfeature:WELL
+    a skos:Concept ;
+    rdfs:label "Well where water flows away from the well"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringMapFeature"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Well where water flows away from the well (not well in the common sense of the word)"@en ;
+    skos:inScheme ref:SpringMapFeature ;
+    skos:notation "WELL"@en ;
+    skos:prefLabel "Well where water flows away from the well"@en ;
+    skos:topConceptOf ref:SpringMapFeature ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SpringMapFeature
+    a skos:ConceptScheme ;
+    dcterms:created "2003-12-22"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SpringMapFeature"^^xsd:anyURI ;
+    dcterms:modified "2003-12-22"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of map annotation used to generate entires in the database GH_SPRING_VERSION2, eg. rises, issues."@en ;
+    skos:hasTopConcept
+        springmapfeature:BOURNE ,
+        springmapfeature:ISSUES ,
+        springmapfeature:RISES ,
+        springmapfeature:SPRING ,
+        springmapfeature:WELL ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SPRING_MAP_FEATURE)"@en ;
+    skos:prefLabel "Spring Map Feature"@en ;
+.

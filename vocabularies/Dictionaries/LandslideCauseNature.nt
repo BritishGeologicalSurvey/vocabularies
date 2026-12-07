@@ -1,0 +1,44 @@
+<http://data.bgs.ac.uk/ref/LandslideCauseNature> <http://purl.org/dc/terms/created> "2001-08-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/LandslideCauseNature> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/LandslideCauseNature> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/LandslideCauseNature"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/LandslideCauseNature> <http://purl.org/dc/terms/modified> "2001-09-19"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/LandslideCauseNature> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/A> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideCauseNature"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/I> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideCauseNature"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/N> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideCauseNature"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/A> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/I> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/N> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/LandslideCauseNature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/A> <http://www.w3.org/2000/01/rdf-schema#label> "ARTIFICIAL"@en .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/I> <http://www.w3.org/2000/01/rdf-schema#label> "INDERTERMINATE"@en .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/N> <http://www.w3.org/2000/01/rdf-schema#label> "NATURAL"@en .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/A> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/I> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/N> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/LandslideCauseNature> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/experimental> .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/A> <http://www.w3.org/2004/02/skos/core#definition> "Landslide due  to artificial processes such as excavation, water disposal, placement of material."@en .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/I> <http://www.w3.org/2004/02/skos/core#definition> "Cause may be natural, artificial or a combination of both."@en .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/N> <http://www.w3.org/2004/02/skos/core#definition> "Natural due to natural processes such as river undercutting, frost, rainfall as a high magnitude event or long term rainfall."@en .
+<http://data.bgs.ac.uk/ref/LandslideCauseNature> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary table denoting whether a landslide was caused by natural processes (eg high rainfall) or by man-made activity (eg excavation)."@en .
+<http://data.bgs.ac.uk/ref/LandslideCauseNature> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideCauseNature/A> .
+<http://data.bgs.ac.uk/ref/LandslideCauseNature> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideCauseNature/I> .
+<http://data.bgs.ac.uk/ref/LandslideCauseNature> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideCauseNature/N> .
+<http://data.bgs.ac.uk/ref/LandslideCauseNature> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_LS_CAUSE_NATURE)"@en .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/A> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideCauseNature> .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/I> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideCauseNature> .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/N> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideCauseNature> .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/A> <http://www.w3.org/2004/02/skos/core#notation> "A"@en .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/I> <http://www.w3.org/2004/02/skos/core#notation> "I"@en .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/N> <http://www.w3.org/2004/02/skos/core#notation> "N"@en .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/A> <http://www.w3.org/2004/02/skos/core#prefLabel> "ARTIFICIAL"@en .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/I> <http://www.w3.org/2004/02/skos/core#prefLabel> "INDERTERMINATE"@en .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/N> <http://www.w3.org/2004/02/skos/core#prefLabel> "NATURAL"@en .
+<http://data.bgs.ac.uk/ref/LandslideCauseNature> <http://www.w3.org/2004/02/skos/core#prefLabel> "Landslide Cause Nature"@en .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/A> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideCauseNature> .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/I> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideCauseNature> .
+<http://data.bgs.ac.uk/id/LandslideCauseNature/N> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideCauseNature> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

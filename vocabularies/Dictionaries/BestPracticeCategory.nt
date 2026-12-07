@@ -1,0 +1,34 @@
+<http://data.bgs.ac.uk/ref/BestPracticeCategory> <http://purl.org/dc/terms/created> "2006-06-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/BestPracticeCategory> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/BestPracticeCategory> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/BestPracticeCategory"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/BestPracticeCategory> <http://purl.org/dc/terms/modified> "2006-06-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/BestPracticeCategory> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/APD> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/BestPracticeCategory"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/DBD> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/BestPracticeCategory"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/APD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/DBD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/BestPracticeCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/APD> <http://www.w3.org/2000/01/rdf-schema#label> "Application Design"@en .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/DBD> <http://www.w3.org/2000/01/rdf-schema#label> "Database Design"@en .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/APD> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/DBD> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/BestPracticeCategory> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/APD> <http://www.w3.org/2004/02/skos/core#definition> "APPLICATION DESIGN DOCUMENT"@en .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/DBD> <http://www.w3.org/2004/02/skos/core#definition> "DATABASE DESIGN DOCUMENT"@en .
+<http://data.bgs.ac.uk/ref/BestPracticeCategory> <http://www.w3.org/2004/02/skos/core#definition> "This table is a dictionary. It holds translations for the category codes which all the best practice documents fall into."@en .
+<http://data.bgs.ac.uk/ref/BestPracticeCategory> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/BestPracticeCategory/APD> .
+<http://data.bgs.ac.uk/ref/BestPracticeCategory> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/BestPracticeCategory/DBD> .
+<http://data.bgs.ac.uk/ref/BestPracticeCategory> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_BPD_CATEGORY)"@en .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/APD> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/BestPracticeCategory> .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/DBD> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/BestPracticeCategory> .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/APD> <http://www.w3.org/2004/02/skos/core#notation> "APD"@en .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/DBD> <http://www.w3.org/2004/02/skos/core#notation> "DBD"@en .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/APD> <http://www.w3.org/2004/02/skos/core#prefLabel> "Application Design"@en .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/DBD> <http://www.w3.org/2004/02/skos/core#prefLabel> "Database Design"@en .
+<http://data.bgs.ac.uk/ref/BestPracticeCategory> <http://www.w3.org/2004/02/skos/core#prefLabel> "Best Practice Category"@en .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/APD> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/BestPracticeCategory> .
+<http://data.bgs.ac.uk/id/BestPracticeCategory/DBD> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/BestPracticeCategory> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

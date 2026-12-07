@@ -1,0 +1,119 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX secondarydiscontinuity: <http://data.bgs.ac.uk/id/SecondaryDiscontinuity/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+secondarydiscontinuity:F
+    a skos:Concept ;
+    rdfs:label "FRACTURE, UNSPECIFIED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SecondaryDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fracture, Unspecified"@en ;
+    skos:inScheme ref:SecondaryDiscontinuity ;
+    skos:notation "F"@en ;
+    skos:prefLabel "FRACTURE, UNSPECIFIED"@en ;
+    skos:topConceptOf ref:SecondaryDiscontinuity ;
+.
+
+secondarydiscontinuity:FF
+    a skos:Concept ;
+    rdfs:label "FAULT, UNSPECIFIED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SecondaryDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fault, Unspecified"@en ;
+    skos:inScheme ref:SecondaryDiscontinuity ;
+    skos:notation "FF"@en ;
+    skos:prefLabel "FAULT, UNSPECIFIED"@en ;
+    skos:topConceptOf ref:SecondaryDiscontinuity ;
+.
+
+secondarydiscontinuity:FFB
+    a skos:Concept ;
+    rdfs:label "FAULT, BRITTLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SecondaryDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fault, Brittle"@en ;
+    skos:inScheme ref:SecondaryDiscontinuity ;
+    skos:notation "FFB"@en ;
+    skos:prefLabel "FAULT, BRITTLE"@en ;
+    skos:topConceptOf ref:SecondaryDiscontinuity ;
+.
+
+secondarydiscontinuity:FFBD
+    a skos:Concept ;
+    rdfs:label "FAULT BRITTLE-DUCTILE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SecondaryDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fault Brittle-Ductile"@en ;
+    skos:inScheme ref:SecondaryDiscontinuity ;
+    skos:notation "FFBD"@en ;
+    skos:prefLabel "FAULT BRITTLE-DUCTILE"@en ;
+    skos:topConceptOf ref:SecondaryDiscontinuity ;
+.
+
+secondarydiscontinuity:FFD
+    a skos:Concept ;
+    rdfs:label "FAULT, DUCTILE (SHEAR ZONE)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SecondaryDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fault, Ductile (Shear Zone)"@en ;
+    skos:inScheme ref:SecondaryDiscontinuity ;
+    skos:notation "FFD"@en ;
+    skos:prefLabel "FAULT, DUCTILE (SHEAR ZONE)"@en ;
+    skos:topConceptOf ref:SecondaryDiscontinuity ;
+.
+
+secondarydiscontinuity:FJ
+    a skos:Concept ;
+    rdfs:label "JOINT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SecondaryDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Joint"@en ;
+    skos:inScheme ref:SecondaryDiscontinuity ;
+    skos:notation "FJ"@en ;
+    skos:prefLabel "JOINT"@en ;
+    skos:topConceptOf ref:SecondaryDiscontinuity ;
+.
+
+secondarydiscontinuity:FJCC
+    a skos:Concept ;
+    rdfs:label "COAL CLEAT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SecondaryDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coal Cleat"@en ;
+    skos:inScheme ref:SecondaryDiscontinuity ;
+    skos:notation "FJCC"@en ;
+    skos:prefLabel "COAL CLEAT"@en ;
+    skos:topConceptOf ref:SecondaryDiscontinuity ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SecondaryDiscontinuity
+    a skos:ConceptScheme ;
+    dcterms:created "2005-04-04"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SecondaryDiscontinuity"^^xsd:anyURI ;
+    dcterms:modified "2005-11-23"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of discontinuities within rocks caused by secondary geological processes, eg faults."@en ;
+    skos:hasTopConcept
+        secondarydiscontinuity:F ,
+        secondarydiscontinuity:FF ,
+        secondarydiscontinuity:FFB ,
+        secondarydiscontinuity:FFBD ,
+        secondarydiscontinuity:FFD ,
+        secondarydiscontinuity:FJ ,
+        secondarydiscontinuity:FJCC ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SECONDARY_DISC)"@en ;
+    skos:prefLabel "Secondary Discontinuity"@en ;
+.

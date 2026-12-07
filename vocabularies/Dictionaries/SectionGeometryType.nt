@@ -1,0 +1,44 @@
+<http://data.bgs.ac.uk/ref/SectionGeometryType> <http://purl.org/dc/terms/created> "2003-04-22"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/SectionGeometryType> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/SectionGeometryType> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/SectionGeometryType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/SectionGeometryType> <http://purl.org/dc/terms/modified> "2003-07-18"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/SectionGeometryType> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SectionGeometryType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PN> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SectionGeometryType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PP> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SectionGeometryType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PP> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/SectionGeometryType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PL> <http://www.w3.org/2000/01/rdf-schema#label> "Polylines"@en .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PN> <http://www.w3.org/2000/01/rdf-schema#label> "Enclosing Polygons"@en .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PP> <http://www.w3.org/2000/01/rdf-schema#label> "Polygons and Polylines"@en .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PN> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PP> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/SectionGeometryType> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PL> <http://www.w3.org/2004/02/skos/core#definition> "Polylines"@en .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PN> <http://www.w3.org/2004/02/skos/core#definition> "Enclosing Polygons"@en .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PP> <http://www.w3.org/2004/02/skos/core#definition> "Polygons and Polylines"@en .
+<http://data.bgs.ac.uk/ref/SectionGeometryType> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary table describing the way in which Section data has been recorded, ie. Polygons, Polylines, or a mixture of both."@en .
+<http://data.bgs.ac.uk/ref/SectionGeometryType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SectionGeometryType/PL> .
+<http://data.bgs.ac.uk/ref/SectionGeometryType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SectionGeometryType/PN> .
+<http://data.bgs.ac.uk/ref/SectionGeometryType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SectionGeometryType/PP> .
+<http://data.bgs.ac.uk/ref/SectionGeometryType> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_SECTION_GEOMETRY)"@en .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SectionGeometryType> .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PN> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SectionGeometryType> .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PP> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SectionGeometryType> .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PL> <http://www.w3.org/2004/02/skos/core#notation> "PL"@en .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PN> <http://www.w3.org/2004/02/skos/core#notation> "PN"@en .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PP> <http://www.w3.org/2004/02/skos/core#notation> "PP"@en .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PL> <http://www.w3.org/2004/02/skos/core#prefLabel> "Polylines"@en .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PN> <http://www.w3.org/2004/02/skos/core#prefLabel> "Enclosing Polygons"@en .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PP> <http://www.w3.org/2004/02/skos/core#prefLabel> "Polygons and Polylines"@en .
+<http://data.bgs.ac.uk/ref/SectionGeometryType> <http://www.w3.org/2004/02/skos/core#prefLabel> "Section Geometry Type"@en .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SectionGeometryType> .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PN> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SectionGeometryType> .
+<http://data.bgs.ac.uk/id/SectionGeometryType/PP> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SectionGeometryType> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

@@ -1,0 +1,184 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geotechnicalcbrcondition: <http://data.bgs.ac.uk/id/GeotechnicalCBRCondition/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geotechnicalcbrcondition:AIR
+    a skos:Concept ;
+    rdfs:label "Initially air-dried"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCBRCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Initially air-dried"@en ;
+    skos:inScheme ref:GeotechnicalCBRCondition ;
+    skos:notation "AIR"@en ;
+    skos:prefLabel "Initially air-dried"@en ;
+    skos:topConceptOf ref:GeotechnicalCBRCondition ;
+.
+
+geotechnicalcbrcondition:B
+    a skos:Concept ;
+    rdfs:label "Bulk disturbed sample"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCBRCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bulk disturbed sample"@en ;
+    skos:inScheme ref:GeotechnicalCBRCondition ;
+    skos:notation "B"@en ;
+    skos:prefLabel "Bulk disturbed sample"@en ;
+    skos:topConceptOf ref:GeotechnicalCBRCondition ;
+.
+
+geotechnicalcbrcondition:C
+    a skos:Concept ;
+    rdfs:label "Recompacted - Undefined"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCBRCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Recompacted - Undefined"@en ;
+    skos:inScheme ref:GeotechnicalCBRCondition ;
+    skos:notation "C"@en ;
+    skos:prefLabel "Recompacted - Undefined"@en ;
+    skos:topConceptOf ref:GeotechnicalCBRCondition ;
+.
+
+geotechnicalcbrcondition:D
+    a skos:Concept ;
+    rdfs:label "Disturbed"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCBRCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Disturbed"@en ;
+    skos:inScheme ref:GeotechnicalCBRCondition ;
+    skos:notation "D"@en ;
+    skos:prefLabel "Disturbed"@en ;
+    skos:topConceptOf ref:GeotechnicalCBRCondition ;
+.
+
+geotechnicalcbrcondition:N
+    a skos:Concept ;
+    rdfs:label "Recompacted to NMC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCBRCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Recompacted to NMC"@en ;
+    skos:inScheme ref:GeotechnicalCBRCondition ;
+    skos:notation "N"@en ;
+    skos:prefLabel "Recompacted to NMC"@en ;
+    skos:topConceptOf ref:GeotechnicalCBRCondition ;
+.
+
+geotechnicalcbrcondition:NMC
+    a skos:Concept ;
+    rdfs:label "Natural Moisture Content"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCBRCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Natural Moisture Content"@en ;
+    skos:inScheme ref:GeotechnicalCBRCondition ;
+    skos:notation "NMC"@en ;
+    skos:prefLabel "Natural Moisture Content"@en ;
+    skos:topConceptOf ref:GeotechnicalCBRCondition ;
+.
+
+geotechnicalcbrcondition:OVEN
+    a skos:Concept ;
+    rdfs:label "Initially oven-dried"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCBRCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Initially oven-dried"@en ;
+    skos:inScheme ref:GeotechnicalCBRCondition ;
+    skos:notation "OVEN"@en ;
+    skos:prefLabel "Initially oven-dried"@en ;
+    skos:topConceptOf ref:GeotechnicalCBRCondition ;
+.
+
+geotechnicalcbrcondition:R
+    a skos:Concept ;
+    rdfs:label "Remoulded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCBRCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Remoulded"@en ;
+    skos:inScheme ref:GeotechnicalCBRCondition ;
+    skos:notation "R"@en ;
+    skos:prefLabel "Remoulded"@en ;
+    skos:topConceptOf ref:GeotechnicalCBRCondition ;
+.
+
+geotechnicalcbrcondition:RCSE
+    a skos:Concept ;
+    rdfs:label "Rammer compaction with specified effort"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCBRCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Rammer compaction with specified effort"@en ;
+    skos:inScheme ref:GeotechnicalCBRCondition ;
+    skos:notation "RCSE"@en ;
+    skos:prefLabel "Rammer compaction with specified effort"@en ;
+    skos:topConceptOf ref:GeotechnicalCBRCondition ;
+.
+
+geotechnicalcbrcondition:S
+    a skos:Concept ;
+    rdfs:label "Soaked"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCBRCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Soaked"@en ;
+    skos:inScheme ref:GeotechnicalCBRCondition ;
+    skos:notation "S"@en ;
+    skos:prefLabel "Soaked"@en ;
+    skos:topConceptOf ref:GeotechnicalCBRCondition ;
+.
+
+geotechnicalcbrcondition:U
+    a skos:Concept ;
+    rdfs:label "Undisturbed"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCBRCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Undisturbed"@en ;
+    skos:inScheme ref:GeotechnicalCBRCondition ;
+    skos:notation "U"@en ;
+    skos:prefLabel "Undisturbed"@en ;
+    skos:topConceptOf ref:GeotechnicalCBRCondition ;
+.
+
+geotechnicalcbrcondition:V
+    a skos:Concept ;
+    rdfs:label "Vibrating compaction"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalCBRCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Vibrating compaction"@en ;
+    skos:inScheme ref:GeotechnicalCBRCondition ;
+    skos:notation "V"@en ;
+    skos:prefLabel "Vibrating compaction"@en ;
+    skos:topConceptOf ref:GeotechnicalCBRCondition ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeotechnicalCBRCondition
+    a skos:ConceptScheme ;
+    dcterms:created "2008-09-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeotechnicalCBRCondition"^^xsd:anyURI ;
+    dcterms:modified "2022-03-10"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Geotechnical Database Dictionary Table - CBR Condition."@en ;
+    skos:hasTopConcept
+        geotechnicalcbrcondition:AIR ,
+        geotechnicalcbrcondition:B ,
+        geotechnicalcbrcondition:C ,
+        geotechnicalcbrcondition:D ,
+        geotechnicalcbrcondition:N ,
+        geotechnicalcbrcondition:NMC ,
+        geotechnicalcbrcondition:OVEN ,
+        geotechnicalcbrcondition:R ,
+        geotechnicalcbrcondition:RCSE ,
+        geotechnicalcbrcondition:S ,
+        geotechnicalcbrcondition:U ,
+        geotechnicalcbrcondition:V ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GTCH_CBRG_COND)"@en ;
+    skos:prefLabel "Geotechnical CBR Condition"@en ;
+.

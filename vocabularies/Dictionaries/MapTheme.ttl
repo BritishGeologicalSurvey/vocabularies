@@ -1,0 +1,210 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX maptheme: <http://data.bgs.ac.uk/id/MapTheme/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+maptheme:A
+    a skos:Concept ;
+    rdfs:label "Artificial"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MapTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Artificial or Man-made Features"@en ;
+    skos:inScheme ref:MapTheme ;
+    skos:notation "A"@en ;
+    skos:prefLabel "Artificial"@en ;
+    skos:topConceptOf ref:MapTheme ;
+.
+
+maptheme:B
+    a skos:Concept ;
+    rdfs:label "Bedrock (formerly Solid)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MapTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bedrock Geology (formerly referred to as Solid Geology)"@en ;
+    skos:inScheme ref:MapTheme ;
+    skos:notation "B"@en ;
+    skos:prefLabel "Bedrock (formerly Solid)"@en ;
+    skos:topConceptOf ref:MapTheme ;
+.
+
+maptheme:BS
+    a skos:Concept ;
+    rdfs:label "Bedrock and Superficial"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MapTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "Bedrock and Superficial Geology"@en ;
+    skos:inScheme ref:MapTheme ;
+    skos:notation "BS"@en ;
+    skos:prefLabel "Bedrock and Superficial"@en ;
+    skos:topConceptOf ref:MapTheme ;
+.
+
+maptheme:D
+    a skos:Concept ;
+    rdfs:label "Drift"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MapTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "Drift Geology"@en ;
+    skos:inScheme ref:MapTheme ;
+    skos:notation "D"@en ;
+    skos:prefLabel "Drift"@en ;
+    skos:topConceptOf ref:MapTheme ;
+.
+
+maptheme:G
+    a skos:Concept ;
+    rdfs:label "Gravity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MapTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Gravitational Anomalies"@en ;
+    skos:inScheme ref:MapTheme ;
+    skos:notation "G"@en ;
+    skos:prefLabel "Gravity"@en ;
+    skos:topConceptOf ref:MapTheme ;
+.
+
+maptheme:L
+    a skos:Concept ;
+    rdfs:label "Linear"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MapTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Linear Features"@en ;
+    skos:inScheme ref:MapTheme ;
+    skos:notation "L"@en ;
+    skos:prefLabel "Linear"@en ;
+    skos:topConceptOf ref:MapTheme ;
+.
+
+maptheme:M
+    a skos:Concept ;
+    rdfs:label "Magnetic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MapTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Magnetic Anomalies"@en ;
+    skos:inScheme ref:MapTheme ;
+    skos:notation "M"@en ;
+    skos:prefLabel "Magnetic"@en ;
+    skos:topConceptOf ref:MapTheme ;
+.
+
+maptheme:MM
+    a skos:Concept ;
+    rdfs:label "Mass Movement"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MapTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Features created by Mass movements, (e.g. Landslides)"@en ;
+    skos:inScheme ref:MapTheme ;
+    skos:notation "MM"@en ;
+    skos:prefLabel "Mass Movement"@en ;
+    skos:topConceptOf ref:MapTheme ;
+.
+
+maptheme:S
+    a skos:Concept ;
+    rdfs:label "Solid"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MapTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "Solid Geology"@en ;
+    skos:inScheme ref:MapTheme ;
+    skos:notation "S"@en ;
+    skos:prefLabel "Solid"@en ;
+    skos:topConceptOf ref:MapTheme ;
+.
+
+maptheme:SA
+    a skos:Concept ;
+    rdfs:label "Solid alongside Drift"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MapTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "Solid and Drift Geology Shown as seperate Map Areas on the same sheet."@en ;
+    skos:inScheme ref:MapTheme ;
+    skos:notation "SA"@en ;
+    skos:prefLabel "Solid alongside Drift"@en ;
+    skos:topConceptOf ref:MapTheme ;
+.
+
+maptheme:SB
+    a skos:Concept ;
+    rdfs:label "Superficial with Simplified Bedrock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MapTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "Superficial with Simplified Bedrock Geology"@en ;
+    skos:inScheme ref:MapTheme ;
+    skos:notation "SB"@en ;
+    skos:prefLabel "Superficial with Simplified Bedrock"@en ;
+    skos:topConceptOf ref:MapTheme ;
+.
+
+maptheme:SD
+    a skos:Concept ;
+    rdfs:label "Solid and Drift"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MapTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "Solid and Drift Geology"@en ;
+    skos:inScheme ref:MapTheme ;
+    skos:notation "SD"@en ;
+    skos:prefLabel "Solid and Drift"@en ;
+    skos:topConceptOf ref:MapTheme ;
+.
+
+maptheme:SU
+    a skos:Concept ;
+    rdfs:label "Superficial (formerly Drift)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MapTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Superficial Geology (formerly referred to as Drift)"@en ;
+    skos:inScheme ref:MapTheme ;
+    skos:notation "SU"@en ;
+    skos:prefLabel "Superficial (formerly Drift)"@en ;
+    skos:topConceptOf ref:MapTheme ;
+.
+
+maptheme:SW
+    a skos:Concept ;
+    rdfs:label "Solid with Drift"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MapTheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "Solid with Drift Geology"@en ;
+    skos:inScheme ref:MapTheme ;
+    skos:notation "SW"@en ;
+    skos:prefLabel "Solid with Drift"@en ;
+    skos:topConceptOf ref:MapTheme ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MapTheme
+    a skos:ConceptScheme ;
+    dcterms:created "2009-07-02"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MapTheme"^^xsd:anyURI ;
+    dcterms:modified "2018-02-06"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary table containing a list of possible Geological Themes for a BGS Map (eg Bedrock or Superficial Geology)."@en ;
+    skos:hasTopConcept
+        maptheme:A ,
+        maptheme:B ,
+        maptheme:BS ,
+        maptheme:D ,
+        maptheme:G ,
+        maptheme:L ,
+        maptheme:M ,
+        maptheme:MM ,
+        maptheme:S ,
+        maptheme:SA ,
+        maptheme:SB ,
+        maptheme:SD ,
+        maptheme:SU ,
+        maptheme:SW ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MAP_THEME)"@en ;
+    skos:prefLabel "Map Theme"@en ;
+.

@@ -1,0 +1,54 @@
+<http://data.bgs.ac.uk/ref/SinkFlow> <http://purl.org/dc/terms/created> "2004-06-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/SinkFlow> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/SinkFlow> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/SinkFlow"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/SinkFlow> <http://purl.org/dc/terms/modified> "2004-06-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/SinkFlow> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/SinkFlow/EPHMRL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SinkFlow"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SinkFlow/ESTAVL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SinkFlow"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SinkFlow/INTRMT> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SinkFlow"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SinkFlow/PERENL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SinkFlow"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SinkFlow/EPHMRL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/SinkFlow/ESTAVL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/SinkFlow/INTRMT> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/SinkFlow/PERENL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/SinkFlow> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/SinkFlow/EPHMRL> <http://www.w3.org/2000/01/rdf-schema#label> "EPHEMERAL (FLOOD)"@en .
+<http://data.bgs.ac.uk/id/SinkFlow/ESTAVL> <http://www.w3.org/2000/01/rdf-schema#label> "ESTAVELLE"@en .
+<http://data.bgs.ac.uk/id/SinkFlow/INTRMT> <http://www.w3.org/2000/01/rdf-schema#label> "INTERMITTENT"@en .
+<http://data.bgs.ac.uk/id/SinkFlow/PERENL> <http://www.w3.org/2000/01/rdf-schema#label> "PERENNIAL"@en .
+<http://data.bgs.ac.uk/id/SinkFlow/EPHMRL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SinkFlow/ESTAVL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SinkFlow/INTRMT> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SinkFlow/PERENL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/SinkFlow> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SinkFlow/EPHMRL> <http://www.w3.org/2004/02/skos/core#definition> "Ephemeral (Flood)"@en .
+<http://data.bgs.ac.uk/id/SinkFlow/ESTAVL> <http://www.w3.org/2004/02/skos/core#definition> "Estavelle"@en .
+<http://data.bgs.ac.uk/id/SinkFlow/INTRMT> <http://www.w3.org/2004/02/skos/core#definition> "Intermittent"@en .
+<http://data.bgs.ac.uk/id/SinkFlow/PERENL> <http://www.w3.org/2004/02/skos/core#definition> "Perennial"@en .
+<http://data.bgs.ac.uk/ref/SinkFlow> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary with codes for different types of fluid flow into a sinkhole, eg. intermittent, flood."@en .
+<http://data.bgs.ac.uk/ref/SinkFlow> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SinkFlow/EPHMRL> .
+<http://data.bgs.ac.uk/ref/SinkFlow> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SinkFlow/ESTAVL> .
+<http://data.bgs.ac.uk/ref/SinkFlow> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SinkFlow/INTRMT> .
+<http://data.bgs.ac.uk/ref/SinkFlow> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SinkFlow/PERENL> .
+<http://data.bgs.ac.uk/ref/SinkFlow> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_SINK_FLOW)"@en .
+<http://data.bgs.ac.uk/id/SinkFlow/EPHMRL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SinkFlow> .
+<http://data.bgs.ac.uk/id/SinkFlow/ESTAVL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SinkFlow> .
+<http://data.bgs.ac.uk/id/SinkFlow/INTRMT> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SinkFlow> .
+<http://data.bgs.ac.uk/id/SinkFlow/PERENL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SinkFlow> .
+<http://data.bgs.ac.uk/id/SinkFlow/EPHMRL> <http://www.w3.org/2004/02/skos/core#notation> "EPHMRL"@en .
+<http://data.bgs.ac.uk/id/SinkFlow/ESTAVL> <http://www.w3.org/2004/02/skos/core#notation> "ESTAVL"@en .
+<http://data.bgs.ac.uk/id/SinkFlow/INTRMT> <http://www.w3.org/2004/02/skos/core#notation> "INTRMT"@en .
+<http://data.bgs.ac.uk/id/SinkFlow/PERENL> <http://www.w3.org/2004/02/skos/core#notation> "PERENL"@en .
+<http://data.bgs.ac.uk/id/SinkFlow/EPHMRL> <http://www.w3.org/2004/02/skos/core#prefLabel> "EPHEMERAL (FLOOD)"@en .
+<http://data.bgs.ac.uk/id/SinkFlow/ESTAVL> <http://www.w3.org/2004/02/skos/core#prefLabel> "ESTAVELLE"@en .
+<http://data.bgs.ac.uk/id/SinkFlow/INTRMT> <http://www.w3.org/2004/02/skos/core#prefLabel> "INTERMITTENT"@en .
+<http://data.bgs.ac.uk/id/SinkFlow/PERENL> <http://www.w3.org/2004/02/skos/core#prefLabel> "PERENNIAL"@en .
+<http://data.bgs.ac.uk/ref/SinkFlow> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sink Flow"@en .
+<http://data.bgs.ac.uk/id/SinkFlow/EPHMRL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SinkFlow> .
+<http://data.bgs.ac.uk/id/SinkFlow/ESTAVL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SinkFlow> .
+<http://data.bgs.ac.uk/id/SinkFlow/INTRMT> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SinkFlow> .
+<http://data.bgs.ac.uk/id/SinkFlow/PERENL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SinkFlow> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

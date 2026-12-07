@@ -1,0 +1,2571 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX unit: <http://data.bgs.ac.uk/id/Unit/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+unit:1
+    a skos:Concept ;
+    rdfs:label "Dimensionless Units"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dimensionless"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "1"@en ;
+    skos:prefLabel "Dimensionless Units"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9001
+    a skos:Concept ;
+    rdfs:label "metre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "metre"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9001> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9001"@en ;
+    skos:prefLabel "metre"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9002
+    a skos:Concept ;
+    rdfs:label "foot"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "foot"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9002> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9002"@en ;
+    skos:prefLabel "foot"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9003
+    a skos:Concept ;
+    rdfs:label "US survey foot"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "US survey foot"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9003> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9003"@en ;
+    skos:prefLabel "US survey foot"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9005
+    a skos:Concept ;
+    rdfs:label "Clarke's foot"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clarke's foot"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9005> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9005"@en ;
+    skos:prefLabel "Clarke's foot"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9014
+    a skos:Concept ;
+    rdfs:label "fathom"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "fathom"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9014> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9014"@en ;
+    skos:prefLabel "fathom"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9030
+    a skos:Concept ;
+    rdfs:label "nautical mile"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "nautical mile"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9030> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9030"@en ;
+    skos:prefLabel "nautical mile"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9031
+    a skos:Concept ;
+    rdfs:label "German legal metre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "German legal metre"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9031> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9031"@en ;
+    skos:prefLabel "German legal metre"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9033
+    a skos:Concept ;
+    rdfs:label "US survey chain"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "US survey chain"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9033> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9033"@en ;
+    skos:prefLabel "US survey chain"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9034
+    a skos:Concept ;
+    rdfs:label "US survey link"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "US survey link"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9034> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9034"@en ;
+    skos:prefLabel "US survey link"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9035
+    a skos:Concept ;
+    rdfs:label "US survey mile"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "US survey mile"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9035> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9035"@en ;
+    skos:prefLabel "US survey mile"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9036
+    a skos:Concept ;
+    rdfs:label "kilometre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "kilometre"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9036> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9036"@en ;
+    skos:prefLabel "kilometre"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9037
+    a skos:Concept ;
+    rdfs:label "Clarke's yard"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clarke's yard"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9037> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9037"@en ;
+    skos:prefLabel "Clarke's yard"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9038
+    a skos:Concept ;
+    rdfs:label "Clarke's chain"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clarke's chain"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9038> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9038"@en ;
+    skos:prefLabel "Clarke's chain"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9039
+    a skos:Concept ;
+    rdfs:label "Clarke's link"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clarke's link"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9039> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9039"@en ;
+    skos:prefLabel "Clarke's link"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9040
+    a skos:Concept ;
+    rdfs:label "British yard (Sears 1922)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British yard (Sears 1922)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9040> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9040"@en ;
+    skos:prefLabel "British yard (Sears 1922)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9041
+    a skos:Concept ;
+    rdfs:label "British foot (Sears 1922)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British foot (Sears 1922)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9041> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9041"@en ;
+    skos:prefLabel "British foot (Sears 1922)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9042
+    a skos:Concept ;
+    rdfs:label "British chain (Sears 1922)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British chain (Sears 1922)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9042> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9042"@en ;
+    skos:prefLabel "British chain (Sears 1922)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9043
+    a skos:Concept ;
+    rdfs:label "British link (Sears 1922)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British link (Sears 1922)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9043> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9043"@en ;
+    skos:prefLabel "British link (Sears 1922)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9050
+    a skos:Concept ;
+    rdfs:label "British yard (Benoit 1895 A)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British yard (Benoit 1895 A)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9050> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9050"@en ;
+    skos:prefLabel "British yard (Benoit 1895 A)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9051
+    a skos:Concept ;
+    rdfs:label "British foot (Benoit 1895 A)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British foot (Benoit 1895 A)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9051> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9051"@en ;
+    skos:prefLabel "British foot (Benoit 1895 A)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9052
+    a skos:Concept ;
+    rdfs:label "British chain (Benoit 1895 A)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British chain (Benoit 1895 A)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9052> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9052"@en ;
+    skos:prefLabel "British chain (Benoit 1895 A)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9053
+    a skos:Concept ;
+    rdfs:label "British link (Benoit 1895 A)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British link (Benoit 1895 A)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9053> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9053"@en ;
+    skos:prefLabel "British link (Benoit 1895 A)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9060
+    a skos:Concept ;
+    rdfs:label "British yard (Benoit 1895 B)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British yard (Benoit 1895 B)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9060> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9060"@en ;
+    skos:prefLabel "British yard (Benoit 1895 B)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9061
+    a skos:Concept ;
+    rdfs:label "British foot (Benoit 1895 B)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British foot (Benoit 1895 B)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9061> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9061"@en ;
+    skos:prefLabel "British foot (Benoit 1895 B)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9062
+    a skos:Concept ;
+    rdfs:label "British chain (Benoit 1895 B)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British chain (Benoit 1895 B)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9062> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9062"@en ;
+    skos:prefLabel "British chain (Benoit 1895 B)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9063
+    a skos:Concept ;
+    rdfs:label "British link (Benoit 1895 B)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British link (Benoit 1895 B)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9063> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9063"@en ;
+    skos:prefLabel "British link (Benoit 1895 B)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9070
+    a skos:Concept ;
+    rdfs:label "British foot (1865)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British foot (1865)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9070> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9070"@en ;
+    skos:prefLabel "British foot (1865)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9080
+    a skos:Concept ;
+    rdfs:label "Indian foot"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Indian foot"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9080> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9080"@en ;
+    skos:prefLabel "Indian foot"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9081
+    a skos:Concept ;
+    rdfs:label "Indian foot (1937)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Indian foot (1937)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9081> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9081"@en ;
+    skos:prefLabel "Indian foot (1937)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9082
+    a skos:Concept ;
+    rdfs:label "Indian foot (1962)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Indian foot (1962)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9082> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9082"@en ;
+    skos:prefLabel "Indian foot (1962)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9083
+    a skos:Concept ;
+    rdfs:label "Indian foot (1975)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Indian foot (1975)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9083> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9083"@en ;
+    skos:prefLabel "Indian foot (1975)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9084
+    a skos:Concept ;
+    rdfs:label "Indian yard"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Indian yard"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9084> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9084"@en ;
+    skos:prefLabel "Indian yard"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9085
+    a skos:Concept ;
+    rdfs:label "Indian yard (1937)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Indian yard (1937)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9085> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9085"@en ;
+    skos:prefLabel "Indian yard (1937)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9086
+    a skos:Concept ;
+    rdfs:label "Indian yard (1962)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Indian yard (1962)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9086> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9086"@en ;
+    skos:prefLabel "Indian yard (1962)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9087
+    a skos:Concept ;
+    rdfs:label "Indian yard (1975)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Indian yard (1975)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9087> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9087"@en ;
+    skos:prefLabel "Indian yard (1975)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9093
+    a skos:Concept ;
+    rdfs:label "Statute mile"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Statute mile"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9093> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9093"@en ;
+    skos:prefLabel "Statute mile"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9094
+    a skos:Concept ;
+    rdfs:label "Gold Coast foot"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Gold Coast foot"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9094> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9094"@en ;
+    skos:prefLabel "Gold Coast foot"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9095
+    a skos:Concept ;
+    rdfs:label "British foot (1936)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British foot (1936)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9095> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9095"@en ;
+    skos:prefLabel "British foot (1936)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9098
+    a skos:Concept ;
+    rdfs:label "link"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "link"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9098> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9098"@en ;
+    skos:prefLabel "link"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9101
+    a skos:Concept ;
+    rdfs:label "radian"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "radian"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9101> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9101"@en ;
+    skos:prefLabel "radian"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9102
+    a skos:Concept ;
+    rdfs:label "degree"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "degree"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9102> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9102"@en ;
+    skos:prefLabel "degree"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9103
+    a skos:Concept ;
+    rdfs:label "arc-minute"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "arc-minute"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9103> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9103"@en ;
+    skos:prefLabel "arc-minute"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9104
+    a skos:Concept ;
+    rdfs:label "arc-second"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "arc-second"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9104> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9104"@en ;
+    skos:prefLabel "arc-second"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9105
+    a skos:Concept ;
+    rdfs:label "grad"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "grad"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9105> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9105"@en ;
+    skos:prefLabel "grad"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9106
+    a skos:Concept ;
+    rdfs:label "gon"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "gon"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9106> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9106"@en ;
+    skos:prefLabel "gon"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9107
+    a skos:Concept ;
+    rdfs:label "degree minute second"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "degree minute second"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9107> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9107"@en ;
+    skos:prefLabel "degree minute second"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9108
+    a skos:Concept ;
+    rdfs:label "degree minute second hemisphere"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "degree minute second hemisphere"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9108> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9108"@en ;
+    skos:prefLabel "degree minute second hemisphere"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9109
+    a skos:Concept ;
+    rdfs:label "microradian"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "microradian"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9109> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9109"@en ;
+    skos:prefLabel "microradian"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9110
+    a skos:Concept ;
+    rdfs:label "sexagesimal DMS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "sexagesimal DMS"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9110> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9110"@en ;
+    skos:prefLabel "sexagesimal DMS"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9111
+    a skos:Concept ;
+    rdfs:label "sexagesimal DM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "sexagesimal DM"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9111> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9111"@en ;
+    skos:prefLabel "sexagesimal DM"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9112
+    a skos:Concept ;
+    rdfs:label "centesimal minute"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "centesimal minute"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9112> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9112"@en ;
+    skos:prefLabel "centesimal minute"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9113
+    a skos:Concept ;
+    rdfs:label "centesimal second"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "centesimal second"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9113> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9113"@en ;
+    skos:prefLabel "centesimal second"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9114
+    a skos:Concept ;
+    rdfs:label "mil_6400"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "mil_6400"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9114> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9114"@en ;
+    skos:prefLabel "mil_6400"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9115
+    a skos:Concept ;
+    rdfs:label "degree minute"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "degree minute"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9115> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9115"@en ;
+    skos:prefLabel "degree minute"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9116
+    a skos:Concept ;
+    rdfs:label "degree hemisphere"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "degree hemisphere"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9116> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9116"@en ;
+    skos:prefLabel "degree hemisphere"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9117
+    a skos:Concept ;
+    rdfs:label "hemisphere degree"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "hemisphere degree"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9117> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9117"@en ;
+    skos:prefLabel "hemisphere degree"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9118
+    a skos:Concept ;
+    rdfs:label "degree minute hemisphere"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "degree minute hemisphere"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9118> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9118"@en ;
+    skos:prefLabel "degree minute hemisphere"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9119
+    a skos:Concept ;
+    rdfs:label "hemisphere degree minute"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "hemisphere degree minute"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9119> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9119"@en ;
+    skos:prefLabel "hemisphere degree minute"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9120
+    a skos:Concept ;
+    rdfs:label "hemisphere degree minute second"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "hemisphere degree minute second"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9120> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9120"@en ;
+    skos:prefLabel "hemisphere degree minute second"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9121
+    a skos:Concept ;
+    rdfs:label "sexagesimal DMS.s"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "sexagesimal DMS.s"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9121> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9121"@en ;
+    skos:prefLabel "sexagesimal DMS.s"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9122
+    a skos:Concept ;
+    rdfs:label "degree (supplier to define representation)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "degree (supplier to define representation)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9122> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9122"@en ;
+    skos:prefLabel "degree (supplier to define representation)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9201
+    a skos:Concept ;
+    rdfs:label "unity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "unity"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9201> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9201"@en ;
+    skos:prefLabel "unity"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9202
+    a skos:Concept ;
+    rdfs:label "parts per million"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "parts per million"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9202> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9202"@en ;
+    skos:prefLabel "parts per million"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9203
+    a skos:Concept ;
+    rdfs:label "coefficient"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "coefficient"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9203> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9203"@en ;
+    skos:prefLabel "coefficient"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9204
+    a skos:Concept ;
+    rdfs:label "Bin width 330 US survey feet"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bin width 330 US survey feet"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9204> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9204"@en ;
+    skos:prefLabel "Bin width 330 US survey feet"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9205
+    a skos:Concept ;
+    rdfs:label "Bin width 165 US survey feet"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bin width 165 US survey feet"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9205> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9205"@en ;
+    skos:prefLabel "Bin width 165 US survey feet"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9206
+    a skos:Concept ;
+    rdfs:label "Bin width 82.5 US survey feet"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bin width 82.5 US survey feet"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9206> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9206"@en ;
+    skos:prefLabel "Bin width 82.5 US survey feet"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9207
+    a skos:Concept ;
+    rdfs:label "Bin width 37.5 metres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bin width 37.5 metres"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9207> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9207"@en ;
+    skos:prefLabel "Bin width 37.5 metres"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9208
+    a skos:Concept ;
+    rdfs:label "Bin width 25 metres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bin width 25 metres"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9208> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9208"@en ;
+    skos:prefLabel "Bin width 25 metres"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9209
+    a skos:Concept ;
+    rdfs:label "Bin width 12.5 metres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bin width 12.5 metres"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9209> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9209"@en ;
+    skos:prefLabel "Bin width 12.5 metres"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9210
+    a skos:Concept ;
+    rdfs:label "Bin width 6.25 metres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bin width 6.25 metres"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9210> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9210"@en ;
+    skos:prefLabel "Bin width 6.25 metres"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9211
+    a skos:Concept ;
+    rdfs:label "Bin width 3.125 metres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bin width 3.125 metres"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9211> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9211"@en ;
+    skos:prefLabel "Bin width 3.125 metres"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:9301
+    a skos:Concept ;
+    rdfs:label "British chain (Sears 1922 truncated)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British chain (Sears 1922 truncated)"@en ;
+    skos:exactMatch <http://www.opengis.net/def/uom/EPSG/0/9301> ;
+    skos:inScheme ref:Unit ;
+    skos:notation "9301"@en ;
+    skos:prefLabel "British chain (Sears 1922 truncated)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:A
+    a skos:Concept ;
+    rdfs:label "Amp"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ampere"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "A"@en ;
+    skos:prefLabel "Amp"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:BBPD
+    a skos:Concept ;
+    rdfs:label "Billion barrels per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BILLION BARRELS PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "BBPD"@en ;
+    skos:prefLabel "Billion barrels per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:BCFPD
+    a skos:Concept ;
+    rdfs:label "Billion cubic feet per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BILLION CUBIC FEET PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "BCFPD"@en ;
+    skos:prefLabel "Billion cubic feet per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:BCMPD
+    a skos:Concept ;
+    rdfs:label "Billion cubic metres per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BILLION CUBIC METRES PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "BCMPD"@en ;
+    skos:prefLabel "Billion cubic metres per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:BGPD
+    a skos:Concept ;
+    rdfs:label "Billion gallons per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BILLION GALLONS PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "BGPD"@en ;
+    skos:prefLabel "Billion gallons per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:BPD
+    a skos:Concept ;
+    rdfs:label "Barrels per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BARRELS PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "BPD"@en ;
+    skos:prefLabel "Barrels per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:BTPD
+    a skos:Concept ;
+    rdfs:label "Billion tonnes per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BILLION TONNES PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "BTPD"@en ;
+    skos:prefLabel "Billion tonnes per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:BTUlb
+    a skos:Concept ;
+    rdfs:label "British Thermal Units per Pound"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "British Thermal Units per Pound"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "BTUlb"@en ;
+    skos:prefLabel "British Thermal Units per Pound"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:C
+    a skos:Concept ;
+    rdfs:label "Centimetres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CENTIMETRES"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "C"@en ;
+    skos:prefLabel "Centimetres"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:CFPD
+    a skos:Concept ;
+    rdfs:label "Cubic feet per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CUBIC FEET PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "CFPD"@en ;
+    skos:prefLabel "Cubic feet per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:CMPD
+    a skos:Concept ;
+    rdfs:label "Cubic metres per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CUBIC METRES PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "CMPD"@en ;
+    skos:prefLabel "Cubic metres per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:D
+    a skos:Concept ;
+    rdfs:label "Darcys"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Darcys"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "D"@en ;
+    skos:prefLabel "Darcys"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:DSM
+    a skos:Concept ;
+    rdfs:label "deci Siemens per metre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "deci Siemens per metre"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "DSM"@en ;
+    skos:prefLabel "deci Siemens per metre"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:Date
+    a skos:Concept ;
+    rdfs:label "A Date"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A Date in the Gregorian Calendar"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "Date"@en ;
+    skos:prefLabel "A Date"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:EC
+    a skos:Concept ;
+    rdfs:label "Engineer's (Ramden's) chain"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ENGINEER'S CHAIN (RAMDEN'S CHAIN)"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "EC"@en ;
+    skos:prefLabel "Engineer's (Ramden's) chain"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:ELC
+    a skos:Concept ;
+    rdfs:label "Electrical Conductivity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Electrical Conductivity"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "ELC"@en ;
+    skos:prefLabel "Electrical Conductivity"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:FRACTM
+    a skos:Concept ;
+    rdfs:label "Fractures per cubic metre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fractures per cubic metre"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "FRACTM"@en ;
+    skos:prefLabel "Fractures per cubic metre"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:FTU
+    a skos:Concept ;
+    rdfs:label "Formazin Turbidity Unit"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Formazin Turbidity Unit"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "FTU"@en ;
+    skos:prefLabel "Formazin Turbidity Unit"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:Frac
+    a skos:Concept ;
+    rdfs:label "Fraction"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Proportion or Fraction"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "Frac"@en ;
+    skos:prefLabel "Fraction"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:G
+    a skos:Concept ;
+    rdfs:label "gram"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The gram (abbreviation, g or gm) is the cgs (centimeter/gram/second) unit of mass."@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "G"@en ;
+    skos:prefLabel "gram"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:GA
+    a skos:Concept ;
+    rdfs:label "Billion years ago"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Billion years ago"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "GA"@en ;
+    skos:prefLabel "Billion years ago"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:GH
+    a skos:Concept ;
+    rdfs:label "Gallons per hour"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Gallons per hour"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "GH"@en ;
+    skos:prefLabel "Gallons per hour"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:GHFT
+    a skos:Concept ;
+    rdfs:label "Gallons per hour per foot"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Gallons per hour per foot"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "GHFT"@en ;
+    skos:prefLabel "Gallons per hour per foot"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:GM
+    a skos:Concept ;
+    rdfs:label "Gallons per minute"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Gallons per minute"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "GM"@en ;
+    skos:prefLabel "Gallons per minute"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:GPD
+    a skos:Concept ;
+    rdfs:label "Gallons per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GALLONS PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "GPD"@en ;
+    skos:prefLabel "Gallons per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:HPA
+    a skos:Concept ;
+    rdfs:label "Hectopascal"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Hectopascal"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "HPA"@en ;
+    skos:prefLabel "Hectopascal"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:I
+    a skos:Concept ;
+    rdfs:label "Inches"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INCHES"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "I"@en ;
+    skos:prefLabel "Inches"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:JTU
+    a skos:Concept ;
+    rdfs:label "Jackson Turbidity Unit"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Jackson Turbidity Unit"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "JTU"@en ;
+    skos:prefLabel "Jackson Turbidity Unit"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:KA
+    a skos:Concept ;
+    rdfs:label "Thousand years ago"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Thousand years ago"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "KA"@en ;
+    skos:prefLabel "Thousand years ago"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:KBPD
+    a skos:Concept ;
+    rdfs:label "Thousand barrels per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "THOUSAND BARRELS PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "KBPD"@en ;
+    skos:prefLabel "Thousand barrels per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:KCFPD
+    a skos:Concept ;
+    rdfs:label "Thousand cubic feet per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "THOUSADN CUBIC FEET PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "KCFPD"@en ;
+    skos:prefLabel "Thousand cubic feet per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:KCMPD
+    a skos:Concept ;
+    rdfs:label "Thousand cubic metres per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "THOUSAND CUBIC METRES PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "KCMPD"@en ;
+    skos:prefLabel "Thousand cubic metres per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:KGPD
+    a skos:Concept ;
+    rdfs:label "Thousand gallons per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "THOUSAND GALLONS PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "KGPD"@en ;
+    skos:prefLabel "Thousand gallons per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:KPA
+    a skos:Concept ;
+    rdfs:label "Kilopascal"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Kilopascal"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "KPA"@en ;
+    skos:prefLabel "Kilopascal"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:KTPD
+    a skos:Concept ;
+    rdfs:label "Thousand tonnes per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "THOUSAND TONNES PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "KTPD"@en ;
+    skos:prefLabel "Thousand tonnes per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:L
+    a skos:Concept ;
+    rdfs:label "Litre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Litre"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "L"@en ;
+    skos:prefLabel "Litre"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:LD
+    a skos:Concept ;
+    rdfs:label "Litres per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Litres per day"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "LD"@en ;
+    skos:prefLabel "Litres per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:LPM
+    a skos:Concept ;
+    rdfs:label "Litres per minute"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Litres per minute"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "LPM"@en ;
+    skos:prefLabel "Litres per minute"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:LPM3
+    a skos:Concept ;
+    rdfs:label "Litres per cubic metre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Litres per cubic metre"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "LPM3"@en ;
+    skos:prefLabel "Litres per cubic metre"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:LPS
+    a skos:Concept ;
+    rdfs:label "Litres per Second"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Litres per Second"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "LPS"@en ;
+    skos:prefLabel "Litres per Second"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:M2D
+    a skos:Concept ;
+    rdfs:label "Metres squared per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metres squared per day"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "M2D"@en ;
+    skos:prefLabel "Metres squared per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:M2H
+    a skos:Concept ;
+    rdfs:label "Metres squared per hour"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metres squared per hour"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "M2H"@en ;
+    skos:prefLabel "Metres squared per hour"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:M2S
+    a skos:Concept ;
+    rdfs:label "Metres squared per second"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metres squared per second"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "M2S"@en ;
+    skos:prefLabel "Metres squared per second"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:M3
+    a skos:Concept ;
+    rdfs:label "Cubic Metres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cubic Metres"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "M3"@en ;
+    skos:prefLabel "Cubic Metres"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:M3A
+    a skos:Concept ;
+    rdfs:label "Cubic metres per annum"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cubic metres per annum"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "M3A"@en ;
+    skos:prefLabel "Cubic metres per annum"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:M3DM
+    a skos:Concept ;
+    rdfs:label "Metres cubed per day per metre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metres cubed per day per metre"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "M3DM"@en ;
+    skos:prefLabel "Metres cubed per day per metre"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:M3H
+    a skos:Concept ;
+    rdfs:label "Cubic metres per hour"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cubic metres per hour"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "M3H"@en ;
+    skos:prefLabel "Cubic metres per hour"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:M3M
+    a skos:Concept ;
+    rdfs:label "Cubic metres per minute"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cubic metres per minute"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "M3M"@en ;
+    skos:prefLabel "Cubic metres per minute"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:M3S
+    a skos:Concept ;
+    rdfs:label "Cubic metres per second"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cubic metres per second"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "M3S"@en ;
+    skos:prefLabel "Cubic metres per second"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MA
+    a skos:Concept ;
+    rdfs:label "Million years ago"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Million years ago"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MA"@en ;
+    skos:prefLabel "Million years ago"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MAOD
+    a skos:Concept ;
+    rdfs:label "Metres above ordnance datum"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metres above ordnance datum"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MAOD"@en ;
+    skos:prefLabel "Metres above ordnance datum"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MBAR
+    a skos:Concept ;
+    rdfs:label "Pressure in Millibar"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Pressure in Millibar"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MBAR"@en ;
+    skos:prefLabel "Pressure in Millibar"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MBPD
+    a skos:Concept ;
+    rdfs:label "Million barrels per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MILLION BARRELS PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MBPD"@en ;
+    skos:prefLabel "Million barrels per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MCFPD
+    a skos:Concept ;
+    rdfs:label "Million cubic feet per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MILLION CUBIC FEET PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MCFPD"@en ;
+    skos:prefLabel "Million cubic feet per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MCMPD
+    a skos:Concept ;
+    rdfs:label "Million cubic metres per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MILLION CUBIC METRES PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MCMPD"@en ;
+    skos:prefLabel "Million cubic metres per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MD
+    a skos:Concept ;
+    rdfs:label "Metres per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metres per day"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MD"@en ;
+    skos:prefLabel "Metres per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MGD
+    a skos:Concept ;
+    rdfs:label "Mega gallons per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mega gallons per day"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MGD"@en ;
+    skos:prefLabel "Mega gallons per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MGKG
+    a skos:Concept ;
+    rdfs:label "Milligrams per kilogram"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Milligrams per kilogram"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MGKG"@en ;
+    skos:prefLabel "Milligrams per kilogram"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MGM3
+    a skos:Concept ;
+    rdfs:label "Milligrams per cubic metre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Milligrams per cubic metre"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MGM3"@en ;
+    skos:prefLabel "Milligrams per cubic metre"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MGPD
+    a skos:Concept ;
+    rdfs:label "Million gallons per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MILLION GALLONS PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MGPD"@en ;
+    skos:prefLabel "Million gallons per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MLD
+    a skos:Concept ;
+    rdfs:label "Mega litres per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mega litres per day"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MLD"@en ;
+    skos:prefLabel "Mega litres per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MM
+    a skos:Concept ;
+    rdfs:label "Millimetres"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MILLIMETRES"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MM"@en ;
+    skos:prefLabel "Millimetres"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MPA
+    a skos:Concept ;
+    rdfs:label "Megapascal"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Megapascal"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MPA"@en ;
+    skos:prefLabel "Megapascal"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MR
+    a skos:Concept ;
+    rdfs:label "meer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The m approximately \"the distance a miner, while standing waist-deep in a pit, can throw his pick backwards over his head\". Its a measure local to Derbyshire/Yorkshire, but may extend further in the n"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MR"@en ;
+    skos:prefLabel "meer"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MS
+    a skos:Concept ;
+    rdfs:label "Millilitres per second"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Millilitres per second"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MS"@en ;
+    skos:prefLabel "Millilitres per second"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MSECS
+    a skos:Concept ;
+    rdfs:label "Milliseconds (Travel Time)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Milliseconds (Travel Time)"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MSECS"@en ;
+    skos:prefLabel "Milliseconds (Travel Time)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MSTWTT
+    a skos:Concept ;
+    rdfs:label "Milliseconds TWTT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Milliseconds two way travel time"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MSTWTT"@en ;
+    skos:prefLabel "Milliseconds TWTT"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:MTPD
+    a skos:Concept ;
+    rdfs:label "Million tonnes per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MILLION TONNES PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "MTPD"@en ;
+    skos:prefLabel "Million tonnes per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:NTU
+    a skos:Concept ;
+    rdfs:label "Nephelometric Turbidity Units"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Nephelometric Turbidity Units"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "NTU"@en ;
+    skos:prefLabel "Nephelometric Turbidity Units"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:Ohmm
+    a skos:Concept ;
+    rdfs:label "Resistivity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Resistivity"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "Ohmm"@en ;
+    skos:prefLabel "Resistivity"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:PER
+    a skos:Concept ;
+    rdfs:label "Percentage"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Percentile Proportion"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "PER"@en ;
+    skos:prefLabel "Percentage"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:PPMM
+    a skos:Concept ;
+    rdfs:label "Parts per million per metre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Parts per million per metre"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "PPMM"@en ;
+    skos:prefLabel "Parts per million per metre"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:PSI
+    a skos:Concept ;
+    rdfs:label "Pounds per square Inch"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Pressure in Pounds per square Inch (PSI)"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "PSI"@en ;
+    skos:prefLabel "Pounds per square Inch"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:PSU
+    a skos:Concept ;
+    rdfs:label "Practical Salinity Unit"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Practical Salinity Unit"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "PSU"@en ;
+    skos:prefLabel "Practical Salinity Unit"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:Pa
+    a skos:Concept ;
+    rdfs:label "Pascal"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Pascal"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "Pa"@en ;
+    skos:prefLabel "Pascal"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:S
+    a skos:Concept ;
+    rdfs:label "Siemens"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Siemens"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "S"@en ;
+    skos:prefLabel "Siemens"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:S-cm
+    a skos:Concept ;
+    rdfs:label "Siemens per centimetre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Siemens per centimetre"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "S/cm"@en ;
+    skos:prefLabel "Siemens per centimetre"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:SDU
+    a skos:Concept ;
+    rdfs:label "Standardised Density Unit"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Standardised Density Unit (SDU)"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "SDU"@en ;
+    skos:prefLabel "Standardised Density Unit"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:SECS
+    a skos:Concept ;
+    rdfs:label "Seconds (Travel Time)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Seconds (Travel Time)"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "SECS"@en ;
+    skos:prefLabel "Seconds (Travel Time)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:SFU
+    a skos:Concept ;
+    rdfs:label "percentage"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Soil moisture unit expressed as a %, generally between 30 and 60"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "SFU"@en ;
+    skos:prefLabel "percentage"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:SNU
+    a skos:Concept ;
+    rdfs:label "Standard Neutron Units"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Standard Neutron Units (SNU)"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "SNU"@en ;
+    skos:prefLabel "Standard Neutron Units"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:SPerm
+    a skos:Concept ;
+    rdfs:label "Siemens per metre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Siemens per metre"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "SPerm"@en ;
+    skos:prefLabel "Siemens per metre"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:STWTT
+    a skos:Concept ;
+    rdfs:label "Seconds TWTT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Seconds two way travel time"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "STWTT"@en ;
+    skos:prefLabel "Seconds TWTT"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:TPD
+    a skos:Concept ;
+    rdfs:label "Tonnes per day"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TONNES PER DAY"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "TPD"@en ;
+    skos:prefLabel "Tonnes per day"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:TempC
+    a skos:Concept ;
+    rdfs:label "Temperature in Degrees Celsius"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Celsius"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "TempC"@en ;
+    skos:prefLabel "Temperature in Degrees Celsius"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:TempK
+    a skos:Concept ;
+    rdfs:label "Absolute Temperature in Degrees Kelvin"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Absolute Temperature"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "TempK"@en ;
+    skos:prefLabel "Absolute Temperature in Degrees Kelvin"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:UPA
+    a skos:Concept ;
+    rdfs:label "Micropascals"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Micropascals"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "UPA"@en ;
+    skos:prefLabel "Micropascals"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:V
+    a skos:Concept ;
+    rdfs:label "Volt"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Volt"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "V"@en ;
+    skos:prefLabel "Volt"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:WTPREC
+    a skos:Concept ;
+    rdfs:label "Weight Percent"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Weight Percent"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "WTPREC"@en ;
+    skos:prefLabel "Weight Percent"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:YBP
+    a skos:Concept ;
+    rdfs:label "Years before present"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Years before present"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "YBP"@en ;
+    skos:prefLabel "Years before present"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:bar
+    a skos:Concept ;
+    rdfs:label "Bar"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Pressure in Bar"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "bar"@en ;
+    skos:prefLabel "Bar"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:couPs
+    a skos:Concept ;
+    rdfs:label "Counts per Second"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Counts per Second"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "couPs"@en ;
+    skos:prefLabel "Counts per Second"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:gAPI
+    a skos:Concept ;
+    rdfs:label "gAPI (Standard)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "gamma American Petroleum Institute Standard"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "gAPI"@en ;
+    skos:prefLabel "gAPI (Standard)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:gPcm3
+    a skos:Concept ;
+    rdfs:label "Density (g/cm3)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Density (Grammes per Cubic Centimetre)"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "gPcm3"@en ;
+    skos:prefLabel "Density (g/cm3)"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:gPerL
+    a skos:Concept ;
+    rdfs:label "grammes per litre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "grammes per litre"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "gPerL"@en ;
+    skos:prefLabel "grammes per litre"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:kJKg
+    a skos:Concept ;
+    rdfs:label "Kilojoule per Kilogram"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Kilojoule per Kilogram"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "kJKg"@en ;
+    skos:prefLabel "Kilojoule per Kilogram"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:kV
+    a skos:Concept ;
+    rdfs:label "Kilovolt"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Kilovolt"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "kV"@en ;
+    skos:prefLabel "Kilovolt"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:kWh
+    a skos:Concept ;
+    rdfs:label "Kilowatt per hour"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Kilowatt per hour"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "kWh"@en ;
+    skos:prefLabel "Kilowatt per hour"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:kgPm3
+    a skos:Concept ;
+    rdfs:label "Density"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Density"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "kgPm3"@en ;
+    skos:prefLabel "Density"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:mA
+    a skos:Concept ;
+    rdfs:label "Milliamp"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Milliamp"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "mA"@en ;
+    skos:prefLabel "Milliamp"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:mH2O
+    a skos:Concept ;
+    rdfs:label "metres of H2O"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "metres of H2O"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "mH2O"@en ;
+    skos:prefLabel "metres of H2O"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:mV
+    a skos:Concept ;
+    rdfs:label "MilliVolts"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MilliVolts"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "mV"@en ;
+    skos:prefLabel "MilliVolts"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:mcA
+    a skos:Concept ;
+    rdfs:label "Microamp"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Microamp"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "mcA"@en ;
+    skos:prefLabel "Microamp"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:mcM
+    a skos:Concept ;
+    rdfs:label "Micrometers"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Micrometers"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "mcM"@en ;
+    skos:prefLabel "Micrometers"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:mcg
+    a skos:Concept ;
+    rdfs:label "microgram"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "microgram, a metric unit of mass equal to 0.001 milligram (mg) or one millionth of a gram."@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "mcg"@en ;
+    skos:prefLabel "microgram"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:mcppx
+    a skos:Concept ;
+    rdfs:label "Microns per Pixel"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Microns per Pixel"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "mcppx"@en ;
+    skos:prefLabel "Microns per Pixel"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:meq
+    a skos:Concept ;
+    rdfs:label "Milliequivalent per 100g"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Milliequivalent per 100g"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "meq"@en ;
+    skos:prefLabel "Milliequivalent per 100g"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:mg
+    a skos:Concept ;
+    rdfs:label "milligram"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "milligram (mg), a very common metric unit of mass equal to 0.001 gram or 1000 micrograms (µg or mcg)."@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "mg"@en ;
+    skos:prefLabel "milligram"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:mgPerL
+    a skos:Concept ;
+    rdfs:label "milligrammes per litre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "milligrammes per litre"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "mgPerL"@en ;
+    skos:prefLabel "milligrammes per litre"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:micSPm
+    a skos:Concept ;
+    rdfs:label "micro Siemens per centimetre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "micro Siemens per centimetre"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "micSPm"@en ;
+    skos:prefLabel "micro Siemens per centimetre"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:micron
+    a skos:Concept ;
+    rdfs:label "Micron"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Micron"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "micron"@en ;
+    skos:prefLabel "Micron"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:milliD
+    a skos:Concept ;
+    rdfs:label "milli Darcys"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "milli Darcys"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "milliD"@en ;
+    skos:prefLabel "milli Darcys"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:mispft
+    a skos:Concept ;
+    rdfs:label "Micro-Seconds per foot"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Micro-Seconds per foot"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "mispft"@en ;
+    skos:prefLabel "Micro-Seconds per foot"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:mpers
+    a skos:Concept ;
+    rdfs:label "Metres per Second"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metres per Second"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "mpers"@en ;
+    skos:prefLabel "Metres per Second"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:percentVol
+    a skos:Concept ;
+    rdfs:label "percent Volume"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "percent Volume"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "percentVol"@en ;
+    skos:prefLabel "percent Volume"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+unit:sqm
+    a skos:Concept ;
+    rdfs:label "Square Metre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Square Metre"@en ;
+    skos:inScheme ref:Unit ;
+    skos:notation "sqm"@en ;
+    skos:prefLabel "Square Metre"@en ;
+    skos:topConceptOf ref:Unit ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:Unit
+    a skos:ConceptScheme ;
+    dcterms:created "2006-04-26"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/Unit"^^xsd:anyURI ;
+    dcterms:modified "2026-10-19"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of measurement units used for a specific property; e.g. metres, centimetres, inches, chains, fathoms, kilograms, tons, pints, quarts, gallons, litres, square metres, cubic metres."@en ;
+    skos:hasTopConcept
+        unit:1 ,
+        unit:9001 ,
+        unit:9002 ,
+        unit:9003 ,
+        unit:9005 ,
+        unit:9014 ,
+        unit:9030 ,
+        unit:9031 ,
+        unit:9033 ,
+        unit:9034 ,
+        unit:9035 ,
+        unit:9036 ,
+        unit:9037 ,
+        unit:9038 ,
+        unit:9039 ,
+        unit:9040 ,
+        unit:9041 ,
+        unit:9042 ,
+        unit:9043 ,
+        unit:9050 ,
+        unit:9051 ,
+        unit:9052 ,
+        unit:9053 ,
+        unit:9060 ,
+        unit:9061 ,
+        unit:9062 ,
+        unit:9063 ,
+        unit:9070 ,
+        unit:9080 ,
+        unit:9081 ,
+        unit:9082 ,
+        unit:9083 ,
+        unit:9084 ,
+        unit:9085 ,
+        unit:9086 ,
+        unit:9087 ,
+        unit:9093 ,
+        unit:9094 ,
+        unit:9095 ,
+        unit:9098 ,
+        unit:9101 ,
+        unit:9102 ,
+        unit:9103 ,
+        unit:9104 ,
+        unit:9105 ,
+        unit:9106 ,
+        unit:9107 ,
+        unit:9108 ,
+        unit:9109 ,
+        unit:9110 ,
+        unit:9111 ,
+        unit:9112 ,
+        unit:9113 ,
+        unit:9114 ,
+        unit:9115 ,
+        unit:9116 ,
+        unit:9117 ,
+        unit:9118 ,
+        unit:9119 ,
+        unit:9120 ,
+        unit:9121 ,
+        unit:9122 ,
+        unit:9201 ,
+        unit:9202 ,
+        unit:9203 ,
+        unit:9204 ,
+        unit:9205 ,
+        unit:9206 ,
+        unit:9207 ,
+        unit:9208 ,
+        unit:9209 ,
+        unit:9210 ,
+        unit:9211 ,
+        unit:9301 ,
+        unit:A ,
+        unit:BBPD ,
+        unit:BCFPD ,
+        unit:BCMPD ,
+        unit:BGPD ,
+        unit:BPD ,
+        unit:BTPD ,
+        unit:BTUlb ,
+        unit:C ,
+        unit:CFPD ,
+        unit:CMPD ,
+        unit:D ,
+        unit:DSM ,
+        unit:Date ,
+        unit:EC ,
+        unit:ELC ,
+        unit:FRACTM ,
+        unit:FTU ,
+        unit:Frac ,
+        unit:G ,
+        unit:GA ,
+        unit:GH ,
+        unit:GHFT ,
+        unit:GM ,
+        unit:GPD ,
+        unit:HPA ,
+        unit:I ,
+        unit:JTU ,
+        unit:KA ,
+        unit:KBPD ,
+        unit:KCFPD ,
+        unit:KCMPD ,
+        unit:KGPD ,
+        unit:KPA ,
+        unit:KTPD ,
+        unit:L ,
+        unit:LD ,
+        unit:LPM ,
+        unit:LPM3 ,
+        unit:LPS ,
+        unit:M2D ,
+        unit:M2H ,
+        unit:M2S ,
+        unit:M3 ,
+        unit:M3A ,
+        unit:M3DM ,
+        unit:M3H ,
+        unit:M3M ,
+        unit:M3S ,
+        unit:MA ,
+        unit:MAOD ,
+        unit:MBAR ,
+        unit:MBPD ,
+        unit:MCFPD ,
+        unit:MCMPD ,
+        unit:MD ,
+        unit:MGD ,
+        unit:MGKG ,
+        unit:MGM3 ,
+        unit:MGPD ,
+        unit:MLD ,
+        unit:MM ,
+        unit:MPA ,
+        unit:MR ,
+        unit:MS ,
+        unit:MSECS ,
+        unit:MSTWTT ,
+        unit:MTPD ,
+        unit:NTU ,
+        unit:Ohmm ,
+        unit:PER ,
+        unit:PPMM ,
+        unit:PSI ,
+        unit:PSU ,
+        unit:Pa ,
+        unit:S ,
+        unit:S-cm ,
+        unit:SDU ,
+        unit:SECS ,
+        unit:SFU ,
+        unit:SNU ,
+        unit:SPerm ,
+        unit:STWTT ,
+        unit:TPD ,
+        unit:TempC ,
+        unit:TempK ,
+        unit:UPA ,
+        unit:V ,
+        unit:WTPREC ,
+        unit:YBP ,
+        unit:bar ,
+        unit:couPs ,
+        unit:gAPI ,
+        unit:gPcm3 ,
+        unit:gPerL ,
+        unit:kJKg ,
+        unit:kV ,
+        unit:kWh ,
+        unit:kgPm3 ,
+        unit:mA ,
+        unit:mH2O ,
+        unit:mV ,
+        unit:mcA ,
+        unit:mcM ,
+        unit:mcg ,
+        unit:mcppx ,
+        unit:meq ,
+        unit:mg ,
+        unit:mgPerL ,
+        unit:micSPm ,
+        unit:micron ,
+        unit:milliD ,
+        unit:mispft ,
+        unit:mpers ,
+        unit:percentVol ,
+        unit:sqm ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_UNIT_OF_MEASURE)"@en ;
+    skos:prefLabel "Unit"@en ;
+.

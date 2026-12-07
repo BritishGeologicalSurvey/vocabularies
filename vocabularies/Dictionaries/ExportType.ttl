@@ -1,0 +1,93 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX exporttype: <http://data.bgs.ac.uk/id/ExportType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+exporttype:AD
+    a skos:Concept ;
+    rdfs:label "ASCII Format Digital image"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ExportType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ASCII Format Digital image"@en ;
+    skos:inScheme ref:ExportType ;
+    skos:notation "AD"@en ;
+    skos:prefLabel "ASCII Format Digital image"@en ;
+    skos:topConceptOf ref:ExportType ;
+.
+
+exporttype:DA
+    a skos:Concept ;
+    rdfs:label "Digital Animation"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ExportType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Digital Animation"@en ;
+    skos:inScheme ref:ExportType ;
+    skos:notation "DA"@en ;
+    skos:prefLabel "Digital Animation"@en ;
+    skos:topConceptOf ref:ExportType ;
+.
+
+exporttype:DI
+    a skos:Concept ;
+    rdfs:label "Binary Digital image"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ExportType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Binary Digital image"@en ;
+    skos:inScheme ref:ExportType ;
+    skos:notation "DI"@en ;
+    skos:prefLabel "Binary Digital image"@en ;
+    skos:topConceptOf ref:ExportType ;
+.
+
+exporttype:IM
+    a skos:Concept ;
+    rdfs:label "Conventional Photographic image"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ExportType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Conventional Photographic image"@en ;
+    skos:inScheme ref:ExportType ;
+    skos:notation "IM"@en ;
+    skos:prefLabel "Conventional Photographic image"@en ;
+    skos:topConceptOf ref:ExportType ;
+.
+
+exporttype:VR
+    a skos:Concept ;
+    rdfs:label "Virtual Reality Modelling"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ExportType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Virtual Reality Modelling"@en ;
+    skos:inScheme ref:ExportType ;
+    skos:notation "VR"@en ;
+    skos:prefLabel "Virtual Reality Modelling"@en ;
+    skos:topConceptOf ref:ExportType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:ExportType
+    a skos:ConceptScheme ;
+    dcterms:created "2003-08-29"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/ExportType"^^xsd:anyURI ;
+    dcterms:modified "2004-07-08"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A Dictionary of types of export data. Egs: Binary digital Image file; Conventional photograph etc."@en ;
+    skos:hasTopConcept
+        exporttype:AD ,
+        exporttype:DA ,
+        exporttype:DI ,
+        exporttype:IM ,
+        exporttype:VR ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_EXPORT_TYPE)"@en ;
+    skos:prefLabel "Export Type"@en ;
+.

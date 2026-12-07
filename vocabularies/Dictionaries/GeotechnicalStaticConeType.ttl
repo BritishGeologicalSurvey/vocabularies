@@ -1,0 +1,145 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geotechnicalstaticconetype: <http://data.bgs.ac.uk/id/GeotechnicalStaticConeType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geotechnicalstaticconetype:CC
+    a skos:Concept ;
+    rdfs:label "Conductivity cone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalStaticConeType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Conductivity cone"@en ;
+    skos:inScheme ref:GeotechnicalStaticConeType ;
+    skos:notation "CC"@en ;
+    skos:prefLabel "Conductivity cone"@en ;
+    skos:topConceptOf ref:GeotechnicalStaticConeType ;
+.
+
+geotechnicalstaticconetype:CPT
+    a skos:Concept ;
+    rdfs:label "Cone Penetration"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalStaticConeType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cone Penetration"@en ;
+    skos:inScheme ref:GeotechnicalStaticConeType ;
+    skos:notation "CPT"@en ;
+    skos:prefLabel "Cone Penetration"@en ;
+    skos:topConceptOf ref:GeotechnicalStaticConeType ;
+.
+
+geotechnicalstaticconetype:CP_FP_W2P_S
+    a skos:Concept ;
+    rdfs:label "Undefined"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalStaticConeType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Undefined"@en ;
+    skos:inScheme ref:GeotechnicalStaticConeType ;
+    skos:notation "C+F+W2+S"@en ;
+    skos:prefLabel "Undefined"@en ;
+    skos:topConceptOf ref:GeotechnicalStaticConeType ;
+.
+
+geotechnicalstaticconetype:EC
+    a skos:Concept ;
+    rdfs:label "Electric cone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalStaticConeType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Electric cone"@en ;
+    skos:inScheme ref:GeotechnicalStaticConeType ;
+    skos:notation "EC"@en ;
+    skos:prefLabel "Electric cone"@en ;
+    skos:topConceptOf ref:GeotechnicalStaticConeType ;
+.
+
+geotechnicalstaticconetype:FFD
+    a skos:Concept ;
+    rdfs:label "Fuel fluorescence cone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalStaticConeType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fuel fluorescence cone"@en ;
+    skos:inScheme ref:GeotechnicalStaticConeType ;
+    skos:notation "FFD"@en ;
+    skos:prefLabel "Fuel fluorescence cone"@en ;
+    skos:topConceptOf ref:GeotechnicalStaticConeType ;
+.
+
+geotechnicalstaticconetype:MC
+    a skos:Concept ;
+    rdfs:label "Mechanical cone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalStaticConeType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mechanical cone"@en ;
+    skos:inScheme ref:GeotechnicalStaticConeType ;
+    skos:notation "MC"@en ;
+    skos:prefLabel "Mechanical cone"@en ;
+    skos:topConceptOf ref:GeotechnicalStaticConeType ;
+.
+
+geotechnicalstaticconetype:PANDA
+    a skos:Concept ;
+    rdfs:label "Panda Penetrometer (Ultra lightweight)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalStaticConeType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Panda Penetrometer (Ultra lightweight)"@en ;
+    skos:inScheme ref:GeotechnicalStaticConeType ;
+    skos:notation "PANDA"@en ;
+    skos:prefLabel "Panda Penetrometer (Ultra lightweight)"@en ;
+    skos:topConceptOf ref:GeotechnicalStaticConeType ;
+.
+
+geotechnicalstaticconetype:PC
+    a skos:Concept ;
+    rdfs:label "Piezo cone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalStaticConeType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Piezo cone"@en ;
+    skos:inScheme ref:GeotechnicalStaticConeType ;
+    skos:notation "PC"@en ;
+    skos:prefLabel "Piezo cone"@en ;
+    skos:topConceptOf ref:GeotechnicalStaticConeType ;
+.
+
+geotechnicalstaticconetype:TC
+    a skos:Concept ;
+    rdfs:label "Temperature cone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalStaticConeType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Temperature cone"@en ;
+    skos:inScheme ref:GeotechnicalStaticConeType ;
+    skos:notation "TC"@en ;
+    skos:prefLabel "Temperature cone"@en ;
+    skos:topConceptOf ref:GeotechnicalStaticConeType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeotechnicalStaticConeType
+    a skos:ConceptScheme ;
+    dcterms:created "2008-09-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeotechnicalStaticConeType"^^xsd:anyURI ;
+    dcterms:modified "2019-05-28"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Geotechnical Database Dictionary Table - Static cone type"@en ;
+    skos:hasTopConcept
+        geotechnicalstaticconetype:CC ,
+        geotechnicalstaticconetype:CPT ,
+        geotechnicalstaticconetype:CP_FP_W2P_S ,
+        geotechnicalstaticconetype:EC ,
+        geotechnicalstaticconetype:FFD ,
+        geotechnicalstaticconetype:MC ,
+        geotechnicalstaticconetype:PANDA ,
+        geotechnicalstaticconetype:PC ,
+        geotechnicalstaticconetype:TC ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GTCH_STCN_TYPE)"@en ;
+    skos:prefLabel "Geotechnical Static Cone Type"@en ;
+.

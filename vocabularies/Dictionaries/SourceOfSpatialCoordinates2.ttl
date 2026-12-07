@@ -1,0 +1,119 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX sourceofspatialcoordinates2: <http://data.bgs.ac.uk/id/SourceOfSpatialCoordinates2/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+<http://data.bgs.ac.uk/id/SourceOfSpatialCoordinates2/.>
+    a skos:Concept ;
+    rdfs:label "NOT ENTERED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SourceOfSpatialCoordinates2"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "NOT ENTERED"@en ;
+    skos:inScheme ref:SourceOfSpatialCoordinates2 ;
+    skos:notation "."@en ;
+    skos:prefLabel "NOT ENTERED"@en ;
+    skos:topConceptOf ref:SourceOfSpatialCoordinates2 ;
+.
+
+sourceofspatialcoordinates2:D
+    a skos:Concept ;
+    rdfs:label "DIGITISED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SourceOfSpatialCoordinates2"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DIGITISED"@en ;
+    skos:inScheme ref:SourceOfSpatialCoordinates2 ;
+    skos:notation "D"@en ;
+    skos:prefLabel "DIGITISED"@en ;
+    skos:topConceptOf ref:SourceOfSpatialCoordinates2 ;
+.
+
+sourceofspatialcoordinates2:K
+    a skos:Concept ;
+    rdfs:label "KEYBOARD"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SourceOfSpatialCoordinates2"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "KEYBOARD"@en ;
+    skos:inScheme ref:SourceOfSpatialCoordinates2 ;
+    skos:notation "K"@en ;
+    skos:prefLabel "KEYBOARD"@en ;
+    skos:topConceptOf ref:SourceOfSpatialCoordinates2 ;
+.
+
+sourceofspatialcoordinates2:L
+    a skos:Concept ;
+    rdfs:label "LARGE SCALE PLAN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SourceOfSpatialCoordinates2"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "LARGE SCALE PLAN"@en ;
+    skos:inScheme ref:SourceOfSpatialCoordinates2 ;
+    skos:notation "L"@en ;
+    skos:prefLabel "LARGE SCALE PLAN"@en ;
+    skos:topConceptOf ref:SourceOfSpatialCoordinates2 ;
+.
+
+sourceofspatialcoordinates2:M
+    a skos:Concept ;
+    rdfs:label "MICROWRITER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SourceOfSpatialCoordinates2"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "MICROWRITER"@en ;
+    skos:inScheme ref:SourceOfSpatialCoordinates2 ;
+    skos:notation "M"@en ;
+    skos:prefLabel "MICROWRITER"@en ;
+    skos:topConceptOf ref:SourceOfSpatialCoordinates2 ;
+.
+
+sourceofspatialcoordinates2:R
+    a skos:Concept ;
+    rdfs:label "DESCRIPTION ON RECORD"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SourceOfSpatialCoordinates2"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DESCRIPTION ON RECORD"@en ;
+    skos:inScheme ref:SourceOfSpatialCoordinates2 ;
+    skos:notation "R"@en ;
+    skos:prefLabel "DESCRIPTION ON RECORD"@en ;
+    skos:topConceptOf ref:SourceOfSpatialCoordinates2 ;
+.
+
+sourceofspatialcoordinates2:U
+    a skos:Concept ;
+    rdfs:label "UNKNOWN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SourceOfSpatialCoordinates2"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "UNKNOWN"@en ;
+    skos:inScheme ref:SourceOfSpatialCoordinates2 ;
+    skos:notation "U"@en ;
+    skos:prefLabel "UNKNOWN"@en ;
+    skos:topConceptOf ref:SourceOfSpatialCoordinates2 ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SourceOfSpatialCoordinates2
+    a skos:ConceptScheme ;
+    dcterms:created "1998-02-02"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SourceOfSpatialCoordinates2"^^xsd:anyURI ;
+    dcterms:modified "2012-06-13"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table constraining the values entered into the XYSOURCE (source of spatial coordinates) field in the new BGS.BOREHOLE table."@en ;
+    skos:hasTopConcept
+        <http://data.bgs.ac.uk/id/SourceOfSpatialCoordinates2/.> ,
+        sourceofspatialcoordinates2:D ,
+        sourceofspatialcoordinates2:K ,
+        sourceofspatialcoordinates2:L ,
+        sourceofspatialcoordinates2:M ,
+        sourceofspatialcoordinates2:R ,
+        sourceofspatialcoordinates2:U ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_XYSOURCE)"@en ;
+    skos:prefLabel "Source Of Spatial Coordinates2"@en ;
+.

@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX hydrochloricacidreaction: <http://data.bgs.ac.uk/id/HydrochloricAcidReaction/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+hydrochloricacidreaction:M
+    a skos:Concept ;
+    rdfs:label "Moderate Reaction"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/HydrochloricAcidReaction"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MODERATE REACTION"@en ;
+    skos:inScheme ref:HydrochloricAcidReaction ;
+    skos:notation "M"@en ;
+    skos:prefLabel "Moderate Reaction"@en ;
+    skos:topConceptOf ref:HydrochloricAcidReaction ;
+.
+
+hydrochloricacidreaction:N
+    a skos:Concept ;
+    rdfs:label "No Reaction"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/HydrochloricAcidReaction"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NO REACTION"@en ;
+    skos:inScheme ref:HydrochloricAcidReaction ;
+    skos:notation "N"@en ;
+    skos:prefLabel "No Reaction"@en ;
+    skos:topConceptOf ref:HydrochloricAcidReaction ;
+.
+
+hydrochloricacidreaction:S
+    a skos:Concept ;
+    rdfs:label "Strong Reaction"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/HydrochloricAcidReaction"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "STRONG REACTION"@en ;
+    skos:inScheme ref:HydrochloricAcidReaction ;
+    skos:notation "S"@en ;
+    skos:prefLabel "Strong Reaction"@en ;
+    skos:topConceptOf ref:HydrochloricAcidReaction ;
+.
+
+hydrochloricacidreaction:W
+    a skos:Concept ;
+    rdfs:label "Weak Reaction"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/HydrochloricAcidReaction"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WEAK REACTION"@en ;
+    skos:inScheme ref:HydrochloricAcidReaction ;
+    skos:notation "W"@en ;
+    skos:prefLabel "Weak Reaction"@en ;
+    skos:topConceptOf ref:HydrochloricAcidReaction ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:HydrochloricAcidReaction
+    a skos:ConceptScheme ;
+    dcterms:created "2003-06-04"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/HydrochloricAcidReaction"^^xsd:anyURI ;
+    dcterms:modified "2003-06-04"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of codes for the reaction of a particular lithological unit when Hydrochloric acid is applied. Used for the coding of LOIS boreholes."@en ;
+    skos:hasTopConcept
+        hydrochloricacidreaction:M ,
+        hydrochloricacidreaction:N ,
+        hydrochloricacidreaction:S ,
+        hydrochloricacidreaction:W ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_HCL_REACTION)"@en ;
+    skos:prefLabel "Hydrochloric Acid Reaction"@en ;
+.

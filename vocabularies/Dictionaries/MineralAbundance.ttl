@@ -1,0 +1,93 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX mineralabundance: <http://data.bgs.ac.uk/id/MineralAbundance/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+mineralabundance:A
+    a skos:Concept ;
+    rdfs:label "Abundant"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralAbundance"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ABUNDANT"@en ;
+    skos:inScheme ref:MineralAbundance ;
+    skos:notation "A"@en ;
+    skos:prefLabel "Abundant"@en ;
+    skos:topConceptOf ref:MineralAbundance ;
+.
+
+mineralabundance:C
+    a skos:Concept ;
+    rdfs:label "Common"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralAbundance"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COMMON"@en ;
+    skos:inScheme ref:MineralAbundance ;
+    skos:notation "C"@en ;
+    skos:prefLabel "Common"@en ;
+    skos:topConceptOf ref:MineralAbundance ;
+.
+
+mineralabundance:N
+    a skos:Concept ;
+    rdfs:label "Not Present"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralAbundance"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NOT PRESENT"@en ;
+    skos:inScheme ref:MineralAbundance ;
+    skos:notation "N"@en ;
+    skos:prefLabel "Not Present"@en ;
+    skos:topConceptOf ref:MineralAbundance ;
+.
+
+mineralabundance:P
+    a skos:Concept ;
+    rdfs:label "Present"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralAbundance"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PRESENT"@en ;
+    skos:inScheme ref:MineralAbundance ;
+    skos:notation "P"@en ;
+    skos:prefLabel "Present"@en ;
+    skos:topConceptOf ref:MineralAbundance ;
+.
+
+mineralabundance:R
+    a skos:Concept ;
+    rdfs:label "Rare"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralAbundance"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RARE"@en ;
+    skos:inScheme ref:MineralAbundance ;
+    skos:notation "R"@en ;
+    skos:prefLabel "Rare"@en ;
+    skos:topConceptOf ref:MineralAbundance ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MineralAbundance
+    a skos:ConceptScheme ;
+    dcterms:created "2003-06-04"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MineralAbundance"^^xsd:anyURI ;
+    dcterms:modified "2012-10-30"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of abundance, for use in various situations"@en ;
+    skos:hasTopConcept
+        mineralabundance:A ,
+        mineralabundance:C ,
+        mineralabundance:N ,
+        mineralabundance:P ,
+        mineralabundance:R ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_ABUNDANCE)"@en ;
+    skos:prefLabel "Mineral Abundance"@en ;
+.

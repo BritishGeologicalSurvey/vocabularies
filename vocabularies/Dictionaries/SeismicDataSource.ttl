@@ -1,0 +1,405 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX seismicdatasource: <http://data.bgs.ac.uk/id/SeismicDataSource/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+seismicdatasource:AF
+    a skos:Concept ;
+    rdfs:label "AQUAFLEX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AQUAFLEX"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "AF"@en ;
+    skos:prefLabel "AQUAFLEX"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:AG
+    a skos:Concept ;
+    rdfs:label "AIRGUN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AIRGUN"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "AG"@en ;
+    skos:prefLabel "AIRGUN"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:AP
+    a skos:Concept ;
+    rdfs:label "AIRPULSE ARRAY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AIRPULSE ARRAY"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "AP"@en ;
+    skos:prefLabel "AIRPULSE ARRAY"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:AQ
+    a skos:Concept ;
+    rdfs:label "AQUAPULSE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AQUAPULSE"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "AQ"@en ;
+    skos:prefLabel "AQUAPULSE"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:DA
+    a skos:Concept ;
+    rdfs:label "DYNAMITE AND AIRGUN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DYNAMITE AND AIRGUN"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "DA"@en ;
+    skos:prefLabel "DYNAMITE AND AIRGUN"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:DH
+    a skos:Concept ;
+    rdfs:label "DYNAMITE AND HYDRAPULSE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DYNAMITE AND HYDRAPULSE"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "DH"@en ;
+    skos:prefLabel "DYNAMITE AND HYDRAPULSE"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:DP
+    a skos:Concept ;
+    rdfs:label "DELTAPULSE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DELTAPULSE"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "DP"@en ;
+    skos:prefLabel "DELTAPULSE"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:DV
+    a skos:Concept ;
+    rdfs:label "DYNAMITE AND VIBROSEIS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DYNAMITE AND VIBROSEIS"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "DV"@en ;
+    skos:prefLabel "DYNAMITE AND VIBROSEIS"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:DY
+    a skos:Concept ;
+    rdfs:label "DYNAMITE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DYNAMITE"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "DY"@en ;
+    skos:prefLabel "DYNAMITE"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:FC
+    a skos:Concept ;
+    rdfs:label "FLEXICHOC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FLEXICHOC"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "FC"@en ;
+    skos:prefLabel "FLEXICHOC"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:FL
+    a skos:Concept ;
+    rdfs:label "FLEXOTIR"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FLEXOTIR"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "FL"@en ;
+    skos:prefLabel "FLEXOTIR"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:HP
+    a skos:Concept ;
+    rdfs:label "HYDRAPULSE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HYDRAPULSE"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "HP"@en ;
+    skos:prefLabel "HYDRAPULSE"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:HY
+    a skos:Concept ;
+    rdfs:label "HYDROPULSE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HYDROPULSE"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "HY"@en ;
+    skos:prefLabel "HYDROPULSE"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:MP
+    a skos:Concept ;
+    rdfs:label "MAXIPULSE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAXIPULSE"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "MP"@en ;
+    skos:prefLabel "MAXIPULSE"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:MS
+    a skos:Concept ;
+    rdfs:label "MINI-SOSIE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MINI-SOSIE"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "MS"@en ;
+    skos:prefLabel "MINI-SOSIE"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:SE
+    a skos:Concept ;
+    rdfs:label "SLEEVE EXPLODERS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SLEEVE EXPLODERS"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "SE"@en ;
+    skos:prefLabel "SLEEVE EXPLODERS"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:SG
+    a skos:Concept ;
+    rdfs:label "SLEEVE GUNS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SLEEVE GUNS"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "SG"@en ;
+    skos:prefLabel "SLEEVE GUNS"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:SK
+    a skos:Concept ;
+    rdfs:label "SPARKER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SPARKER"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "SK"@en ;
+    skos:prefLabel "SPARKER"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:SP
+    a skos:Concept ;
+    rdfs:label "SEISPROBE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SEISPROBE"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "SP"@en ;
+    skos:prefLabel "SEISPROBE"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:SS
+    a skos:Concept ;
+    rdfs:label "SHALLOW SEISMIC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SHALLOW SEISMIC"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "SS"@en ;
+    skos:prefLabel "SHALLOW SEISMIC"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:VA
+    a skos:Concept ;
+    rdfs:label "VIBROSEIS AND AIRGUN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VIBROSEIS AND AIRGUN"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "VA"@en ;
+    skos:prefLabel "VIBROSEIS AND AIRGUN"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:VB
+    a skos:Concept ;
+    rdfs:label "VIBRATORS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VIBRATORS"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "VB"@en ;
+    skos:prefLabel "VIBRATORS"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:VC
+    a skos:Concept ;
+    rdfs:label "VAPORCHOC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VAPORCHOC"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "VC"@en ;
+    skos:prefLabel "VAPORCHOC"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:VD
+    a skos:Concept ;
+    rdfs:label "VIBROSEIS AND HYDRAPULSE AND DYNAMITE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VIBROSEIS AND HYDRAPULSE AND DYNAMITE"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "VD"@en ;
+    skos:prefLabel "VIBROSEIS AND HYDRAPULSE AND DYNAMITE"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:VH
+    a skos:Concept ;
+    rdfs:label "VIBROSEIS AND HYDRAPULSE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VIBROSEIS AND HYDRAPULSE"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "VH"@en ;
+    skos:prefLabel "VIBROSEIS AND HYDRAPULSE"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:VI
+    a skos:Concept ;
+    rdfs:label "VIBROSEIS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VIBROSEIS"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "VI"@en ;
+    skos:prefLabel "VIBROSEIS"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:VY
+    a skos:Concept ;
+    rdfs:label "VIBROSEIS AND AIRGUN AND DYNAMITE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VIBROSEIS AND AIRGUN AND DYNAMITE"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "VY"@en ;
+    skos:prefLabel "VIBROSEIS AND AIRGUN AND DYNAMITE"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:WC
+    a skos:Concept ;
+    rdfs:label "WACKER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WACKER"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "WC"@en ;
+    skos:prefLabel "WACKER"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+seismicdatasource:WG
+    a skos:Concept ;
+    rdfs:label "WATER GUN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WATER GUN"@en ;
+    skos:inScheme ref:SeismicDataSource ;
+    skos:notation "WG"@en ;
+    skos:prefLabel "WATER GUN"@en ;
+    skos:topConceptOf ref:SeismicDataSource ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SeismicDataSource
+    a skos:ConceptScheme ;
+    dcterms:created "2005-03-24"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SeismicDataSource"^^xsd:anyURI ;
+    dcterms:modified "2026-11-11"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary that identifies the source used to obtain the seismic data; eg. airgun or dynamite."@en ;
+    skos:hasTopConcept
+        seismicdatasource:AF ,
+        seismicdatasource:AG ,
+        seismicdatasource:AP ,
+        seismicdatasource:AQ ,
+        seismicdatasource:DA ,
+        seismicdatasource:DH ,
+        seismicdatasource:DP ,
+        seismicdatasource:DV ,
+        seismicdatasource:DY ,
+        seismicdatasource:FC ,
+        seismicdatasource:FL ,
+        seismicdatasource:HP ,
+        seismicdatasource:HY ,
+        seismicdatasource:MP ,
+        seismicdatasource:MS ,
+        seismicdatasource:SE ,
+        seismicdatasource:SG ,
+        seismicdatasource:SK ,
+        seismicdatasource:SP ,
+        seismicdatasource:SS ,
+        seismicdatasource:VA ,
+        seismicdatasource:VB ,
+        seismicdatasource:VC ,
+        seismicdatasource:VD ,
+        seismicdatasource:VH ,
+        seismicdatasource:VI ,
+        seismicdatasource:VY ,
+        seismicdatasource:WC ,
+        seismicdatasource:WG ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SEISMIC_SRC)"@en ;
+    skos:prefLabel "Seismic Data Source"@en ;
+.

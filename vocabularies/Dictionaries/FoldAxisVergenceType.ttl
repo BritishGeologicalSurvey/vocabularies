@@ -1,0 +1,93 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX foldaxisvergencetype: <http://data.bgs.ac.uk/id/FoldAxisVergenceType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+foldaxisvergencetype:L
+    a skos:Concept ;
+    rdfs:label "Left-handed (counter clockwise) vergent"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldAxisVergenceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Left-handed (counter clockwise) vergent"@en ;
+    skos:inScheme ref:FoldAxisVergenceType ;
+    skos:notation "L"@en ;
+    skos:prefLabel "Left-handed (counter clockwise) vergent"@en ;
+    skos:topConceptOf ref:FoldAxisVergenceType ;
+.
+
+foldaxisvergencetype:M
+    a skos:Concept ;
+    rdfs:label "M (neutral) vergent"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldAxisVergenceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "M (neutral) vergent"@en ;
+    skos:inScheme ref:FoldAxisVergenceType ;
+    skos:notation "M"@en ;
+    skos:prefLabel "M (neutral) vergent"@en ;
+    skos:topConceptOf ref:FoldAxisVergenceType ;
+.
+
+foldaxisvergencetype:R
+    a skos:Concept ;
+    rdfs:label "Right-handed (clockwise) vergent"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldAxisVergenceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Right-handed (clockwise) vergent"@en ;
+    skos:inScheme ref:FoldAxisVergenceType ;
+    skos:notation "R"@en ;
+    skos:prefLabel "Right-handed (clockwise) vergent"@en ;
+    skos:topConceptOf ref:FoldAxisVergenceType ;
+.
+
+foldaxisvergencetype:S
+    a skos:Concept ;
+    rdfs:label "S vergent"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldAxisVergenceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "S vergent"@en ;
+    skos:inScheme ref:FoldAxisVergenceType ;
+    skos:notation "S"@en ;
+    skos:prefLabel "S vergent"@en ;
+    skos:topConceptOf ref:FoldAxisVergenceType ;
+.
+
+foldaxisvergencetype:Z
+    a skos:Concept ;
+    rdfs:label "Z vergent"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldAxisVergenceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Z vergent"@en ;
+    skos:inScheme ref:FoldAxisVergenceType ;
+    skos:notation "Z"@en ;
+    skos:prefLabel "Z vergent"@en ;
+    skos:topConceptOf ref:FoldAxisVergenceType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:FoldAxisVergenceType
+    a skos:ConceptScheme ;
+    dcterms:created "2004-07-30"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/FoldAxisVergenceType"^^xsd:anyURI ;
+    dcterms:modified "2004-07-30"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary describing nature of fold axis direction changes, eg. right-handed, left-handed."@en ;
+    skos:hasTopConcept
+        foldaxisvergencetype:L ,
+        foldaxisvergencetype:M ,
+        foldaxisvergencetype:R ,
+        foldaxisvergencetype:S ,
+        foldaxisvergencetype:Z ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_FOLDAXIS_VERGNCE_TYPE)"@en ;
+    skos:prefLabel "Fold Axis Vergence Type"@en ;
+.

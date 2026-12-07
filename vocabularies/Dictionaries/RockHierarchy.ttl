@@ -1,0 +1,106 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX rockhierarchy: <http://data.bgs.ac.uk/id/RockHierarchy/>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+rockhierarchy:CPST
+    a skos:Concept ;
+    rdfs:label "Composite Code"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockHierarchy"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Composite code - These represent mixtures of rock or sediment types. Composite codes usually have more than one parent, one for each component. The parent codes should not themselves be composite codes. Composite codes are created for pragmatic reasons, usually to identify the lithology of a mapped polygon on the digital geological map."@en ;
+    skos:inScheme ref:RockHierarchy ;
+    skos:notation "CPST"@en ;
+    skos:prefLabel "Composite Code"@en ;
+    skos:topConceptOf ref:RockHierarchy ;
+.
+
+rockhierarchy:MAIN
+    a skos:Concept ;
+    rdfs:label "Main Hierarchy (RCS)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockHierarchy"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Main Hierarchy (RCS) - The BGS Rock Classification Scheme, as outlined in British Geological Survey Research Reports RR/99/06 (RCS Vol. 1: Classification of igneous rocks), RR/99/02 (RCS Vol. 2: Classification of metamorphic rocks), RR/99/03 (RCS Vol. 3: Classification of sediments and sedimentary rocks), and RR/99/04 (RCS Vol. 4: Classification of artificial ground and natural superficial deposits)."@en ;
+    skos:inScheme ref:RockHierarchy ;
+    skos:notation "MAIN"@en ;
+    skos:prefLabel "Main Hierarchy (RCS)"@en ;
+    skos:topConceptOf ref:RockHierarchy ;
+.
+
+rockhierarchy:NVI
+    a skos:Concept ;
+    rdfs:label "Non-Validated Input"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockHierarchy"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Non-validated Input - This indicates an entry that may not be valid, or whose position in the hierarchy has not been verified."@en ;
+    skos:inScheme ref:RockHierarchy ;
+    skos:notation "NVI"@en ;
+    skos:prefLabel "Non-Validated Input"@en ;
+    skos:topConceptOf ref:RockHierarchy ;
+.
+
+rockhierarchy:SBS
+    a skos:Concept ;
+    rdfs:label "Sea Bed Sediment after Folk (SBS)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockHierarchy"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sea Bed Sediment after Folk (SBS) - This is the sediment classification used on BGS offshore sea bed sediment maps. It is based on the triangular diagram of Folk (1954) and variations of it. The scheme applies to the continental shelf below Mean Low Water Mark. Folk 1954 Journal of Geology Vol. 62 pp 344-359; British Geological Survey Research Report RR/99/04."@en ;
+    skos:inScheme ref:RockHierarchy ;
+    skos:notation "SBS"@en ;
+    skos:prefLabel "Sea Bed Sediment after Folk (SBS)"@en ;
+    skos:topConceptOf ref:RockHierarchy ;
+.
+
+rockhierarchy:TAS
+    a skos:Concept ;
+    rdfs:label "Total Alkalis versus Silica (TAS)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockHierarchy"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Total Alkalis versus Silica (TAS) - This scheme may be used to classify normal fine-grained igneous rocks if their mineral mode cannot be determined due either to the presence of glass or to the fine-grained nature of the rock. British Geological Survey Research Report RR/99/06."@en ;
+    skos:inScheme ref:RockHierarchy ;
+    skos:notation "TAS"@en ;
+    skos:prefLabel "Total Alkalis versus Silica (TAS)"@en ;
+    skos:topConceptOf ref:RockHierarchy ;
+.
+
+rockhierarchy:UDCS
+    a skos:Concept ;
+    rdfs:label "Unlithified Deposits Coding Scheme (UDCS)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockHierarchy"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Unlithified Deposits Coding Scheme (UDCS) - This was developed as a way of coding unlithified deposits (also commonly referred to as superficial deposits, unconsolidated deposits, or engineering soils) that is consistent with civil engineering industry usage (BS5930)."@en ;
+    skos:inScheme ref:RockHierarchy ;
+    skos:notation "UDCS"@en ;
+    skos:prefLabel "Unlithified Deposits Coding Scheme (UDCS)"@en ;
+    skos:topConceptOf ref:RockHierarchy ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:RockHierarchy
+    a skos:ConceptScheme ;
+    dcterms:created "1996-12-09"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/RockHierarchy"^^xsd:anyURI ;
+    dcterms:modified "2019-03-14"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table which is part of version 3 of the BGS Rock Classification Scheme. This table contains codes for the types of hierarchy within the RCS."@en ;
+    skos:hasTopConcept
+        rockhierarchy:CPST ,
+        rockhierarchy:MAIN ,
+        rockhierarchy:NVI ,
+        rockhierarchy:SBS ,
+        rockhierarchy:TAS ,
+        rockhierarchy:UDCS ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_ROCK_HIERARCHYV3)"@en ;
+    skos:prefLabel "Rock Hierarchy"@en ;
+.

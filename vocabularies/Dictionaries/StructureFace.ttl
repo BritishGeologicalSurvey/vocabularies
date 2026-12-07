@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX structureface: <http://data.bgs.ac.uk/id/StructureFace/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+structureface:D
+    a skos:Concept ;
+    rdfs:label "DOWN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StructureFace"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DOWN"@en ;
+    skos:inScheme ref:StructureFace ;
+    skos:notation "D"@en ;
+    skos:prefLabel "DOWN"@en ;
+    skos:topConceptOf ref:StructureFace ;
+.
+
+structureface:N
+    a skos:Concept ;
+    rdfs:label "UNKNOWN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StructureFace"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNKNOWN"@en ;
+    skos:inScheme ref:StructureFace ;
+    skos:notation "N"@en ;
+    skos:prefLabel "UNKNOWN"@en ;
+    skos:topConceptOf ref:StructureFace ;
+.
+
+structureface:S
+    a skos:Concept ;
+    rdfs:label "SIDEWAYS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StructureFace"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SIDEWAYS"@en ;
+    skos:inScheme ref:StructureFace ;
+    skos:notation "S"@en ;
+    skos:prefLabel "SIDEWAYS"@en ;
+    skos:topConceptOf ref:StructureFace ;
+.
+
+structureface:U
+    a skos:Concept ;
+    rdfs:label "UP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/StructureFace"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UP"@en ;
+    skos:inScheme ref:StructureFace ;
+    skos:notation "U"@en ;
+    skos:prefLabel "UP"@en ;
+    skos:topConceptOf ref:StructureFace ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:StructureFace
+    a skos:ConceptScheme ;
+    dcterms:created "2000-02-09"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/StructureFace"^^xsd:anyURI ;
+    dcterms:modified "2000-02-09"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary describing trend of structures, eg. sideways."@en ;
+    skos:hasTopConcept
+        structureface:D ,
+        structureface:N ,
+        structureface:S ,
+        structureface:U ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_STRUC_FACE)"@en ;
+    skos:prefLabel "Structure Face"@en ;
+.

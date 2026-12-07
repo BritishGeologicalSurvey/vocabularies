@@ -1,0 +1,40 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX drillingequipment: <http://data.bgs.ac.uk/id/DrillingEquipment/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+drillingequipment:1
+    a skos:Concept ;
+    rdfs:label "DANDO TERRIER DRILLING RIG"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DrillingEquipment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DANDO TERRIER 2002 DRILLING RIG"@en ;
+    skos:inScheme ref:DrillingEquipment ;
+    skos:notation "1"@en ;
+    skos:prefLabel "DANDO TERRIER DRILLING RIG"@en ;
+    skos:topConceptOf ref:DrillingEquipment ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:DrillingEquipment
+    a skos:ConceptScheme ;
+    dcterms:created "2006-09-13"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/DrillingEquipment"^^xsd:anyURI ;
+    dcterms:modified "2007-03-28"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of BGS drilling equipment types that can be booked out."@en ;
+    skos:hasTopConcept drillingequipment:1 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_EQUIPMENT_TYPE)"@en ;
+    skos:prefLabel "Drilling Equipment"@en ;
+.

@@ -1,0 +1,223 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX foldtype: <http://data.bgs.ac.uk/id/FoldType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+foldtype:AC
+    a skos:Concept ;
+    rdfs:label "MAJOR ANTICLINE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAJOR ANTICLINE"@en ;
+    skos:inScheme ref:FoldType ;
+    skos:notation "AC"@en ;
+    skos:prefLabel "MAJOR ANTICLINE"@en ;
+    skos:topConceptOf ref:FoldType ;
+.
+
+foldtype:ACSC
+    a skos:Concept ;
+    rdfs:label "ANTICLINE/SYNCLINE AXES, CLOSELY SPACED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ANTICLINE/SYNCLINE AXES, CLOSELY SPACED"@en ;
+    skos:inScheme ref:FoldType ;
+    skos:notation "ACSC"@en ;
+    skos:prefLabel "ANTICLINE/SYNCLINE AXES, CLOSELY SPACED"@en ;
+    skos:topConceptOf ref:FoldType ;
+.
+
+foldtype:AF
+    a skos:Concept ;
+    rdfs:label "MAJOR ANTIFORM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAJOR ANTIFORM"@en ;
+    skos:inScheme ref:FoldType ;
+    skos:notation "AF"@en ;
+    skos:prefLabel "MAJOR ANTIFORM"@en ;
+    skos:topConceptOf ref:FoldType ;
+.
+
+foldtype:AFSF
+    a skos:Concept ;
+    rdfs:label "ANTIFORM/SYNFORM AXES, CLOSELY SPACED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ANTIFORM/SYNFORM AXES, CLOSELY SPACED"@en ;
+    skos:inScheme ref:FoldType ;
+    skos:notation "AFSF"@en ;
+    skos:prefLabel "ANTIFORM/SYNFORM AXES, CLOSELY SPACED"@en ;
+    skos:topConceptOf ref:FoldType ;
+.
+
+foldtype:F
+    a skos:Concept ;
+    rdfs:label "FOLD TYPE UNSPECIFIED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FOLD TYPE UNSPECIFIED"@en ;
+    skos:inScheme ref:FoldType ;
+    skos:notation "F"@en ;
+    skos:prefLabel "FOLD TYPE UNSPECIFIED"@en ;
+    skos:topConceptOf ref:FoldType ;
+.
+
+foldtype:MAC
+    a skos:Concept ;
+    rdfs:label "MINOR ANTICLINE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MINOR ANTICLINE"@en ;
+    skos:inScheme ref:FoldType ;
+    skos:notation "MAC"@en ;
+    skos:prefLabel "MINOR ANTICLINE"@en ;
+    skos:topConceptOf ref:FoldType ;
+.
+
+foldtype:MAF
+    a skos:Concept ;
+    rdfs:label "MINOR ANTIFORM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MINOR ANTIFORM"@en ;
+    skos:inScheme ref:FoldType ;
+    skos:notation "MAF"@en ;
+    skos:prefLabel "MINOR ANTIFORM"@en ;
+    skos:topConceptOf ref:FoldType ;
+.
+
+foldtype:MLH
+    a skos:Concept ;
+    rdfs:label "MAJOR MONOCLINE LOWER HINGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAJOR MONOCLINE LOWER HINGE"@en ;
+    skos:inScheme ref:FoldType ;
+    skos:notation "MLH"@en ;
+    skos:prefLabel "MAJOR MONOCLINE LOWER HINGE"@en ;
+    skos:topConceptOf ref:FoldType ;
+.
+
+foldtype:MMLH
+    a skos:Concept ;
+    rdfs:label "MINOR MONOCLINE LOWER HINGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MINOR MONOCLINE LOWER HINGE"@en ;
+    skos:inScheme ref:FoldType ;
+    skos:notation "MMLH"@en ;
+    skos:prefLabel "MINOR MONOCLINE LOWER HINGE"@en ;
+    skos:topConceptOf ref:FoldType ;
+.
+
+foldtype:MMUH
+    a skos:Concept ;
+    rdfs:label "MINOR MONOCLINE UPPER HINGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MINOR MONOCLINE UPPER HINGE"@en ;
+    skos:inScheme ref:FoldType ;
+    skos:notation "MMUH"@en ;
+    skos:prefLabel "MINOR MONOCLINE UPPER HINGE"@en ;
+    skos:topConceptOf ref:FoldType ;
+.
+
+foldtype:MSC
+    a skos:Concept ;
+    rdfs:label "MINOR SYNCLINE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MINOR SYNCLINE"@en ;
+    skos:inScheme ref:FoldType ;
+    skos:notation "MSC"@en ;
+    skos:prefLabel "MINOR SYNCLINE"@en ;
+    skos:topConceptOf ref:FoldType ;
+.
+
+foldtype:MSF
+    a skos:Concept ;
+    rdfs:label "MINOR SYNFORM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MINOR SYNFORM"@en ;
+    skos:inScheme ref:FoldType ;
+    skos:notation "MSF"@en ;
+    skos:prefLabel "MINOR SYNFORM"@en ;
+    skos:topConceptOf ref:FoldType ;
+.
+
+foldtype:MUH
+    a skos:Concept ;
+    rdfs:label "MAJOR MONOCLINE UPPER HINGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAJOR MONOCLINE UPPER HINGE"@en ;
+    skos:inScheme ref:FoldType ;
+    skos:notation "MUH"@en ;
+    skos:prefLabel "MAJOR MONOCLINE UPPER HINGE"@en ;
+    skos:topConceptOf ref:FoldType ;
+.
+
+foldtype:SC
+    a skos:Concept ;
+    rdfs:label "MAJOR SYNCLINE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAJOR SYNCLINE"@en ;
+    skos:inScheme ref:FoldType ;
+    skos:notation "SC"@en ;
+    skos:prefLabel "MAJOR SYNCLINE"@en ;
+    skos:topConceptOf ref:FoldType ;
+.
+
+foldtype:SF
+    a skos:Concept ;
+    rdfs:label "MAJOR SYNFORM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/FoldType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAJOR SYNFORM"@en ;
+    skos:inScheme ref:FoldType ;
+    skos:notation "SF"@en ;
+    skos:prefLabel "MAJOR SYNFORM"@en ;
+    skos:topConceptOf ref:FoldType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:FoldType
+    a skos:ConceptScheme ;
+    dcterms:created "2005-04-06"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/FoldType"^^xsd:anyURI ;
+    dcterms:modified "2005-04-06"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of fold types and associated codes; eg minor anticline = MAC."@en ;
+    skos:hasTopConcept
+        foldtype:AC ,
+        foldtype:ACSC ,
+        foldtype:AF ,
+        foldtype:AFSF ,
+        foldtype:F ,
+        foldtype:MAC ,
+        foldtype:MAF ,
+        foldtype:MLH ,
+        foldtype:MMLH ,
+        foldtype:MMUH ,
+        foldtype:MSC ,
+        foldtype:MSF ,
+        foldtype:MUH ,
+        foldtype:SC ,
+        foldtype:SF ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_FOLD_TYPE)"@en ;
+    skos:prefLabel "Fold Type"@en ;
+.

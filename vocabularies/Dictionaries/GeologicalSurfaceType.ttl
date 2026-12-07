@@ -1,0 +1,691 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geologicalsurfacetype: <http://data.bgs.ac.uk/id/GeologicalSurfaceType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geologicalsurfacetype:ALT
+    a skos:Concept ;
+    rdfs:label "ALTERNATION ZONE BOUNDARY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ALTERNATION ZONE BOUNDARY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "ALT"@en ;
+    skos:prefLabel "ALTERNATION ZONE BOUNDARY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:ARTG
+    a skos:Concept ;
+    rdfs:label "ARTIFICIAL GROUND BOUNDARY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ARTIFICIAL GROUND BOUNDARY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "ARTG"@en ;
+    skos:prefLabel "ARTIFICIAL GROUND BOUNDARY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:CAV
+    a skos:Concept ;
+    rdfs:label "CAVITY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CAVITY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "CAV"@en ;
+    skos:prefLabel "CAVITY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:CBAT
+    a skos:Concept ;
+    rdfs:label "BATHOLITH CONTACT BOUNDARY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BATHOLITH CONTACT BOUNDARY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "CBAT"@en ;
+    skos:prefLabel "BATHOLITH CONTACT BOUNDARY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:CEXT
+    a skos:Concept ;
+    rdfs:label "EXTRUSIVE/VOLCANIC CONTACT BOUNDARY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "EXTRUSIVE/VOLCANIC CONTACT BOUNDARY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "CEXT"@en ;
+    skos:prefLabel "EXTRUSIVE/VOLCANIC CONTACT BOUNDARY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:CINT
+    a skos:Concept ;
+    rdfs:label "INTRUSIVE CONTACT BOUNDARY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INTRUSIVE CONTACT BOUNDARY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "CINT"@en ;
+    skos:prefLabel "INTRUSIVE CONTACT BOUNDARY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:CLEA
+    a skos:Concept ;
+    rdfs:label "CLEAVAGE PLANE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CLEAVAGE PLANE"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "CLEA"@en ;
+    skos:prefLabel "CLEAVAGE PLANE"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:CONT
+    a skos:Concept ;
+    rdfs:label "2d CONTOUR SURFACE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "2d CONTOUR SURFACE"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "CONT"@en ;
+    skos:prefLabel "2d CONTOUR SURFACE"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:CSIL
+    a skos:Concept ;
+    rdfs:label "SILL CONTACT  BOUNDARY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SILL CONTACT  BOUNDARY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "CSIL"@en ;
+    skos:prefLabel "SILL CONTACT  BOUNDARY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:DOL
+    a skos:Concept ;
+    rdfs:label "DOLINE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DOLINE"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "DOL"@en ;
+    skos:prefLabel "DOLINE"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:EXC
+    a skos:Concept ;
+    rdfs:label "EXCAVATION BOUNDARY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "EXCAVATION BOUNDARY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "EXC"@en ;
+    skos:prefLabel "EXCAVATION BOUNDARY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:FA
+    a skos:Concept ;
+    rdfs:label "FOLD AXIS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FOLD AXIS"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "FA"@en ;
+    skos:prefLabel "FOLD AXIS"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:FT
+    a skos:Concept ;
+    rdfs:label "FAULT OR FRACTURE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FAULT OR FRACTURE"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "FT"@en ;
+    skos:prefLabel "FAULT OR FRACTURE"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:GEOC
+    a skos:Concept ;
+    rdfs:label "GEOCHEMICAL PROPERTY 2d CONTOUR SURFACE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GEOCHEMICAL PROPERTY 2d CONTOUR SURFACE"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "GEOC"@en ;
+    skos:prefLabel "GEOCHEMICAL PROPERTY 2d CONTOUR SURFACE"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:GEOL
+    a skos:Concept ;
+    rdfs:label "GEOLOGICAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GEOLOGICAL"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "GEOL"@en ;
+    skos:prefLabel "GEOLOGICAL"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:GEOP
+    a skos:Concept ;
+    rdfs:label "GEOPHYSICAL PROPERTY 2d CONTOUR SURFACE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GEOPHYSICAL PROPERTY 2d CONTOUR SURFACE"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "GEOP"@en ;
+    skos:prefLabel "GEOPHYSICAL PROPERTY 2d CONTOUR SURFACE"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:IGBO
+    a skos:Concept ;
+    rdfs:label "IGNEOUS CONTACT BOUNDARY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "IGNEOUS CONTACT BOUNDARY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "IGBO"@en ;
+    skos:prefLabel "IGNEOUS CONTACT BOUNDARY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:JO
+    a skos:Concept ;
+    rdfs:label "JOINT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "JOINT"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "JO"@en ;
+    skos:prefLabel "JOINT"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:JOCO
+    a skos:Concept ;
+    rdfs:label "COOLING JOINT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "COOLING JOINT"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "JOCO"@en ;
+    skos:prefLabel "COOLING JOINT"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:JOTE
+    a skos:Concept ;
+    rdfs:label "TECTONIC JOINT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TECTONIC JOINT"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "JOTE"@en ;
+    skos:prefLabel "TECTONIC JOINT"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:LANF
+    a skos:Concept ;
+    rdfs:label "LANDFORM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LANDFORM"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "LANF"@en ;
+    skos:prefLabel "LANDFORM"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:LOWW
+    a skos:Concept ;
+    rdfs:label "LOWER LIMIT OF WEATHERING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LOWER LIMIT OF WEATHERING"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "LOWW"@en ;
+    skos:prefLabel "LOWER LIMIT OF WEATHERING"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:MIST
+    a skos:Concept ;
+    rdfs:label "MINOR STRUCTURAL SURFACE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MINOR STRUCTURAL SURFACE"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "MIST"@en ;
+    skos:prefLabel "MINOR STRUCTURAL SURFACE"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:MMLF
+    a skos:Concept ;
+    rdfs:label "MASS MOVEMENT LANDFORM BOUNDARY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MASS MOVEMENT LANDFORM BOUNDARY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "MMLF"@en ;
+    skos:prefLabel "MASS MOVEMENT LANDFORM BOUNDARY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:MOHO
+    a skos:Concept ;
+    rdfs:label "MOHO"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MOHO"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "MOHO"@en ;
+    skos:prefLabel "MOHO"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:MTEC
+    a skos:Concept ;
+    rdfs:label "MAJOR TECTONIC SURFACE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAJOR TECTONIC SURFACE"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "MTEC"@en ;
+    skos:prefLabel "MAJOR TECTONIC SURFACE"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:NONG
+    a skos:Concept ;
+    rdfs:label "NON-GEOLOGICAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NON-GEOLOGICAL"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "NONG"@en ;
+    skos:prefLabel "NON-GEOLOGICAL"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:PALG
+    a skos:Concept ;
+    rdfs:label "PALAEOGEOLOGICAL TERRAINE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PALAEOGEOLOGICAL TERRAINE"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "PALG"@en ;
+    skos:prefLabel "PALAEOGEOLOGICAL TERRAINE"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:PBED
+    a skos:Concept ;
+    rdfs:label "PLANAR BEDROCK EXTENT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PLANAR BEDROCK EXTENT"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "PBED"@en ;
+    skos:prefLabel "PLANAR BEDROCK EXTENT"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:PETR
+    a skos:Concept ;
+    rdfs:label "PETROLEUM RESEVOIR"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PETROLEUM RESEVOIR"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "PETR"@en ;
+    skos:prefLabel "PETROLEUM RESEVOIR"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:PLNE
+    a skos:Concept ;
+    rdfs:label "PLANAR EXTENT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PLANAR EXTENT"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "PLNE"@en ;
+    skos:prefLabel "PLANAR EXTENT"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:PSUP
+    a skos:Concept ;
+    rdfs:label "PLANAR SUPERFICIAL DEPOSITS EXTENT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PLANAR SUPERFICIAL DEPOSITS EXTENT"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "PSUP"@en ;
+    skos:prefLabel "PLANAR SUPERFICIAL DEPOSITS EXTENT"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:RH
+    a skos:Concept ;
+    rdfs:label "ROCKHEAD"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ROCKHEAD"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "RH"@en ;
+    skos:prefLabel "ROCKHEAD"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:ROOT
+    a skos:Concept ;
+    rdfs:label "ROOT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ROOT"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "ROOT"@en ;
+    skos:prefLabel "ROOT"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:RSL
+    a skos:Concept ;
+    rdfs:label "REMOTELY SENSED LINEAMENTS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "REMOTELY SENSED LINEAMENTS"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "RSL"@en ;
+    skos:prefLabel "REMOTELY SENSED LINEAMENTS"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:SB
+    a skos:Concept ;
+    rdfs:label "STRATIGRAPHIC/BEDROCK BOUNDARY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "STRATIGRAPHIC/BEDROCK BOUNDARY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "SB"@en ;
+    skos:prefLabel "STRATIGRAPHIC/BEDROCK BOUNDARY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:SBCO
+    a skos:Concept ;
+    rdfs:label "CONFORMABLE STRATIGRAPHIC BOUNDARY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CONFORMABLE STRATIGRAPHIC BOUNDARY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "SBCO"@en ;
+    skos:prefLabel "CONFORMABLE STRATIGRAPHIC BOUNDARY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:SBGR
+    a skos:Concept ;
+    rdfs:label "GRADATIONAL STRATIGRAPHIC/BEDROCK BOUNDARY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GRADATIONAL STRATIGRAPHIC/BEDROCK BOUNDARY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "SBGR"@en ;
+    skos:prefLabel "GRADATIONAL STRATIGRAPHIC/BEDROCK BOUNDARY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:SBMK
+    a skos:Concept ;
+    rdfs:label "MARKED STRATIGRAPHIC/BEDROCK BOUNDARY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MARKED STRATIGRAPHIC/BEDROCK BOUNDARY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "SBMK"@en ;
+    skos:prefLabel "MARKED STRATIGRAPHIC/BEDROCK BOUNDARY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:SBU
+    a skos:Concept ;
+    rdfs:label "STRATIGRAPHIC BOUNDARY (UNDIFFERENTIATED)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "STRATIGRAPHIC BOUNDARY (UNDIFFERENTIATED) - SUPERFICIAL OR BEDROCK"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "SBU"@en ;
+    skos:prefLabel "STRATIGRAPHIC BOUNDARY (UNDIFFERENTIATED)"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:SEA
+    a skos:Concept ;
+    rdfs:label "SEABED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SEABED"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "SEA"@en ;
+    skos:prefLabel "SEABED"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:SHEA
+    a skos:Concept ;
+    rdfs:label "SHEAR ZONE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SHEAR ZONE"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "SHEA"@en ;
+    skos:prefLabel "SHEAR ZONE"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:SOIL
+    a skos:Concept ;
+    rdfs:label "SOIL HORIZON BOUNDARY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SOIL HORIZON BOUNDARY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "SOIL"@en ;
+    skos:prefLabel "SOIL HORIZON BOUNDARY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:SUPB
+    a skos:Concept ;
+    rdfs:label "SUPERFICIAL DEPOSITS BOUNDARY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUPERFICIAL DEPOSITS BOUNDARY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "SUPB"@en ;
+    skos:prefLabel "SUPERFICIAL DEPOSITS BOUNDARY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:TECL
+    a skos:Concept ;
+    rdfs:label "TECTONIC LINEATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TECTONIC LINEATION"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "TECL"@en ;
+    skos:prefLabel "TECTONIC LINEATION"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:TECZ
+    a skos:Concept ;
+    rdfs:label "TECTONIC ZONE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TECTONIC ZONE"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "TECZ"@en ;
+    skos:prefLabel "TECTONIC ZONE"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:TEPL
+    a skos:Concept ;
+    rdfs:label "TECTONIC PLATE BOUNDARY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TECTONIC PLATE BOUNDARY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "TEPL"@en ;
+    skos:prefLabel "TECTONIC PLATE BOUNDARY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:TOPO
+    a skos:Concept ;
+    rdfs:label "TOPOGRAPHIC (TERRAIN) SURFACE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TOPOGRAPHIC (TERRAIN) SURFACE"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "TOPO"@en ;
+    skos:prefLabel "TOPOGRAPHIC (TERRAIN) SURFACE"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:UNC
+    a skos:Concept ;
+    rdfs:label "UNCONFORMITY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNCONFORMITY"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "UNC"@en ;
+    skos:prefLabel "UNCONFORMITY"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:VEIN
+    a skos:Concept ;
+    rdfs:label "VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VEIN"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "VEIN"@en ;
+    skos:prefLabel "VEIN"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+geologicalsurfacetype:YOUN
+    a skos:Concept ;
+    rdfs:label "GENERALISED YOUNGING DIRECTION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GENERALISED YOUNGING DIRECTION"@en ;
+    skos:inScheme ref:GeologicalSurfaceType ;
+    skos:notation "YOUN"@en ;
+    skos:prefLabel "GENERALISED YOUNGING DIRECTION"@en ;
+    skos:topConceptOf ref:GeologicalSurfaceType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeologicalSurfaceType
+    a skos:ConceptScheme ;
+    dcterms:created "2003-10-16"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeologicalSurfaceType"^^xsd:anyURI ;
+    dcterms:modified "2005-11-03"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table containing a hierarchical classification of Geological Surfaces, used in the DGSM Model database to describe surfaces which have been modelled, eg. Conformable Stratigraphic Boundary, Fault, Igneous Contact Boundary."@en ;
+    skos:hasTopConcept
+        geologicalsurfacetype:ALT ,
+        geologicalsurfacetype:ARTG ,
+        geologicalsurfacetype:CAV ,
+        geologicalsurfacetype:CBAT ,
+        geologicalsurfacetype:CEXT ,
+        geologicalsurfacetype:CINT ,
+        geologicalsurfacetype:CLEA ,
+        geologicalsurfacetype:CONT ,
+        geologicalsurfacetype:CSIL ,
+        geologicalsurfacetype:DOL ,
+        geologicalsurfacetype:EXC ,
+        geologicalsurfacetype:FA ,
+        geologicalsurfacetype:FT ,
+        geologicalsurfacetype:GEOC ,
+        geologicalsurfacetype:GEOL ,
+        geologicalsurfacetype:GEOP ,
+        geologicalsurfacetype:IGBO ,
+        geologicalsurfacetype:JO ,
+        geologicalsurfacetype:JOCO ,
+        geologicalsurfacetype:JOTE ,
+        geologicalsurfacetype:LANF ,
+        geologicalsurfacetype:LOWW ,
+        geologicalsurfacetype:MIST ,
+        geologicalsurfacetype:MMLF ,
+        geologicalsurfacetype:MOHO ,
+        geologicalsurfacetype:MTEC ,
+        geologicalsurfacetype:NONG ,
+        geologicalsurfacetype:PALG ,
+        geologicalsurfacetype:PBED ,
+        geologicalsurfacetype:PETR ,
+        geologicalsurfacetype:PLNE ,
+        geologicalsurfacetype:PSUP ,
+        geologicalsurfacetype:RH ,
+        geologicalsurfacetype:ROOT ,
+        geologicalsurfacetype:RSL ,
+        geologicalsurfacetype:SB ,
+        geologicalsurfacetype:SBCO ,
+        geologicalsurfacetype:SBGR ,
+        geologicalsurfacetype:SBMK ,
+        geologicalsurfacetype:SBU ,
+        geologicalsurfacetype:SEA ,
+        geologicalsurfacetype:SHEA ,
+        geologicalsurfacetype:SOIL ,
+        geologicalsurfacetype:SUPB ,
+        geologicalsurfacetype:TECL ,
+        geologicalsurfacetype:TECZ ,
+        geologicalsurfacetype:TEPL ,
+        geologicalsurfacetype:TOPO ,
+        geologicalsurfacetype:UNC ,
+        geologicalsurfacetype:VEIN ,
+        geologicalsurfacetype:YOUN ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SURFACE_TYPE)"@en ;
+    skos:prefLabel "Geological Surface Type"@en ;
+.

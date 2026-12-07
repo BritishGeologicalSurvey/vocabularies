@@ -1,0 +1,44 @@
+<http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> <http://purl.org/dc/terms/created> "2005-04-28"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> <http://purl.org/dc/terms/modified> "2005-04-28"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/CONTIN> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICCON> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICPLT> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/CONTIN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICCON> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICPLT> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/CONTIN> <http://www.w3.org/2000/01/rdf-schema#label> "Continent"@en .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICCON> <http://www.w3.org/2000/01/rdf-schema#label> "Microcontinent"@en .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICPLT> <http://www.w3.org/2000/01/rdf-schema#label> "Microplate"@en .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/CONTIN> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICCON> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICPLT> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/CONTIN> <http://www.w3.org/2004/02/skos/core#definition> "Continent"@en .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICCON> <http://www.w3.org/2004/02/skos/core#definition> "Microcontinent"@en .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICPLT> <http://www.w3.org/2004/02/skos/core#definition> "Microplate"@en .
+<http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary of the types of palaeogeological terranes. E.g. Microplate, microcontinent, continent."@en .
+<http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/CONTIN> .
+<http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICCON> .
+<http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICPLT> .
+<http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_PALGEOL_TER_TYPE)"@en .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/CONTIN> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICCON> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICPLT> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/CONTIN> <http://www.w3.org/2004/02/skos/core#notation> "CONTIN"@en .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICCON> <http://www.w3.org/2004/02/skos/core#notation> "MICCON"@en .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICPLT> <http://www.w3.org/2004/02/skos/core#notation> "MICPLT"@en .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/CONTIN> <http://www.w3.org/2004/02/skos/core#prefLabel> "Continent"@en .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICCON> <http://www.w3.org/2004/02/skos/core#prefLabel> "Microcontinent"@en .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICPLT> <http://www.w3.org/2004/02/skos/core#prefLabel> "Microplate"@en .
+<http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> <http://www.w3.org/2004/02/skos/core#prefLabel> "Paleogeological Terrain Type"@en .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/CONTIN> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICCON> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> .
+<http://data.bgs.ac.uk/id/PaleogeologicalTerrainType/MICPLT> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/PaleogeologicalTerrainType> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

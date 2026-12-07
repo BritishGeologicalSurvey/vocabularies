@@ -1,0 +1,3044 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX mineralenduse: <http://data.bgs.ac.uk/id/MineralEndUse/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+mineralenduse:0
+    a skos:Concept ;
+    rdfs:label "Unspecified"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "End use unknown or not specified"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "0"@en ;
+    skos:prefLabel "Unspecified"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:100
+    a skos:Concept ;
+    rdfs:label "Construction Industry"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Unspecified uses in the construction industry"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "100"@en ;
+    skos:prefLabel "Construction Industry"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:105
+    a skos:Concept ;
+    rdfs:label "Natural aggregate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "General term for rock used for building and civil engineering structures either in a bound or unbound condition (with cement or bitumen). Applicable to sand & gravel, and crushed rock aggregate"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "105"@en ;
+    skos:prefLabel "Natural aggregate"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:106
+    a skos:Concept ;
+    rdfs:label "As dug aggregate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Unprocessed sand or gravel for general use"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "106"@en ;
+    skos:prefLabel "As dug aggregate"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:107
+    a skos:Concept ;
+    rdfs:label "Crushed rock aggregate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Crushed rock for general aggregate use"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "107"@en ;
+    skos:prefLabel "Crushed rock aggregate"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:108
+    a skos:Concept ;
+    rdfs:label "Graded sand & gravel"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand & gravel washed or screened for general use"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "108"@en ;
+    skos:prefLabel "Graded sand & gravel"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:109
+    a skos:Concept ;
+    rdfs:label "Ceramic flint"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Washed flints for specialised uses in the ceramics industry"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "109"@en ;
+    skos:prefLabel "Ceramic flint"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:110
+    a skos:Concept ;
+    rdfs:label "Fill Sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand used for general constructional filling purposes"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "110"@en ;
+    skos:prefLabel "Fill Sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1106
+    a skos:Concept ;
+    rdfs:label "Thermal sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand used for underground electrical cable laying to increase heat transfer away from the cables to the surrounding earth"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1106"@en ;
+    skos:prefLabel "Thermal sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1107
+    a skos:Concept ;
+    rdfs:label "Pipe Bedding"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Material used for bedding of pipes in trenches"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1107"@en ;
+    skos:prefLabel "Pipe Bedding"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1108
+    a skos:Concept ;
+    rdfs:label "Floor sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand used in domestic or public buildings as a floor covering to absorb dirt"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1108"@en ;
+    skos:prefLabel "Floor sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1109
+    a skos:Concept ;
+    rdfs:label "Animal bedding sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Soft sand used for animal bedding purposes in agriculture (Cow Bedding Sand)"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1109"@en ;
+    skos:prefLabel "Animal bedding sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:111
+    a skos:Concept ;
+    rdfs:label "Construction sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "General term including building, asphalting and concreting sand"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "111"@en ;
+    skos:prefLabel "Construction sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1110
+    a skos:Concept ;
+    rdfs:label "Bagged products"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Construction aggregates supplied in bags"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1110"@en ;
+    skos:prefLabel "Bagged products"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1111
+    a skos:Concept ;
+    rdfs:label "Sand grog"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sands used in the ceramic and brick industry to add strength to clay pieces"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1111"@en ;
+    skos:prefLabel "Sand grog"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1112
+    a skos:Concept ;
+    rdfs:label "Duct sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand for use in filling ducting"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1112"@en ;
+    skos:prefLabel "Duct sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1113
+    a skos:Concept ;
+    rdfs:label "Rendering sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Washed sand used in renders"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1113"@en ;
+    skos:prefLabel "Rendering sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1114
+    a skos:Concept ;
+    rdfs:label "Plastering sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Washed sand used with plasters for wall and ceiling coatings"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1114"@en ;
+    skos:prefLabel "Plastering sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:112
+    a skos:Concept ;
+    rdfs:label "Building sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand suitable for use in mortars (Soft Sand)"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "112"@en ;
+    skos:prefLabel "Building sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:113
+    a skos:Concept ;
+    rdfs:label "Asphalting sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand suitable for use as a filler in asphalt or coated roadstone"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "113"@en ;
+    skos:prefLabel "Asphalting sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1132
+    a skos:Concept ;
+    rdfs:label "Stone-Dust"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fine limestone used for Stone-dusting in coal mines to reduce the chances of explosions"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1132"@en ;
+    skos:prefLabel "Stone-Dust"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:114
+    a skos:Concept ;
+    rdfs:label "Concreting sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand suitable for use as fine aggregate in concrete (Sharp Sand)"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "114"@en ;
+    skos:prefLabel "Concreting sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:115
+    a skos:Concept ;
+    rdfs:label "Concrete aggregate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand, gravel and crushed rock suitable for use as coarse and fine aggregates in concrete"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "115"@en ;
+    skos:prefLabel "Concrete aggregate"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:116
+    a skos:Concept ;
+    rdfs:label "Pre-cast concrete products"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Concrete products manufactured on quarry site from concrete aggregate for unspecified use"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "116"@en ;
+    skos:prefLabel "Pre-cast concrete products"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:117
+    a skos:Concept ;
+    rdfs:label "Concrete blocks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Concrete blocks manufactured on quarry site, used for building purposes"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "117"@en ;
+    skos:prefLabel "Concrete blocks"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:118
+    a skos:Concept ;
+    rdfs:label "Ready mixed concrete"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Concrete made on quarry site"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "118"@en ;
+    skos:prefLabel "Ready mixed concrete"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:119
+    a skos:Concept ;
+    rdfs:label "Decorative aggregate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Aggregate processed for decorative purposes, e.g. pebble dashing, pathways, etc, usually selected for colour"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "119"@en ;
+    skos:prefLabel "Decorative aggregate"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:120
+    a skos:Concept ;
+    rdfs:label "Roadstone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Material used in road construction, whether bound or unbound, i.e. coated and uncoated; may be termed 'road metal, 'subbase' 'Type1'"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "120"@en ;
+    skos:prefLabel "Roadstone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1201
+    a skos:Concept ;
+    rdfs:label "High specification roadstone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "High specification material for use as a road surface material, e.g. high PSV"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1201"@en ;
+    skos:prefLabel "High specification roadstone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:121
+    a skos:Concept ;
+    rdfs:label "Coated roadstone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A road material consisting of graded aggregates coated with tar, bitumen or asphalt.  Aggregate may be sold from a quarry for coating at a remote site. May be termed 'pitching'"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "121"@en ;
+    skos:prefLabel "Coated roadstone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:122
+    a skos:Concept ;
+    rdfs:label "Bitmac"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coated roadstone (Northern Ireland usage)"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "122"@en ;
+    skos:prefLabel "Bitmac"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:123
+    a skos:Concept ;
+    rdfs:label "Tarmacadam"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coated roadstone"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "123"@en ;
+    skos:prefLabel "Tarmacadam"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:124
+    a skos:Concept ;
+    rdfs:label "Uncoated roadstone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A road material suitable for use in the unbound form in a road structure, includes 'Road metal', 'Subbase'"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "124"@en ;
+    skos:prefLabel "Uncoated roadstone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:125
+    a skos:Concept ;
+    rdfs:label "Macadam"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Uncoated roadstone laid and rolled"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "125"@en ;
+    skos:prefLabel "Macadam"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:126
+    a skos:Concept ;
+    rdfs:label "Subbase"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Crushed rock used as lower layers of road material"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "126"@en ;
+    skos:prefLabel "Subbase"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:127
+    a skos:Concept ;
+    rdfs:label "Railway ballast"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coarse aggregate used for railway track formation base"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "127"@en ;
+    skos:prefLabel "Railway ballast"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:128
+    a skos:Concept ;
+    rdfs:label "Ship's ballast"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Aggregate or block stone used as ballast in ships"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "128"@en ;
+    skos:prefLabel "Ship's ballast"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:129
+    a skos:Concept ;
+    rdfs:label "Fine coated aggregate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fine coated aggregates, usually slate, for construction uses (felt roofing, etc)"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "129"@en ;
+    skos:prefLabel "Fine coated aggregate"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:130
+    a skos:Concept ;
+    rdfs:label "Constructional fill"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Unbound aggregate used to provide bulk in civil engineering works (Ballast)"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "130"@en ;
+    skos:prefLabel "Constructional fill"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:131
+    a skos:Concept ;
+    rdfs:label "Hoggin"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Unbound aggregate used as common fill"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "131"@en ;
+    skos:prefLabel "Hoggin"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:132
+    a skos:Concept ;
+    rdfs:label "Dust"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fines from crusher for unspecified use"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "132"@en ;
+    skos:prefLabel "Dust"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:133
+    a skos:Concept ;
+    rdfs:label "Spent Rail ballast"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Rail ballast recovered from rail tracks and unsuitable for further railway use"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "133"@en ;
+    skos:prefLabel "Spent Rail ballast"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:134
+    a skos:Concept ;
+    rdfs:label "Screened Chalk"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Chalk, screened for use as aggregate"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "134"@en ;
+    skos:prefLabel "Screened Chalk"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:135
+    a skos:Concept ;
+    rdfs:label "Path gravel"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Decorative stone used for pathways"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "135"@en ;
+    skos:prefLabel "Path gravel"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:136
+    a skos:Concept ;
+    rdfs:label "Washed ballast"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Washed and graded material for fill use"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "136"@en ;
+    skos:prefLabel "Washed ballast"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:140
+    a skos:Concept ;
+    rdfs:label "Other uses"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Unspecified uses, including, e.g. filter media, pipe bedding material, rock wool"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "140"@en ;
+    skos:prefLabel "Other uses"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:141
+    a skos:Concept ;
+    rdfs:label "Filter drainage media"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Drainage media commonly used in civil engineering"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "141"@en ;
+    skos:prefLabel "Filter drainage media"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:142
+    a skos:Concept ;
+    rdfs:label "Cable sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Screened sand for use in filling cable trenches"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "142"@en ;
+    skos:prefLabel "Cable sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:145
+    a skos:Concept ;
+    rdfs:label "Lightweight aggregate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lightweight aggregate uses (clay, PFA, etc)"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "145"@en ;
+    skos:prefLabel "Lightweight aggregate"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:146
+    a skos:Concept ;
+    rdfs:label "Gabion stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stone, primarily crushed rock, for use in gabion construction"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "146"@en ;
+    skos:prefLabel "Gabion stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:147
+    a skos:Concept ;
+    rdfs:label "River protection stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stone used for engineering work on river banks"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "147"@en ;
+    skos:prefLabel "River protection stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:148
+    a skos:Concept ;
+    rdfs:label "Drainage Stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Crushed rock used as fill for drainage purposes"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "148"@en ;
+    skos:prefLabel "Drainage Stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:149
+    a skos:Concept ;
+    rdfs:label "Winter grit"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fine crushed aggregate for winter road gritting"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "149"@en ;
+    skos:prefLabel "Winter grit"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:150
+    a skos:Concept ;
+    rdfs:label "Cement manufacture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Material used in the making of cement"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "150"@en ;
+    skos:prefLabel "Cement manufacture"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:151
+    a skos:Concept ;
+    rdfs:label "Limestone/Chalk for cement manufacture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Limestone or chalk used in the making of cement"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "151"@en ;
+    skos:prefLabel "Limestone/Chalk for cement manufacture"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:152
+    a skos:Concept ;
+    rdfs:label "Mortar Sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand used in the making of mortar"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "152"@en ;
+    skos:prefLabel "Mortar Sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:153
+    a skos:Concept ;
+    rdfs:label "Ready mixed mortar"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mortar made on quarry site"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "153"@en ;
+    skos:prefLabel "Ready mixed mortar"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:154
+    a skos:Concept ;
+    rdfs:label "Mortar Manufacture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Material used in the manufacture of mortars"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "154"@en ;
+    skos:prefLabel "Mortar Manufacture"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:155
+    a skos:Concept ;
+    rdfs:label "Clay for cement manufacture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clay or shale used in the making of cement"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "155"@en ;
+    skos:prefLabel "Clay for cement manufacture"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:156
+    a skos:Concept ;
+    rdfs:label "Cement raw product"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cement raw product from cement works"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "156"@en ;
+    skos:prefLabel "Cement raw product"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:157
+    a skos:Concept ;
+    rdfs:label "Mortar raw product"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mortar raw product from works"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "157"@en ;
+    skos:prefLabel "Mortar raw product"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:160
+    a skos:Concept ;
+    rdfs:label "Plaster Industry"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Plaster and plasterboard manufacture"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "160"@en ;
+    skos:prefLabel "Plaster Industry"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:161
+    a skos:Concept ;
+    rdfs:label "Plasters"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Plaster, mainly applicable to gypsum"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "161"@en ;
+    skos:prefLabel "Plasters"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:162
+    a skos:Concept ;
+    rdfs:label "Plasterboard"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Plasterboard, mainly applicable to gypsum"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "162"@en ;
+    skos:prefLabel "Plasterboard"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:180
+    a skos:Concept ;
+    rdfs:label "Building stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Natural stone, crude, riven or cut, for use in buildings and monuments"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "180"@en ;
+    skos:prefLabel "Building stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1801
+    a skos:Concept ;
+    rdfs:label "Kerbs, setts"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Natural stone, dressed for use as kerbs and setts"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1801"@en ;
+    skos:prefLabel "Kerbs, setts"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1802
+    a skos:Concept ;
+    rdfs:label "Architectural uses"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Building stone cut or shaped for architectural details, often indoors, e.g. window sills, worktops or window frames"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1802"@en ;
+    skos:prefLabel "Architectural uses"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1803
+    a skos:Concept ;
+    rdfs:label "Reconstituted stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Quarry materials bound with a cement to resemble a building stone, for architectural and construction uses. Produced as blocks and other products"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1803"@en ;
+    skos:prefLabel "Reconstituted stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1804
+    a skos:Concept ;
+    rdfs:label "Grindstones, millstones or querns"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stone cut for use as grinding stones, usually gritty sandstone, but finer-grained rocks may be used for materials other than corn."@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1804"@en ;
+    skos:prefLabel "Grindstones, millstones or querns"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1805
+    a skos:Concept ;
+    rdfs:label "Gun flint"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Flints knapped for use in flintlock firearms"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1805"@en ;
+    skos:prefLabel "Gun flint"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1806
+    a skos:Concept ;
+    rdfs:label "Tool-making"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stone worked for use as a tool, e.g. hand axe or scraper; archaeology"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1806"@en ;
+    skos:prefLabel "Tool-making"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1807
+    a skos:Concept ;
+    rdfs:label "Vessel"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Domestic utensil, e.g. soapstone bowl"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1807"@en ;
+    skos:prefLabel "Vessel"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1808
+    a skos:Concept ;
+    rdfs:label "Curling Stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stone, either blank or finished, used for the sport of curling"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1808"@en ;
+    skos:prefLabel "Curling Stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1809
+    a skos:Concept ;
+    rdfs:label "Pulping Stones, Pulpstones"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Very large, heavy,  grindstones used to crush timber as a preparatory process in the manufacture of paper"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1809"@en ;
+    skos:prefLabel "Pulping Stones, Pulpstones"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:181
+    a skos:Concept ;
+    rdfs:label "Dimension stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Natural stone, capable of being cut or sawn to specific dimensions for use in construction work"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "181"@en ;
+    skos:prefLabel "Dimension stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1810
+    a skos:Concept ;
+    rdfs:label "Hearth Stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Material used or processed for use as liner for ovens, furnaces or hearths"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1810"@en ;
+    skos:prefLabel "Hearth Stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1811
+    a skos:Concept ;
+    rdfs:label "Hedging stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stone, usually slate, used for the construction of hedge banks in Southwest England"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1811"@en ;
+    skos:prefLabel "Hedging stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1812
+    a skos:Concept ;
+    rdfs:label "Stone tiles"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Polished stone tiles for interior use on flooring, internal flooring stone"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1812"@en ;
+    skos:prefLabel "Stone tiles"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1813
+    a skos:Concept ;
+    rdfs:label "Paving uses"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Natural stone, cut or riven for paving uses"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1813"@en ;
+    skos:prefLabel "Paving uses"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1814
+    a skos:Concept ;
+    rdfs:label "Hearth or oven uses"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Material used in the construction of stone hearths or ovens"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1814"@en ;
+    skos:prefLabel "Hearth or oven uses"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1815
+    a skos:Concept ;
+    rdfs:label "Washed Limestone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Limestone aggregate washed for decorative uses and drainage purposes"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1815"@en ;
+    skos:prefLabel "Washed Limestone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1816
+    a skos:Concept ;
+    rdfs:label "Slab stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stone worked to produce large slabs"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1816"@en ;
+    skos:prefLabel "Slab stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1817
+    a skos:Concept ;
+    rdfs:label "Raffy stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Siltstone and shale overlying building or flag stone, Caithness usage"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1817"@en ;
+    skos:prefLabel "Raffy stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1818
+    a skos:Concept ;
+    rdfs:label "Cladding slips"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Natural stone, cut thinly to be used for cladding exterior walls of buildings"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1818"@en ;
+    skos:prefLabel "Cladding slips"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1819
+    a skos:Concept ;
+    rdfs:label "Dyking stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stone suitable for dry stone dyking (Scotland)"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1819"@en ;
+    skos:prefLabel "Dyking stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:182
+    a skos:Concept ;
+    rdfs:label "Block stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Natural stone, crude block, taken from a quarry to another site to be riven or cut for use in buildings and monuments"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "182"@en ;
+    skos:prefLabel "Block stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1820
+    a skos:Concept ;
+    rdfs:label "Reclaimed Stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Recycled general building or walling stone from demolition sites"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1820"@en ;
+    skos:prefLabel "Reclaimed Stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1821
+    a skos:Concept ;
+    rdfs:label "Reclaimed Masonry"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Recycled worked masonry from demolition sites"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1821"@en ;
+    skos:prefLabel "Reclaimed Masonry"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:1822
+    a skos:Concept ;
+    rdfs:label "Cisterns and Vats"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Flagstone used for construction of Water Cisterns, troughs, fermenting vats, etc"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "1822"@en ;
+    skos:prefLabel "Cisterns and Vats"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:183
+    a skos:Concept ;
+    rdfs:label "Monumental stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Natural stone, riven or cut, for use in monuments"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "183"@en ;
+    skos:prefLabel "Monumental stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:184
+    a skos:Concept ;
+    rdfs:label "Flagstone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Riven or split slabs of natural stone used for pavements, flooring etc, usually a sandstone with micaceous partings"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "184"@en ;
+    skos:prefLabel "Flagstone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:185
+    a skos:Concept ;
+    rdfs:label "Walling stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stone used for dry stone or bonded walls (including drystane dyking and hedging stones)"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "185"@en ;
+    skos:prefLabel "Walling stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:186
+    a skos:Concept ;
+    rdfs:label "Rockery stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Natural stone boulders for use in rockeries, often taken from river deposits. Includes cobbles and blocks, slate, limestone pavement etc"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "186"@en ;
+    skos:prefLabel "Rockery stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:187
+    a skos:Concept ;
+    rdfs:label "Decorative stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Natural stone processed for decoration or production of small artifacts or ornaments"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "187"@en ;
+    skos:prefLabel "Decorative stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:188
+    a skos:Concept ;
+    rdfs:label "Armourstone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Large natural stone blocks used for coastal defences, etc"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "188"@en ;
+    skos:prefLabel "Armourstone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:189
+    a skos:Concept ;
+    rdfs:label "Landscaping stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Large natural boulders for landscaping use. Includes cobbles and blocks, slate, limestone pavement etc"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "189"@en ;
+    skos:prefLabel "Landscaping stone"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:190
+    a skos:Concept ;
+    rdfs:label "Slate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cleaved slate used for roofing, cladding or decorative purposes"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "190"@en ;
+    skos:prefLabel "Slate"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:191
+    a skos:Concept ;
+    rdfs:label "Slate waste"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Waste material from slate industry workings, ofen from reworked tip material"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "191"@en ;
+    skos:prefLabel "Slate waste"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:192
+    a skos:Concept ;
+    rdfs:label "Roofing slate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cleaved slate for use in roofing"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "192"@en ;
+    skos:prefLabel "Roofing slate"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:193
+    a skos:Concept ;
+    rdfs:label "Roofing flags"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Also known as 'Stone Slate' or 'Tilestone'. Fissile flaggy sandstone or limestone, capable of being finely split, used as a roofing material."@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "193"@en ;
+    skos:prefLabel "Roofing flags"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:194
+    a skos:Concept ;
+    rdfs:label "Flooring slate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cleaved slate used for flooring"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "194"@en ;
+    skos:prefLabel "Flooring slate"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:195
+    a skos:Concept ;
+    rdfs:label "Puddling clay"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clay used to line water-carrying structures, e.g. canals"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "195"@en ;
+    skos:prefLabel "Puddling clay"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:196
+    a skos:Concept ;
+    rdfs:label "Landfill liner"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clay used as landfill liner"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "196"@en ;
+    skos:prefLabel "Landfill liner"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:197
+    a skos:Concept ;
+    rdfs:label "Flood defence"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Material used in construction of flood or sea defences"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "197"@en ;
+    skos:prefLabel "Flood defence"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:198
+    a skos:Concept ;
+    rdfs:label "Engineering clay"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "High-specification clay for use in civil engineering"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "198"@en ;
+    skos:prefLabel "Engineering clay"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:199
+    a skos:Concept ;
+    rdfs:label "Slate Powder"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Crushed or powdered slate for industrial processes"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "199"@en ;
+    skos:prefLabel "Slate Powder"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:200
+    a skos:Concept ;
+    rdfs:label "Industrial use"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "General or unspecified industrial use other than construction"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "200"@en ;
+    skos:prefLabel "Industrial use"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:205
+    a skos:Concept ;
+    rdfs:label "Industrial carbonate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Crushed or powdered limestone, dolomite or chalk used for industrial processes"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "205"@en ;
+    skos:prefLabel "Industrial carbonate"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:210
+    a skos:Concept ;
+    rdfs:label "Chemical Industry"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "General or unspecified use in the chemical industry"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "210"@en ;
+    skos:prefLabel "Chemical Industry"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:214
+    a skos:Concept ;
+    rdfs:label "Dynamite manufacture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Diatomaceous material, Keiselguhr, used in the manufacture of dynamite"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "214"@en ;
+    skos:prefLabel "Dynamite manufacture"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:215
+    a skos:Concept ;
+    rdfs:label "Chemical feedstock"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Direct use in a chemical process e.g. salt-in-brine, acid-grade fluorspar, sulphur"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "215"@en ;
+    skos:prefLabel "Chemical feedstock"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:216
+    a skos:Concept ;
+    rdfs:label "Pharmaceutical Industry"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "General or unspecified use in the pharmaceutical industry"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "216"@en ;
+    skos:prefLabel "Pharmaceutical Industry"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:218
+    a skos:Concept ;
+    rdfs:label "Food Industry"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "General or unspecified use in the food industry"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "218"@en ;
+    skos:prefLabel "Food Industry"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:220
+    a skos:Concept ;
+    rdfs:label "Lime"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Calcined limestone (quicklime, CaO)"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "220"@en ;
+    skos:prefLabel "Lime"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:230
+    a skos:Concept ;
+    rdfs:label "Dolime"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Calcined dolomite (dolime, CaO MgO)"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "230"@en ;
+    skos:prefLabel "Dolime"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:231
+    a skos:Concept ;
+    rdfs:label "Sinter feed"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "<5mm dolomite fines for use in steel making"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "231"@en ;
+    skos:prefLabel "Sinter feed"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:232
+    a skos:Concept ;
+    rdfs:label "Coal Gas purification"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Material used to purify coal gas"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "232"@en ;
+    skos:prefLabel "Coal Gas purification"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:240
+    a skos:Concept ;
+    rdfs:label "Road Salt"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Salt for winter road maintenance"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "240"@en ;
+    skos:prefLabel "Road Salt"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:242
+    a skos:Concept ;
+    rdfs:label "Gas storage space"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Brine pumping to create storage space for natural gas storage"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "242"@en ;
+    skos:prefLabel "Gas storage space"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:250
+    a skos:Concept ;
+    rdfs:label "Water Industry"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Unspecified uses in the water industry"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "250"@en ;
+    skos:prefLabel "Water Industry"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:251
+    a skos:Concept ;
+    rdfs:label "Water Treatment Uses"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Material used in Water Treatment Plants, Sewage works, etc."@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "251"@en ;
+    skos:prefLabel "Water Treatment Uses"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:252
+    a skos:Concept ;
+    rdfs:label "Water filtration sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand used for water treatment"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "252"@en ;
+    skos:prefLabel "Water filtration sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:255
+    a skos:Concept ;
+    rdfs:label "Aluminium sulphate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Used as a precipitation agent in water purification"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "255"@en ;
+    skos:prefLabel "Aluminium sulphate"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:300
+    a skos:Concept ;
+    rdfs:label "Agricultural Industry"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Unspecified uses in the agricultural industry"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "300"@en ;
+    skos:prefLabel "Agricultural Industry"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:301
+    a skos:Concept ;
+    rdfs:label "Animal feed"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Material used in the production of animal feed"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "301"@en ;
+    skos:prefLabel "Animal feed"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:310
+    a skos:Concept ;
+    rdfs:label "Agricultural lime"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Direct application of mudstone (marl), chalk, limestone or dolomite for soil conditioning"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "310"@en ;
+    skos:prefLabel "Agricultural lime"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:320
+    a skos:Concept ;
+    rdfs:label "Horticultural peat"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Peat used for horticultural purposes, usually bagged on site"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "320"@en ;
+    skos:prefLabel "Horticultural peat"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:321
+    a skos:Concept ;
+    rdfs:label "Maltings peat"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Peat used in maltings for distilleries, to impart flavour"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "321"@en ;
+    skos:prefLabel "Maltings peat"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:322
+    a skos:Concept ;
+    rdfs:label "Mushroom casing"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Peat used as a growing medium for mushroom cultivation"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "322"@en ;
+    skos:prefLabel "Mushroom casing"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:323
+    a skos:Concept ;
+    rdfs:label "Horticultural purposes"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "General horticultural use"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "323"@en ;
+    skos:prefLabel "Horticultural purposes"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:330
+    a skos:Concept ;
+    rdfs:label "Fertiliser direct use"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Direct application K- or P-bearing rock as a fertiliser"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "330"@en ;
+    skos:prefLabel "Fertiliser direct use"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:350
+    a skos:Concept ;
+    rdfs:label "Fertiliser production"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Rock used for chemical fertiliser production e.g. phosphate"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "350"@en ;
+    skos:prefLabel "Fertiliser production"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:360
+    a skos:Concept ;
+    rdfs:label "Anti-caking agent"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mineral used to prevent caking of fertiliser granules"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "360"@en ;
+    skos:prefLabel "Anti-caking agent"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:370
+    a skos:Concept ;
+    rdfs:label "Topsoil"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Soil extracted for landscaping purposes"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "370"@en ;
+    skos:prefLabel "Topsoil"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:371
+    a skos:Concept ;
+    rdfs:label "Screened soil"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Recycled soils of various grades"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "371"@en ;
+    skos:prefLabel "Screened soil"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:380
+    a skos:Concept ;
+    rdfs:label "Horticultural sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand used for horticultural applications including top dressing"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "380"@en ;
+    skos:prefLabel "Horticultural sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:381
+    a skos:Concept ;
+    rdfs:label "Sports sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fine sand for applications on sports ground surfaces"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "381"@en ;
+    skos:prefLabel "Sports sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:382
+    a skos:Concept ;
+    rdfs:label "Brake sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand used for braking purposes on railway locomotives"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "382"@en ;
+    skos:prefLabel "Brake sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:383
+    a skos:Concept ;
+    rdfs:label "Equestrian Sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand used for Equestrian arenas and maneges"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "383"@en ;
+    skos:prefLabel "Equestrian Sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:384
+    a skos:Concept ;
+    rdfs:label "Screened fine Silica Sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fine grade of Silica Sand for unspecified industrial uses"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "384"@en ;
+    skos:prefLabel "Screened fine Silica Sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:385
+    a skos:Concept ;
+    rdfs:label "Sand Soil Blends"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Blend of Sand and Soil"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "385"@en ;
+    skos:prefLabel "Sand Soil Blends"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:400
+    a skos:Concept ;
+    rdfs:label "Ceramics"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "General use in fired products"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "400"@en ;
+    skos:prefLabel "Ceramics"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:410
+    a skos:Concept ;
+    rdfs:label "Structural ceramics"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Materials used to produce fired products such as bricks and tiles used for construction"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "410"@en ;
+    skos:prefLabel "Structural ceramics"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:411
+    a skos:Concept ;
+    rdfs:label "Brick manufacture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clays, shales, fireclays and sand (calcium silicate bricks) used to produce facing, engineering and paving bricks"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "411"@en ;
+    skos:prefLabel "Brick manufacture"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:412
+    a skos:Concept ;
+    rdfs:label "Fireclay for brick manufacture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Includes light coloured or buff, facing, engineering and paving bricks"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "412"@en ;
+    skos:prefLabel "Fireclay for brick manufacture"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:413
+    a skos:Concept ;
+    rdfs:label "Sand for calcium silicate brick manufacture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Calcium silicate or Sand lime bricks"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "413"@en ;
+    skos:prefLabel "Sand for calcium silicate brick manufacture"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:415
+    a skos:Concept ;
+    rdfs:label "Brick facing sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand for use as filler or face coating in brick or tile manufacture"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "415"@en ;
+    skos:prefLabel "Brick facing sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:416
+    a skos:Concept ;
+    rdfs:label "Tile manufacture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clay or shale used for tilemaking"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "416"@en ;
+    skos:prefLabel "Tile manufacture"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:417
+    a skos:Concept ;
+    rdfs:label "Pipe manufacture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clay, shale or fireclay used for pipemaking"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "417"@en ;
+    skos:prefLabel "Pipe manufacture"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:418
+    a skos:Concept ;
+    rdfs:label "Terra cotta"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Architectural ceramics"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "418"@en ;
+    skos:prefLabel "Terra cotta"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:419
+    a skos:Concept ;
+    rdfs:label "Sand Lime brick manufacture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand, clay and lime used in the production of Sand Lime or Calcium silicate bricks"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "419"@en ;
+    skos:prefLabel "Sand Lime brick manufacture"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:420
+    a skos:Concept ;
+    rdfs:label "Floor tiles"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clay floor tiles"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "420"@en ;
+    skos:prefLabel "Floor tiles"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:421
+    a skos:Concept ;
+    rdfs:label "Hand-made bricks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Hand-made clay bricks"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "421"@en ;
+    skos:prefLabel "Hand-made bricks"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:422
+    a skos:Concept ;
+    rdfs:label "Paviors"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clay paving bricks"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "422"@en ;
+    skos:prefLabel "Paviors"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:423
+    a skos:Concept ;
+    rdfs:label "Floor bricks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Hand-made bricks for flooring"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "423"@en ;
+    skos:prefLabel "Floor bricks"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:424
+    a skos:Concept ;
+    rdfs:label "Wall tiles"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ceramic tiles for walls"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "424"@en ;
+    skos:prefLabel "Wall tiles"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:425
+    a skos:Concept ;
+    rdfs:label "Mathematical tiles"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Tiles produced as a lightweight exterior wall covering as an alternative to brick"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "425"@en ;
+    skos:prefLabel "Mathematical tiles"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:426
+    a skos:Concept ;
+    rdfs:label "Cable Covers"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Covers for underground electrical cables"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "426"@en ;
+    skos:prefLabel "Cable Covers"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:427
+    a skos:Concept ;
+    rdfs:label "Pipeclay"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clay for tobacco pipe-making and industrial uses"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "427"@en ;
+    skos:prefLabel "Pipeclay"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:428
+    a skos:Concept ;
+    rdfs:label "Special Bricks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Specially moulded bricks for use as coping brick and other purposes"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "428"@en ;
+    skos:prefLabel "Special Bricks"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:429
+    a skos:Concept ;
+    rdfs:label "Drainage tiles"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Tiles used for field drainage works"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "429"@en ;
+    skos:prefLabel "Drainage tiles"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:430
+    a skos:Concept ;
+    rdfs:label "Terra Cotta Bricks"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clay, shale or fireclay used for production of non-porous bricks"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "430"@en ;
+    skos:prefLabel "Terra Cotta Bricks"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:450
+    a skos:Concept ;
+    rdfs:label "Pottery"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Applicable to clay and shale, fireclay (excluding ball clay and china clay)"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "450"@en ;
+    skos:prefLabel "Pottery"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:460
+    a skos:Concept ;
+    rdfs:label "Whiteware"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ceramics made from ball clay, china clay and silica sand.  Excludes bricks, tiles, pipes and pottery."@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "460"@en ;
+    skos:prefLabel "Whiteware"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:461
+    a skos:Concept ;
+    rdfs:label "Sanitary ware"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ceramics made from ball clay or china clay"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "461"@en ;
+    skos:prefLabel "Sanitary ware"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:462
+    a skos:Concept ;
+    rdfs:label "Bentonite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Na-smectite used in a wide range of industrial applications including as a fibre and filler retention aid in paper manufacture and as a bonding agent for foundry sands"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "462"@en ;
+    skos:prefLabel "Bentonite"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:463
+    a skos:Concept ;
+    rdfs:label "Stoneware"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Material used in the production of Stoneware"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "463"@en ;
+    skos:prefLabel "Stoneware"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:465
+    a skos:Concept ;
+    rdfs:label "Absorbent"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clay material used to absorb fluids in domestic and industrial applications"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "465"@en ;
+    skos:prefLabel "Absorbent"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:470
+    a skos:Concept ;
+    rdfs:label "Refractories"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Materials (clays, fireclays, silica sand) for use in refractory applications"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "470"@en ;
+    skos:prefLabel "Refractories"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:500
+    a skos:Concept ;
+    rdfs:label "Fillers"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fine material used as inert filler or coating agent"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "500"@en ;
+    skos:prefLabel "Fillers"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:510
+    a skos:Concept ;
+    rdfs:label "Pigments"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fine material used as colouring agent"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "510"@en ;
+    skos:prefLabel "Pigments"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:511
+    a skos:Concept ;
+    rdfs:label "Artists' pigments"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fine coloring pigment for use in art applications"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "511"@en ;
+    skos:prefLabel "Artists' pigments"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:520
+    a skos:Concept ;
+    rdfs:label "Paper manufacture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Filler with specific properties used in paper manufacture"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "520"@en ;
+    skos:prefLabel "Paper manufacture"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:530
+    a skos:Concept ;
+    rdfs:label "Chalk whiting"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Soft functional filler used e.g. in putty or animal feed"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "530"@en ;
+    skos:prefLabel "Chalk whiting"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:540
+    a skos:Concept ;
+    rdfs:label "Filtration agent"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fine, inert material used in food and pharmaceutical industries"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "540"@en ;
+    skos:prefLabel "Filtration agent"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:600
+    a skos:Concept ;
+    rdfs:label "Metallurgical Industry"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "General use in metallurgical processes"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "600"@en ;
+    skos:prefLabel "Metallurgical Industry"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:610
+    a skos:Concept ;
+    rdfs:label "Foundry uses"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "General use as mould/coremaking materials in foundries"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "610"@en ;
+    skos:prefLabel "Foundry uses"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:611
+    a skos:Concept ;
+    rdfs:label "Foundry sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Includes non-silica sands such as olivine, zircon and chromite"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "611"@en ;
+    skos:prefLabel "Foundry sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:612
+    a skos:Concept ;
+    rdfs:label "Foundry sand (naturally bonded)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand containing sufficient natural clay for it to have bonding properties, includes Moulding and Pig-Bed Sands"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "612"@en ;
+    skos:prefLabel "Foundry sand (naturally bonded)"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:650
+    a skos:Concept ;
+    rdfs:label "Metal refining"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metal ores and minerals used in their processing"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "650"@en ;
+    skos:prefLabel "Metal refining"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:660
+    a skos:Concept ;
+    rdfs:label "Flux"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Chemical flux used e.g. in iron and steel making. Includes limestone, dolomite, metallurgical grade fluorspar"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "660"@en ;
+    skos:prefLabel "Flux"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:670
+    a skos:Concept ;
+    rdfs:label "Metal ore"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ore concentrate of specified metal"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "670"@en ;
+    skos:prefLabel "Metal ore"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:671
+    a skos:Concept ;
+    rdfs:label "Anealling ore"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Special Iron Ore to be added to steel smelting process"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "671"@en ;
+    skos:prefLabel "Anealling ore"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:672
+    a skos:Concept ;
+    rdfs:label "Mineral specimens"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mineral specimens for sale"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "672"@en ;
+    skos:prefLabel "Mineral specimens"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:673
+    a skos:Concept ;
+    rdfs:label "Jewellery"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Precious or semi precious stones or metals for use in jewellery"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "673"@en ;
+    skos:prefLabel "Jewellery"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:674
+    a skos:Concept ;
+    rdfs:label "Giftware"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Small artefacts made from metal ores"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "674"@en ;
+    skos:prefLabel "Giftware"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:675
+    a skos:Concept ;
+    rdfs:label "Flotation concentrate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metal ore recovered by crushing, grinding and flotation"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "675"@en ;
+    skos:prefLabel "Flotation concentrate"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:676
+    a skos:Concept ;
+    rdfs:label "Gold Dore"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bar of a semi-pure alloy of Gold and Silver, usually created at a mine and taken to a refinery for further processing"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "676"@en ;
+    skos:prefLabel "Gold Dore"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:700
+    a skos:Concept ;
+    rdfs:label "Abrasives"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Naturally occurring abrasives, including whetstones, sharpening stones"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "700"@en ;
+    skos:prefLabel "Abrasives"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:710
+    a skos:Concept ;
+    rdfs:label "Abrasive paper"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sandpaper, emery paper etc"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "710"@en ;
+    skos:prefLabel "Abrasive paper"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:711
+    a skos:Concept ;
+    rdfs:label "Polishing compound"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Finely ground minerals used for polishing"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "711"@en ;
+    skos:prefLabel "Polishing compound"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:720
+    a skos:Concept ;
+    rdfs:label "Blast cleaning"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shot blasting 'sand' including quartz, garnet etc"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "720"@en ;
+    skos:prefLabel "Blast cleaning"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:800
+    a skos:Concept ;
+    rdfs:label "Glass manufacture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "General use in the glass making industry, including fluxes"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "800"@en ;
+    skos:prefLabel "Glass manufacture"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:810
+    a skos:Concept ;
+    rdfs:label "Glass sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Silica sand used for glassmaking"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "810"@en ;
+    skos:prefLabel "Glass sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:811
+    a skos:Concept ;
+    rdfs:label "Colourless glass sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sand with low content of impurities for the manufacture of colourless glass"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "811"@en ;
+    skos:prefLabel "Colourless glass sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:812
+    a skos:Concept ;
+    rdfs:label "Coloured glass sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Used in the production of coloured glass e.g. green bottle glass"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "812"@en ;
+    skos:prefLabel "Coloured glass sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:813
+    a skos:Concept ;
+    rdfs:label "Float glass sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Used in the production of float glass"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "813"@en ;
+    skos:prefLabel "Float glass sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:814
+    a skos:Concept ;
+    rdfs:label "Sodium silicate manufacture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Used in the manufacture of Sodium silicate for a wide range of industrial mineral applications"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "814"@en ;
+    skos:prefLabel "Sodium silicate manufacture"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:815
+    a skos:Concept ;
+    rdfs:label "Whitening sand block"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Compressed, pure, fine, sand used as a block for scouring or whitening stone"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "815"@en ;
+    skos:prefLabel "Whitening sand block"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:816
+    a skos:Concept ;
+    rdfs:label "Washed fine Silica Sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fine grade of washed Silica Sand for unspecified industrial uses"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "816"@en ;
+    skos:prefLabel "Washed fine Silica Sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:817
+    a skos:Concept ;
+    rdfs:label "Technically graded specialist Silica Sand"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Graded Silica Sand for unspecified technical and industrial uses"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "817"@en ;
+    skos:prefLabel "Technically graded specialist Silica Sand"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:818
+    a skos:Concept ;
+    rdfs:label "Sand Soil Blends"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Blend of Sand and Soil"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "818"@en ;
+    skos:prefLabel "Sand Soil Blends"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:820
+    a skos:Concept ;
+    rdfs:label "Rock wool/glass fibre"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Rock wool/glass fibre"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "820"@en ;
+    skos:prefLabel "Rock wool/glass fibre"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:900
+    a skos:Concept ;
+    rdfs:label "Energy and Hydrocarbon Industry"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Unspecified use in the energy, oil and gas industry"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "900"@en ;
+    skos:prefLabel "Energy and Hydrocarbon Industry"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:910
+    a skos:Concept ;
+    rdfs:label "Petroleum Industry"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Unspecified use in the oil and gas industry"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "910"@en ;
+    skos:prefLabel "Petroleum Industry"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:911
+    a skos:Concept ;
+    rdfs:label "Drill fluid weighting agent"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Heavy mineral used to increase the density of the drilling mud, usually barytes"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "911"@en ;
+    skos:prefLabel "Drill fluid weighting agent"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:912
+    a skos:Concept ;
+    rdfs:label "Drilling fluid"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Clay used to transport cuttings from the drill to the surface, normally bentonite"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "912"@en ;
+    skos:prefLabel "Drilling fluid"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:920
+    a skos:Concept ;
+    rdfs:label "Energy source"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Unspecified use to provide energy"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "920"@en ;
+    skos:prefLabel "Energy source"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:921
+    a skos:Concept ;
+    rdfs:label "Methane gas"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Methane for unspecified use"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "921"@en ;
+    skos:prefLabel "Methane gas"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:922
+    a skos:Concept ;
+    rdfs:label "Crude oil"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Crude oil for refinery feedstock"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "922"@en ;
+    skos:prefLabel "Crude oil"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:923
+    a skos:Concept ;
+    rdfs:label "Condensate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Hydrocarbons in the gaseous state under reservoir conditions, which become liquid when temperature or pressure is reduced. A mixture of pentanes and higher hydrocarbons"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "923"@en ;
+    skos:prefLabel "Condensate"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:924
+    a skos:Concept ;
+    rdfs:label "Lime burning fuel"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Material used to provide energy for lime burning"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "924"@en ;
+    skos:prefLabel "Lime burning fuel"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:925
+    a skos:Concept ;
+    rdfs:label "Coal"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coal for unspecified use"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "925"@en ;
+    skos:prefLabel "Coal"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:926
+    a skos:Concept ;
+    rdfs:label "Generator coal"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coal supplied to power stations or industry for use in electricity generation"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "926"@en ;
+    skos:prefLabel "Generator coal"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:927
+    a skos:Concept ;
+    rdfs:label "Household coal"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coal supplied for domestic use"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "927"@en ;
+    skos:prefLabel "Household coal"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:928
+    a skos:Concept ;
+    rdfs:label "Coking coal"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coal used in the preparation of coke"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "928"@en ;
+    skos:prefLabel "Coking coal"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:929
+    a skos:Concept ;
+    rdfs:label "Anthracite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Anthracite, low volatile coal, high calorific value, used in smokeless zones"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "929"@en ;
+    skos:prefLabel "Anthracite"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:930
+    a skos:Concept ;
+    rdfs:label "Shale oil"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Oil produced by retorting Oil Shales"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "930"@en ;
+    skos:prefLabel "Shale oil"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:931
+    a skos:Concept ;
+    rdfs:label "Paraffin wax"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Refined product of Shale Oil used to produce candles"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "931"@en ;
+    skos:prefLabel "Paraffin wax"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:932
+    a skos:Concept ;
+    rdfs:label "Naptha"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Refined product of Shale Oil used as a feedstock for various fuels"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "932"@en ;
+    skos:prefLabel "Naptha"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:933
+    a skos:Concept ;
+    rdfs:label "Peat Tar"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Tar produced from the processing of peat, used to produce paraffin oil and paraffin wax"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "933"@en ;
+    skos:prefLabel "Peat Tar"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:934
+    a skos:Concept ;
+    rdfs:label "Industrial fuels"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fuel used by the Steel and Cement industry"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "934"@en ;
+    skos:prefLabel "Industrial fuels"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:935
+    a skos:Concept ;
+    rdfs:label "Peat Coke"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Peat, disintegrated and moulded in the shape of hoillow cylinders, was dried under covered sheds and then converted into peat-coke in special retorts. Formerly used in Iron and steel making"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "935"@en ;
+    skos:prefLabel "Peat Coke"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:950
+    a skos:Concept ;
+    rdfs:label "Recycling"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Recycling of general construction wastes"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "950"@en ;
+    skos:prefLabel "Recycling"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:952
+    a skos:Concept ;
+    rdfs:label "Recycled aggregates"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Recycling of unspecified construction or demolition wastes to produce secondary aggregates"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "952"@en ;
+    skos:prefLabel "Recycled aggregates"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:953
+    a skos:Concept ;
+    rdfs:label "Recycled road planings"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Recycling of road planings (scalpings) to produce a coated roadstone"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "953"@en ;
+    skos:prefLabel "Recycled road planings"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:954
+    a skos:Concept ;
+    rdfs:label "Recycled soil"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Recycling of soil and topsoil"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "954"@en ;
+    skos:prefLabel "Recycled soil"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:955
+    a skos:Concept ;
+    rdfs:label "IBA Aggregate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Aggregates derived from processing of Incinerator Bottom Ash"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "955"@en ;
+    skos:prefLabel "IBA Aggregate"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:956
+    a skos:Concept ;
+    rdfs:label "Ground Granulated Blast Furnace Slag"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Industrial powder derived from Blast Furnace Slag, used as an additive to Portland Cement in concrete"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "956"@en ;
+    skos:prefLabel "Ground Granulated Blast Furnace Slag"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:957
+    a skos:Concept ;
+    rdfs:label "Recyled concrete aggregate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Recycling of concrete to produce secondary aggregates for general use"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "957"@en ;
+    skos:prefLabel "Recyled concrete aggregate"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:958
+    a skos:Concept ;
+    rdfs:label "Slate pencil"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Pencil for writing on a slab of slate, formerly used in schools, made from ground and reconstituted rock. They may also be cut from soft slate."@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "958"@en ;
+    skos:prefLabel "Slate pencil"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+mineralenduse:999
+    a skos:Concept ;
+    rdfs:label "Unsuccessful trial working"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Trial mineral working, usually underground, which either failed to reach the resource or there was no economic commodity found"@en ;
+    skos:inScheme ref:MineralEndUse ;
+    skos:notation "999"@en ;
+    skos:prefLabel "Unsuccessful trial working"@en ;
+    skos:topConceptOf ref:MineralEndUse ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MineralEndUse
+    a skos:ConceptScheme ;
+    dcterms:created "2000-02-29"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MineralEndUse"^^xsd:anyURI ;
+    dcterms:modified "2025-07-29"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary for the end uses (eg brick manufacture) of various mineral commodities (eg clays, shales, fireclays and sand)."@en ;
+    skos:hasTopConcept
+        mineralenduse:0 ,
+        mineralenduse:100 ,
+        mineralenduse:105 ,
+        mineralenduse:106 ,
+        mineralenduse:107 ,
+        mineralenduse:108 ,
+        mineralenduse:109 ,
+        mineralenduse:110 ,
+        mineralenduse:1106 ,
+        mineralenduse:1107 ,
+        mineralenduse:1108 ,
+        mineralenduse:1109 ,
+        mineralenduse:111 ,
+        mineralenduse:1110 ,
+        mineralenduse:1111 ,
+        mineralenduse:1112 ,
+        mineralenduse:1113 ,
+        mineralenduse:1114 ,
+        mineralenduse:112 ,
+        mineralenduse:113 ,
+        mineralenduse:1132 ,
+        mineralenduse:114 ,
+        mineralenduse:115 ,
+        mineralenduse:116 ,
+        mineralenduse:117 ,
+        mineralenduse:118 ,
+        mineralenduse:119 ,
+        mineralenduse:120 ,
+        mineralenduse:1201 ,
+        mineralenduse:121 ,
+        mineralenduse:122 ,
+        mineralenduse:123 ,
+        mineralenduse:124 ,
+        mineralenduse:125 ,
+        mineralenduse:126 ,
+        mineralenduse:127 ,
+        mineralenduse:128 ,
+        mineralenduse:129 ,
+        mineralenduse:130 ,
+        mineralenduse:131 ,
+        mineralenduse:132 ,
+        mineralenduse:133 ,
+        mineralenduse:134 ,
+        mineralenduse:135 ,
+        mineralenduse:136 ,
+        mineralenduse:140 ,
+        mineralenduse:141 ,
+        mineralenduse:142 ,
+        mineralenduse:145 ,
+        mineralenduse:146 ,
+        mineralenduse:147 ,
+        mineralenduse:148 ,
+        mineralenduse:149 ,
+        mineralenduse:150 ,
+        mineralenduse:151 ,
+        mineralenduse:152 ,
+        mineralenduse:153 ,
+        mineralenduse:154 ,
+        mineralenduse:155 ,
+        mineralenduse:156 ,
+        mineralenduse:157 ,
+        mineralenduse:160 ,
+        mineralenduse:161 ,
+        mineralenduse:162 ,
+        mineralenduse:180 ,
+        mineralenduse:1801 ,
+        mineralenduse:1802 ,
+        mineralenduse:1803 ,
+        mineralenduse:1804 ,
+        mineralenduse:1805 ,
+        mineralenduse:1806 ,
+        mineralenduse:1807 ,
+        mineralenduse:1808 ,
+        mineralenduse:1809 ,
+        mineralenduse:181 ,
+        mineralenduse:1810 ,
+        mineralenduse:1811 ,
+        mineralenduse:1812 ,
+        mineralenduse:1813 ,
+        mineralenduse:1814 ,
+        mineralenduse:1815 ,
+        mineralenduse:1816 ,
+        mineralenduse:1817 ,
+        mineralenduse:1818 ,
+        mineralenduse:1819 ,
+        mineralenduse:182 ,
+        mineralenduse:1820 ,
+        mineralenduse:1821 ,
+        mineralenduse:1822 ,
+        mineralenduse:183 ,
+        mineralenduse:184 ,
+        mineralenduse:185 ,
+        mineralenduse:186 ,
+        mineralenduse:187 ,
+        mineralenduse:188 ,
+        mineralenduse:189 ,
+        mineralenduse:190 ,
+        mineralenduse:191 ,
+        mineralenduse:192 ,
+        mineralenduse:193 ,
+        mineralenduse:194 ,
+        mineralenduse:195 ,
+        mineralenduse:196 ,
+        mineralenduse:197 ,
+        mineralenduse:198 ,
+        mineralenduse:199 ,
+        mineralenduse:200 ,
+        mineralenduse:205 ,
+        mineralenduse:210 ,
+        mineralenduse:214 ,
+        mineralenduse:215 ,
+        mineralenduse:216 ,
+        mineralenduse:218 ,
+        mineralenduse:220 ,
+        mineralenduse:230 ,
+        mineralenduse:231 ,
+        mineralenduse:232 ,
+        mineralenduse:240 ,
+        mineralenduse:242 ,
+        mineralenduse:250 ,
+        mineralenduse:251 ,
+        mineralenduse:252 ,
+        mineralenduse:255 ,
+        mineralenduse:300 ,
+        mineralenduse:301 ,
+        mineralenduse:310 ,
+        mineralenduse:320 ,
+        mineralenduse:321 ,
+        mineralenduse:322 ,
+        mineralenduse:323 ,
+        mineralenduse:330 ,
+        mineralenduse:350 ,
+        mineralenduse:360 ,
+        mineralenduse:370 ,
+        mineralenduse:371 ,
+        mineralenduse:380 ,
+        mineralenduse:381 ,
+        mineralenduse:382 ,
+        mineralenduse:383 ,
+        mineralenduse:384 ,
+        mineralenduse:385 ,
+        mineralenduse:400 ,
+        mineralenduse:410 ,
+        mineralenduse:411 ,
+        mineralenduse:412 ,
+        mineralenduse:413 ,
+        mineralenduse:415 ,
+        mineralenduse:416 ,
+        mineralenduse:417 ,
+        mineralenduse:418 ,
+        mineralenduse:419 ,
+        mineralenduse:420 ,
+        mineralenduse:421 ,
+        mineralenduse:422 ,
+        mineralenduse:423 ,
+        mineralenduse:424 ,
+        mineralenduse:425 ,
+        mineralenduse:426 ,
+        mineralenduse:427 ,
+        mineralenduse:428 ,
+        mineralenduse:429 ,
+        mineralenduse:430 ,
+        mineralenduse:450 ,
+        mineralenduse:460 ,
+        mineralenduse:461 ,
+        mineralenduse:462 ,
+        mineralenduse:463 ,
+        mineralenduse:465 ,
+        mineralenduse:470 ,
+        mineralenduse:500 ,
+        mineralenduse:510 ,
+        mineralenduse:511 ,
+        mineralenduse:520 ,
+        mineralenduse:530 ,
+        mineralenduse:540 ,
+        mineralenduse:600 ,
+        mineralenduse:610 ,
+        mineralenduse:611 ,
+        mineralenduse:612 ,
+        mineralenduse:650 ,
+        mineralenduse:660 ,
+        mineralenduse:670 ,
+        mineralenduse:671 ,
+        mineralenduse:672 ,
+        mineralenduse:673 ,
+        mineralenduse:674 ,
+        mineralenduse:675 ,
+        mineralenduse:676 ,
+        mineralenduse:700 ,
+        mineralenduse:710 ,
+        mineralenduse:711 ,
+        mineralenduse:720 ,
+        mineralenduse:800 ,
+        mineralenduse:810 ,
+        mineralenduse:811 ,
+        mineralenduse:812 ,
+        mineralenduse:813 ,
+        mineralenduse:814 ,
+        mineralenduse:815 ,
+        mineralenduse:816 ,
+        mineralenduse:817 ,
+        mineralenduse:818 ,
+        mineralenduse:820 ,
+        mineralenduse:900 ,
+        mineralenduse:910 ,
+        mineralenduse:911 ,
+        mineralenduse:912 ,
+        mineralenduse:920 ,
+        mineralenduse:921 ,
+        mineralenduse:922 ,
+        mineralenduse:923 ,
+        mineralenduse:924 ,
+        mineralenduse:925 ,
+        mineralenduse:926 ,
+        mineralenduse:927 ,
+        mineralenduse:928 ,
+        mineralenduse:929 ,
+        mineralenduse:930 ,
+        mineralenduse:931 ,
+        mineralenduse:932 ,
+        mineralenduse:933 ,
+        mineralenduse:934 ,
+        mineralenduse:935 ,
+        mineralenduse:950 ,
+        mineralenduse:952 ,
+        mineralenduse:953 ,
+        mineralenduse:954 ,
+        mineralenduse:955 ,
+        mineralenduse:956 ,
+        mineralenduse:957 ,
+        mineralenduse:958 ,
+        mineralenduse:999 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_END_USE)"@en ;
+    skos:prefLabel "Mineral End Use"@en ;
+.

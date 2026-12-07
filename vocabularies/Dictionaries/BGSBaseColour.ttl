@@ -1,0 +1,210 @@
+PREFIX bgsbasecolour: <http://data.bgs.ac.uk/id/BGSBaseColour/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+<http://data.bgs.ac.uk/id/BGSBaseColour/.>
+    a skos:Concept ;
+    rdfs:label "NA"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBaseColour"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NA"@en ;
+    skos:inScheme ref:BGSBaseColour ;
+    skos:notation "."@en ;
+    skos:prefLabel "NA"@en ;
+    skos:topConceptOf ref:BGSBaseColour ;
+.
+
+bgsbasecolour:BK
+    a skos:Concept ;
+    rdfs:label "BLACK"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBaseColour"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BLACK"@en ;
+    skos:inScheme ref:BGSBaseColour ;
+    skos:notation "BK"@en ;
+    skos:prefLabel "BLACK"@en ;
+    skos:topConceptOf ref:BGSBaseColour ;
+.
+
+bgsbasecolour:BL
+    a skos:Concept ;
+    rdfs:label "BLUE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBaseColour"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BLUE"@en ;
+    skos:inScheme ref:BGSBaseColour ;
+    skos:notation "BL"@en ;
+    skos:prefLabel "BLUE"@en ;
+    skos:topConceptOf ref:BGSBaseColour ;
+.
+
+bgsbasecolour:BR
+    a skos:Concept ;
+    rdfs:label "BROWN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBaseColour"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BROWN"@en ;
+    skos:inScheme ref:BGSBaseColour ;
+    skos:notation "BR"@en ;
+    skos:prefLabel "BROWN"@en ;
+    skos:topConceptOf ref:BGSBaseColour ;
+.
+
+bgsbasecolour:BU
+    a skos:Concept ;
+    rdfs:label "BUFF"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBaseColour"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BUFF"@en ;
+    skos:inScheme ref:BGSBaseColour ;
+    skos:notation "BU"@en ;
+    skos:prefLabel "BUFF"@en ;
+    skos:topConceptOf ref:BGSBaseColour ;
+.
+
+bgsbasecolour:GR
+    a skos:Concept ;
+    rdfs:label "GREEN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBaseColour"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GREEN"@en ;
+    skos:inScheme ref:BGSBaseColour ;
+    skos:notation "GR"@en ;
+    skos:prefLabel "GREEN"@en ;
+    skos:topConceptOf ref:BGSBaseColour ;
+.
+
+bgsbasecolour:GY
+    a skos:Concept ;
+    rdfs:label "GREY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBaseColour"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GREY"@en ;
+    skos:inScheme ref:BGSBaseColour ;
+    skos:notation "GY"@en ;
+    skos:prefLabel "GREY"@en ;
+    skos:topConceptOf ref:BGSBaseColour ;
+.
+
+bgsbasecolour:OL
+    a skos:Concept ;
+    rdfs:label "OLIVE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBaseColour"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "OLIVE"@en ;
+    skos:inScheme ref:BGSBaseColour ;
+    skos:notation "OL"@en ;
+    skos:prefLabel "OLIVE"@en ;
+    skos:topConceptOf ref:BGSBaseColour ;
+.
+
+bgsbasecolour:OR
+    a skos:Concept ;
+    rdfs:label "ORANGE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBaseColour"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ORANGE"@en ;
+    skos:inScheme ref:BGSBaseColour ;
+    skos:notation "OR"@en ;
+    skos:prefLabel "ORANGE"@en ;
+    skos:topConceptOf ref:BGSBaseColour ;
+.
+
+bgsbasecolour:PK
+    a skos:Concept ;
+    rdfs:label "PINK"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBaseColour"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PINK"@en ;
+    skos:inScheme ref:BGSBaseColour ;
+    skos:notation "PK"@en ;
+    skos:prefLabel "PINK"@en ;
+    skos:topConceptOf ref:BGSBaseColour ;
+.
+
+bgsbasecolour:PU
+    a skos:Concept ;
+    rdfs:label "PURPLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBaseColour"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PURPLE"@en ;
+    skos:inScheme ref:BGSBaseColour ;
+    skos:notation "PU"@en ;
+    skos:prefLabel "PURPLE"@en ;
+    skos:topConceptOf ref:BGSBaseColour ;
+.
+
+bgsbasecolour:RE
+    a skos:Concept ;
+    rdfs:label "RED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBaseColour"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RED"@en ;
+    skos:inScheme ref:BGSBaseColour ;
+    skos:notation "RE"@en ;
+    skos:prefLabel "RED"@en ;
+    skos:topConceptOf ref:BGSBaseColour ;
+.
+
+bgsbasecolour:WH
+    a skos:Concept ;
+    rdfs:label "WHITE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBaseColour"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WHITE"@en ;
+    skos:inScheme ref:BGSBaseColour ;
+    skos:notation "WH"@en ;
+    skos:prefLabel "WHITE"@en ;
+    skos:topConceptOf ref:BGSBaseColour ;
+.
+
+bgsbasecolour:YE
+    a skos:Concept ;
+    rdfs:label "YELLOW"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BGSBaseColour"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "YELLOW"@en ;
+    skos:inScheme ref:BGSBaseColour ;
+    skos:notation "YE"@en ;
+    skos:prefLabel "YELLOW"@en ;
+    skos:topConceptOf ref:BGSBaseColour ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:BGSBaseColour
+    a skos:ConceptScheme ;
+    dcterms:created "2001-10-18"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/BGSBaseColour"^^xsd:anyURI ;
+    dcterms:modified "2012-09-26"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of Colours - this is used for base colours in BGS Full Colour Dictionary."@en ;
+    skos:hasTopConcept
+        <http://data.bgs.ac.uk/id/BGSBaseColour/.> ,
+        bgsbasecolour:BK ,
+        bgsbasecolour:BL ,
+        bgsbasecolour:BR ,
+        bgsbasecolour:BU ,
+        bgsbasecolour:GR ,
+        bgsbasecolour:GY ,
+        bgsbasecolour:OL ,
+        bgsbasecolour:OR ,
+        bgsbasecolour:PK ,
+        bgsbasecolour:PU ,
+        bgsbasecolour:RE ,
+        bgsbasecolour:WH ,
+        bgsbasecolour:YE ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_BASE_COLOUR)"@en ;
+    skos:prefLabel "BGS Base Colour"@en ;
+.

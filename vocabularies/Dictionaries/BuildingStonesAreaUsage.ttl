@@ -1,0 +1,80 @@
+PREFIX buildingstonesareausage: <http://data.bgs.ac.uk/id/BuildingStonesAreaUsage/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+buildingstonesareausage:DEPEND
+    a skos:Concept ;
+    rdfs:label "The character of the village is defined, and dependent on, the use of stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesAreaUsage"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The character of the village is defined, and dependent on, the use of stone"@en ;
+    skos:inScheme ref:BuildingStonesAreaUsage ;
+    skos:notation "DEPEND"@en ;
+    skos:prefLabel "The character of the village is defined, and dependent on, the use of stone"@en ;
+    skos:topConceptOf ref:BuildingStonesAreaUsage ;
+.
+
+buildingstonesareausage:NOCONT
+    a skos:Concept ;
+    rdfs:label "Stone is used but does not contribute to the character of the village"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesAreaUsage"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stone is used but does not contribute to the character of the village"@en ;
+    skos:inScheme ref:BuildingStonesAreaUsage ;
+    skos:notation "NOCONT"@en ;
+    skos:prefLabel "Stone is used but does not contribute to the character of the village"@en ;
+    skos:topConceptOf ref:BuildingStonesAreaUsage ;
+.
+
+buildingstonesareausage:OCCUSE
+    a skos:Concept ;
+    rdfs:label "The occasional use of stone adds character to the village"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesAreaUsage"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The occasional use of stone adds character to the village"@en ;
+    skos:inScheme ref:BuildingStonesAreaUsage ;
+    skos:notation "OCCUSE"@en ;
+    skos:prefLabel "The occasional use of stone adds character to the village"@en ;
+    skos:topConceptOf ref:BuildingStonesAreaUsage ;
+.
+
+buildingstonesareausage:SIGNIF
+    a skos:Concept ;
+    rdfs:label "Stone significantly contributes to the character of the village"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesAreaUsage"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Stone significantly contributes to the character of the village"@en ;
+    skos:inScheme ref:BuildingStonesAreaUsage ;
+    skos:notation "SIGNIF"@en ;
+    skos:prefLabel "Stone significantly contributes to the character of the village"@en ;
+    skos:topConceptOf ref:BuildingStonesAreaUsage ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:BuildingStonesAreaUsage
+    a skos:ConceptScheme ;
+    dcterms:created "2012-06-06"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/BuildingStonesAreaUsage"^^xsd:anyURI ;
+    dcterms:modified "2012-06-06"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of the estimates of the significance of the use of a stone in the area concerned. Used by Building stones database"@en ;
+    skos:hasTopConcept
+        buildingstonesareausage:DEPEND ,
+        buildingstonesareausage:NOCONT ,
+        buildingstonesareausage:OCCUSE ,
+        buildingstonesareausage:SIGNIF ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_NSD_STONE_AREA_USAGE)"@en ;
+    skos:prefLabel "Building Stones Area Usage"@en ;
+.

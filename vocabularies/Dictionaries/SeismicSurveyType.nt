@@ -1,0 +1,34 @@
+<http://data.bgs.ac.uk/ref/SeismicSurveyType> <http://purl.org/dc/terms/created> "2005-03-24"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/SeismicSurveyType> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/SeismicSurveyType> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/SeismicSurveyType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/SeismicSurveyType> <http://purl.org/dc/terms/modified> "2005-03-24"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/SeismicSurveyType> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/2> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SeismicSurveyType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/3> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/SeismicSurveyType"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/SeismicSurveyType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/2> <http://www.w3.org/2000/01/rdf-schema#label> "2D SURVEY"@en .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/3> <http://www.w3.org/2000/01/rdf-schema#label> "3D SURVEY"@en .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/2> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/3> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/SeismicSurveyType> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/2> <http://www.w3.org/2004/02/skos/core#definition> "2D SURVEY"@en .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/3> <http://www.w3.org/2004/02/skos/core#definition> "3D SURVEY"@en .
+<http://data.bgs.ac.uk/ref/SeismicSurveyType> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary containing indicators to identify if a seismic survey is 2D or 3D."@en .
+<http://data.bgs.ac.uk/ref/SeismicSurveyType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SeismicSurveyType/2> .
+<http://data.bgs.ac.uk/ref/SeismicSurveyType> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/SeismicSurveyType/3> .
+<http://data.bgs.ac.uk/ref/SeismicSurveyType> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_SEIS_SURVEY_TYPE)"@en .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/2> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SeismicSurveyType> .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/3> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/SeismicSurveyType> .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/2> <http://www.w3.org/2004/02/skos/core#notation> "2"@en .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/3> <http://www.w3.org/2004/02/skos/core#notation> "3"@en .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/2> <http://www.w3.org/2004/02/skos/core#prefLabel> "2D SURVEY"@en .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/3> <http://www.w3.org/2004/02/skos/core#prefLabel> "3D SURVEY"@en .
+<http://data.bgs.ac.uk/ref/SeismicSurveyType> <http://www.w3.org/2004/02/skos/core#prefLabel> "Seismic Survey Type"@en .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/2> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SeismicSurveyType> .
+<http://data.bgs.ac.uk/id/SeismicSurveyType/3> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/SeismicSurveyType> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

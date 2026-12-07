@@ -1,0 +1,44 @@
+<http://data.bgs.ac.uk/ref/Curator> <http://purl.org/dc/terms/created> "1993-10-14"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/Curator> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/Curator> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/Curator"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/Curator> <http://purl.org/dc/terms/modified> "1993-10-14"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/Curator> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/Curator/DG> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Curator"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Curator/NG> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Curator"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Curator/RG> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/Curator"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/Curator/DG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/Curator/NG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/Curator/RG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/Curator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/Curator/DG> <http://www.w3.org/2000/01/rdf-schema#label> "TECTONICS AND DATABASE"@en .
+<http://data.bgs.ac.uk/id/Curator/NG> <http://www.w3.org/2000/01/rdf-schema#label> "NGRC"@en .
+<http://data.bgs.ac.uk/id/Curator/RG> <http://www.w3.org/2000/01/rdf-schema#label> "RGG"@en .
+<http://data.bgs.ac.uk/id/Curator/DG> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Curator/NG> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Curator/RG> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/Curator> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/Curator/DG> <http://www.w3.org/2004/02/skos/core#definition> "TECTONICS AND DATABASE"@en .
+<http://data.bgs.ac.uk/id/Curator/NG> <http://www.w3.org/2004/02/skos/core#definition> "NGRC"@en .
+<http://data.bgs.ac.uk/id/Curator/RG> <http://www.w3.org/2004/02/skos/core#definition> "RGG"@en .
+<http://data.bgs.ac.uk/ref/Curator> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary table for CURATOR codes, eg code for NGRC."@en .
+<http://data.bgs.ac.uk/ref/Curator> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Curator/DG> .
+<http://data.bgs.ac.uk/ref/Curator> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Curator/NG> .
+<http://data.bgs.ac.uk/ref/Curator> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/Curator/RG> .
+<http://data.bgs.ac.uk/ref/Curator> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table CURATOR_DIC)"@en .
+<http://data.bgs.ac.uk/id/Curator/DG> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Curator> .
+<http://data.bgs.ac.uk/id/Curator/NG> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Curator> .
+<http://data.bgs.ac.uk/id/Curator/RG> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/Curator> .
+<http://data.bgs.ac.uk/id/Curator/DG> <http://www.w3.org/2004/02/skos/core#notation> "DG"@en .
+<http://data.bgs.ac.uk/id/Curator/NG> <http://www.w3.org/2004/02/skos/core#notation> "NG"@en .
+<http://data.bgs.ac.uk/id/Curator/RG> <http://www.w3.org/2004/02/skos/core#notation> "RG"@en .
+<http://data.bgs.ac.uk/id/Curator/DG> <http://www.w3.org/2004/02/skos/core#prefLabel> "TECTONICS AND DATABASE"@en .
+<http://data.bgs.ac.uk/id/Curator/NG> <http://www.w3.org/2004/02/skos/core#prefLabel> "NGRC"@en .
+<http://data.bgs.ac.uk/id/Curator/RG> <http://www.w3.org/2004/02/skos/core#prefLabel> "RGG"@en .
+<http://data.bgs.ac.uk/ref/Curator> <http://www.w3.org/2004/02/skos/core#prefLabel> "Curator"@en .
+<http://data.bgs.ac.uk/id/Curator/DG> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Curator> .
+<http://data.bgs.ac.uk/id/Curator/NG> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Curator> .
+<http://data.bgs.ac.uk/id/Curator/RG> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/Curator> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

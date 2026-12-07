@@ -1,0 +1,67 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX seismicsurveyzone: <http://data.bgs.ac.uk/id/SeismicSurveyZone/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+seismicsurveyzone:F
+    a skos:Concept ;
+    rdfs:label "OFFSHORE SURVEY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicSurveyZone"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "OFFSHORE SURVEY"@en ;
+    skos:inScheme ref:SeismicSurveyZone ;
+    skos:notation "F"@en ;
+    skos:prefLabel "OFFSHORE SURVEY"@en ;
+    skos:topConceptOf ref:SeismicSurveyZone ;
+.
+
+seismicsurveyzone:N
+    a skos:Concept ;
+    rdfs:label "ONSHORE SURVEY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicSurveyZone"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ONSHORE SURVEY"@en ;
+    skos:inScheme ref:SeismicSurveyZone ;
+    skos:notation "N"@en ;
+    skos:prefLabel "ONSHORE SURVEY"@en ;
+    skos:topConceptOf ref:SeismicSurveyZone ;
+.
+
+seismicsurveyzone:T
+    a skos:Concept ;
+    rdfs:label "TRANSITION ZONE SURVEY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicSurveyZone"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TRANSITION ZONE SURVEY"@en ;
+    skos:inScheme ref:SeismicSurveyZone ;
+    skos:notation "T"@en ;
+    skos:prefLabel "TRANSITION ZONE SURVEY"@en ;
+    skos:topConceptOf ref:SeismicSurveyZone ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SeismicSurveyZone
+    a skos:ConceptScheme ;
+    dcterms:created "2005-03-24"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SeismicSurveyZone"^^xsd:anyURI ;
+    dcterms:modified "2005-03-24"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary containing indicators for onshore, offshore and transition zone seismic surveys."@en ;
+    skos:hasTopConcept
+        seismicsurveyzone:F ,
+        seismicsurveyzone:N ,
+        seismicsurveyzone:T ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SEIS_SURVEY_ZONE)"@en ;
+    skos:prefLabel "Seismic Survey Zone"@en ;
+.

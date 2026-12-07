@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX mineralsstoneassessment: <http://data.bgs.ac.uk/id/MineralsStoneAssessment/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+mineralsstoneassessment:BB
+    a skos:Concept ;
+    rdfs:label "Assessed to be a building stone from a building."@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsStoneAssessment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Assessed to be a building stone from a building."@en ;
+    skos:inScheme ref:MineralsStoneAssessment ;
+    skos:notation "BB"@en ;
+    skos:prefLabel "Assessed to be a building stone from a building."@en ;
+    skos:topConceptOf ref:MineralsStoneAssessment ;
+.
+
+mineralsstoneassessment:BQ
+    a skos:Concept ;
+    rdfs:label "Assessed to be a building stone from a quarry"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsStoneAssessment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Assessed to be a building stone from a quarry"@en ;
+    skos:inScheme ref:MineralsStoneAssessment ;
+    skos:notation "BQ"@en ;
+    skos:prefLabel "Assessed to be a building stone from a quarry"@en ;
+    skos:topConceptOf ref:MineralsStoneAssessment ;
+.
+
+mineralsstoneassessment:NA
+    a skos:Concept ;
+    rdfs:label "Not assessed"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsStoneAssessment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Not assessed"@en ;
+    skos:inScheme ref:MineralsStoneAssessment ;
+    skos:notation "NA"@en ;
+    skos:prefLabel "Not assessed"@en ;
+    skos:topConceptOf ref:MineralsStoneAssessment ;
+.
+
+mineralsstoneassessment:NB
+    a skos:Concept ;
+    rdfs:label "Assessed not to been used as a building stone"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsStoneAssessment"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Assessed not to been used as a building stone"@en ;
+    skos:inScheme ref:MineralsStoneAssessment ;
+    skos:notation "NB"@en ;
+    skos:prefLabel "Assessed not to been used as a building stone"@en ;
+    skos:topConceptOf ref:MineralsStoneAssessment ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MineralsStoneAssessment
+    a skos:ConceptScheme ;
+    dcterms:created "2009-11-06"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MineralsStoneAssessment"^^xsd:anyURI ;
+    dcterms:modified "2009-11-06"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of building stone assessment types used to indicate the type of assessment carried out on samples in the Britrocks database."@en ;
+    skos:hasTopConcept
+        mineralsstoneassessment:BB ,
+        mineralsstoneassessment:BQ ,
+        mineralsstoneassessment:NA ,
+        mineralsstoneassessment:NB ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MQ_STONE_ASSESSMENT)"@en ;
+    skos:prefLabel "Minerals Stone Assessment"@en ;
+.

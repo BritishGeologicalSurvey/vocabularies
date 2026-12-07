@@ -1,0 +1,54 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX seismicsurveytype: <http://data.bgs.ac.uk/id/SeismicSurveyType/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+seismicsurveytype:2
+    a skos:Concept ;
+    rdfs:label "2D SURVEY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicSurveyType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "2D SURVEY"@en ;
+    skos:inScheme ref:SeismicSurveyType ;
+    skos:notation "2"@en ;
+    skos:prefLabel "2D SURVEY"@en ;
+    skos:topConceptOf ref:SeismicSurveyType ;
+.
+
+seismicsurveytype:3
+    a skos:Concept ;
+    rdfs:label "3D SURVEY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicSurveyType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "3D SURVEY"@en ;
+    skos:inScheme ref:SeismicSurveyType ;
+    skos:notation "3"@en ;
+    skos:prefLabel "3D SURVEY"@en ;
+    skos:topConceptOf ref:SeismicSurveyType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SeismicSurveyType
+    a skos:ConceptScheme ;
+    dcterms:created "2005-03-24"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SeismicSurveyType"^^xsd:anyURI ;
+    dcterms:modified "2005-03-24"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary containing indicators to identify if a seismic survey is 2D or 3D."@en ;
+    skos:hasTopConcept
+        seismicsurveytype:2 ,
+        seismicsurveytype:3 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SEIS_SURVEY_TYPE)"@en ;
+    skos:prefLabel "Seismic Survey Type"@en ;
+.

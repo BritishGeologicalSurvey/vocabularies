@@ -1,0 +1,44 @@
+<http://data.bgs.ac.uk/ref/NGDCTraySize> <http://purl.org/dc/terms/created> "2004-09-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/NGDCTraySize> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/NGDCTraySize> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/NGDCTraySize"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/NGDCTraySize> <http://purl.org/dc/terms/modified> "2004-09-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/NGDCTraySize> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/NGDCTraySize/deep> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/NGDCTraySize"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/NGDCTraySize/nonstd> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/NGDCTraySize"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/NGDCTraySize/shallow> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/NGDCTraySize"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/NGDCTraySize/deep> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/NGDCTraySize/nonstd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/NGDCTraySize/shallow> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/NGDCTraySize> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/NGDCTraySize/deep> <http://www.w3.org/2000/01/rdf-schema#label> "deep tray"@en .
+<http://data.bgs.ac.uk/id/NGDCTraySize/nonstd> <http://www.w3.org/2000/01/rdf-schema#label> "non standard"@en .
+<http://data.bgs.ac.uk/id/NGDCTraySize/shallow> <http://www.w3.org/2000/01/rdf-schema#label> "shallow tray"@en .
+<http://data.bgs.ac.uk/id/NGDCTraySize/deep> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/experimental> .
+<http://data.bgs.ac.uk/id/NGDCTraySize/nonstd> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/experimental> .
+<http://data.bgs.ac.uk/id/NGDCTraySize/shallow> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/experimental> .
+<http://data.bgs.ac.uk/ref/NGDCTraySize> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/NGDCTraySize/deep> <http://www.w3.org/2004/02/skos/core#definition> "deep tray"@en .
+<http://data.bgs.ac.uk/id/NGDCTraySize/nonstd> <http://www.w3.org/2004/02/skos/core#definition> "non-standard tray size"@en .
+<http://data.bgs.ac.uk/id/NGDCTraySize/shallow> <http://www.w3.org/2004/02/skos/core#definition> "shallow tray"@en .
+<http://data.bgs.ac.uk/ref/NGDCTraySize> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary which lists different tray sizes (small, large etc.) in the NDGC tray store."@en .
+<http://data.bgs.ac.uk/ref/NGDCTraySize> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/NGDCTraySize/deep> .
+<http://data.bgs.ac.uk/ref/NGDCTraySize> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/NGDCTraySize/nonstd> .
+<http://data.bgs.ac.uk/ref/NGDCTraySize> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/NGDCTraySize/shallow> .
+<http://data.bgs.ac.uk/ref/NGDCTraySize> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_TRAY_SIZE)"@en .
+<http://data.bgs.ac.uk/id/NGDCTraySize/deep> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/NGDCTraySize> .
+<http://data.bgs.ac.uk/id/NGDCTraySize/nonstd> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/NGDCTraySize> .
+<http://data.bgs.ac.uk/id/NGDCTraySize/shallow> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/NGDCTraySize> .
+<http://data.bgs.ac.uk/id/NGDCTraySize/deep> <http://www.w3.org/2004/02/skos/core#notation> "deep"@en .
+<http://data.bgs.ac.uk/id/NGDCTraySize/nonstd> <http://www.w3.org/2004/02/skos/core#notation> "nonstd"@en .
+<http://data.bgs.ac.uk/id/NGDCTraySize/shallow> <http://www.w3.org/2004/02/skos/core#notation> "shallow"@en .
+<http://data.bgs.ac.uk/id/NGDCTraySize/deep> <http://www.w3.org/2004/02/skos/core#prefLabel> "deep tray"@en .
+<http://data.bgs.ac.uk/id/NGDCTraySize/nonstd> <http://www.w3.org/2004/02/skos/core#prefLabel> "non standard"@en .
+<http://data.bgs.ac.uk/id/NGDCTraySize/shallow> <http://www.w3.org/2004/02/skos/core#prefLabel> "shallow tray"@en .
+<http://data.bgs.ac.uk/ref/NGDCTraySize> <http://www.w3.org/2004/02/skos/core#prefLabel> "NGDC Tray Size"@en .
+<http://data.bgs.ac.uk/id/NGDCTraySize/deep> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/NGDCTraySize> .
+<http://data.bgs.ac.uk/id/NGDCTraySize/nonstd> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/NGDCTraySize> .
+<http://data.bgs.ac.uk/id/NGDCTraySize/shallow> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/NGDCTraySize> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

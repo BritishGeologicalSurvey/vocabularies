@@ -1,0 +1,379 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX modellingsoftwareproduct: <http://data.bgs.ac.uk/id/ModellingSoftwareProduct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+modellingsoftwareproduct:AG
+    a skos:Concept ;
+    rdfs:label "ARC GIS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ARC GIS"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "AG"@en ;
+    skos:prefLabel "ARC GIS"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:AR
+    a skos:Concept ;
+    rdfs:label "Arc View"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Arc View"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "AR"@en ;
+    skos:prefLabel "Arc View"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:BM
+    a skos:Concept ;
+    rdfs:label "BasinMod"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BasinMod"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "BM"@en ;
+    skos:prefLabel "BasinMod"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:CM
+    a skos:Concept ;
+    rdfs:label "Colmap"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Colmap"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "CM"@en ;
+    skos:prefLabel "Colmap"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:DS
+    a skos:Concept ;
+    rdfs:label "Dummy Software type"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dummy Software type"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "DS"@en ;
+    skos:prefLabel "Dummy Software type"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:E2
+    a skos:Concept ;
+    rdfs:label "Earthvision 2D - 2d Surface modeller"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Earthvision 2D - 2d Surface modeller"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "E2"@en ;
+    skos:prefLabel "Earthvision 2D - 2d Surface modeller"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:E3
+    a skos:Concept ;
+    rdfs:label "Earthvision 3D - Petroleum Suite"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Earthvision 3D - Petroleum Suite"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "E3"@en ;
+    skos:prefLabel "Earthvision 3D - Petroleum Suite"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:EM
+    a skos:Concept ;
+    rdfs:label "ER Mapper"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ER Mapper"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "EM"@en ;
+    skos:prefLabel "ER Mapper"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:FM
+    a skos:Concept ;
+    rdfs:label "Feature Manipulation Engine (FME)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Feature Manipulation Engine (FME)"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "FM"@en ;
+    skos:prefLabel "Feature Manipulation Engine (FME)"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:G3
+    a skos:Concept ;
+    rdfs:label "GSI3D"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GSI3D"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "G3"@en ;
+    skos:prefLabel "GSI3D"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:GC
+    a skos:Concept ;
+    rdfs:label "GoCad"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GoCad"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "GC"@en ;
+    skos:prefLabel "GoCad"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:GM
+    a skos:Concept ;
+    rdfs:label "GravMag"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GravMag"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "GM"@en ;
+    skos:prefLabel "GravMag"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:GO
+    a skos:Concept ;
+    rdfs:label "Gmod/Bmod"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Gmod/Bmod"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "GO"@en ;
+    skos:prefLabel "Gmod/Bmod"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:GR
+    a skos:Concept ;
+    rdfs:label "Groundhog Desktop GSIS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Groundhog Desktop GSIS"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "GR"@en ;
+    skos:prefLabel "Groundhog Desktop GSIS"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:GS
+    a skos:Concept ;
+    rdfs:label "Geosoft"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geosoft"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "GS"@en ;
+    skos:prefLabel "Geosoft"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:GX
+    a skos:Concept ;
+    rdfs:label "GeoExpress2000"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GeoExpress2000"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "GX"@en ;
+    skos:prefLabel "GeoExpress2000"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:HP
+    a skos:Concept ;
+    rdfs:label "Hotpot"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Hotpot"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "HP"@en ;
+    skos:prefLabel "Hotpot"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:LA
+    a skos:Concept ;
+    rdfs:label "Landmark"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Landmark"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "LA"@en ;
+    skos:prefLabel "Landmark"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:MI
+    a skos:Concept ;
+    rdfs:label "Microstation"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Microstation"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "MI"@en ;
+    skos:prefLabel "Microstation"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:MP
+    a skos:Concept ;
+    rdfs:label "Mapinfo"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mapinfo"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "MP"@en ;
+    skos:prefLabel "Mapinfo"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:SA
+    a skos:Concept ;
+    rdfs:label "Spatial Analyst"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Spatial Analyst"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "SA"@en ;
+    skos:prefLabel "Spatial Analyst"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:SF
+    a skos:Concept ;
+    rdfs:label "Surfer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Surfer"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "SF"@en ;
+    skos:prefLabel "Surfer"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:SU
+    a skos:Concept ;
+    rdfs:label "Sutra"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sutra"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "SU"@en ;
+    skos:prefLabel "Sutra"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:VL
+    a skos:Concept ;
+    rdfs:label "Vulcan"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Vulcan"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "VL"@en ;
+    skos:prefLabel "Vulcan"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:VM
+    a skos:Concept ;
+    rdfs:label "Vertical Mapper"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Vertical Mapper"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "VM"@en ;
+    skos:prefLabel "Vertical Mapper"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:XG
+    a skos:Concept ;
+    rdfs:label "XGEO"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "XGEO"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "XG"@en ;
+    skos:prefLabel "XGEO"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+modellingsoftwareproduct:ZM
+    a skos:Concept ;
+    rdfs:label "Zmap"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Zmap"@en ;
+    skos:inScheme ref:ModellingSoftwareProduct ;
+    skos:notation "ZM"@en ;
+    skos:prefLabel "Zmap"@en ;
+    skos:topConceptOf ref:ModellingSoftwareProduct ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:ModellingSoftwareProduct
+    a skos:ConceptScheme ;
+    dcterms:created "2003-09-01"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/ModellingSoftwareProduct"^^xsd:anyURI ;
+    dcterms:modified "2015-11-16"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A Dictionary of Software products and an indication of dimensions worked in (2 or 3 D)."@en ;
+    skos:hasTopConcept
+        modellingsoftwareproduct:AG ,
+        modellingsoftwareproduct:AR ,
+        modellingsoftwareproduct:BM ,
+        modellingsoftwareproduct:CM ,
+        modellingsoftwareproduct:DS ,
+        modellingsoftwareproduct:E2 ,
+        modellingsoftwareproduct:E3 ,
+        modellingsoftwareproduct:EM ,
+        modellingsoftwareproduct:FM ,
+        modellingsoftwareproduct:G3 ,
+        modellingsoftwareproduct:GC ,
+        modellingsoftwareproduct:GM ,
+        modellingsoftwareproduct:GO ,
+        modellingsoftwareproduct:GR ,
+        modellingsoftwareproduct:GS ,
+        modellingsoftwareproduct:GX ,
+        modellingsoftwareproduct:HP ,
+        modellingsoftwareproduct:LA ,
+        modellingsoftwareproduct:MI ,
+        modellingsoftwareproduct:MP ,
+        modellingsoftwareproduct:SA ,
+        modellingsoftwareproduct:SF ,
+        modellingsoftwareproduct:SU ,
+        modellingsoftwareproduct:VL ,
+        modellingsoftwareproduct:VM ,
+        modellingsoftwareproduct:XG ,
+        modellingsoftwareproduct:ZM ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MODELLING_SWARE_PRODUCT)"@en ;
+    skos:prefLabel "Modelling Software Product"@en ;
+.

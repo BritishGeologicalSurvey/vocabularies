@@ -1,0 +1,40 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX latlongcalculationmethod: <http://data.bgs.ac.uk/id/LatLongCalculationMethod/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+latlongcalculationmethod:0
+    a skos:Concept ;
+    rdfs:label "Version 1.0.2 of COORDINATE_CONVERSION package using OSGB36 based on Airy 1830 ellipsoid"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LatLongCalculationMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Version 1.0.2 of COORDINATE_CONVERSION package using OSGB36 based on Airy 1830 ellipsoid"@en ;
+    skos:inScheme ref:LatLongCalculationMethod ;
+    skos:notation "0"@en ;
+    skos:prefLabel "Version 1.0.2 of COORDINATE_CONVERSION package using OSGB36 based on Airy 1830 ellipsoid"@en ;
+    skos:topConceptOf ref:LatLongCalculationMethod ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LatLongCalculationMethod
+    a skos:ConceptScheme ;
+    dcterms:created "2001-09-26"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LatLongCalculationMethod"^^xsd:anyURI ;
+    dcterms:modified "2001-09-26"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary for the method of calculating lat/long values from British National Grid coordinates"@en ;
+    skos:hasTopConcept latlongcalculationmethod:0 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_LATLONG_ORIGIN)"@en ;
+    skos:prefLabel "Lat Long Calculation Method"@en ;
+.

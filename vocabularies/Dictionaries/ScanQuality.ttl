@@ -1,0 +1,54 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX scanquality: <http://data.bgs.ac.uk/id/ScanQuality/>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+scanquality:BAD
+    a skos:Concept ;
+    rdfs:label "Poor Quality Scan"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ScanQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Scan is poor quality. Parts of the original paper copy have been missed, the scan is low resolution / blurred, or other scanning problems.  Data sheet should be re-scanned."@en ;
+    skos:inScheme ref:ScanQuality ;
+    skos:notation "BAD"@en ;
+    skos:prefLabel "Poor Quality Scan"@en ;
+    skos:topConceptOf ref:ScanQuality ;
+.
+
+scanquality:GOOD
+    a skos:Concept ;
+    rdfs:label "Good Quality Scan"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ScanQuality"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Scan is a good representation of the source piece of paper.  NOTE ? A scan may be a GOOD scan of a BAD original"@en ;
+    skos:inScheme ref:ScanQuality ;
+    skos:notation "GOOD"@en ;
+    skos:prefLabel "Good Quality Scan"@en ;
+    skos:topConceptOf ref:ScanQuality ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:ScanQuality
+    a skos:ConceptScheme ;
+    dcterms:created "2006-07-11"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/ScanQuality"^^xsd:anyURI ;
+    dcterms:modified "2006-08-07"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary describing the quality of the scan. This will be constrained to 'Good', 'Bad' or 'Not Entered' with a default of 'Not Entered'."@en ;
+    skos:hasTopConcept
+        scanquality:BAD ,
+        scanquality:GOOD ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SCAN_QUALITY)"@en ;
+    skos:prefLabel "Scan Quality"@en ;
+.

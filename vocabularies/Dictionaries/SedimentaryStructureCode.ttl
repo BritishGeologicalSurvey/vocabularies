@@ -1,0 +1,171 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX sedimentarystructurecode: <http://data.bgs.ac.uk/id/SedimentaryStructureCode/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+sedimentarystructurecode:BD
+    a skos:Concept ;
+    rdfs:label "Banding"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryStructureCode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Banding"@en ;
+    skos:inScheme ref:SedimentaryStructureCode ;
+    skos:notation "BD"@en ;
+    skos:prefLabel "Banding"@en ;
+    skos:topConceptOf ref:SedimentaryStructureCode ;
+.
+
+sedimentarystructurecode:BT
+    a skos:Concept ;
+    rdfs:label "Bioturbation"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryStructureCode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bioturbation"@en ;
+    skos:inScheme ref:SedimentaryStructureCode ;
+    skos:notation "BT"@en ;
+    skos:prefLabel "Bioturbation"@en ;
+    skos:topConceptOf ref:SedimentaryStructureCode ;
+.
+
+sedimentarystructurecode:BW
+    a skos:Concept ;
+    rdfs:label "Burrow"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryStructureCode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Burrow"@en ;
+    skos:inScheme ref:SedimentaryStructureCode ;
+    skos:notation "BW"@en ;
+    skos:prefLabel "Burrow"@en ;
+    skos:topConceptOf ref:SedimentaryStructureCode ;
+.
+
+sedimentarystructurecode:GD
+    a skos:Concept ;
+    rdfs:label "Glacial disturbance (undifferentiated)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryStructureCode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Glacial disturbance (undifferentiated)"@en ;
+    skos:inScheme ref:SedimentaryStructureCode ;
+    skos:notation "GD"@en ;
+    skos:prefLabel "Glacial disturbance (undifferentiated)"@en ;
+    skos:topConceptOf ref:SedimentaryStructureCode ;
+.
+
+sedimentarystructurecode:HL
+    a skos:Concept ;
+    rdfs:label "Horizontal lamination"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryStructureCode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Horizontal lamination"@en ;
+    skos:inScheme ref:SedimentaryStructureCode ;
+    skos:notation "HL"@en ;
+    skos:prefLabel "Horizontal lamination"@en ;
+    skos:topConceptOf ref:SedimentaryStructureCode ;
+.
+
+sedimentarystructurecode:IB
+    a skos:Concept ;
+    rdfs:label "Inclined bedding"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryStructureCode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Inclined bedding"@en ;
+    skos:inScheme ref:SedimentaryStructureCode ;
+    skos:notation "IB"@en ;
+    skos:prefLabel "Inclined bedding"@en ;
+    skos:topConceptOf ref:SedimentaryStructureCode ;
+.
+
+sedimentarystructurecode:LA
+    a skos:Concept ;
+    rdfs:label "Lamination (undifferentiated)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryStructureCode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lamination (undifferentiated)"@en ;
+    skos:inScheme ref:SedimentaryStructureCode ;
+    skos:notation "LA"@en ;
+    skos:prefLabel "Lamination (undifferentiated)"@en ;
+    skos:topConceptOf ref:SedimentaryStructureCode ;
+.
+
+sedimentarystructurecode:NS
+    a skos:Concept ;
+    rdfs:label "No visible structure"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryStructureCode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "No visible structure"@en ;
+    skos:inScheme ref:SedimentaryStructureCode ;
+    skos:notation "NS"@en ;
+    skos:prefLabel "No visible structure"@en ;
+    skos:topConceptOf ref:SedimentaryStructureCode ;
+.
+
+sedimentarystructurecode:RF
+    a skos:Concept ;
+    rdfs:label "Redox fronts"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryStructureCode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Redox fronts"@en ;
+    skos:inScheme ref:SedimentaryStructureCode ;
+    skos:notation "RF"@en ;
+    skos:prefLabel "Redox fronts"@en ;
+    skos:topConceptOf ref:SedimentaryStructureCode ;
+.
+
+sedimentarystructurecode:RL
+    a skos:Concept ;
+    rdfs:label "Ripple cross-lamination"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryStructureCode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ripple cross-lamination"@en ;
+    skos:inScheme ref:SedimentaryStructureCode ;
+    skos:notation "RL"@en ;
+    skos:prefLabel "Ripple cross-lamination"@en ;
+    skos:topConceptOf ref:SedimentaryStructureCode ;
+.
+
+sedimentarystructurecode:RT
+    a skos:Concept ;
+    rdfs:label "Rootlet"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SedimentaryStructureCode"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Rootlet"@en ;
+    skos:inScheme ref:SedimentaryStructureCode ;
+    skos:notation "RT"@en ;
+    skos:prefLabel "Rootlet"@en ;
+    skos:topConceptOf ref:SedimentaryStructureCode ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SedimentaryStructureCode
+    a skos:ConceptScheme ;
+    dcterms:created "2006-03-08"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SedimentaryStructureCode"^^xsd:anyURI ;
+    dcterms:modified "2011-12-13"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "See Associated LOIS dictionary table for description."@en ;
+    skos:hasTopConcept
+        sedimentarystructurecode:BD ,
+        sedimentarystructurecode:BT ,
+        sedimentarystructurecode:BW ,
+        sedimentarystructurecode:GD ,
+        sedimentarystructurecode:HL ,
+        sedimentarystructurecode:IB ,
+        sedimentarystructurecode:LA ,
+        sedimentarystructurecode:NS ,
+        sedimentarystructurecode:RF ,
+        sedimentarystructurecode:RL ,
+        sedimentarystructurecode:RT ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SED_STRUCT)"@en ;
+    skos:prefLabel "Sedimentary Structure Code"@en ;
+.

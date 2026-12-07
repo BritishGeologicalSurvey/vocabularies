@@ -1,0 +1,756 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geotechnicaldiscontinuity: <http://data.bgs.ac.uk/id/GeotechnicalDiscontinuity/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geotechnicaldiscontinuity:B
+    a skos:Concept ;
+    rdfs:label "Bedded/Layers"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bedded/Layers"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "B"@en ;
+    skos:prefLabel "Bedded/Layers"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:BDF
+    a skos:Concept ;
+    rdfs:label "Bedded Slickensided Fissured"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bedded Slickensided Fissured"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "BDF"@en ;
+    skos:prefLabel "Bedded Slickensided Fissured"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:BF
+    a skos:Concept ;
+    rdfs:label "Bedded Fissured"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bedded Fissured"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "BF"@en ;
+    skos:prefLabel "Bedded Fissured"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:BFD
+    a skos:Concept ;
+    rdfs:label "Bedded Fissured Slickensided"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bedded Fissured Slickensided"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "BFD"@en ;
+    skos:prefLabel "Bedded Fissured Slickensided"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:BFL
+    a skos:Concept ;
+    rdfs:label "Bedded Fissured Laminated"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bedded Fissured Laminated"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "BFL"@en ;
+    skos:prefLabel "Bedded Fissured Laminated"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:BFS
+    a skos:Concept ;
+    rdfs:label "Bedded Fissured Shaley"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bedded Fissured Shaley"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "BFS"@en ;
+    skos:prefLabel "Bedded Fissured Shaley"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:BL
+    a skos:Concept ;
+    rdfs:label "Bedded Laminated"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bedded Laminated"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "BL"@en ;
+    skos:prefLabel "Bedded Laminated"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:BLF
+    a skos:Concept ;
+    rdfs:label "Bedded Laminated Fissured"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bedded Laminated Fissured"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "BLF"@en ;
+    skos:prefLabel "Bedded Laminated Fissured"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:BS
+    a skos:Concept ;
+    rdfs:label "Bedded Shaley"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bedded Shaley"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "BS"@en ;
+    skos:prefLabel "Bedded Shaley"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:BSLF
+    a skos:Concept ;
+    rdfs:label "Bedded Shaley Laminated Fissured"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bedded Shaley Laminated Fissured"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "BSLF"@en ;
+    skos:prefLabel "Bedded Shaley Laminated Fissured"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:C
+    a skos:Concept ;
+    rdfs:label "Cleaved"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cleaved"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "C"@en ;
+    skos:prefLabel "Cleaved"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:CB
+    a skos:Concept ;
+    rdfs:label "Cleaved Bedded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cleaved Bedded"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "CB"@en ;
+    skos:prefLabel "Cleaved Bedded"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:CF
+    a skos:Concept ;
+    rdfs:label "Cleaved Fissured"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cleaved Fissured"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "CF"@en ;
+    skos:prefLabel "Cleaved Fissured"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:CFB
+    a skos:Concept ;
+    rdfs:label "Cleaved Fissured Bedded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cleaved Fissured Bedded"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "CFB"@en ;
+    skos:prefLabel "Cleaved Fissured Bedded"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:CS
+    a skos:Concept ;
+    rdfs:label "Cleaved Shaley"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cleaved Shaley"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "CS"@en ;
+    skos:prefLabel "Cleaved Shaley"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:D
+    a skos:Concept ;
+    rdfs:label "Slickensided"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Slickensided"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "D"@en ;
+    skos:prefLabel "Slickensided"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:DF
+    a skos:Concept ;
+    rdfs:label "Slickensided Fissured"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Slickensided Fissured"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "DF"@en ;
+    skos:prefLabel "Slickensided Fissured"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:DL
+    a skos:Concept ;
+    rdfs:label "Slickensided Laminated"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Slickensided Laminated"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "DL"@en ;
+    skos:prefLabel "Slickensided Laminated"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:DS
+    a skos:Concept ;
+    rdfs:label "Slickensided Shaley"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Slickensided Shaley"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "DS"@en ;
+    skos:prefLabel "Slickensided Shaley"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:F
+    a skos:Concept ;
+    rdfs:label "Fractured/Fissured/Jointed"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fractured/Fissured/Jointed"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "F"@en ;
+    skos:prefLabel "Fractured/Fissured/Jointed"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:FB
+    a skos:Concept ;
+    rdfs:label "Fissured Bedded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fissured Bedded"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "FB"@en ;
+    skos:prefLabel "Fissured Bedded"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:FBL
+    a skos:Concept ;
+    rdfs:label "Fissured Bedded Laminated"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fissured Bedded Laminated"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "FBL"@en ;
+    skos:prefLabel "Fissured Bedded Laminated"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:FBS
+    a skos:Concept ;
+    rdfs:label "Fissured Bedded Shaley"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fissured Bedded Shaley"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "FBS"@en ;
+    skos:prefLabel "Fissured Bedded Shaley"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:FC
+    a skos:Concept ;
+    rdfs:label "Fissured Cleaved"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fissured Cleaved"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "FC"@en ;
+    skos:prefLabel "Fissured Cleaved"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:FD
+    a skos:Concept ;
+    rdfs:label "Fissured Slickensided"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fissured Slickensided"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "FD"@en ;
+    skos:prefLabel "Fissured Slickensided"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:FL
+    a skos:Concept ;
+    rdfs:label "Fissured Laminated"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fissured Laminated"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "FL"@en ;
+    skos:prefLabel "Fissured Laminated"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:FLB
+    a skos:Concept ;
+    rdfs:label "Fissured Laminated Bedded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fissured Laminated Bedded"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "FLB"@en ;
+    skos:prefLabel "Fissured Laminated Bedded"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:FLS
+    a skos:Concept ;
+    rdfs:label "Fissured Laminated Shaley"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fissured Laminated Shaley"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "FLS"@en ;
+    skos:prefLabel "Fissured Laminated Shaley"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:FLSB
+    a skos:Concept ;
+    rdfs:label "Fissured Laminated Shaley Bedded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fissured Laminated Shaley Bedded"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "FLSB"@en ;
+    skos:prefLabel "Fissured Laminated Shaley Bedded"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:FS
+    a skos:Concept ;
+    rdfs:label "Fissured Shaley"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fissured Shaley"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "FS"@en ;
+    skos:prefLabel "Fissured Shaley"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:FSB
+    a skos:Concept ;
+    rdfs:label "Fissured Shaley Bedded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fissured Shaley Bedded"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "FSB"@en ;
+    skos:prefLabel "Fissured Shaley Bedded"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:FSL
+    a skos:Concept ;
+    rdfs:label "Fissured Shaley Laminated"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Fissured Shaley Laminated"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "FSL"@en ;
+    skos:prefLabel "Fissured Shaley Laminated"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:L
+    a skos:Concept ;
+    rdfs:label "Laminated/Lenses"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Laminated/Lenses"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "L"@en ;
+    skos:prefLabel "Laminated/Lenses"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:LB
+    a skos:Concept ;
+    rdfs:label "Laminated Bedded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Laminated Bedded"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "LB"@en ;
+    skos:prefLabel "Laminated Bedded"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:LBF
+    a skos:Concept ;
+    rdfs:label "Laminated Bedded Fissured"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Laminated Bedded Fissured"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "LBF"@en ;
+    skos:prefLabel "Laminated Bedded Fissured"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:LBS
+    a skos:Concept ;
+    rdfs:label "Laminated Bedded Shaley"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Laminated Bedded Shaley"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "LBS"@en ;
+    skos:prefLabel "Laminated Bedded Shaley"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:LBSF
+    a skos:Concept ;
+    rdfs:label "Laminated Bedded Shaley Fissured"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Laminated Bedded Shaley Fissured"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "LBSF"@en ;
+    skos:prefLabel "Laminated Bedded Shaley Fissured"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:LC
+    a skos:Concept ;
+    rdfs:label "Laminated Cleaved"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Laminated Cleaved"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "LC"@en ;
+    skos:prefLabel "Laminated Cleaved"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:LD
+    a skos:Concept ;
+    rdfs:label "Laminated Slickensided"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Laminated Slickensided"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "LD"@en ;
+    skos:prefLabel "Laminated Slickensided"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:LF
+    a skos:Concept ;
+    rdfs:label "Laminated Fissured"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Laminated Fissured"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "LF"@en ;
+    skos:prefLabel "Laminated Fissured"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:LFB
+    a skos:Concept ;
+    rdfs:label "Laminated Fissured Bedded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Laminated Fissured Bedded"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "LFB"@en ;
+    skos:prefLabel "Laminated Fissured Bedded"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:LFS
+    a skos:Concept ;
+    rdfs:label "Laminated Fissured Shaley"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Laminated Fissured Shaley"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "LFS"@en ;
+    skos:prefLabel "Laminated Fissured Shaley"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:LS
+    a skos:Concept ;
+    rdfs:label "Laminated Shaley"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Laminated Shaley"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "LS"@en ;
+    skos:prefLabel "Laminated Shaley"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:LSB
+    a skos:Concept ;
+    rdfs:label "Laminated Shaley Bedded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Laminated Shaley Bedded"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "LSB"@en ;
+    skos:prefLabel "Laminated Shaley Bedded"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:LSBF
+    a skos:Concept ;
+    rdfs:label "Laminated Shaley Bedded Fissured"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Laminated Shaley Bedded Fissured"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "LSBF"@en ;
+    skos:prefLabel "Laminated Shaley Bedded Fissured"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:LSF
+    a skos:Concept ;
+    rdfs:label "Laminated Shaley Fissured"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Laminated Shaley Fissured"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "LSF"@en ;
+    skos:prefLabel "Laminated Shaley Fissured"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:LSFB
+    a skos:Concept ;
+    rdfs:label "Laminated Shaley Fissured Bedded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Laminated Shaley Fissured Bedded"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "LSFB"@en ;
+    skos:prefLabel "Laminated Shaley Fissured Bedded"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:S
+    a skos:Concept ;
+    rdfs:label "Shaley/Fissile"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shaley/Fissile"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "S"@en ;
+    skos:prefLabel "Shaley/Fissile"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:SB
+    a skos:Concept ;
+    rdfs:label "Shaley Bedded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shaley Bedded"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "SB"@en ;
+    skos:prefLabel "Shaley Bedded"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:SBF
+    a skos:Concept ;
+    rdfs:label "Shaley Bedded Fissured"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shaley Bedded Fissured"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "SBF"@en ;
+    skos:prefLabel "Shaley Bedded Fissured"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:SC
+    a skos:Concept ;
+    rdfs:label "Shaley Cleaved"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shaley Cleaved"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "SC"@en ;
+    skos:prefLabel "Shaley Cleaved"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:SF
+    a skos:Concept ;
+    rdfs:label "Shaley Fissured"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shaley Fissured"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "SF"@en ;
+    skos:prefLabel "Shaley Fissured"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:SFB
+    a skos:Concept ;
+    rdfs:label "Shaley Fissured Bedded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shaley Fissured Bedded"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "SFB"@en ;
+    skos:prefLabel "Shaley Fissured Bedded"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:SFL
+    a skos:Concept ;
+    rdfs:label "Shaley Fissured Laminated"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shaley Fissured Laminated"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "SFL"@en ;
+    skos:prefLabel "Shaley Fissured Laminated"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:SL
+    a skos:Concept ;
+    rdfs:label "Shaley Laminated"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shaley Laminated"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "SL"@en ;
+    skos:prefLabel "Shaley Laminated"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+geotechnicaldiscontinuity:SLF
+    a skos:Concept ;
+    rdfs:label "Shaley Laminated Fissured"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Shaley Laminated Fissured"@en ;
+    skos:inScheme ref:GeotechnicalDiscontinuity ;
+    skos:notation "SLF"@en ;
+    skos:prefLabel "Shaley Laminated Fissured"@en ;
+    skos:topConceptOf ref:GeotechnicalDiscontinuity ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeotechnicalDiscontinuity
+    a skos:ConceptScheme ;
+    dcterms:created "2003-10-15"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeotechnicalDiscontinuity"^^xsd:anyURI ;
+    dcterms:modified "2008-09-15"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Geotechnical Database Dictionary Table - Discontinuity"@en ;
+    skos:hasTopConcept
+        geotechnicaldiscontinuity:B ,
+        geotechnicaldiscontinuity:BDF ,
+        geotechnicaldiscontinuity:BF ,
+        geotechnicaldiscontinuity:BFD ,
+        geotechnicaldiscontinuity:BFL ,
+        geotechnicaldiscontinuity:BFS ,
+        geotechnicaldiscontinuity:BL ,
+        geotechnicaldiscontinuity:BLF ,
+        geotechnicaldiscontinuity:BS ,
+        geotechnicaldiscontinuity:BSLF ,
+        geotechnicaldiscontinuity:C ,
+        geotechnicaldiscontinuity:CB ,
+        geotechnicaldiscontinuity:CF ,
+        geotechnicaldiscontinuity:CFB ,
+        geotechnicaldiscontinuity:CS ,
+        geotechnicaldiscontinuity:D ,
+        geotechnicaldiscontinuity:DF ,
+        geotechnicaldiscontinuity:DL ,
+        geotechnicaldiscontinuity:DS ,
+        geotechnicaldiscontinuity:F ,
+        geotechnicaldiscontinuity:FB ,
+        geotechnicaldiscontinuity:FBL ,
+        geotechnicaldiscontinuity:FBS ,
+        geotechnicaldiscontinuity:FC ,
+        geotechnicaldiscontinuity:FD ,
+        geotechnicaldiscontinuity:FL ,
+        geotechnicaldiscontinuity:FLB ,
+        geotechnicaldiscontinuity:FLS ,
+        geotechnicaldiscontinuity:FLSB ,
+        geotechnicaldiscontinuity:FS ,
+        geotechnicaldiscontinuity:FSB ,
+        geotechnicaldiscontinuity:FSL ,
+        geotechnicaldiscontinuity:L ,
+        geotechnicaldiscontinuity:LB ,
+        geotechnicaldiscontinuity:LBF ,
+        geotechnicaldiscontinuity:LBS ,
+        geotechnicaldiscontinuity:LBSF ,
+        geotechnicaldiscontinuity:LC ,
+        geotechnicaldiscontinuity:LD ,
+        geotechnicaldiscontinuity:LF ,
+        geotechnicaldiscontinuity:LFB ,
+        geotechnicaldiscontinuity:LFS ,
+        geotechnicaldiscontinuity:LS ,
+        geotechnicaldiscontinuity:LSB ,
+        geotechnicaldiscontinuity:LSBF ,
+        geotechnicaldiscontinuity:LSF ,
+        geotechnicaldiscontinuity:LSFB ,
+        geotechnicaldiscontinuity:S ,
+        geotechnicaldiscontinuity:SB ,
+        geotechnicaldiscontinuity:SBF ,
+        geotechnicaldiscontinuity:SC ,
+        geotechnicaldiscontinuity:SF ,
+        geotechnicaldiscontinuity:SFB ,
+        geotechnicaldiscontinuity:SFL ,
+        geotechnicaldiscontinuity:SL ,
+        geotechnicaldiscontinuity:SLF ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GTCH_DISCONTINUITY)"@en ;
+    skos:prefLabel "Geotechnical Discontinuity"@en ;
+.

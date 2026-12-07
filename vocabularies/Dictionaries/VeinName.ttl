@@ -1,0 +1,301 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX veinname: <http://data.bgs.ac.uk/id/VeinName/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+veinname:BEAN
+    a skos:Concept ;
+    rdfs:label "BEAN VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BEAN VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "BEAN"@en ;
+    skos:prefLabel "BEAN VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:BUBE
+    a skos:Concept ;
+    rdfs:label "BUSY BEE VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BUSY BEE VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "BUBE"@en ;
+    skos:prefLabel "BUSY BEE VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:CAUN
+    a skos:Concept ;
+    rdfs:label "CAUNTER VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CAUNTER VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "CAUN"@en ;
+    skos:prefLabel "CAUNTER VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:FOSS
+    a skos:Concept ;
+    rdfs:label "FOSSIL VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FOSSIL VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "FOSS"@en ;
+    skos:prefLabel "FOSSIL VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:GWSI
+    a skos:Concept ;
+    rdfs:label "GWTER SIANI VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GWTER SIANI VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "GWSI"@en ;
+    skos:prefLabel "GWTER SIANI VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:HUSH
+    a skos:Concept ;
+    rdfs:label "HUSH VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HUSH VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "HUSH"@en ;
+    skos:prefLabel "HUSH VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:MAIN
+    a skos:Concept ;
+    rdfs:label "MAIN VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MAIN VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "MAIN"@en ;
+    skos:prefLabel "MAIN VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:MAST
+    a skos:Concept ;
+    rdfs:label "MARIAN STRING VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MARIAN STRING VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "MAST"@en ;
+    skos:prefLabel "MARIAN STRING VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:NYCM
+    a skos:Concept ;
+    rdfs:label "NANT-Y-CWM MAWR VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NANT-Y-CWM MAWR VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "NYCM"@en ;
+    skos:prefLabel "NANT-Y-CWM MAWR VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:PARK
+    a skos:Concept ;
+    rdfs:label "PARK VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PARK VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "PARK"@en ;
+    skos:prefLabel "PARK VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:POPA
+    a skos:Concept ;
+    rdfs:label "POOL PARK VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "POOL PARK VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "POPA"@en ;
+    skos:prefLabel "POOL PARK VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:RAGM
+    a skos:Concept ;
+    rdfs:label "RAGMAN VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RAGMAN VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "RAGM"@en ;
+    skos:prefLabel "RAGMAN VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:RED
+    a skos:Concept ;
+    rdfs:label "RED VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RED VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "RED"@en ;
+    skos:prefLabel "RED VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:ROCK
+    a skos:Concept ;
+    rdfs:label "ROCK VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ROCK VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "ROCK"@en ;
+    skos:prefLabel "ROCK VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:SOMI
+    a skos:Concept ;
+    rdfs:label "SOUTH MINERA VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SOUTH MINERA VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "SOMI"@en ;
+    skos:prefLabel "SOUTH MINERA VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:UNAM
+    a skos:Concept ;
+    rdfs:label "UNNAMED VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNNAMED VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "UNAM"@en ;
+    skos:prefLabel "UNNAMED VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:UNIO
+    a skos:Concept ;
+    rdfs:label "UNION VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNION VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "UNIO"@en ;
+    skos:prefLabel "UNION VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:UREC
+    a skos:Concept ;
+    rdfs:label "VEIN NAME UNRECORDED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VEIN NAME UNRECORDED"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "UREC"@en ;
+    skos:prefLabel "VEIN NAME UNRECORDED"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:WHIT
+    a skos:Concept ;
+    rdfs:label "WHITE VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WHITE VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "WHIT"@en ;
+    skos:prefLabel "WHITE VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:WOEN
+    a skos:Concept ;
+    rdfs:label "WORLD'S END VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WORLD'S END VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "WOEN"@en ;
+    skos:prefLabel "WORLD'S END VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+veinname:YOUD
+    a skos:Concept ;
+    rdfs:label "YOUDE'S VEIN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "YOUDE'S VEIN"@en ;
+    skos:inScheme ref:VeinName ;
+    skos:notation "YOUD"@en ;
+    skos:prefLabel "YOUDE'S VEIN"@en ;
+    skos:topConceptOf ref:VeinName ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:VeinName
+    a skos:ConceptScheme ;
+    dcterms:created "1993-04-14"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/VeinName"^^xsd:anyURI ;
+    dcterms:modified "1999-09-28"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of named veins shown on a geological map."@en ;
+    skos:hasTopConcept
+        veinname:BEAN ,
+        veinname:BUBE ,
+        veinname:CAUN ,
+        veinname:FOSS ,
+        veinname:GWSI ,
+        veinname:HUSH ,
+        veinname:MAIN ,
+        veinname:MAST ,
+        veinname:NYCM ,
+        veinname:PARK ,
+        veinname:POPA ,
+        veinname:RAGM ,
+        veinname:RED ,
+        veinname:ROCK ,
+        veinname:SOMI ,
+        veinname:UNAM ,
+        veinname:UNIO ,
+        veinname:UREC ,
+        veinname:WHIT ,
+        veinname:WOEN ,
+        veinname:YOUD ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_VEIN_NAME)"@en ;
+    skos:prefLabel "Vein Name"@en ;
+.

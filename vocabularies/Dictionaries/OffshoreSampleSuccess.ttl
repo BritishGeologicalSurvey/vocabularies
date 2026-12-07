@@ -1,0 +1,93 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX offshoresamplesuccess: <http://data.bgs.ac.uk/id/OffshoreSampleSuccess/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+offshoresamplesuccess:1
+    a skos:Concept ;
+    rdfs:label "Sample recovered"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleSuccess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A sample or a measurement has been successfully taken and recorded"@en ;
+    skos:inScheme ref:OffshoreSampleSuccess ;
+    skos:notation "1"@en ;
+    skos:prefLabel "Sample recovered"@en ;
+    skos:topConceptOf ref:OffshoreSampleSuccess ;
+.
+
+offshoresamplesuccess:2
+    a skos:Concept ;
+    rdfs:label "No sample - geological reason"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleSuccess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "No sample or measurement taken due to geological factors"@en ;
+    skos:inScheme ref:OffshoreSampleSuccess ;
+    skos:notation "2"@en ;
+    skos:prefLabel "No sample - geological reason"@en ;
+    skos:topConceptOf ref:OffshoreSampleSuccess ;
+.
+
+offshoresamplesuccess:3
+    a skos:Concept ;
+    rdfs:label "No sample - equipment failure"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleSuccess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "No sample or measurement taken due to equipment failure"@en ;
+    skos:inScheme ref:OffshoreSampleSuccess ;
+    skos:notation "3"@en ;
+    skos:prefLabel "No sample - equipment failure"@en ;
+    skos:topConceptOf ref:OffshoreSampleSuccess ;
+.
+
+offshoresamplesuccess:4
+    a skos:Concept ;
+    rdfs:label "No sample - undifferentiated"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleSuccess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "No sample or measurement taken due to other factors"@en ;
+    skos:inScheme ref:OffshoreSampleSuccess ;
+    skos:notation "4"@en ;
+    skos:prefLabel "No sample - undifferentiated"@en ;
+    skos:topConceptOf ref:OffshoreSampleSuccess ;
+.
+
+offshoresamplesuccess:5
+    a skos:Concept ;
+    rdfs:label "Unknown"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshoreSampleSuccess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Success of sampling activity is unknown and requires further investigation"@en ;
+    skos:inScheme ref:OffshoreSampleSuccess ;
+    skos:notation "5"@en ;
+    skos:prefLabel "Unknown"@en ;
+    skos:topConceptOf ref:OffshoreSampleSuccess ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:OffshoreSampleSuccess
+    a skos:ConceptScheme ;
+    dcterms:created "2007-10-17"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/OffshoreSampleSuccess"^^xsd:anyURI ;
+    dcterms:modified "2012-07-05"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table containing the controlled vocbaulary for the success of a sampling activity."@en ;
+    skos:hasTopConcept
+        offshoresamplesuccess:1 ,
+        offshoresamplesuccess:2 ,
+        offshoresamplesuccess:3 ,
+        offshoresamplesuccess:4 ,
+        offshoresamplesuccess:5 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_CMD_SAMP_SUCCESS)"@en ;
+    skos:prefLabel "Offshore Sample Success"@en ;
+.

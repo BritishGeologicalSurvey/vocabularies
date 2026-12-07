@@ -1,0 +1,223 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX metadatadigitalformat: <http://data.bgs.ac.uk/id/MetadataDigitalFormat/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+metadatadigitalformat:10001
+    a skos:Concept ;
+    rdfs:label "ESRI Files"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDigitalFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ESRI Files"@en ;
+    skos:inScheme ref:MetadataDigitalFormat ;
+    skos:notation "10001"@en ;
+    skos:prefLabel "ESRI Files"@en ;
+    skos:topConceptOf ref:MetadataDigitalFormat ;
+.
+
+metadatadigitalformat:10002
+    a skos:Concept ;
+    rdfs:label "MapInfo Files"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDigitalFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MapInfo Files"@en ;
+    skos:inScheme ref:MetadataDigitalFormat ;
+    skos:notation "10002"@en ;
+    skos:prefLabel "MapInfo Files"@en ;
+    skos:topConceptOf ref:MetadataDigitalFormat ;
+.
+
+metadatadigitalformat:10003
+    a skos:Concept ;
+    rdfs:label "PDF"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDigitalFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PDF"@en ;
+    skos:inScheme ref:MetadataDigitalFormat ;
+    skos:notation "10003"@en ;
+    skos:prefLabel "PDF"@en ;
+    skos:topConceptOf ref:MetadataDigitalFormat ;
+.
+
+metadatadigitalformat:10004
+    a skos:Concept ;
+    rdfs:label "TIF"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDigitalFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TIF"@en ;
+    skos:inScheme ref:MetadataDigitalFormat ;
+    skos:notation "10004"@en ;
+    skos:prefLabel "TIF"@en ;
+    skos:topConceptOf ref:MetadataDigitalFormat ;
+.
+
+metadatadigitalformat:10005
+    a skos:Concept ;
+    rdfs:label "DGN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDigitalFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DGN"@en ;
+    skos:inScheme ref:MetadataDigitalFormat ;
+    skos:notation "10005"@en ;
+    skos:prefLabel "DGN"@en ;
+    skos:topConceptOf ref:MetadataDigitalFormat ;
+.
+
+metadatadigitalformat:10006
+    a skos:Concept ;
+    rdfs:label "JPEG"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDigitalFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "JPEG"@en ;
+    skos:inScheme ref:MetadataDigitalFormat ;
+    skos:notation "10006"@en ;
+    skos:prefLabel "JPEG"@en ;
+    skos:topConceptOf ref:MetadataDigitalFormat ;
+.
+
+metadatadigitalformat:10007
+    a skos:Concept ;
+    rdfs:label "MSExcel"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDigitalFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MSExcel"@en ;
+    skos:inScheme ref:MetadataDigitalFormat ;
+    skos:notation "10007"@en ;
+    skos:prefLabel "MSExcel"@en ;
+    skos:topConceptOf ref:MetadataDigitalFormat ;
+.
+
+metadatadigitalformat:10008
+    a skos:Concept ;
+    rdfs:label "MS Access"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDigitalFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MS Access"@en ;
+    skos:inScheme ref:MetadataDigitalFormat ;
+    skos:notation "10008"@en ;
+    skos:prefLabel "MS Access"@en ;
+    skos:topConceptOf ref:MetadataDigitalFormat ;
+.
+
+metadatadigitalformat:10009
+    a skos:Concept ;
+    rdfs:label "Oracle"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDigitalFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Oracle"@en ;
+    skos:inScheme ref:MetadataDigitalFormat ;
+    skos:notation "10009"@en ;
+    skos:prefLabel "Oracle"@en ;
+    skos:topConceptOf ref:MetadataDigitalFormat ;
+.
+
+metadatadigitalformat:10010
+    a skos:Concept ;
+    rdfs:label "OracleSDE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDigitalFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "OracleSDE"@en ;
+    skos:inScheme ref:MetadataDigitalFormat ;
+    skos:notation "10010"@en ;
+    skos:prefLabel "OracleSDE"@en ;
+    skos:topConceptOf ref:MetadataDigitalFormat ;
+.
+
+metadatadigitalformat:10011
+    a skos:Concept ;
+    rdfs:label "ASCII"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDigitalFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ASCII"@en ;
+    skos:inScheme ref:MetadataDigitalFormat ;
+    skos:notation "10011"@en ;
+    skos:prefLabel "ASCII"@en ;
+    skos:topConceptOf ref:MetadataDigitalFormat ;
+.
+
+metadatadigitalformat:10012
+    a skos:Concept ;
+    rdfs:label "Modelling Software Package"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDigitalFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Modelling Software Package"@en ;
+    skos:inScheme ref:MetadataDigitalFormat ;
+    skos:notation "10012"@en ;
+    skos:prefLabel "Modelling Software Package"@en ;
+    skos:topConceptOf ref:MetadataDigitalFormat ;
+.
+
+metadatadigitalformat:10013
+    a skos:Concept ;
+    rdfs:label "JSON"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDigitalFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "JavaScript Object Notation"@en ;
+    skos:inScheme ref:MetadataDigitalFormat ;
+    skos:notation "10013"@en ;
+    skos:prefLabel "JSON"@en ;
+    skos:topConceptOf ref:MetadataDigitalFormat ;
+.
+
+metadatadigitalformat:10014
+    a skos:Concept ;
+    rdfs:label "CSV"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDigitalFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Comma Separated Values"@en ;
+    skos:inScheme ref:MetadataDigitalFormat ;
+    skos:notation "10014"@en ;
+    skos:prefLabel "CSV"@en ;
+    skos:topConceptOf ref:MetadataDigitalFormat ;
+.
+
+metadatadigitalformat:10015
+    a skos:Concept ;
+    rdfs:label "PNG"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataDigitalFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Portable Network Graphics"@en ;
+    skos:inScheme ref:MetadataDigitalFormat ;
+    skos:notation "10015"@en ;
+    skos:prefLabel "PNG"@en ;
+    skos:topConceptOf ref:MetadataDigitalFormat ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MetadataDigitalFormat
+    a skos:ConceptScheme ;
+    dcterms:created "2008-10-22"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MetadataDigitalFormat"^^xsd:anyURI ;
+    dcterms:modified "2016-09-14"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metadata dictionary of digital data formats. An implementation and extension of ISO codelist B.5.26 MD_SpatialRepresentationTypeCode."@en ;
+    skos:hasTopConcept
+        metadatadigitalformat:10001 ,
+        metadatadigitalformat:10002 ,
+        metadatadigitalformat:10003 ,
+        metadatadigitalformat:10004 ,
+        metadatadigitalformat:10005 ,
+        metadatadigitalformat:10006 ,
+        metadatadigitalformat:10007 ,
+        metadatadigitalformat:10008 ,
+        metadatadigitalformat:10009 ,
+        metadatadigitalformat:10010 ,
+        metadatadigitalformat:10011 ,
+        metadatadigitalformat:10012 ,
+        metadatadigitalformat:10013 ,
+        metadatadigitalformat:10014 ,
+        metadatadigitalformat:10015 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MET_DIG_FORMAT)"@en ;
+    skos:prefLabel "Metadata Digital Format"@en ;
+.

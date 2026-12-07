@@ -1,0 +1,301 @@
+PREFIX boreholegeologylogbedbasecharacter: <http://data.bgs.ac.uk/id/BoreholeGeologyLogBedBaseCharacter/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+boreholegeologylogbedbasecharacter:AC
+    a skos:Concept ;
+    rdfs:label "Angular Unconformity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ANGULAR UNCONFORMITY"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "AC"@en ;
+    skos:prefLabel "Angular Unconformity"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:BH
+    a skos:Concept ;
+    rdfs:label "Base Of Holocene Deposits"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BASE OF HOLOCENE DEPOSITS"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "BH"@en ;
+    skos:prefLabel "Base Of Holocene Deposits"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:BQ
+    a skos:Concept ;
+    rdfs:label "Base Of Quaternary Deposits"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BASE OF QUATERNARY DEPOSITS"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "BQ"@en ;
+    skos:prefLabel "Base Of Quaternary Deposits"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:DC
+    a skos:Concept ;
+    rdfs:label "Disconformity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DISCONFORMITY"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "DC"@en ;
+    skos:prefLabel "Disconformity"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:DR
+    a skos:Concept ;
+    rdfs:label "Rockhead Uncertain [Obsolete Code]"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "ROCKHEAD UNCERTAIN, OBSOLETE CODE USE RU OR RA INSTEAD"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "DR"@en ;
+    skos:prefLabel "Rockhead Uncertain [Obsolete Code]"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:ES
+    a skos:Concept ;
+    rdfs:label "Erosion Surface"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "EROSION SURFACE"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "ES"@en ;
+    skos:prefLabel "Erosion Surface"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:FT
+    a skos:Concept ;
+    rdfs:label "Fault"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FAULT"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "FT"@en ;
+    skos:prefLabel "Fault"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:GR
+    a skos:Concept ;
+    rdfs:label "Gradational"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GRADATIONAL"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "GR"@en ;
+    skos:prefLabel "Gradational"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:LW
+    a skos:Concept ;
+    rdfs:label "Lower Limit Of Weathering"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LOWER LIMIT OF WEATHERING"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "LW"@en ;
+    skos:prefLabel "Lower Limit Of Weathering"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:NB
+    a skos:Concept ;
+    rdfs:label "Total Depth [Obsolete Code]"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "OBSOLETE CODE FOR TOTAL DEPTH OF B/HOLE. USE TD INSTEAD."@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "NB"@en ;
+    skos:prefLabel "Total Depth [Obsolete Code]"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:PA
+    a skos:Concept ;
+    rdfs:label "Passage By Alternation"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PASSAGE BY ALTERNATION"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "PA"@en ;
+    skos:prefLabel "Passage By Alternation"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:PC
+    a skos:Concept ;
+    rdfs:label "Parallel Unconformity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PARALLEL UNCONFORMITY"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "PC"@en ;
+    skos:prefLabel "Parallel Unconformity"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:RA
+    a skos:Concept ;
+    rdfs:label "Approximate Position Of Rockhead"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "APPROXIMATE POSITION OF ROCKHEAD"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "RA"@en ;
+    skos:prefLabel "Approximate Position Of Rockhead"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:RH
+    a skos:Concept ;
+    rdfs:label "Position Of Rockhead"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "POSITION OF ROCKHEAD"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "RH"@en ;
+    skos:prefLabel "Position Of Rockhead"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:RO
+    a skos:Concept ;
+    rdfs:label "Rockhead Coincident With Base Of Holocene Deposits"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ROCKHEAD COINCIDENT WITH BASE OF HOLOCENE DEPOSITS"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "RO"@en ;
+    skos:prefLabel "Rockhead Coincident With Base Of Holocene Deposits"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:RU
+    a skos:Concept ;
+    rdfs:label "Rockhead Uncertain"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "USED WHERE LITH CODE UNKN INCLUDES BOTH SOLID ROCK & DRIFT"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "RU"@en ;
+    skos:prefLabel "Rockhead Uncertain"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:SB
+    a skos:Concept ;
+    rdfs:label "Stratiform Base"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "STRATIFORM BASE"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "SB"@en ;
+    skos:prefLabel "Stratiform Base"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:SH
+    a skos:Concept ;
+    rdfs:label "Sharp"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SHARP"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "SH"@en ;
+    skos:prefLabel "Sharp"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:SP
+    a skos:Concept ;
+    rdfs:label "Sharp Planar"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SHARP PLANAR"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "SP"@en ;
+    skos:prefLabel "Sharp Planar"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:TD
+    a skos:Concept ;
+    rdfs:label "Total Depth Of Borehole"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TOTAL DEPTH OF BOREHOLE"@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "TD"@en ;
+    skos:prefLabel "Total Depth Of Borehole"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+boreholegeologylogbedbasecharacter:UC
+    a skos:Concept ;
+    rdfs:label "Unconformity"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNCONFORMITY (SHOULD NO NOT BE USED FOR ROCKHEAD - USE RH, RA OR RU)."@en ;
+    skos:inScheme ref:BoreholeGeologyLogBedBaseCharacter ;
+    skos:notation "UC"@en ;
+    skos:prefLabel "Unconformity"@en ;
+    skos:topConceptOf ref:BoreholeGeologyLogBedBaseCharacter ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:BoreholeGeologyLogBedBaseCharacter
+    a skos:ConceptScheme ;
+    dcterms:created "1993-12-16"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/BoreholeGeologyLogBedBaseCharacter"^^xsd:anyURI ;
+    dcterms:modified "2012-04-26"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of Base of Bed codes: for use in downhole borehole databases."@en ;
+    skos:hasTopConcept
+        boreholegeologylogbedbasecharacter:AC ,
+        boreholegeologylogbedbasecharacter:BH ,
+        boreholegeologylogbedbasecharacter:BQ ,
+        boreholegeologylogbedbasecharacter:DC ,
+        boreholegeologylogbedbasecharacter:DR ,
+        boreholegeologylogbedbasecharacter:ES ,
+        boreholegeologylogbedbasecharacter:FT ,
+        boreholegeologylogbedbasecharacter:GR ,
+        boreholegeologylogbedbasecharacter:LW ,
+        boreholegeologylogbedbasecharacter:NB ,
+        boreholegeologylogbedbasecharacter:PA ,
+        boreholegeologylogbedbasecharacter:PC ,
+        boreholegeologylogbedbasecharacter:RA ,
+        boreholegeologylogbedbasecharacter:RH ,
+        boreholegeologylogbedbasecharacter:RO ,
+        boreholegeologylogbedbasecharacter:RU ,
+        boreholegeologylogbedbasecharacter:SB ,
+        boreholegeologylogbedbasecharacter:SH ,
+        boreholegeologylogbedbasecharacter:SP ,
+        boreholegeologylogbedbasecharacter:TD ,
+        boreholegeologylogbedbasecharacter:UC ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_BASE_BED)"@en ;
+    skos:prefLabel "Borehole Geology Log Bed Base Character"@en ;
+.

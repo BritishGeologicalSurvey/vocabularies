@@ -1,0 +1,54 @@
+PREFIX bestpracticecategory: <http://data.bgs.ac.uk/id/BestPracticeCategory/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+bestpracticecategory:APD
+    a skos:Concept ;
+    rdfs:label "Application Design"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BestPracticeCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "APPLICATION DESIGN DOCUMENT"@en ;
+    skos:inScheme ref:BestPracticeCategory ;
+    skos:notation "APD"@en ;
+    skos:prefLabel "Application Design"@en ;
+    skos:topConceptOf ref:BestPracticeCategory ;
+.
+
+bestpracticecategory:DBD
+    a skos:Concept ;
+    rdfs:label "Database Design"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BestPracticeCategory"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DATABASE DESIGN DOCUMENT"@en ;
+    skos:inScheme ref:BestPracticeCategory ;
+    skos:notation "DBD"@en ;
+    skos:prefLabel "Database Design"@en ;
+    skos:topConceptOf ref:BestPracticeCategory ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:BestPracticeCategory
+    a skos:ConceptScheme ;
+    dcterms:created "2006-06-13"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/BestPracticeCategory"^^xsd:anyURI ;
+    dcterms:modified "2006-06-13"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "This table is a dictionary. It holds translations for the category codes which all the best practice documents fall into."@en ;
+    skos:hasTopConcept
+        bestpracticecategory:APD ,
+        bestpracticecategory:DBD ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_BPD_CATEGORY)"@en ;
+    skos:prefLabel "Best Practice Category"@en ;
+.

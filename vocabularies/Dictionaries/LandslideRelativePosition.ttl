@@ -1,0 +1,210 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX landsliderelativeposition: <http://data.bgs.ac.uk/id/LandslideRelativePosition/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+landsliderelativeposition:AB
+    a skos:Concept ;
+    rdfs:label "ABOVE THE LANDSLIDE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideRelativePosition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Above the crown of the landslide"@en ;
+    skos:inScheme ref:LandslideRelativePosition ;
+    skos:notation "AB"@en ;
+    skos:prefLabel "ABOVE THE LANDSLIDE"@en ;
+    skos:topConceptOf ref:LandslideRelativePosition ;
+.
+
+landsliderelativeposition:B
+    a skos:Concept ;
+    rdfs:label "BODY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideRelativePosition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "At, or on the the slope adjacent to, the  Body of the landslide"@en ;
+    skos:inScheme ref:LandslideRelativePosition ;
+    skos:notation "B"@en ;
+    skos:prefLabel "BODY"@en ;
+    skos:topConceptOf ref:LandslideRelativePosition ;
+.
+
+landsliderelativeposition:BE
+    a skos:Concept ;
+    rdfs:label "BELOW THE LANDSLIDE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideRelativePosition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Below the toe of the landslide"@en ;
+    skos:inScheme ref:LandslideRelativePosition ;
+    skos:notation "BE"@en ;
+    skos:prefLabel "BELOW THE LANDSLIDE"@en ;
+    skos:topConceptOf ref:LandslideRelativePosition ;
+.
+
+landsliderelativeposition:C
+    a skos:Concept ;
+    rdfs:label "CROWN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideRelativePosition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "At, or on the the slope adjacent to, the  Crown of the landslide"@en ;
+    skos:inScheme ref:LandslideRelativePosition ;
+    skos:notation "C"@en ;
+    skos:prefLabel "CROWN"@en ;
+    skos:topConceptOf ref:LandslideRelativePosition ;
+.
+
+landsliderelativeposition:DS
+    a skos:Concept ;
+    rdfs:label "DOWN SLOPE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideRelativePosition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Down Slope The lower third (?) of the undisturbed slope"@en ;
+    skos:inScheme ref:LandslideRelativePosition ;
+    skos:notation "DS"@en ;
+    skos:prefLabel "DOWN SLOPE"@en ;
+    skos:topConceptOf ref:LandslideRelativePosition ;
+.
+
+landsliderelativeposition:F
+    a skos:Concept ;
+    rdfs:label "FOOT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideRelativePosition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "At, or on the the slope adjacent to, the  Foot of the landslide"@en ;
+    skos:inScheme ref:LandslideRelativePosition ;
+    skos:notation "F"@en ;
+    skos:prefLabel "FOOT"@en ;
+    skos:topConceptOf ref:LandslideRelativePosition ;
+.
+
+landsliderelativeposition:GD
+    a skos:Concept ;
+    rdfs:label "GULLY / DEPRESSION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideRelativePosition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Gully / Depression. Erosional feature cutting back into the main slope face may be due to surface drainage, internal erosion, backsapping etc."@en ;
+    skos:inScheme ref:LandslideRelativePosition ;
+    skos:notation "GD"@en ;
+    skos:prefLabel "GULLY / DEPRESSION"@en ;
+    skos:topConceptOf ref:LandslideRelativePosition ;
+.
+
+landsliderelativeposition:H
+    a skos:Concept ;
+    rdfs:label "HEAD"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideRelativePosition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "At, or on the the slope adjacent to, the  Head of the landslide"@en ;
+    skos:inScheme ref:LandslideRelativePosition ;
+    skos:notation "H"@en ;
+    skos:prefLabel "HEAD"@en ;
+    skos:topConceptOf ref:LandslideRelativePosition ;
+.
+
+landsliderelativeposition:ON
+    a skos:Concept ;
+    rdfs:label "ON THE LANDSLIDE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideRelativePosition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "On the displaced mass of the landslide or on the backscarp"@en ;
+    skos:inScheme ref:LandslideRelativePosition ;
+    skos:notation "ON"@en ;
+    skos:prefLabel "ON THE LANDSLIDE"@en ;
+    skos:topConceptOf ref:LandslideRelativePosition ;
+.
+
+landsliderelativeposition:S
+    a skos:Concept ;
+    rdfs:label "MAIN SCARP"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideRelativePosition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "At, or on the the slope adjacent to, the  Main scarp of the landslide"@en ;
+    skos:inScheme ref:LandslideRelativePosition ;
+    skos:notation "S"@en ;
+    skos:prefLabel "MAIN SCARP"@en ;
+    skos:topConceptOf ref:LandslideRelativePosition ;
+.
+
+landsliderelativeposition:T
+    a skos:Concept ;
+    rdfs:label "TOE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideRelativePosition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "At, or on the the slope adjacent to, the  Toe of the landslide"@en ;
+    skos:inScheme ref:LandslideRelativePosition ;
+    skos:notation "T"@en ;
+    skos:prefLabel "TOE"@en ;
+    skos:topConceptOf ref:LandslideRelativePosition ;
+.
+
+landsliderelativeposition:TO
+    a skos:Concept ;
+    rdfs:label "TOTAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideRelativePosition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Total. The entire undisturbed slope from crest to valley floor"@en ;
+    skos:inScheme ref:LandslideRelativePosition ;
+    skos:notation "TO"@en ;
+    skos:prefLabel "TOTAL"@en ;
+    skos:topConceptOf ref:LandslideRelativePosition ;
+.
+
+landsliderelativeposition:UP
+    a skos:Concept ;
+    rdfs:label "UPSLOPE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideRelativePosition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Upslope. The upper third (?) of the undisturbed slope"@en ;
+    skos:inScheme ref:LandslideRelativePosition ;
+    skos:notation "UP"@en ;
+    skos:prefLabel "UPSLOPE"@en ;
+    skos:topConceptOf ref:LandslideRelativePosition ;
+.
+
+landsliderelativeposition:WS
+    a skos:Concept ;
+    rdfs:label "WITHIN SLOPE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideRelativePosition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Within Slope. The mid third (?) of the undisturbed slope"@en ;
+    skos:inScheme ref:LandslideRelativePosition ;
+    skos:notation "WS"@en ;
+    skos:prefLabel "WITHIN SLOPE"@en ;
+    skos:topConceptOf ref:LandslideRelativePosition ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LandslideRelativePosition
+    a skos:ConceptScheme ;
+    dcterms:created "2001-08-30"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LandslideRelativePosition"^^xsd:anyURI ;
+    dcterms:modified "2002-07-04"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary table with codes denoting the position on the slope surrounding the landslide where most damage occurred e.g. at the side or at the foot of the landslide."@en ;
+    skos:hasTopConcept
+        landsliderelativeposition:AB ,
+        landsliderelativeposition:B ,
+        landsliderelativeposition:BE ,
+        landsliderelativeposition:C ,
+        landsliderelativeposition:DS ,
+        landsliderelativeposition:F ,
+        landsliderelativeposition:GD ,
+        landsliderelativeposition:H ,
+        landsliderelativeposition:ON ,
+        landsliderelativeposition:S ,
+        landsliderelativeposition:T ,
+        landsliderelativeposition:TO ,
+        landsliderelativeposition:UP ,
+        landsliderelativeposition:WS ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_LS_RELATIVE_POSITION)"@en ;
+    skos:prefLabel "Landslide Relative Position"@en ;
+.

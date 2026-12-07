@@ -1,0 +1,93 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX dolineplanshape: <http://data.bgs.ac.uk/id/DolinePlanShape/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+dolineplanshape:COMPND
+    a skos:Concept ;
+    rdfs:label "COMPOUND"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DolinePlanShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Compound"@en ;
+    skos:inScheme ref:DolinePlanShape ;
+    skos:notation "COMPND"@en ;
+    skos:prefLabel "COMPOUND"@en ;
+    skos:topConceptOf ref:DolinePlanShape ;
+.
+
+dolineplanshape:IRREG
+    a skos:Concept ;
+    rdfs:label "IRREGULAR"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DolinePlanShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Irregular"@en ;
+    skos:inScheme ref:DolinePlanShape ;
+    skos:notation "IRREG"@en ;
+    skos:prefLabel "IRREGULAR"@en ;
+    skos:topConceptOf ref:DolinePlanShape ;
+.
+
+dolineplanshape:MODIFY
+    a skos:Concept ;
+    rdfs:label "MODIFIED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DolinePlanShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Modified"@en ;
+    skos:inScheme ref:DolinePlanShape ;
+    skos:notation "MODIFY"@en ;
+    skos:prefLabel "MODIFIED"@en ;
+    skos:topConceptOf ref:DolinePlanShape ;
+.
+
+dolineplanshape:OVAL
+    a skos:Concept ;
+    rdfs:label "OVAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DolinePlanShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Oval"@en ;
+    skos:inScheme ref:DolinePlanShape ;
+    skos:notation "OVAL"@en ;
+    skos:prefLabel "OVAL"@en ;
+    skos:topConceptOf ref:DolinePlanShape ;
+.
+
+dolineplanshape:ROUND
+    a skos:Concept ;
+    rdfs:label "ROUND"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/DolinePlanShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Round"@en ;
+    skos:inScheme ref:DolinePlanShape ;
+    skos:notation "ROUND"@en ;
+    skos:prefLabel "ROUND"@en ;
+    skos:topConceptOf ref:DolinePlanShape ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:DolinePlanShape
+    a skos:ConceptScheme ;
+    dcterms:created "2004-06-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/DolinePlanShape"^^xsd:anyURI ;
+    dcterms:modified "2004-06-10"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table which defines the terms for describing the shape of dolines when viewed from above."@en ;
+    skos:hasTopConcept
+        dolineplanshape:COMPND ,
+        dolineplanshape:IRREG ,
+        dolineplanshape:MODIFY ,
+        dolineplanshape:OVAL ,
+        dolineplanshape:ROUND ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_DOLINE_PLAN_SHAPE)"@en ;
+    skos:prefLabel "Doline Plan Shape"@en ;
+.

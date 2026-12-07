@@ -1,0 +1,54 @@
+<http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> <http://purl.org/dc/terms/created> "2008-03-25"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> <http://purl.org/dc/terms/modified> "2008-07-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/COMMERCIAL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/CONFIDENTIAL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/PUBLIC> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/TRADABLE> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/COMMERCIAL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/CONFIDENTIAL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/PUBLIC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/TRADABLE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/COMMERCIAL> <http://www.w3.org/2000/01/rdf-schema#label> "COMMERCIAL"@en .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/CONFIDENTIAL> <http://www.w3.org/2000/01/rdf-schema#label> "CONFIDENTIAL"@en .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/PUBLIC> <http://www.w3.org/2000/01/rdf-schema#label> "PUBLIC"@en .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/TRADABLE> <http://www.w3.org/2000/01/rdf-schema#label> "TRADABLE"@en .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/COMMERCIAL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/CONFIDENTIAL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/PUBLIC> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/TRADABLE> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/experimental> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/COMMERCIAL> <http://www.w3.org/2004/02/skos/core#definition> "COMMERCIAL SURVEY - NOT FOR PUBLIC USE"@en .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/CONFIDENTIAL> <http://www.w3.org/2004/02/skos/core#definition> "CONFIDENTIAL - NOT FOR PUBLIC USE"@en .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/PUBLIC> <http://www.w3.org/2004/02/skos/core#definition> "SURVEY  DATA FREELY AVAILABLE (at admin cost)"@en .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/TRADABLE> <http://www.w3.org/2004/02/skos/core#definition> "SURVEY DATA FOR SALE FROM BGS"@en .
+<http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary of geophysical survey visibilities (eg commercial-in-confidence, public) used to constrain GEOP_SURVEY table."@en .
+<http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/COMMERCIAL> .
+<http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/CONFIDENTIAL> .
+<http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/PUBLIC> .
+<http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/TRADABLE> .
+<http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_GEOP_SURV_VISIBILITY)"@en .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/COMMERCIAL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/CONFIDENTIAL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/PUBLIC> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/TRADABLE> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/COMMERCIAL> <http://www.w3.org/2004/02/skos/core#notation> "COMMERCIAL"@en .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/CONFIDENTIAL> <http://www.w3.org/2004/02/skos/core#notation> "CONFIDENTIAL"@en .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/PUBLIC> <http://www.w3.org/2004/02/skos/core#notation> "PUBLIC"@en .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/TRADABLE> <http://www.w3.org/2004/02/skos/core#notation> "TRADABLE"@en .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/COMMERCIAL> <http://www.w3.org/2004/02/skos/core#prefLabel> "COMMERCIAL"@en .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/CONFIDENTIAL> <http://www.w3.org/2004/02/skos/core#prefLabel> "CONFIDENTIAL"@en .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/PUBLIC> <http://www.w3.org/2004/02/skos/core#prefLabel> "PUBLIC"@en .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/TRADABLE> <http://www.w3.org/2004/02/skos/core#prefLabel> "TRADABLE"@en .
+<http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> <http://www.w3.org/2004/02/skos/core#prefLabel> "Geophysical Survey Confidentiality"@en .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/COMMERCIAL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/CONFIDENTIAL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/PUBLIC> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> .
+<http://data.bgs.ac.uk/id/GeophysicalSurveyConfidentiality/TRADABLE> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/GeophysicalSurveyConfidentiality> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

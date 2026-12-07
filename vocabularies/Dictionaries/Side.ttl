@@ -1,0 +1,132 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX side: <http://data.bgs.ac.uk/id/Side/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+side:E
+    a skos:Concept ;
+    rdfs:label "EAST"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Side"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "EAST"@en ;
+    skos:inScheme ref:Side ;
+    skos:notation "E"@en ;
+    skos:prefLabel "EAST"@en ;
+    skos:topConceptOf ref:Side ;
+.
+
+side:N
+    a skos:Concept ;
+    rdfs:label "NORTH"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Side"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NORTH"@en ;
+    skos:inScheme ref:Side ;
+    skos:notation "N"@en ;
+    skos:prefLabel "NORTH"@en ;
+    skos:topConceptOf ref:Side ;
+.
+
+side:NE
+    a skos:Concept ;
+    rdfs:label "NORTHEAST"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Side"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NORTHEAST"@en ;
+    skos:inScheme ref:Side ;
+    skos:notation "NE"@en ;
+    skos:prefLabel "NORTHEAST"@en ;
+    skos:topConceptOf ref:Side ;
+.
+
+side:NW
+    a skos:Concept ;
+    rdfs:label "NORTHWEST"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Side"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NORTHWEST"@en ;
+    skos:inScheme ref:Side ;
+    skos:notation "NW"@en ;
+    skos:prefLabel "NORTHWEST"@en ;
+    skos:topConceptOf ref:Side ;
+.
+
+side:S
+    a skos:Concept ;
+    rdfs:label "SOUTH"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Side"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SOUTH"@en ;
+    skos:inScheme ref:Side ;
+    skos:notation "S"@en ;
+    skos:prefLabel "SOUTH"@en ;
+    skos:topConceptOf ref:Side ;
+.
+
+side:SE
+    a skos:Concept ;
+    rdfs:label "SOUTHEAST"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Side"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SOUTHEAST"@en ;
+    skos:inScheme ref:Side ;
+    skos:notation "SE"@en ;
+    skos:prefLabel "SOUTHEAST"@en ;
+    skos:topConceptOf ref:Side ;
+.
+
+side:SW
+    a skos:Concept ;
+    rdfs:label "SOUTHWEST"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Side"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SOUTHWEST"@en ;
+    skos:inScheme ref:Side ;
+    skos:notation "SW"@en ;
+    skos:prefLabel "SOUTHWEST"@en ;
+    skos:topConceptOf ref:Side ;
+.
+
+side:W
+    a skos:Concept ;
+    rdfs:label "WEST"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Side"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WEST"@en ;
+    skos:inScheme ref:Side ;
+    skos:notation "W"@en ;
+    skos:prefLabel "WEST"@en ;
+    skos:topConceptOf ref:Side ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:Side
+    a skos:ConceptScheme ;
+    dcterms:created "1992-11-26"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/Side"^^xsd:anyURI ;
+    dcterms:modified "1992-11-26"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary describing the side of a line or surface, denoted by a compass octant, eg N, SW."@en ;
+    skos:hasTopConcept
+        side:E ,
+        side:N ,
+        side:NE ,
+        side:NW ,
+        side:S ,
+        side:SE ,
+        side:SW ,
+        side:W ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SIDE)"@en ;
+    skos:prefLabel "Side"@en ;
+.

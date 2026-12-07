@@ -1,0 +1,34 @@
+<http://data.bgs.ac.uk/ref/LandslideDamageClass> <http://purl.org/dc/terms/created> "2001-08-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/LandslideDamageClass> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/LandslideDamageClass> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/LandslideDamageClass"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/LandslideDamageClass> <http://purl.org/dc/terms/modified> "2003-07-16"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/LandslideDamageClass> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/N> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideDamageClass"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/Y> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideDamageClass"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/N> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/Y> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/LandslideDamageClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/N> <http://www.w3.org/2000/01/rdf-schema#label> "NONE RECORDED"@en .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/Y> <http://www.w3.org/2000/01/rdf-schema#label> "DAMAGE RECORDED"@en .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/N> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/Y> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/LandslideDamageClass> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/experimental> .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/N> <http://www.w3.org/2004/02/skos/core#definition> "None. No significant derogation of landscape or visible signs of damage to structures or property."@en .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/Y> <http://www.w3.org/2004/02/skos/core#definition> "Damage. Significant derogatory affect on land use, visible damage to buildings and or structures."@en .
+<http://data.bgs.ac.uk/ref/LandslideDamageClass> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary table giving codes for the extent of damage caused by a landslide"@en .
+<http://data.bgs.ac.uk/ref/LandslideDamageClass> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideDamageClass/N> .
+<http://data.bgs.ac.uk/ref/LandslideDamageClass> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideDamageClass/Y> .
+<http://data.bgs.ac.uk/ref/LandslideDamageClass> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_LS_DAMAGE_CLASS)"@en .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/N> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideDamageClass> .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/Y> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideDamageClass> .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/N> <http://www.w3.org/2004/02/skos/core#notation> "N"@en .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/Y> <http://www.w3.org/2004/02/skos/core#notation> "Y"@en .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/N> <http://www.w3.org/2004/02/skos/core#prefLabel> "NONE RECORDED"@en .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/Y> <http://www.w3.org/2004/02/skos/core#prefLabel> "DAMAGE RECORDED"@en .
+<http://data.bgs.ac.uk/ref/LandslideDamageClass> <http://www.w3.org/2004/02/skos/core#prefLabel> "Landslide Damage Class"@en .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/N> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideDamageClass> .
+<http://data.bgs.ac.uk/id/LandslideDamageClass/Y> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideDamageClass> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

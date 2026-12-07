@@ -1,0 +1,34 @@
+<http://data.bgs.ac.uk/ref/NGDCAccessionProject> <http://purl.org/dc/terms/created> "2008-08-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/NGDCAccessionProject> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/NGDCAccessionProject> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/NGDCAccessionProject"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/NGDCAccessionProject> <http://purl.org/dc/terms/modified> "2008-08-05"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/NGDCAccessionProject> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/BGS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/NGDCAccessionProject"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/EXTERNAL> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/NGDCAccessionProject"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/BGS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/EXTERNAL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/NGDCAccessionProject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/BGS> <http://www.w3.org/2000/01/rdf-schema#label> "BGS project"@en .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/EXTERNAL> <http://www.w3.org/2000/01/rdf-schema#label> "External project"@en .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/BGS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/EXTERNAL> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/NGDCAccessionProject> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/BGS> <http://www.w3.org/2004/02/skos/core#definition> "BGS project"@en .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/EXTERNAL> <http://www.w3.org/2004/02/skos/core#definition> "External project"@en .
+<http://data.bgs.ac.uk/ref/NGDCAccessionProject> <http://www.w3.org/2004/02/skos/core#definition> "A dictionary of projects associated with accessions.They may be internal or external and may not be assignable to a BGS project code.It could be the BGS project or a generic project (e.g. for \"Vale of York project\") where the project encompasses several BGS projects.  It may also be an external project.Friendly Name: Accession Project Dictionary"@en .
+<http://data.bgs.ac.uk/ref/NGDCAccessionProject> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/NGDCAccessionProject/BGS> .
+<http://data.bgs.ac.uk/ref/NGDCAccessionProject> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/NGDCAccessionProject/EXTERNAL> .
+<http://data.bgs.ac.uk/ref/NGDCAccessionProject> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_ACS_PROJECT)"@en .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/BGS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/NGDCAccessionProject> .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/EXTERNAL> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/NGDCAccessionProject> .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/BGS> <http://www.w3.org/2004/02/skos/core#notation> "BGS"@en .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/EXTERNAL> <http://www.w3.org/2004/02/skos/core#notation> "EXTERNAL"@en .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/BGS> <http://www.w3.org/2004/02/skos/core#prefLabel> "BGS project"@en .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/EXTERNAL> <http://www.w3.org/2004/02/skos/core#prefLabel> "External project"@en .
+<http://data.bgs.ac.uk/ref/NGDCAccessionProject> <http://www.w3.org/2004/02/skos/core#prefLabel> "NGDC Accession Project"@en .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/BGS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/NGDCAccessionProject> .
+<http://data.bgs.ac.uk/id/NGDCAccessionProject/EXTERNAL> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/NGDCAccessionProject> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

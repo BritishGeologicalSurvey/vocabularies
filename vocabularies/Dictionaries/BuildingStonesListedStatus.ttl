@@ -1,0 +1,171 @@
+PREFIX buildingstoneslistedstatus: <http://data.bgs.ac.uk/id/BuildingStonesListedStatus/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+buildingstoneslistedstatus:A
+    a skos:Concept ;
+    rdfs:label "LISTED_STATUS Scotland- A listed Construction"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesListedStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LISTED_STATUS Scotland- A listed Construction"@en ;
+    skos:inScheme ref:BuildingStonesListedStatus ;
+    skos:notation "A"@en ;
+    skos:prefLabel "LISTED_STATUS Scotland- A listed Construction"@en ;
+    skos:topConceptOf ref:BuildingStonesListedStatus ;
+.
+
+buildingstoneslistedstatus:B
+    a skos:Concept ;
+    rdfs:label "LISTED_STATUS Scotland- B Listed Construction"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesListedStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LISTED_STATUS Scotland- B Listed Construction"@en ;
+    skos:inScheme ref:BuildingStonesListedStatus ;
+    skos:notation "B"@en ;
+    skos:prefLabel "LISTED_STATUS Scotland- B Listed Construction"@en ;
+    skos:topConceptOf ref:BuildingStonesListedStatus ;
+.
+
+buildingstoneslistedstatus:C
+    a skos:Concept ;
+    rdfs:label "LISTED_STATUS Scotland- C(s) Listed Construction"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesListedStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LISTED_STATUS Scotland- C(s) Listed Construction"@en ;
+    skos:inScheme ref:BuildingStonesListedStatus ;
+    skos:notation "C"@en ;
+    skos:prefLabel "LISTED_STATUS Scotland- C(s) Listed Construction"@en ;
+    skos:topConceptOf ref:BuildingStonesListedStatus ;
+.
+
+buildingstoneslistedstatus:D
+    a skos:Concept ;
+    rdfs:label "LISTED_STATUS Scotland- Delisted Construction"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesListedStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LISTED_STATUS Scotland- Delisted Construction"@en ;
+    skos:inScheme ref:BuildingStonesListedStatus ;
+    skos:notation "D"@en ;
+    skos:prefLabel "LISTED_STATUS Scotland- Delisted Construction"@en ;
+    skos:topConceptOf ref:BuildingStonesListedStatus ;
+.
+
+buildingstoneslistedstatus:LBA
+    a skos:Concept ;
+    rdfs:label "LISTED_STATUS Former grade A pending relisting"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesListedStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LISTED_STATUS Former grade A pending relisting"@en ;
+    skos:inScheme ref:BuildingStonesListedStatus ;
+    skos:notation "LBA"@en ;
+    skos:prefLabel "LISTED_STATUS Former grade A pending relisting"@en ;
+    skos:topConceptOf ref:BuildingStonesListedStatus ;
+.
+
+buildingstoneslistedstatus:LBB
+    a skos:Concept ;
+    rdfs:label "LISTED_STATUS Former grade B  pending relisting"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesListedStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LISTED_STATUS Former grade B  pending relisting"@en ;
+    skos:inScheme ref:BuildingStonesListedStatus ;
+    skos:notation "LBB"@en ;
+    skos:prefLabel "LISTED_STATUS Former grade B  pending relisting"@en ;
+    skos:topConceptOf ref:BuildingStonesListedStatus ;
+.
+
+buildingstoneslistedstatus:LBC
+    a skos:Concept ;
+    rdfs:label "LISTED_STATUS Former grade C pending relisting"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesListedStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LISTED_STATUS Former grade C pending relisting"@en ;
+    skos:inScheme ref:BuildingStonesListedStatus ;
+    skos:notation "LBC"@en ;
+    skos:prefLabel "LISTED_STATUS Former grade C pending relisting"@en ;
+    skos:topConceptOf ref:BuildingStonesListedStatus ;
+.
+
+buildingstoneslistedstatus:LBDL
+    a skos:Concept ;
+    rdfs:label "LISTED_STATUS Delisted"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesListedStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LISTED_STATUS Delisted"@en ;
+    skos:inScheme ref:BuildingStonesListedStatus ;
+    skos:notation "LBDL"@en ;
+    skos:prefLabel "LISTED_STATUS Delisted"@en ;
+    skos:topConceptOf ref:BuildingStonesListedStatus ;
+.
+
+buildingstoneslistedstatus:LBI
+    a skos:Concept ;
+    rdfs:label "LISTED_STATUS Listed Grade I"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesListedStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LISTED_STATUS Listed Grade I"@en ;
+    skos:inScheme ref:BuildingStonesListedStatus ;
+    skos:notation "LBI"@en ;
+    skos:prefLabel "LISTED_STATUS Listed Grade I"@en ;
+    skos:topConceptOf ref:BuildingStonesListedStatus ;
+.
+
+buildingstoneslistedstatus:LBII
+    a skos:Concept ;
+    rdfs:label "LISTED_STATUS Listed Grade II"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesListedStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LISTED_STATUS Listed Grade II"@en ;
+    skos:inScheme ref:BuildingStonesListedStatus ;
+    skos:notation "LBII"@en ;
+    skos:prefLabel "LISTED_STATUS Listed Grade II"@en ;
+    skos:topConceptOf ref:BuildingStonesListedStatus ;
+.
+
+buildingstoneslistedstatus:LBIIS
+    a skos:Concept ;
+    rdfs:label "LISTED_STATUS Listed Grade II*"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesListedStatus"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LISTED_STATUS Listed Grade II*"@en ;
+    skos:inScheme ref:BuildingStonesListedStatus ;
+    skos:notation "LBII*"@en ;
+    skos:prefLabel "LISTED_STATUS Listed Grade II*"@en ;
+    skos:topConceptOf ref:BuildingStonesListedStatus ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:BuildingStonesListedStatus
+    a skos:ConceptScheme ;
+    dcterms:created "2012-06-06"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/BuildingStonesListedStatus"^^xsd:anyURI ;
+    dcterms:modified "2012-06-06"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of listed building designation codes. Used by the Building stones database."@en ;
+    skos:hasTopConcept
+        buildingstoneslistedstatus:A ,
+        buildingstoneslistedstatus:B ,
+        buildingstoneslistedstatus:C ,
+        buildingstoneslistedstatus:D ,
+        buildingstoneslistedstatus:LBA ,
+        buildingstoneslistedstatus:LBB ,
+        buildingstoneslistedstatus:LBC ,
+        buildingstoneslistedstatus:LBDL ,
+        buildingstoneslistedstatus:LBI ,
+        buildingstoneslistedstatus:LBII ,
+        buildingstoneslistedstatus:LBIIS ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_NSD_BUILDING_STATUS)"@en ;
+    skos:prefLabel "Building Stones Listed Status"@en ;
+.

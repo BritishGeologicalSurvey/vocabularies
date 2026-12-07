@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX ngdcaccessiontype: <http://data.bgs.ac.uk/id/NGDCAccessionType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+ngdcaccessiontype:DEPT
+    a skos:Concept ;
+    rdfs:label "Deposit"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Transfer of the physical custody as well as legal ownership of the information"@en ;
+    skos:inScheme ref:NGDCAccessionType ;
+    skos:notation "DEPT"@en ;
+    skos:prefLabel "Deposit"@en ;
+    skos:topConceptOf ref:NGDCAccessionType ;
+.
+
+ngdcaccessiontype:LOAN
+    a skos:Concept ;
+    rdfs:label "Loan"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Temporary transfer of physical custody"@en ;
+    skos:inScheme ref:NGDCAccessionType ;
+    skos:notation "LOAN"@en ;
+    skos:prefLabel "Loan"@en ;
+    skos:topConceptOf ref:NGDCAccessionType ;
+.
+
+ngdcaccessiontype:PEND
+    a skos:Concept ;
+    rdfs:label "Pending"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Records have been received but are awaiting confirmation as to the conditions"@en ;
+    skos:inScheme ref:NGDCAccessionType ;
+    skos:notation "PEND"@en ;
+    skos:prefLabel "Pending"@en ;
+    skos:topConceptOf ref:NGDCAccessionType ;
+.
+
+ngdcaccessiontype:TRNOWN
+    a skos:Concept ;
+    rdfs:label "Transfer"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/NGDCAccessionType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Changing the physical custody without changing the legal title of the information"@en ;
+    skos:inScheme ref:NGDCAccessionType ;
+    skos:notation "TRNOWN"@en ;
+    skos:prefLabel "Transfer"@en ;
+    skos:topConceptOf ref:NGDCAccessionType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:NGDCAccessionType
+    a skos:ConceptScheme ;
+    dcterms:created "2008-08-05"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/NGDCAccessionType"^^xsd:anyURI ;
+    dcterms:modified "2008-08-05"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of Types of Accession. E.g. \"Loan\", \"Transfer of Ownership\". Friendly Name: Accession Type Dictionary"@en ;
+    skos:hasTopConcept
+        ngdcaccessiontype:DEPT ,
+        ngdcaccessiontype:LOAN ,
+        ngdcaccessiontype:PEND ,
+        ngdcaccessiontype:TRNOWN ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_ACS_TYPE)"@en ;
+    skos:prefLabel "NGDC Accession Type"@en ;
+.

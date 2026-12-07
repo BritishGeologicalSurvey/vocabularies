@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX mineralsclassificationscheme: <http://data.bgs.ac.uk/id/MineralsClassificationScheme/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+mineralsclassificationscheme:COUNTRY
+    a skos:Concept ;
+    rdfs:label "Country name order"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsClassificationScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Country name order"@en ;
+    skos:inScheme ref:MineralsClassificationScheme ;
+    skos:notation "COUNTRY"@en ;
+    skos:prefLabel "Country name order"@en ;
+    skos:topConceptOf ref:MineralsClassificationScheme ;
+.
+
+mineralsclassificationscheme:HS
+    a skos:Concept ;
+    rdfs:label "HS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsClassificationScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HS"@en ;
+    skos:inScheme ref:MineralsClassificationScheme ;
+    skos:notation "HS"@en ;
+    skos:prefLabel "HS"@en ;
+    skos:topConceptOf ref:MineralsClassificationScheme ;
+.
+
+mineralsclassificationscheme:SI
+    a skos:Concept ;
+    rdfs:label "SI"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsClassificationScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SI"@en ;
+    skos:inScheme ref:MineralsClassificationScheme ;
+    skos:notation "SI"@en ;
+    skos:prefLabel "SI"@en ;
+    skos:topConceptOf ref:MineralsClassificationScheme ;
+.
+
+mineralsclassificationscheme:WM
+    a skos:Concept ;
+    rdfs:label "World Mineral Statistic table order (show HS code)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MineralsClassificationScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "World Mineral Statistic table order (show HS code)"@en ;
+    skos:inScheme ref:MineralsClassificationScheme ;
+    skos:notation "WM"@en ;
+    skos:prefLabel "World Mineral Statistic table order (show HS code)"@en ;
+    skos:topConceptOf ref:MineralsClassificationScheme ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MineralsClassificationScheme
+    a skos:ConceptScheme ;
+    dcterms:created "2008-07-08"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MineralsClassificationScheme"^^xsd:anyURI ;
+    dcterms:modified "2017-06-19"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of International commodity classification scheme."@en ;
+    skos:hasTopConcept
+        mineralsclassificationscheme:COUNTRY ,
+        mineralsclassificationscheme:HS ,
+        mineralsclassificationscheme:SI ,
+        mineralsclassificationscheme:WM ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_UKWM_CLASS_SCHEME)"@en ;
+    skos:prefLabel "Minerals Classification Scheme"@en ;
+.

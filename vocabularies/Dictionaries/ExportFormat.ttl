@@ -1,0 +1,171 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX exportformat: <http://data.bgs.ac.uk/id/ExportFormat/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+exportformat:AD-DP
+    a skos:Concept ;
+    rdfs:label "DXF Point Data"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ExportFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DXF Point Data"@en ;
+    skos:inScheme ref:ExportFormat ;
+    skos:notation "AD-DP"@en ;
+    skos:prefLabel "DXF Point Data"@en ;
+    skos:topConceptOf ref:ExportFormat ;
+.
+
+exportformat:DI-AV
+    a skos:Concept ;
+    rdfs:label "Video Animation AVI format"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ExportFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Video Animation AVI format"@en ;
+    skos:inScheme ref:ExportFormat ;
+    skos:notation "DI-AV"@en ;
+    skos:prefLabel "Video Animation AVI format"@en ;
+    skos:topConceptOf ref:ExportFormat ;
+.
+
+exportformat:DI-CO
+    a skos:Concept ;
+    rdfs:label "Colour settings"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ExportFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Colour settings"@en ;
+    skos:inScheme ref:ExportFormat ;
+    skos:notation "DI-CO"@en ;
+    skos:prefLabel "Colour settings"@en ;
+    skos:topConceptOf ref:ExportFormat ;
+.
+
+exportformat:DI-GF
+    a skos:Concept ;
+    rdfs:label "GIF"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ExportFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "GIF"@en ;
+    skos:inScheme ref:ExportFormat ;
+    skos:notation "DI-GF"@en ;
+    skos:prefLabel "GIF"@en ;
+    skos:topConceptOf ref:ExportFormat ;
+.
+
+exportformat:DI-JP
+    a skos:Concept ;
+    rdfs:label "JPEG"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ExportFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "JPEG"@en ;
+    skos:inScheme ref:ExportFormat ;
+    skos:notation "DI-JP"@en ;
+    skos:prefLabel "JPEG"@en ;
+    skos:topConceptOf ref:ExportFormat ;
+.
+
+exportformat:DI-MP
+    a skos:Concept ;
+    rdfs:label "Video Animation MPEG format"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ExportFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Video Animation MPEG format"@en ;
+    skos:inScheme ref:ExportFormat ;
+    skos:notation "DI-MP"@en ;
+    skos:prefLabel "Video Animation MPEG format"@en ;
+    skos:topConceptOf ref:ExportFormat ;
+.
+
+exportformat:DI-TF
+    a skos:Concept ;
+    rdfs:label "TIFF"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ExportFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "TIFF"@en ;
+    skos:inScheme ref:ExportFormat ;
+    skos:notation "DI-TF"@en ;
+    skos:prefLabel "TIFF"@en ;
+    skos:topConceptOf ref:ExportFormat ;
+.
+
+exportformat:DI-VU
+    a skos:Concept ;
+    rdfs:label "ASCII script specifying viewing positions"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ExportFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ASCII script specifying viewing positions"@en ;
+    skos:inScheme ref:ExportFormat ;
+    skos:notation "DI-VU"@en ;
+    skos:prefLabel "ASCII script specifying viewing positions"@en ;
+    skos:topConceptOf ref:ExportFormat ;
+.
+
+exportformat:IM-BW
+    a skos:Concept ;
+    rdfs:label "B & W"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ExportFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "B & W"@en ;
+    skos:inScheme ref:ExportFormat ;
+    skos:notation "IM-BW"@en ;
+    skos:prefLabel "B & W"@en ;
+    skos:topConceptOf ref:ExportFormat ;
+.
+
+exportformat:IM-CO
+    a skos:Concept ;
+    rdfs:label "Colour"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ExportFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Colour"@en ;
+    skos:inScheme ref:ExportFormat ;
+    skos:notation "IM-CO"@en ;
+    skos:prefLabel "Colour"@en ;
+    skos:topConceptOf ref:ExportFormat ;
+.
+
+exportformat:VR-VL
+    a skos:Concept ;
+    rdfs:label "VRML"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/ExportFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VRML"@en ;
+    skos:inScheme ref:ExportFormat ;
+    skos:notation "VR-VL"@en ;
+    skos:prefLabel "VRML"@en ;
+    skos:topConceptOf ref:ExportFormat ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:ExportFormat
+    a skos:ConceptScheme ;
+    dcterms:created "2001-08-01"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/ExportFormat"^^xsd:anyURI ;
+    dcterms:modified "2003-08-21"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A Dictionary of Formats for exported data. Egs: GIF, JPEG, VRML etc. Note Formats are categorised into `types`. (see DIC_EXPORT_TYPE)."@en ;
+    skos:hasTopConcept
+        exportformat:AD-DP ,
+        exportformat:DI-AV ,
+        exportformat:DI-CO ,
+        exportformat:DI-GF ,
+        exportformat:DI-JP ,
+        exportformat:DI-MP ,
+        exportformat:DI-TF ,
+        exportformat:DI-VU ,
+        exportformat:IM-BW ,
+        exportformat:IM-CO ,
+        exportformat:VR-VL ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_EXPORT_FORMAT)"@en ;
+    skos:prefLabel "Export Format"@en ;
+.

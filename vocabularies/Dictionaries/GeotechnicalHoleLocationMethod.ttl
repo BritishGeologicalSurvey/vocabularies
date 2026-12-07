@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geotechnicalholelocationmethod: <http://data.bgs.ac.uk/id/GeotechnicalHoleLocationMethod/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geotechnicalholelocationmethod:CONT
+    a skos:Concept ;
+    rdfs:label "Coordinates obtained from contractors report"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalHoleLocationMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coordinates obtained from contractors report"@en ;
+    skos:inScheme ref:GeotechnicalHoleLocationMethod ;
+    skos:notation "CONT"@en ;
+    skos:prefLabel "Coordinates obtained from contractors report"@en ;
+    skos:topConceptOf ref:GeotechnicalHoleLocationMethod ;
+.
+
+geotechnicalholelocationmethod:DCE
+    a skos:Concept ;
+    rdfs:label "David Entwisle"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalHoleLocationMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "David Entwisle"@en ;
+    skos:inScheme ref:GeotechnicalHoleLocationMethod ;
+    skos:notation "DCE"@en ;
+    skos:prefLabel "David Entwisle"@en ;
+    skos:topConceptOf ref:GeotechnicalHoleLocationMethod ;
+.
+
+geotechnicalholelocationmethod:HA
+    a skos:Concept ;
+    rdfs:label "Highways Agency"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalHoleLocationMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Highways Agency"@en ;
+    skos:inScheme ref:GeotechnicalHoleLocationMethod ;
+    skos:notation "HA"@en ;
+    skos:prefLabel "Highways Agency"@en ;
+    skos:topConceptOf ref:GeotechnicalHoleLocationMethod ;
+.
+
+geotechnicalholelocationmethod:NGRC
+    a skos:Concept ;
+    rdfs:label "Coordinates obtained from NGRC"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalHoleLocationMethod"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coordinates obtained from NGRC"@en ;
+    skos:inScheme ref:GeotechnicalHoleLocationMethod ;
+    skos:notation "NGRC"@en ;
+    skos:prefLabel "Coordinates obtained from NGRC"@en ;
+    skos:topConceptOf ref:GeotechnicalHoleLocationMethod ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeotechnicalHoleLocationMethod
+    a skos:ConceptScheme ;
+    dcterms:created "2008-09-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeotechnicalHoleLocationMethod"^^xsd:anyURI ;
+    dcterms:modified "2012-10-29"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Geotechnical Database Dictionary Table - Hole location method"@en ;
+    skos:hasTopConcept
+        geotechnicalholelocationmethod:CONT ,
+        geotechnicalholelocationmethod:DCE ,
+        geotechnicalholelocationmethod:HA ,
+        geotechnicalholelocationmethod:NGRC ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GTCH_HOLE_LOCM)"@en ;
+    skos:prefLabel "Geotechnical Hole Location Method"@en ;
+.

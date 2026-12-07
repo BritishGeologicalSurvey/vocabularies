@@ -1,0 +1,54 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX landslidedamageclass: <http://data.bgs.ac.uk/id/LandslideDamageClass/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+landslidedamageclass:N
+    a skos:Concept ;
+    rdfs:label "NONE RECORDED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideDamageClass"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "None. No significant derogation of landscape or visible signs of damage to structures or property."@en ;
+    skos:inScheme ref:LandslideDamageClass ;
+    skos:notation "N"@en ;
+    skos:prefLabel "NONE RECORDED"@en ;
+    skos:topConceptOf ref:LandslideDamageClass ;
+.
+
+landslidedamageclass:Y
+    a skos:Concept ;
+    rdfs:label "DAMAGE RECORDED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideDamageClass"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Damage. Significant derogatory affect on land use, visible damage to buildings and or structures."@en ;
+    skos:inScheme ref:LandslideDamageClass ;
+    skos:notation "Y"@en ;
+    skos:prefLabel "DAMAGE RECORDED"@en ;
+    skos:topConceptOf ref:LandslideDamageClass ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LandslideDamageClass
+    a skos:ConceptScheme ;
+    dcterms:created "2001-08-30"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LandslideDamageClass"^^xsd:anyURI ;
+    dcterms:modified "2003-07-16"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary table giving codes for the extent of damage caused by a landslide"@en ;
+    skos:hasTopConcept
+        landslidedamageclass:N ,
+        landslidedamageclass:Y ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_LS_DAMAGE_CLASS)"@en ;
+    skos:prefLabel "Landslide Damage Class"@en ;
+.

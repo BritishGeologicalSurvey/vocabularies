@@ -1,0 +1,158 @@
+PREFIX buildingstoneseventtype: <http://data.bgs.ac.uk/id/BuildingStonesEventType/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+buildingstoneseventtype:ADDITION
+    a skos:Concept ;
+    rdfs:label "Addition"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesEventType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Addition to main Building Event"@en ;
+    skos:inScheme ref:BuildingStonesEventType ;
+    skos:notation "ADDITION"@en ;
+    skos:prefLabel "Addition"@en ;
+    skos:topConceptOf ref:BuildingStonesEventType ;
+.
+
+buildingstoneseventtype:ALTCONV
+    a skos:Concept ;
+    rdfs:label "alteration/conversion"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesEventType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Alteration or Conversion to/of Building"@en ;
+    skos:inScheme ref:BuildingStonesEventType ;
+    skos:notation "ALTCONV"@en ;
+    skos:prefLabel "alteration/conversion"@en ;
+    skos:topConceptOf ref:BuildingStonesEventType ;
+.
+
+buildingstoneseventtype:BUILD
+    a skos:Concept ;
+    rdfs:label "build/construction"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesEventType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "In the process of Building or Construction"@en ;
+    skos:inScheme ref:BuildingStonesEventType ;
+    skos:notation "BUILD"@en ;
+    skos:prefLabel "build/construction"@en ;
+    skos:topConceptOf ref:BuildingStonesEventType ;
+.
+
+buildingstoneseventtype:COMPLETE
+    a skos:Concept ;
+    rdfs:label "completion"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesEventType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Completed Building or Initial Construction"@en ;
+    skos:inScheme ref:BuildingStonesEventType ;
+    skos:notation "COMPLETE"@en ;
+    skos:prefLabel "completion"@en ;
+    skos:topConceptOf ref:BuildingStonesEventType ;
+.
+
+buildingstoneseventtype:DAMAGE
+    a skos:Concept ;
+    rdfs:label "damage"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesEventType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Damage to a Building"@en ;
+    skos:inScheme ref:BuildingStonesEventType ;
+    skos:notation "DAMAGE"@en ;
+    skos:prefLabel "damage"@en ;
+    skos:topConceptOf ref:BuildingStonesEventType ;
+.
+
+buildingstoneseventtype:DESTRUCT
+    a skos:Concept ;
+    rdfs:label "destruction/demolition"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesEventType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Destruction or Demolition"@en ;
+    skos:inScheme ref:BuildingStonesEventType ;
+    skos:notation "DESTRUCT"@en ;
+    skos:prefLabel "destruction/demolition"@en ;
+    skos:topConceptOf ref:BuildingStonesEventType ;
+.
+
+buildingstoneseventtype:OPEN
+    a skos:Concept ;
+    rdfs:label "open/consecration"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesEventType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Open or Consecration"@en ;
+    skos:inScheme ref:BuildingStonesEventType ;
+    skos:notation "OPEN"@en ;
+    skos:prefLabel "open/consecration"@en ;
+    skos:topConceptOf ref:BuildingStonesEventType ;
+.
+
+buildingstoneseventtype:RECON
+    a skos:Concept ;
+    rdfs:label "reconstruction"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesEventType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Reconstruction"@en ;
+    skos:inScheme ref:BuildingStonesEventType ;
+    skos:notation "RECON"@en ;
+    skos:prefLabel "reconstruction"@en ;
+    skos:topConceptOf ref:BuildingStonesEventType ;
+.
+
+buildingstoneseventtype:REPAIR
+    a skos:Concept ;
+    rdfs:label "repair"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesEventType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Repair to a building"@en ;
+    skos:inScheme ref:BuildingStonesEventType ;
+    skos:notation "REPAIR"@en ;
+    skos:prefLabel "repair"@en ;
+    skos:topConceptOf ref:BuildingStonesEventType ;
+.
+
+buildingstoneseventtype:RESTORE
+    a skos:Concept ;
+    rdfs:label "restoration"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesEventType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Restoration of a Building"@en ;
+    skos:inScheme ref:BuildingStonesEventType ;
+    skos:notation "RESTORE"@en ;
+    skos:prefLabel "restoration"@en ;
+    skos:topConceptOf ref:BuildingStonesEventType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:BuildingStonesEventType
+    a skos:ConceptScheme ;
+    dcterms:created "2010-05-25"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/BuildingStonesEventType"^^xsd:anyURI ;
+    dcterms:modified "2010-05-25"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of the types of building work undertaken on a built site within a given range of dates of the related building event. Used by the Building stones database."@en ;
+    skos:hasTopConcept
+        buildingstoneseventtype:ADDITION ,
+        buildingstoneseventtype:ALTCONV ,
+        buildingstoneseventtype:BUILD ,
+        buildingstoneseventtype:COMPLETE ,
+        buildingstoneseventtype:DAMAGE ,
+        buildingstoneseventtype:DESTRUCT ,
+        buildingstoneseventtype:OPEN ,
+        buildingstoneseventtype:RECON ,
+        buildingstoneseventtype:REPAIR ,
+        buildingstoneseventtype:RESTORE ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_NSD_EVENT_TYPE)"@en ;
+    skos:prefLabel "Building Stones Event Type"@en ;
+.

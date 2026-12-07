@@ -1,0 +1,132 @@
+PREFIX bs5930grainshape: <http://data.bgs.ac.uk/id/BS5930GrainShape/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+bs5930grainshape:AN
+    a skos:Concept ;
+    rdfs:label "BS5930 Angular"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS5930GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ANGULAR"@en ;
+    skos:inScheme ref:BS5930GrainShape ;
+    skos:notation "AN"@en ;
+    skos:prefLabel "BS5930 Angular"@en ;
+    skos:topConceptOf ref:BS5930GrainShape ;
+.
+
+bs5930grainshape:ANS
+    a skos:Concept ;
+    rdfs:label "BS5930 Subangular"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS5930GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUBANGULAR"@en ;
+    skos:inScheme ref:BS5930GrainShape ;
+    skos:notation "ANS"@en ;
+    skos:prefLabel "BS5930 Subangular"@en ;
+    skos:topConceptOf ref:BS5930GrainShape ;
+.
+
+bs5930grainshape:EL
+    a skos:Concept ;
+    rdfs:label "BS5930 Elongate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS5930GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ELONGATE"@en ;
+    skos:inScheme ref:BS5930GrainShape ;
+    skos:notation "EL"@en ;
+    skos:prefLabel "BS5930 Elongate"@en ;
+    skos:topConceptOf ref:BS5930GrainShape ;
+.
+
+bs5930grainshape:FL
+    a skos:Concept ;
+    rdfs:label "BS5930 Flat or Tabulate"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS5930GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "FLAT OR TABULATE"@en ;
+    skos:inScheme ref:BS5930GrainShape ;
+    skos:notation "FL"@en ;
+    skos:prefLabel "BS5930 Flat or Tabulate"@en ;
+    skos:topConceptOf ref:BS5930GrainShape ;
+.
+
+bs5930grainshape:RN
+    a skos:Concept ;
+    rdfs:label "BS5930 Rounded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS5930GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ROUNDED"@en ;
+    skos:inScheme ref:BS5930GrainShape ;
+    skos:notation "RN"@en ;
+    skos:prefLabel "BS5930 Rounded"@en ;
+    skos:topConceptOf ref:BS5930GrainShape ;
+.
+
+bs5930grainshape:RNS
+    a skos:Concept ;
+    rdfs:label "BS5930 Subrounded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS5930GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SUBROUNDED"@en ;
+    skos:inScheme ref:BS5930GrainShape ;
+    skos:notation "RNS"@en ;
+    skos:prefLabel "BS5930 Subrounded"@en ;
+    skos:topConceptOf ref:BS5930GrainShape ;
+.
+
+bs5930grainshape:RT
+    a skos:Concept ;
+    rdfs:label "BS5930 Rough Surface Texture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS5930GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ROUGH SURFACE TEXTURE"@en ;
+    skos:inScheme ref:BS5930GrainShape ;
+    skos:notation "RT"@en ;
+    skos:prefLabel "BS5930 Rough Surface Texture"@en ;
+    skos:topConceptOf ref:BS5930GrainShape ;
+.
+
+bs5930grainshape:ST
+    a skos:Concept ;
+    rdfs:label "BS5930 Smooth Surface Texture"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BS5930GrainShape"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SMOOTH SURFACE TEXTURE"@en ;
+    skos:inScheme ref:BS5930GrainShape ;
+    skos:notation "ST"@en ;
+    skos:prefLabel "BS5930 Smooth Surface Texture"@en ;
+    skos:topConceptOf ref:BS5930GrainShape ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:BS5930GrainShape
+    a skos:ConceptScheme ;
+    dcterms:created "2003-06-04"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/BS5930GrainShape"^^xsd:anyURI ;
+    dcterms:modified "2003-06-04"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A dictionary of grain shape using the BS5930 shape scheme."@en ;
+    skos:hasTopConcept
+        bs5930grainshape:AN ,
+        bs5930grainshape:ANS ,
+        bs5930grainshape:EL ,
+        bs5930grainshape:FL ,
+        bs5930grainshape:RN ,
+        bs5930grainshape:RNS ,
+        bs5930grainshape:RT ,
+        bs5930grainshape:ST ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GRAIN_SHAPE_5930)"@en ;
+    skos:prefLabel "BS5930 Grain Shape"@en ;
+.

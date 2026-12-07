@@ -1,0 +1,132 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX springsize: <http://data.bgs.ac.uk/id/SpringSize/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+springsize:LRIV
+    a skos:Concept ;
+    rdfs:label "Large river"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringSize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Large river"@en ;
+    skos:inScheme ref:SpringSize ;
+    skos:notation "LRIV"@en ;
+    skos:prefLabel "Large river"@en ;
+    skos:topConceptOf ref:SpringSize ;
+.
+
+springsize:LSTR
+    a skos:Concept ;
+    rdfs:label "Large stream"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringSize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Large stream"@en ;
+    skos:inScheme ref:SpringSize ;
+    skos:notation "LSTR"@en ;
+    skos:prefLabel "Large stream"@en ;
+    skos:topConceptOf ref:SpringSize ;
+.
+
+springsize:MRIV
+    a skos:Concept ;
+    rdfs:label "Medium river"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringSize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Medium river"@en ;
+    skos:inScheme ref:SpringSize ;
+    skos:notation "MRIV"@en ;
+    skos:prefLabel "Medium river"@en ;
+    skos:topConceptOf ref:SpringSize ;
+.
+
+springsize:MSTR
+    a skos:Concept ;
+    rdfs:label "Medium stream"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringSize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Medium stream"@en ;
+    skos:inScheme ref:SpringSize ;
+    skos:notation "MSTR"@en ;
+    skos:prefLabel "Medium stream"@en ;
+    skos:topConceptOf ref:SpringSize ;
+.
+
+springsize:NODAT
+    a skos:Concept ;
+    rdfs:label "No data"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringSize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "No data"@en ;
+    skos:inScheme ref:SpringSize ;
+    skos:notation "NODAT"@en ;
+    skos:prefLabel "No data"@en ;
+    skos:topConceptOf ref:SpringSize ;
+.
+
+springsize:SRIV
+    a skos:Concept ;
+    rdfs:label "Small river"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringSize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Small river"@en ;
+    skos:inScheme ref:SpringSize ;
+    skos:notation "SRIV"@en ;
+    skos:prefLabel "Small river"@en ;
+    skos:topConceptOf ref:SpringSize ;
+.
+
+springsize:SSTR
+    a skos:Concept ;
+    rdfs:label "Small stream"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringSize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Small stream"@en ;
+    skos:inScheme ref:SpringSize ;
+    skos:notation "SSTR"@en ;
+    skos:prefLabel "Small stream"@en ;
+    skos:topConceptOf ref:SpringSize ;
+.
+
+springsize:TRICKL
+    a skos:Concept ;
+    rdfs:label "Trickle"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SpringSize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Trickle"@en ;
+    skos:inScheme ref:SpringSize ;
+    skos:notation "TRICKL"@en ;
+    skos:prefLabel "Trickle"@en ;
+    skos:topConceptOf ref:SpringSize ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SpringSize
+    a skos:ConceptScheme ;
+    dcterms:created "2003-12-22"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SpringSize"^^xsd:anyURI ;
+    dcterms:modified "2003-12-22"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of the source document/map/sensing types used to generate the entries in the databases GH_SPRING_VERSION2, also to be used for VERSION2 editions of BGS.SINKHOLE should it be called DIC-SPRING_SINK_SIZE"@en ;
+    skos:hasTopConcept
+        springsize:LRIV ,
+        springsize:LSTR ,
+        springsize:MRIV ,
+        springsize:MSTR ,
+        springsize:NODAT ,
+        springsize:SRIV ,
+        springsize:SSTR ,
+        springsize:TRICKL ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SPRING_SIZE)"@en ;
+    skos:prefLabel "Spring Size"@en ;
+.

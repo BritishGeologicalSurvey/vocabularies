@@ -1,0 +1,119 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX sinksize: <http://data.bgs.ac.uk/id/SinkSize/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+sinksize:LRIV
+    a skos:Concept ;
+    rdfs:label "LARGE RIVER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkSize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Large River"@en ;
+    skos:inScheme ref:SinkSize ;
+    skos:notation "LRIV"@en ;
+    skos:prefLabel "LARGE RIVER"@en ;
+    skos:topConceptOf ref:SinkSize ;
+.
+
+sinksize:LSTR
+    a skos:Concept ;
+    rdfs:label "LARGE STREAM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkSize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Large Stream"@en ;
+    skos:inScheme ref:SinkSize ;
+    skos:notation "LSTR"@en ;
+    skos:prefLabel "LARGE STREAM"@en ;
+    skos:topConceptOf ref:SinkSize ;
+.
+
+sinksize:MRIV
+    a skos:Concept ;
+    rdfs:label "MEDIUM RIVER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkSize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Medium River"@en ;
+    skos:inScheme ref:SinkSize ;
+    skos:notation "MRIV"@en ;
+    skos:prefLabel "MEDIUM RIVER"@en ;
+    skos:topConceptOf ref:SinkSize ;
+.
+
+sinksize:MSTR
+    a skos:Concept ;
+    rdfs:label "MEDIUM STREAM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkSize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Medium Stream"@en ;
+    skos:inScheme ref:SinkSize ;
+    skos:notation "MSTR"@en ;
+    skos:prefLabel "MEDIUM STREAM"@en ;
+    skos:topConceptOf ref:SinkSize ;
+.
+
+sinksize:SRIV
+    a skos:Concept ;
+    rdfs:label "SMALL RIVER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkSize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Small River"@en ;
+    skos:inScheme ref:SinkSize ;
+    skos:notation "SRIV"@en ;
+    skos:prefLabel "SMALL RIVER"@en ;
+    skos:topConceptOf ref:SinkSize ;
+.
+
+sinksize:SSTR
+    a skos:Concept ;
+    rdfs:label "SMALL STREAM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkSize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Small Stream"@en ;
+    skos:inScheme ref:SinkSize ;
+    skos:notation "SSTR"@en ;
+    skos:prefLabel "SMALL STREAM"@en ;
+    skos:topConceptOf ref:SinkSize ;
+.
+
+sinksize:TRICKL
+    a skos:Concept ;
+    rdfs:label "TRICKLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SinkSize"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Trickle"@en ;
+    skos:inScheme ref:SinkSize ;
+    skos:notation "TRICKL"@en ;
+    skos:prefLabel "TRICKLE"@en ;
+    skos:topConceptOf ref:SinkSize ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SinkSize
+    a skos:ConceptScheme ;
+    dcterms:created "2004-06-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SinkSize"^^xsd:anyURI ;
+    dcterms:modified "2004-06-10"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary with codes for the size of a sink, ranging from 'trickle' to 'large river'."@en ;
+    skos:hasTopConcept
+        sinksize:LRIV ,
+        sinksize:LSTR ,
+        sinksize:MRIV ,
+        sinksize:MSTR ,
+        sinksize:SRIV ,
+        sinksize:SSTR ,
+        sinksize:TRICKL ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SINK_SIZE)"@en ;
+    skos:prefLabel "Sink Size"@en ;
+.

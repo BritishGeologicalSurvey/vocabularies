@@ -1,0 +1,197 @@
+PREFIX buildingstonesreferencescheme: <http://data.bgs.ac.uk/id/BuildingStonesReferenceScheme/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+buildingstonesreferencescheme:AONB
+    a skos:Concept ;
+    rdfs:label "Area of Outstanding Natural Beauty"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesReferenceScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Area of Outstanding Natural Beauty"@en ;
+    skos:inScheme ref:BuildingStonesReferenceScheme ;
+    skos:notation "AONB"@en ;
+    skos:prefLabel "Area of Outstanding Natural Beauty"@en ;
+    skos:topConceptOf ref:BuildingStonesReferenceScheme ;
+.
+
+buildingstonesreferencescheme:CA
+    a skos:Concept ;
+    rdfs:label "Conservation Area"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesReferenceScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Conservation Area"@en ;
+    skos:inScheme ref:BuildingStonesReferenceScheme ;
+    skos:notation "CA"@en ;
+    skos:prefLabel "Conservation Area"@en ;
+    skos:topConceptOf ref:BuildingStonesReferenceScheme ;
+.
+
+buildingstonesreferencescheme:CALB
+    a skos:Concept ;
+    rdfs:label "Conservation area with listed buildings"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesReferenceScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Conservation area with listed buildings"@en ;
+    skos:inScheme ref:BuildingStonesReferenceScheme ;
+    skos:notation "CALB"@en ;
+    skos:prefLabel "Conservation area with listed buildings"@en ;
+    skos:topConceptOf ref:BuildingStonesReferenceScheme ;
+.
+
+buildingstonesreferencescheme:HB
+    a skos:Concept ;
+    rdfs:label "Historic Building Listed Number (HS)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesReferenceScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Historic Building Listed Number (HS)"@en ;
+    skos:inScheme ref:BuildingStonesReferenceScheme ;
+    skos:notation "HB"@en ;
+    skos:prefLabel "Historic Building Listed Number (HS)"@en ;
+    skos:topConceptOf ref:BuildingStonesReferenceScheme ;
+.
+
+buildingstonesreferencescheme:HPG
+    a skos:Concept ;
+    rdfs:label "Historic Park and Garden"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesReferenceScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Historic Park and Garden"@en ;
+    skos:inScheme ref:BuildingStonesReferenceScheme ;
+    skos:notation "HPG"@en ;
+    skos:prefLabel "Historic Park and Garden"@en ;
+    skos:topConceptOf ref:BuildingStonesReferenceScheme ;
+.
+
+buildingstonesreferencescheme:HSDS
+    a skos:Concept ;
+    rdfs:label "A Historic Scotland searchable database of Listed Buildings, Scheduled Monuments, Gardens and Battlefields."@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesReferenceScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A Historic Scotland searchable database of Listed Buildings, Scheduled Monuments, Gardens and Battlefields."@en ;
+    skos:inScheme ref:BuildingStonesReferenceScheme ;
+    skos:notation "HSDS"@en ;
+    skos:prefLabel "A Historic Scotland searchable database of Listed Buildings, Scheduled Monuments, Gardens and Battlefields."@en ;
+    skos:topConceptOf ref:BuildingStonesReferenceScheme ;
+.
+
+buildingstonesreferencescheme:IOE
+    a skos:Concept ;
+    rdfs:label "Images of England website"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesReferenceScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Images of England website"@en ;
+    skos:inScheme ref:BuildingStonesReferenceScheme ;
+    skos:notation "IOE"@en ;
+    skos:prefLabel "Images of England website"@en ;
+    skos:topConceptOf ref:BuildingStonesReferenceScheme ;
+.
+
+buildingstonesreferencescheme:LB
+    a skos:Concept ;
+    rdfs:label "LISTED_STATUS Listed building(s) - general"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesReferenceScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LISTED_STATUS Listed building(s) - general"@en ;
+    skos:inScheme ref:BuildingStonesReferenceScheme ;
+    skos:notation "LB"@en ;
+    skos:prefLabel "LISTED_STATUS Listed building(s) - general"@en ;
+    skos:topConceptOf ref:BuildingStonesReferenceScheme ;
+.
+
+buildingstonesreferencescheme:NLP
+    a skos:Concept ;
+    rdfs:label "NO legal protection"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesReferenceScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NO legal protection"@en ;
+    skos:inScheme ref:BuildingStonesReferenceScheme ;
+    skos:notation "NLP"@en ;
+    skos:prefLabel "NO legal protection"@en ;
+    skos:topConceptOf ref:BuildingStonesReferenceScheme ;
+.
+
+buildingstonesreferencescheme:NMRS
+    a skos:Concept ;
+    rdfs:label "The Royal Commission on the Ancient and Historical Monuments of Scotland. CANMORE is the NMRW online database."@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesReferenceScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "The Royal Commission on the Ancient and Historical Monuments of Scotland"@en ;
+    skos:inScheme ref:BuildingStonesReferenceScheme ;
+    skos:notation "NMRS"@en ;
+    skos:prefLabel "The Royal Commission on the Ancient and Historical Monuments of Scotland. CANMORE is the NMRW online database."@en ;
+    skos:topConceptOf ref:BuildingStonesReferenceScheme ;
+.
+
+buildingstonesreferencescheme:SAM
+    a skos:Concept ;
+    rdfs:label "Scheduled Ancient Monument"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesReferenceScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Scheduled Ancient Monument"@en ;
+    skos:inScheme ref:BuildingStonesReferenceScheme ;
+    skos:notation "SAM"@en ;
+    skos:prefLabel "Scheduled Ancient Monument"@en ;
+    skos:topConceptOf ref:BuildingStonesReferenceScheme ;
+.
+
+buildingstonesreferencescheme:UPRN
+    a skos:Concept ;
+    rdfs:label "UNIQUE PROPERTY REFERENCE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesReferenceScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNIQUE PROPERTY REFERENCE"@en ;
+    skos:inScheme ref:BuildingStonesReferenceScheme ;
+    skos:notation "UPRN"@en ;
+    skos:prefLabel "UNIQUE PROPERTY REFERENCE"@en ;
+    skos:topConceptOf ref:BuildingStonesReferenceScheme ;
+.
+
+buildingstonesreferencescheme:WHS
+    a skos:Concept ;
+    rdfs:label "World Heritage site"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BuildingStonesReferenceScheme"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "World Heritage site"@en ;
+    skos:inScheme ref:BuildingStonesReferenceScheme ;
+    skos:notation "WHS"@en ;
+    skos:prefLabel "World Heritage site"@en ;
+    skos:topConceptOf ref:BuildingStonesReferenceScheme ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:BuildingStonesReferenceScheme
+    a skos:ConceptScheme ;
+    dcterms:created "2012-06-06"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/BuildingStonesReferenceScheme"^^xsd:anyURI ;
+    dcterms:modified "2018-01-09"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of a list of the external classification schemes and the URL path which can be used when combined with the external reference code in the bs_reference_code table. Used by the Building stones database. Used by the Building stones database."@en ;
+    skos:hasTopConcept
+        buildingstonesreferencescheme:AONB ,
+        buildingstonesreferencescheme:CA ,
+        buildingstonesreferencescheme:CALB ,
+        buildingstonesreferencescheme:HB ,
+        buildingstonesreferencescheme:HPG ,
+        buildingstonesreferencescheme:HSDS ,
+        buildingstonesreferencescheme:IOE ,
+        buildingstonesreferencescheme:LB ,
+        buildingstonesreferencescheme:NLP ,
+        buildingstonesreferencescheme:NMRS ,
+        buildingstonesreferencescheme:SAM ,
+        buildingstonesreferencescheme:UPRN ,
+        buildingstonesreferencescheme:WHS ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_NSD_REFERENCE_SCHEME)"@en ;
+    skos:prefLabel "Building Stones Reference Scheme"@en ;
+.

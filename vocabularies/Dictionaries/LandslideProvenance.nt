@@ -1,0 +1,54 @@
+<http://data.bgs.ac.uk/ref/LandslideProvenance> <http://purl.org/dc/terms/created> "2001-08-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/LandslideProvenance> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/LandslideProvenance> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/LandslideProvenance"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/LandslideProvenance> <http://purl.org/dc/terms/modified> "2002-03-22"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/LandslideProvenance> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/A> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideProvenance"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/G> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideProvenance"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/M> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideProvenance"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/R> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideProvenance"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/A> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/G> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/M> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/R> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/LandslideProvenance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/A> <http://www.w3.org/2000/01/rdf-schema#label> "AIR PHOTOGRAPH"@en .
+<http://data.bgs.ac.uk/id/LandslideProvenance/G> <http://www.w3.org/2000/01/rdf-schema#label> "GPS MEASUREMENT"@en .
+<http://data.bgs.ac.uk/id/LandslideProvenance/M> <http://www.w3.org/2000/01/rdf-schema#label> "MAP ABSTRACTION"@en .
+<http://data.bgs.ac.uk/id/LandslideProvenance/R> <http://www.w3.org/2000/01/rdf-schema#label> "REPORTED"@en .
+<http://data.bgs.ac.uk/id/LandslideProvenance/A> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/G> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/M> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/R> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/LandslideProvenance> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/experimental> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/A> <http://www.w3.org/2004/02/skos/core#definition> "Map Abstraction. Grid reference read from a base map."@en .
+<http://data.bgs.ac.uk/id/LandslideProvenance/G> <http://www.w3.org/2004/02/skos/core#definition> "GPS Measurement. Grid reference from a GPS readout in the field."@en .
+<http://data.bgs.ac.uk/id/LandslideProvenance/M> <http://www.w3.org/2004/02/skos/core#definition> "Map Abstraction. Grid reference read from a base map."@en .
+<http://data.bgs.ac.uk/id/LandslideProvenance/R> <http://www.w3.org/2004/02/skos/core#definition> "Reported. Grid reference reported by a third party, eg site investigation report, press article, scientific paper or verbal communication."@en .
+<http://data.bgs.ac.uk/ref/LandslideProvenance> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary with descriptions of how the national grid reference of the landslide was measured - e.g. by GPS or from a map."@en .
+<http://data.bgs.ac.uk/ref/LandslideProvenance> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideProvenance/A> .
+<http://data.bgs.ac.uk/ref/LandslideProvenance> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideProvenance/G> .
+<http://data.bgs.ac.uk/ref/LandslideProvenance> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideProvenance/M> .
+<http://data.bgs.ac.uk/ref/LandslideProvenance> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideProvenance/R> .
+<http://data.bgs.ac.uk/ref/LandslideProvenance> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_LS_NGR_PROVENANCE)"@en .
+<http://data.bgs.ac.uk/id/LandslideProvenance/A> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideProvenance> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/G> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideProvenance> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/M> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideProvenance> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/R> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideProvenance> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/A> <http://www.w3.org/2004/02/skos/core#notation> "A"@en .
+<http://data.bgs.ac.uk/id/LandslideProvenance/G> <http://www.w3.org/2004/02/skos/core#notation> "G"@en .
+<http://data.bgs.ac.uk/id/LandslideProvenance/M> <http://www.w3.org/2004/02/skos/core#notation> "M"@en .
+<http://data.bgs.ac.uk/id/LandslideProvenance/R> <http://www.w3.org/2004/02/skos/core#notation> "R"@en .
+<http://data.bgs.ac.uk/id/LandslideProvenance/A> <http://www.w3.org/2004/02/skos/core#prefLabel> "AIR PHOTOGRAPH"@en .
+<http://data.bgs.ac.uk/id/LandslideProvenance/G> <http://www.w3.org/2004/02/skos/core#prefLabel> "GPS MEASUREMENT"@en .
+<http://data.bgs.ac.uk/id/LandslideProvenance/M> <http://www.w3.org/2004/02/skos/core#prefLabel> "MAP ABSTRACTION"@en .
+<http://data.bgs.ac.uk/id/LandslideProvenance/R> <http://www.w3.org/2004/02/skos/core#prefLabel> "REPORTED"@en .
+<http://data.bgs.ac.uk/ref/LandslideProvenance> <http://www.w3.org/2004/02/skos/core#prefLabel> "Landslide Provenance"@en .
+<http://data.bgs.ac.uk/id/LandslideProvenance/A> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideProvenance> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/G> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideProvenance> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/M> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideProvenance> .
+<http://data.bgs.ac.uk/id/LandslideProvenance/R> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideProvenance> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

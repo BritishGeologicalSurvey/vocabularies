@@ -1,0 +1,249 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX worldgazetteerfeaturetype: <http://data.bgs.ac.uk/id/WorldGazetteerFeatureType/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+worldgazetteerfeaturetype:A
+    a skos:Concept ;
+    rdfs:label "Airport"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Airport"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "A"@en ;
+    skos:prefLabel "Airport"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+worldgazetteerfeaturetype:B
+    a skos:Concept ;
+    rdfs:label "Built up area"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Built up area"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "B"@en ;
+    skos:prefLabel "Built up area"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+worldgazetteerfeaturetype:C
+    a skos:Concept ;
+    rdfs:label "Country name"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Country name"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "C"@en ;
+    skos:prefLabel "Country name"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+worldgazetteerfeaturetype:D
+    a skos:Concept ;
+    rdfs:label "Drainage feature"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Drainage feature"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "D"@en ;
+    skos:prefLabel "Drainage feature"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+worldgazetteerfeaturetype:E
+    a skos:Concept ;
+    rdfs:label "Desert name"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Desert name"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "E"@en ;
+    skos:prefLabel "Desert name"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+worldgazetteerfeaturetype:H
+    a skos:Concept ;
+    rdfs:label "Drainage point"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Drainage point"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "H"@en ;
+    skos:prefLabel "Drainage point"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+worldgazetteerfeaturetype:I
+    a skos:Concept ;
+    rdfs:label "Island name"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Island name"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "I"@en ;
+    skos:prefLabel "Island name"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+worldgazetteerfeaturetype:K
+    a skos:Concept ;
+    rdfs:label "Kampong"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Kampong"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "K"@en ;
+    skos:prefLabel "Kampong"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+worldgazetteerfeaturetype:L
+    a skos:Concept ;
+    rdfs:label "Land place name"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Land place name"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "L"@en ;
+    skos:prefLabel "Land place name"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+worldgazetteerfeaturetype:M
+    a skos:Concept ;
+    rdfs:label "Mountain name"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mountain name"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "M"@en ;
+    skos:prefLabel "Mountain name"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+worldgazetteerfeaturetype:O
+    a skos:Concept ;
+    rdfs:label "Ocean place name"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ocean place name"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "O"@en ;
+    skos:prefLabel "Ocean place name"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+worldgazetteerfeaturetype:P
+    a skos:Concept ;
+    rdfs:label "Populated place"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Populated place"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "P"@en ;
+    skos:prefLabel "Populated place"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+worldgazetteerfeaturetype:S
+    a skos:Concept ;
+    rdfs:label "Ocean feature line"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ocean feature line"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "S"@en ;
+    skos:prefLabel "Ocean feature line"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+worldgazetteerfeaturetype:T
+    a skos:Concept ;
+    rdfs:label "Ocean feature point"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ocean feature point"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "T"@en ;
+    skos:prefLabel "Ocean feature point"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+worldgazetteerfeaturetype:U
+    a skos:Concept ;
+    rdfs:label "Cultural landmark"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cultural landmark"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "U"@en ;
+    skos:prefLabel "Cultural landmark"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+worldgazetteerfeaturetype:V
+    a skos:Concept ;
+    rdfs:label "Village"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Village"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "V"@en ;
+    skos:prefLabel "Village"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+worldgazetteerfeaturetype:W
+    a skos:Concept ;
+    rdfs:label "Administrative name"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Administrative name"@en ;
+    skos:inScheme ref:WorldGazetteerFeatureType ;
+    skos:notation "W"@en ;
+    skos:prefLabel "Administrative name"@en ;
+    skos:topConceptOf ref:WorldGazetteerFeatureType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:WorldGazetteerFeatureType
+    a skos:ConceptScheme ;
+    dcterms:created "2006-03-08"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/WorldGazetteerFeatureType"^^xsd:anyURI ;
+    dcterms:modified "2011-12-13"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table which expands the CODE field in WORLD_GAZETTEER. Data are derived from the Digital Chart of the World (DCW)."@en ;
+    skos:hasTopConcept
+        worldgazetteerfeaturetype:A ,
+        worldgazetteerfeaturetype:B ,
+        worldgazetteerfeaturetype:C ,
+        worldgazetteerfeaturetype:D ,
+        worldgazetteerfeaturetype:E ,
+        worldgazetteerfeaturetype:H ,
+        worldgazetteerfeaturetype:I ,
+        worldgazetteerfeaturetype:K ,
+        worldgazetteerfeaturetype:L ,
+        worldgazetteerfeaturetype:M ,
+        worldgazetteerfeaturetype:O ,
+        worldgazetteerfeaturetype:P ,
+        worldgazetteerfeaturetype:S ,
+        worldgazetteerfeaturetype:T ,
+        worldgazetteerfeaturetype:U ,
+        worldgazetteerfeaturetype:V ,
+        worldgazetteerfeaturetype:W ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table WORLD_GAZETTEER_DIC)"@en ;
+    skos:prefLabel "World Gazetteer Feature Type"@en ;
+.

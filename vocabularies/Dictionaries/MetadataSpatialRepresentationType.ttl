@@ -1,0 +1,106 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX metadataspatialrepresentationtype: <http://data.bgs.ac.uk/id/MetadataSpatialRepresentationType/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+metadataspatialrepresentationtype:001
+    a skos:Concept ;
+    rdfs:label "vector"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataSpatialRepresentationType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "vector data is used to represent geographic data"@en ;
+    skos:inScheme ref:MetadataSpatialRepresentationType ;
+    skos:notation "001"@en ;
+    skos:prefLabel "vector"@en ;
+    skos:topConceptOf ref:MetadataSpatialRepresentationType ;
+.
+
+metadataspatialrepresentationtype:002
+    a skos:Concept ;
+    rdfs:label "grid"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataSpatialRepresentationType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "grid data is used to represent geographic data"@en ;
+    skos:inScheme ref:MetadataSpatialRepresentationType ;
+    skos:notation "002"@en ;
+    skos:prefLabel "grid"@en ;
+    skos:topConceptOf ref:MetadataSpatialRepresentationType ;
+.
+
+metadataspatialrepresentationtype:003
+    a skos:Concept ;
+    rdfs:label "texttable"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataSpatialRepresentationType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "textual or tabular data is used to represent geographic data"@en ;
+    skos:inScheme ref:MetadataSpatialRepresentationType ;
+    skos:notation "003"@en ;
+    skos:prefLabel "texttable"@en ;
+    skos:topConceptOf ref:MetadataSpatialRepresentationType ;
+.
+
+metadataspatialrepresentationtype:004
+    a skos:Concept ;
+    rdfs:label "tin"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataSpatialRepresentationType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "triangulated irregular network"@en ;
+    skos:inScheme ref:MetadataSpatialRepresentationType ;
+    skos:notation "004"@en ;
+    skos:prefLabel "tin"@en ;
+    skos:topConceptOf ref:MetadataSpatialRepresentationType ;
+.
+
+metadataspatialrepresentationtype:005
+    a skos:Concept ;
+    rdfs:label "stereomodel"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataSpatialRepresentationType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "three-dimensional view formed by the intersecting homologous rays of an overlapping pair of images"@en ;
+    skos:inScheme ref:MetadataSpatialRepresentationType ;
+    skos:notation "005"@en ;
+    skos:prefLabel "stereomodel"@en ;
+    skos:topConceptOf ref:MetadataSpatialRepresentationType ;
+.
+
+metadataspatialrepresentationtype:006
+    a skos:Concept ;
+    rdfs:label "video"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MetadataSpatialRepresentationType"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "scene from a video recording"@en ;
+    skos:inScheme ref:MetadataSpatialRepresentationType ;
+    skos:notation "006"@en ;
+    skos:prefLabel "video"@en ;
+    skos:topConceptOf ref:MetadataSpatialRepresentationType ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MetadataSpatialRepresentationType
+    a skos:ConceptScheme ;
+    dcterms:created "2008-10-22"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MetadataSpatialRepresentationType"^^xsd:anyURI ;
+    dcterms:modified "2004-02-13"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metadata dictionary of spatial representation types. An implementation and extension of ISO codelist B.5.26 MD_SpatialRepresentationTypeCode."@en ;
+    skos:hasTopConcept
+        metadataspatialrepresentationtype:001 ,
+        metadataspatialrepresentationtype:002 ,
+        metadataspatialrepresentationtype:003 ,
+        metadataspatialrepresentationtype:004 ,
+        metadataspatialrepresentationtype:005 ,
+        metadataspatialrepresentationtype:006 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MET_SPATIAL_REP_TYPE)"@en ;
+    skos:prefLabel "Metadata Spatial Representation Type"@en ;
+.

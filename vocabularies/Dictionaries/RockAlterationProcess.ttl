@@ -1,0 +1,327 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX rockalterationprocess: <http://data.bgs.ac.uk/id/RockAlterationProcess/>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+rockalterationprocess:ALBIT
+    a skos:Concept ;
+    rdfs:label "ALBITISATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INTRODUCTION OF, OR SECONDARY REPLACEMENT (USUALLY OF CALCIC PLAGIOCLASE) BY THE MINERAL ALBITE"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "ALBIT"@en ;
+    skos:prefLabel "ALBITISATION"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:APLT_V
+    a skos:Concept ;
+    rdfs:label "APLITE_VEINING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Pervasive aplitic veining"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "APLT_V"@en ;
+    skos:prefLabel "APLITE_VEINING"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:BRECCN
+    a skos:Concept ;
+    rdfs:label "BRECCIATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BRECCIA FORMATION DUE TO MECHANICAL FRACTURE AND BREAK UP OF ROCK (CATACLASIS)"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "BRECCN"@en ;
+    skos:prefLabel "BRECCIATION"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:DI_V
+    a skos:Concept ;
+    rdfs:label "DIORITE_VEINING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PERVASIVE DIORITE VEINING"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "DI_V"@en ;
+    skos:prefLabel "DIORITE_VEINING"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:DOLOM
+    a skos:Concept ;
+    rdfs:label "DOLOMITISATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PROCESS THAT PARTLY OR WHOLLY CONVERTS AN ORIGINAL CALCIUM CARBONATE ROCK OR SEDIMENT INTO THE MINERAL DOLOMITE"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "DOLOM"@en ;
+    skos:prefLabel "DOLOMITISATION"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:FLT_B
+    a skos:Concept ;
+    rdfs:label "FAULT_BRECCIA"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BRECCIA FORMED BY MECHANICAL FRACTURE AND BREAK UP OF ROCK ASSOCIATED WITH FAULTING (CATACLASIS)"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "FLT_B"@en ;
+    skos:prefLabel "FAULT_BRECCIA"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:GD_V
+    a skos:Concept ;
+    rdfs:label "GRANODIORITE_VEINING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PERVASIVE GRANODIORITE VEINING"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "GD_V"@en ;
+    skos:prefLabel "GRANODIORITE_VEINING"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:GN_V
+    a skos:Concept ;
+    rdfs:label "GRANITE_VEINING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PERVASIVE GRANITIC VEINING"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "GN_V"@en ;
+    skos:prefLabel "GRANITE_VEINING"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:HYD_TA
+    a skos:Concept ;
+    rdfs:label "HYDROTHERMAL_ALTERATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ALTERATION ASSOCIATED WITH HEATED OR SUPERHEATED WATER"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "HYD_TA"@en ;
+    skos:prefLabel "HYDROTHERMAL_ALTERATION"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:JOINT
+    a skos:Concept ;
+    rdfs:label "JOINTING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PERVASIVE, NON-DISPLACIVE FRACTURING OF ROCK"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "JOINT"@en ;
+    skos:prefLabel "JOINTING"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:META_A
+    a skos:Concept ;
+    rdfs:label "CONTACT_METAMORPHISM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "THERMAL METAMORPHISM OF ADJACENT COUNTRY ROCK ASSOCIATED WITH AN IGNEOUS INTRUSION"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "META_A"@en ;
+    skos:prefLabel "CONTACT_METAMORPHISM"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:META_R
+    a skos:Concept ;
+    rdfs:label "REGIONAL_METAMORPHISM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "REGIONAL SCALE METAMORPHISM RESULTING FROM THE COMBINED ACTION OF HEAT AND 'PRESSURE' (BURIAL OR DYNAMIC), ASSOCIATED WITH OROGENESIS"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "META_R"@en ;
+    skos:prefLabel "REGIONAL_METAMORPHISM"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:MIGMAT
+    a skos:Concept ;
+    rdfs:label "MIGMATISATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PERVASIVE INJECTION OF GRANITIC MATERIAL INTO A HOST ROCK, RESULTING IN EXTENSIVE THERMAL ALTERA\\TION AND DESTRUCTION OF PRE-EXISTING FABRIC"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "MIGMAT"@en ;
+    skos:prefLabel "MIGMATISATION"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:MIN_U
+    a skos:Concept ;
+    rdfs:label "MINERALISATION_UNDIFFERENTIATED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PROCESS RESULTING IN INTRODUCTION OF NEW MINERALS INTO PRE-EXISTING ROCK BY A VARIETY OF PROCESSES"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "MIN_U"@en ;
+    skos:prefLabel "MINERALISATION_UNDIFFERENTIATED"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:MYLO
+    a skos:Concept ;
+    rdfs:label "MYLONITISATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INTENSE FRACTURING AND SHEARING OF ROCK AT THE CRYSTALLINE SCALE, RESULTING IN A FINE-GRAINED, COMMONLY FOLIATED 'ROCK FLOUR'"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "MYLO"@en ;
+    skos:prefLabel "MYLONITISATION"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:PEDGEN
+    a skos:Concept ;
+    rdfs:label "PEDOGENESIS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PROCESS OF SOIL FORMATION IN A SUB-AERIALLY EXPOSED ROCK OR SEDIMENT"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "PEDGEN"@en ;
+    skos:prefLabel "PEDOGENESIS"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:PEG_V
+    a skos:Concept ;
+    rdfs:label "PEGMATITE_VEINING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PERVASIVE PEGMATITIC VEINING"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "PEG_V"@en ;
+    skos:prefLabel "PEGMATITE_VEINING"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:PGGN_V
+    a skos:Concept ;
+    rdfs:label "GRANITE-PEGMATITE_VEINING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PERVASIVE GRANITE AND PEGMATITE VEINING"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "PGGN_V"@en ;
+    skos:prefLabel "GRANITE-PEGMATITE_VEINING"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:P_MYLO
+    a skos:Concept ;
+    rdfs:label "PROTO-MYLONITISATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LESS INTENSE FORM OF MYLONITISATION, LEAVING VESTIGES OF THE ORIGINAL FABRIC IN THE DEFORMED ROCK. ALSO APPLIED TO MYLONITISATION ASSOCIATED WITH IGNEOUS INTRUSION CONTACTS."@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "P_MYLO"@en ;
+    skos:prefLabel "PROTO-MYLONITISATION"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:REDDEN
+    a skos:Concept ;
+    rdfs:label "REDDENING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RED STAINING PROCESS ASSOCIATED WITH SECONDARY OXIDISATION OF IRON-BEARING MINERALS WITHIN A ROCK OR SEDIMENT"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "REDDEN"@en ;
+    skos:prefLabel "REDDENING"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:SH
+    a skos:Concept ;
+    rdfs:label "SHEARING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "ZONE ACROSS WHICH BLOCKS OF ROCK HAVE BEEN DISPLACED IN A FAULT-LIKE MANNER; THE ZONE MAY BE WITHOUT VISIBLE FRACTURES, OR CONTAIN A VERY LARGE NUMBER OF CLOSELY SPACED ANASTOMOSING FRACTURES"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "SH"@en ;
+    skos:prefLabel "SHEARING"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:VQ_V
+    a skos:Concept ;
+    rdfs:label "QUARTZ_VEINING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PERVASIVE QUARTZ VEINING"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "VQ_V"@en ;
+    skos:prefLabel "QUARTZ_VEINING"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+rockalterationprocess:WEA_U
+    a skos:Concept ;
+    rdfs:label "WEATHERING_UNDIFFERENTIATED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "IN SITU MECHANICAL AND/OR CHEMICAL BREAKDOWN AND DECOMPOSITION OF ROCK OR SEDIMENT, BY EXPOSURE TO METEOROLOGICAL AND BIOGENIC PROCESSES"@en ;
+    skos:inScheme ref:RockAlterationProcess ;
+    skos:notation "WEA_U"@en ;
+    skos:prefLabel "WEATHERING_UNDIFFERENTIATED"@en ;
+    skos:topConceptOf ref:RockAlterationProcess ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:RockAlterationProcess
+    a skos:ConceptScheme ;
+    dcterms:created "2004-06-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/RockAlterationProcess"^^xsd:anyURI ;
+    dcterms:modified "2004-11-16"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table for processes (or results of processes) leading to modification of the fabric, composition, or other physical or chemical property of a pre-existing rock or sediment."@en ;
+    skos:hasTopConcept
+        rockalterationprocess:ALBIT ,
+        rockalterationprocess:APLT_V ,
+        rockalterationprocess:BRECCN ,
+        rockalterationprocess:DI_V ,
+        rockalterationprocess:DOLOM ,
+        rockalterationprocess:FLT_B ,
+        rockalterationprocess:GD_V ,
+        rockalterationprocess:GN_V ,
+        rockalterationprocess:HYD_TA ,
+        rockalterationprocess:JOINT ,
+        rockalterationprocess:META_A ,
+        rockalterationprocess:META_R ,
+        rockalterationprocess:MIGMAT ,
+        rockalterationprocess:MIN_U ,
+        rockalterationprocess:MYLO ,
+        rockalterationprocess:PEDGEN ,
+        rockalterationprocess:PEG_V ,
+        rockalterationprocess:PGGN_V ,
+        rockalterationprocess:P_MYLO ,
+        rockalterationprocess:REDDEN ,
+        rockalterationprocess:SH ,
+        rockalterationprocess:VQ_V ,
+        rockalterationprocess:WEA_U ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_ALTERATION)"@en ;
+    skos:prefLabel "Rock Alteration Process"@en ;
+.

@@ -1,0 +1,366 @@
+PREFIX boreholedatamanagement: <http://data.bgs.ac.uk/id/BoreholeDataManagement/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+<http://data.bgs.ac.uk/id/BoreholeDataManagement/.>
+    a skos:Concept ;
+    rdfs:label "NOT ENTERED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "NOT ENTERED"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "."@en ;
+    skos:prefLabel "NOT ENTERED"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:A
+    a skos:Concept ;
+    rdfs:label "LAND SURVEY (NORTH) PDA_BINDEX DATABASE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LAND SURVEY (NORTH) PDA_BINDEX DATABASE"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "A"@en ;
+    skos:prefLabel "LAND SURVEY (NORTH) PDA_BINDEX DATABASE"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:B
+    a skos:Concept ;
+    rdfs:label "LAND SURVEY (SOUTH) PDB_BINDEX DATABASE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "LAND SURVEY (SOUTH) PDB_BINDEX DATABASE"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "B"@en ;
+    skos:prefLabel "LAND SURVEY (SOUTH) PDB_BINDEX DATABASE"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:C
+    a skos:Concept ;
+    rdfs:label "KEYWORTH NGDC_BORES DATABASE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "KEYWORTH NGDC_BORES DATABASE"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "C"@en ;
+    skos:prefLabel "KEYWORTH NGDC_BORES DATABASE"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:D
+    a skos:Concept ;
+    rdfs:label "DIGITISING TABLES"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "DIGITISING TABLES"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "D"@en ;
+    skos:prefLabel "DIGITISING TABLES"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:E
+    a skos:Concept ;
+    rdfs:label "(E)X_FORM CODING FORM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "(E)X_FORM CODING FORM"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "E"@en ;
+    skos:prefLabel "(E)X_FORM CODING FORM"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:F
+    a skos:Concept ;
+    rdfs:label "NON-SPECIFIC FORM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "NON-SPECIFIC FORM"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "F"@en ;
+    skos:prefLabel "NON-SPECIFIC FORM"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:G
+    a skos:Concept ;
+    rdfs:label "GSM_REGISTER CODING FORM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "GSM_REGISTER CODING FORM"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "G"@en ;
+    skos:prefLabel "GSM_REGISTER CODING FORM"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:H
+    a skos:Concept ;
+    rdfs:label "MARINE GEOLOGY INDEX"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "MARINE GEOLOGY INDEX"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "H"@en ;
+    skos:prefLabel "MARINE GEOLOGY INDEX"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:I
+    a skos:Concept ;
+    rdfs:label "INDEX CODING FORM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "INDEX CODING FORM"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "I"@en ;
+    skos:prefLabel "INDEX CODING FORM"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:J
+    a skos:Concept ;
+    rdfs:label "JOINT SRS (SCAN REGISTRATION SYSTEM)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "JOINT SRS (SCAN REGISTRATION SYSTEM)"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "J"@en ;
+    skos:prefLabel "JOINT SRS (SCAN REGISTRATION SYSTEM)"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:K
+    a skos:Concept ;
+    rdfs:label "UNKNOWN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "UNKNOWN"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "K"@en ;
+    skos:prefLabel "UNKNOWN"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:L
+    a skos:Concept ;
+    rdfs:label "LEEDS PROJECT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "LEEDS PROJECT"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "L"@en ;
+    skos:prefLabel "LEEDS PROJECT"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:M
+    a skos:Concept ;
+    rdfs:label "NEWCASTLE BINDEX DATABASE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "NEWCASTLE BINDEX DATABASE"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "M"@en ;
+    skos:prefLabel "NEWCASTLE BINDEX DATABASE"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:N
+    a skos:Concept ;
+    rdfs:label "NEWCASTLE CODING FORM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "NEWCASTLE CODING FORM"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "N"@en ;
+    skos:prefLabel "NEWCASTLE CODING FORM"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:O
+    a skos:Concept ;
+    rdfs:label "OFFSHORE DATABASE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "OFFSHORE DATABASE"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "O"@en ;
+    skos:prefLabel "OFFSHORE DATABASE"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:P
+    a skos:Concept ;
+    rdfs:label "GEOPHYSICS DATA"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "GEOPHYSICS DATA"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "P"@en ;
+    skos:prefLabel "GEOPHYSICS DATA"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:R
+    a skos:Concept ;
+    rdfs:label "REGISTER CODING FORM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "REGISTER CODING FORM"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "R"@en ;
+    skos:prefLabel "REGISTER CODING FORM"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:S
+    a skos:Concept ;
+    rdfs:label "POSITIONAL DATA ADJUSTED BECAUSE OF SPECIAL KNOWLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "POSITIONAL DATA ADJUSTED BECAUSE OF SPECIAL KNOWLEDGE OF SITE"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "S"@en ;
+    skos:prefLabel "POSITIONAL DATA ADJUSTED BECAUSE OF SPECIAL KNOWLE"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:T
+    a skos:Concept ;
+    rdfs:label "GRID REF. REQUIRED BUT NOT ASSIGNED YET"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "GRID REF. REQUIRED BUT NOT ASSIGNED YET"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "T"@en ;
+    skos:prefLabel "GRID REF. REQUIRED BUT NOT ASSIGNED YET"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:U
+    a skos:Concept ;
+    rdfs:label "NORTHERN IRELAND CODING FORM"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "NORTHERN IRELAND CODING FORM"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "U"@en ;
+    skos:prefLabel "NORTHERN IRELAND CODING FORM"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:V
+    a skos:Concept ;
+    rdfs:label "AGS DATA"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DATA SOURCED FROM AGS INGESTION PROCESS USING THE AGNOSTIC STORE"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "V"@en ;
+    skos:prefLabel "AGS DATA"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:W
+    a skos:Concept ;
+    rdfs:label "WALLINGFORD WELL RECORD REGISTER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "WALLINGFORD WELL RECORD REGISTER"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "W"@en ;
+    skos:prefLabel "WALLINGFORD WELL RECORD REGISTER"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:X
+    a skos:Concept ;
+    rdfs:label "REFERENCE RECORD"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "REFERENCE RECORD"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "X"@en ;
+    skos:prefLabel "REFERENCE RECORD"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:Y
+    a skos:Concept ;
+    rdfs:label "NO GRID REF. (CANNOT BE FOUND OR NOT NEEDED)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NO GRID REF. (CANNOT BE FOUND OR NOT NEEDED)"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "Y"@en ;
+    skos:prefLabel "NO GRID REF. (CANNOT BE FOUND OR NOT NEEDED)"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+boreholedatamanagement:Z
+    a skos:Concept ;
+    rdfs:label "SCOTLAND WELL RECORD REGISTER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
+    skos:definition "SCOTLAND WELL RECORD REGISTER"@en ;
+    skos:inScheme ref:BoreholeDataManagement ;
+    skos:notation "Z"@en ;
+    skos:prefLabel "SCOTLAND WELL RECORD REGISTER"@en ;
+    skos:topConceptOf ref:BoreholeDataManagement ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:BoreholeDataManagement
+    a skos:ConceptScheme ;
+    dcterms:created "1998-02-02"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/BoreholeDataManagement"^^xsd:anyURI ;
+    dcterms:modified "2017-11-15"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary table used to constrain the values entered into the DATA_MANAGEMENT field in the new BGS.BOREHOLE table."@en ;
+    skos:hasTopConcept
+        <http://data.bgs.ac.uk/id/BoreholeDataManagement/.> ,
+        boreholedatamanagement:A ,
+        boreholedatamanagement:B ,
+        boreholedatamanagement:C ,
+        boreholedatamanagement:D ,
+        boreholedatamanagement:E ,
+        boreholedatamanagement:F ,
+        boreholedatamanagement:G ,
+        boreholedatamanagement:H ,
+        boreholedatamanagement:I ,
+        boreholedatamanagement:J ,
+        boreholedatamanagement:K ,
+        boreholedatamanagement:L ,
+        boreholedatamanagement:M ,
+        boreholedatamanagement:N ,
+        boreholedatamanagement:O ,
+        boreholedatamanagement:P ,
+        boreholedatamanagement:R ,
+        boreholedatamanagement:S ,
+        boreholedatamanagement:T ,
+        boreholedatamanagement:U ,
+        boreholedatamanagement:V ,
+        boreholedatamanagement:W ,
+        boreholedatamanagement:X ,
+        boreholedatamanagement:Y ,
+        boreholedatamanagement:Z ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_MGT)"@en ;
+    skos:prefLabel "Borehole Data Management"@en ;
+.

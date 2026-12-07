@@ -1,0 +1,145 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX mineplanseries: <http://data.bgs.ac.uk/id/MinePlanSeries/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+mineplanseries:AP
+    a skos:Concept ;
+    rdfs:label "Abandonment plan"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MinePlanSeries"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "AP – Official Scottish non-coal abandonment mine and quarry plans deposited to BGS Edinburgh in 1980 by the Health and Safety Executive - held physically in Keyworth following transfer during the Murchison House move."@en ;
+    skos:inScheme ref:MinePlanSeries ;
+    skos:notation "AP"@en ;
+    skos:prefLabel "Abandonment plan"@en ;
+    skos:topConceptOf ref:MinePlanSeries ;
+.
+
+mineplanseries:CA
+    a skos:Concept ;
+    rdfs:label "CA/HSE abandonment plan"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MinePlanSeries"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coal Authority abandonment plan data from the Health and Safety Executive"@en ;
+    skos:inScheme ref:MinePlanSeries ;
+    skos:notation "CA"@en ;
+    skos:prefLabel "CA/HSE abandonment plan"@en ;
+    skos:topConceptOf ref:MinePlanSeries ;
+.
+
+mineplanseries:CP
+    a skos:Concept ;
+    rdfs:label "CA abandonment plan"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MinePlanSeries"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Coal Authority abandonment plan data from the Coal Authority"@en ;
+    skos:inScheme ref:MinePlanSeries ;
+    skos:notation "CP"@en ;
+    skos:prefLabel "CA abandonment plan"@en ;
+    skos:topConceptOf ref:MinePlanSeries ;
+.
+
+mineplanseries:CT
+    a skos:Concept ;
+    rdfs:label "CATMHS plans"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MinePlanSeries"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cumbrian Amenity Trust Historical Mining Society mine plans"@en ;
+    skos:inScheme ref:MinePlanSeries ;
+    skos:notation "CT"@en ;
+    skos:prefLabel "CATMHS plans"@en ;
+    skos:topConceptOf ref:MinePlanSeries ;
+.
+
+mineplanseries:KP
+    a skos:Concept ;
+    rdfs:label "Keyworth plan"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MinePlanSeries"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "All plans held at Keyworth"@en ;
+    skos:inScheme ref:MinePlanSeries ;
+    skos:notation "KP"@en ;
+    skos:prefLabel "Keyworth plan"@en ;
+    skos:topConceptOf ref:MinePlanSeries ;
+.
+
+mineplanseries:MA
+    a skos:Concept ;
+    rdfs:label "Mine Remediation Authority abandonment plan"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MinePlanSeries"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mine Remediation Authority abandonment plan"@en ;
+    skos:inScheme ref:MinePlanSeries ;
+    skos:notation "MA"@en ;
+    skos:prefLabel "Mine Remediation Authority abandonment plan"@en ;
+    skos:topConceptOf ref:MinePlanSeries ;
+.
+
+mineplanseries:MP
+    a skos:Concept ;
+    rdfs:label "Mine plan"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MinePlanSeries"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mine plan"@en ;
+    skos:inScheme ref:MinePlanSeries ;
+    skos:notation "MP"@en ;
+    skos:prefLabel "Mine plan"@en ;
+    skos:topConceptOf ref:MinePlanSeries ;
+.
+
+mineplanseries:OC
+    a skos:Concept ;
+    rdfs:label "Opencast plan"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MinePlanSeries"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Opencast plan - official"@en ;
+    skos:inScheme ref:MinePlanSeries ;
+    skos:notation "OC"@en ;
+    skos:prefLabel "Opencast plan"@en ;
+    skos:topConceptOf ref:MinePlanSeries ;
+.
+
+mineplanseries:SP
+    a skos:Concept ;
+    rdfs:label "Land Survey Plan"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/MinePlanSeries"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Survey plan - Land Survey Plans held at Murchison House"@en ;
+    skos:inScheme ref:MinePlanSeries ;
+    skos:notation "SP"@en ;
+    skos:prefLabel "Land Survey Plan"@en ;
+    skos:topConceptOf ref:MinePlanSeries ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:MinePlanSeries
+    a skos:ConceptScheme ;
+    dcterms:created "2004-12-08"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/MinePlanSeries"^^xsd:anyURI ;
+    dcterms:modified "2025-12-10"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A dictionary of plan series codes."@en ;
+    skos:hasTopConcept
+        mineplanseries:AP ,
+        mineplanseries:CA ,
+        mineplanseries:CP ,
+        mineplanseries:CT ,
+        mineplanseries:KP ,
+        mineplanseries:MA ,
+        mineplanseries:MP ,
+        mineplanseries:OC ,
+        mineplanseries:SP ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_PLN_SERIES)"@en ;
+    skos:prefLabel "Mine Plan Series"@en ;
+.

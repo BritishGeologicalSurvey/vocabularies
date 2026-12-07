@@ -1,0 +1,145 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geotechnicalchalkdensity: <http://data.bgs.ac.uk/id/GeotechnicalChalkDensity/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geotechnicalchalkdensity:HD
+    a skos:Concept ;
+    rdfs:label "HIGH DENSITY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalChalkDensity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HIGH DENSITY"@en ;
+    skos:inScheme ref:GeotechnicalChalkDensity ;
+    skos:notation "HD"@en ;
+    skos:prefLabel "HIGH DENSITY"@en ;
+    skos:topConceptOf ref:GeotechnicalChalkDensity ;
+.
+
+geotechnicalchalkdensity:HDVHD
+    a skos:Concept ;
+    rdfs:label "HIGH DENSITY TO VERY HIGH DENSITY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalChalkDensity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "HIGH DENSITY TO VERY HIGH DENSITY"@en ;
+    skos:inScheme ref:GeotechnicalChalkDensity ;
+    skos:notation "HDVHD"@en ;
+    skos:prefLabel "HIGH DENSITY TO VERY HIGH DENSITY"@en ;
+    skos:topConceptOf ref:GeotechnicalChalkDensity ;
+.
+
+geotechnicalchalkdensity:LD
+    a skos:Concept ;
+    rdfs:label "LOW DENSITY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalChalkDensity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LOW DENSITY"@en ;
+    skos:inScheme ref:GeotechnicalChalkDensity ;
+    skos:notation "LD"@en ;
+    skos:prefLabel "LOW DENSITY"@en ;
+    skos:topConceptOf ref:GeotechnicalChalkDensity ;
+.
+
+geotechnicalchalkdensity:LDHD
+    a skos:Concept ;
+    rdfs:label "LOW TO HIGH DENSITY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalChalkDensity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LOW TO HIGH DENSITY"@en ;
+    skos:inScheme ref:GeotechnicalChalkDensity ;
+    skos:notation "LDHD"@en ;
+    skos:prefLabel "LOW TO HIGH DENSITY"@en ;
+    skos:topConceptOf ref:GeotechnicalChalkDensity ;
+.
+
+geotechnicalchalkdensity:LDMD
+    a skos:Concept ;
+    rdfs:label "LOW TO MEDIUM DENSITY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalChalkDensity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LOW TO MEDIUM DENSITY"@en ;
+    skos:inScheme ref:GeotechnicalChalkDensity ;
+    skos:notation "LDMD"@en ;
+    skos:prefLabel "LOW TO MEDIUM DENSITY"@en ;
+    skos:topConceptOf ref:GeotechnicalChalkDensity ;
+.
+
+geotechnicalchalkdensity:MD
+    a skos:Concept ;
+    rdfs:label "MEDIUM DENSITY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalChalkDensity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MEDIUM DENSITY"@en ;
+    skos:inScheme ref:GeotechnicalChalkDensity ;
+    skos:notation "MD"@en ;
+    skos:prefLabel "MEDIUM DENSITY"@en ;
+    skos:topConceptOf ref:GeotechnicalChalkDensity ;
+.
+
+geotechnicalchalkdensity:MDHD
+    a skos:Concept ;
+    rdfs:label "MEDIUM TO HIGH DENSITY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalChalkDensity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MEDIUM TO HIGH DENSITY"@en ;
+    skos:inScheme ref:GeotechnicalChalkDensity ;
+    skos:notation "MDHD"@en ;
+    skos:prefLabel "MEDIUM TO HIGH DENSITY"@en ;
+    skos:topConceptOf ref:GeotechnicalChalkDensity ;
+.
+
+geotechnicalchalkdensity:MDVHD
+    a skos:Concept ;
+    rdfs:label "MEDIUM DENSITY TO VERY HIGH DENSITY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalChalkDensity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "MEDIUM DENSITY TO VERY HIGH DENSITY"@en ;
+    skos:inScheme ref:GeotechnicalChalkDensity ;
+    skos:notation "MDVHD"@en ;
+    skos:prefLabel "MEDIUM DENSITY TO VERY HIGH DENSITY"@en ;
+    skos:topConceptOf ref:GeotechnicalChalkDensity ;
+.
+
+geotechnicalchalkdensity:VHD
+    a skos:Concept ;
+    rdfs:label "VERY HIGH DENSITY"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalChalkDensity"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "VERY HIGH DENSITY"@en ;
+    skos:inScheme ref:GeotechnicalChalkDensity ;
+    skos:notation "VHD"@en ;
+    skos:prefLabel "VERY HIGH DENSITY"@en ;
+    skos:topConceptOf ref:GeotechnicalChalkDensity ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeotechnicalChalkDensity
+    a skos:ConceptScheme ;
+    dcterms:created "2009-03-03"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeotechnicalChalkDensity"^^xsd:anyURI ;
+    dcterms:modified "2016-04-07"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Geotechnical Database Dictionary Table - Chalk Density."@en ;
+    skos:hasTopConcept
+        geotechnicalchalkdensity:HD ,
+        geotechnicalchalkdensity:HDVHD ,
+        geotechnicalchalkdensity:LD ,
+        geotechnicalchalkdensity:LDHD ,
+        geotechnicalchalkdensity:LDMD ,
+        geotechnicalchalkdensity:MD ,
+        geotechnicalchalkdensity:MDHD ,
+        geotechnicalchalkdensity:MDVHD ,
+        geotechnicalchalkdensity:VHD ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GTCH_CHLK_DEN)"@en ;
+    skos:prefLabel "Geotechnical Chalk Density"@en ;
+.

@@ -1,0 +1,44 @@
+<http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> <http://purl.org/dc/terms/created> "2001-08-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/LandslideDegreeOfStability"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> <http://purl.org/dc/terms/modified> "2001-08-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/A> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideDegreeOfStability"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/I> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideDegreeOfStability"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/S> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideDegreeOfStability"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/A> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/I> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/S> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/A> <http://www.w3.org/2000/01/rdf-schema#label> "ACTIVE"@en .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/I> <http://www.w3.org/2000/01/rdf-schema#label> "INACTIVE"@en .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/S> <http://www.w3.org/2000/01/rdf-schema#label> "STABILISED"@en .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/A> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/I> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/S> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/experimental> .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/A> <http://www.w3.org/2004/02/skos/core#definition> "Active. Landslide was moving at time of observation ( field visit) or when reported and entered into database (reported occurrence)"@en .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/I> <http://www.w3.org/2004/02/skos/core#definition> "Inactive. Landslide was not moving at time of visit or report."@en .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/S> <http://www.w3.org/2004/02/skos/core#definition> "Stabilised. Landslide has been active but is now stabilised by remedial action."@en .
+<http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary table with descriptions of the stability of the landslide, recorded at the time of visit by BGS geologist."@en .
+<http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideDegreeOfStability/A> .
+<http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideDegreeOfStability/I> .
+<http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideDegreeOfStability/S> .
+<http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_LS_STABILITY_DEGREE)"@en .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/A> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/I> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/S> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/A> <http://www.w3.org/2004/02/skos/core#notation> "A"@en .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/I> <http://www.w3.org/2004/02/skos/core#notation> "I"@en .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/S> <http://www.w3.org/2004/02/skos/core#notation> "S"@en .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/A> <http://www.w3.org/2004/02/skos/core#prefLabel> "ACTIVE"@en .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/I> <http://www.w3.org/2004/02/skos/core#prefLabel> "INACTIVE"@en .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/S> <http://www.w3.org/2004/02/skos/core#prefLabel> "STABILISED"@en .
+<http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> <http://www.w3.org/2004/02/skos/core#prefLabel> "Landslide Degree Of Stability"@en .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/A> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/I> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> .
+<http://data.bgs.ac.uk/id/LandslideDegreeOfStability/S> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideDegreeOfStability> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

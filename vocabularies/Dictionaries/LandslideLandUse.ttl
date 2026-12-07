@@ -1,0 +1,197 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX landslidelanduse: <http://data.bgs.ac.uk/id/LandslideLandUse/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+landslidelanduse:AG
+    a skos:Concept ;
+    rdfs:label "AGRICULTURAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideLandUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Agricultural. Crops, ploughed land, fallow land, horticulture, orchard, improved pasture."@en ;
+    skos:inScheme ref:LandslideLandUse ;
+    skos:notation "AG"@en ;
+    skos:prefLabel "AGRICULTURAL"@en ;
+    skos:topConceptOf ref:LandslideLandUse ;
+.
+
+landslidelanduse:COMMUN
+    a skos:Concept ;
+    rdfs:label "COMMUNITY BUILDINGS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideLandUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Community buildings. Institutional- community centre, dentist, doctor's surgery, educational, religious."@en ;
+    skos:inScheme ref:LandslideLandUse ;
+    skos:notation "COMMUN"@en ;
+    skos:prefLabel "COMMUNITY BUILDINGS"@en ;
+    skos:topConceptOf ref:LandslideLandUse ;
+.
+
+landslidelanduse:DEFENCE
+    a skos:Concept ;
+    rdfs:label "DEFENCE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideLandUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Defence land and buildings"@en ;
+    skos:inScheme ref:LandslideLandUse ;
+    skos:notation "DEFENCE"@en ;
+    skos:prefLabel "DEFENCE"@en ;
+    skos:topConceptOf ref:LandslideLandUse ;
+.
+
+landslidelanduse:GRASS
+    a skos:Concept ;
+    rdfs:label "GRASS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideLandUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Unimproved grassland, bracken and heathland"@en ;
+    skos:inScheme ref:LandslideLandUse ;
+    skos:notation "GRASS"@en ;
+    skos:prefLabel "GRASS"@en ;
+    skos:topConceptOf ref:LandslideLandUse ;
+.
+
+landslidelanduse:IND-COM
+    a skos:Concept ;
+    rdfs:label "INDUSTRIAL AND COMMERCIAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideLandUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Industrial and commercial - industry, offices, retailing, utilities (gas, electricity water), pipelines, dams, storage and warehousing.Agricultural buildings."@en ;
+    skos:inScheme ref:LandslideLandUse ;
+    skos:notation "IND/COM"@en ;
+    skos:prefLabel "INDUSTRIAL AND COMMERCIAL"@en ;
+    skos:topConceptOf ref:LandslideLandUse ;
+.
+
+landslidelanduse:MINERALS
+    a skos:Concept ;
+    rdfs:label "MINERALS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideLandUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Minerals and landfill. Mineral workings, quarry, pit, opencast, spoil heap, landfill waste deposits."@en ;
+    skos:inScheme ref:LandslideLandUse ;
+    skos:notation "MINERALS"@en ;
+    skos:prefLabel "MINERALS"@en ;
+    skos:topConceptOf ref:LandslideLandUse ;
+.
+
+landslidelanduse:RECREATION
+    a skos:Concept ;
+    rdfs:label "RECREATION"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideLandUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Recreation - indoor and outdoor.Arboretum,bowling green, cricket ground, football ground, golf course, park, playing field,racecourse, zoological garden."@en ;
+    skos:inScheme ref:LandslideLandUse ;
+    skos:notation "RECREATION"@en ;
+    skos:prefLabel "RECREATION"@en ;
+    skos:topConceptOf ref:LandslideLandUse ;
+.
+
+landslidelanduse:RESIDENT
+    a skos:Concept ;
+    rdfs:label "RESIDENTIAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideLandUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Residential, Institutional and communal accomodation. Caravan park, barracks, boarding house, army camp, prison, mental institution,"@en ;
+    skos:inScheme ref:LandslideLandUse ;
+    skos:notation "RESIDENT"@en ;
+    skos:prefLabel "RESIDENTIAL"@en ;
+    skos:topConceptOf ref:LandslideLandUse ;
+.
+
+landslidelanduse:ROCK
+    a skos:Concept ;
+    rdfs:label "ROCK"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideLandUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Rock and coastal land. Inland rock, coastal rocks and cliffs, inter tidal sand and mud, sand dunes."@en ;
+    skos:inScheme ref:LandslideLandUse ;
+    skos:notation "ROCK"@en ;
+    skos:prefLabel "ROCK"@en ;
+    skos:topConceptOf ref:LandslideLandUse ;
+.
+
+landslidelanduse:TRANSPORT
+    a skos:Concept ;
+    rdfs:label "TRANSPORT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideLandUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Transport. Roads, paths, tramway, carparks, railways, station, engine shed, airports, hangers, terminals, airfield, docks, marina ."@en ;
+    skos:inScheme ref:LandslideLandUse ;
+    skos:notation "TRANSPORT"@en ;
+    skos:prefLabel "TRANSPORT"@en ;
+    skos:topConceptOf ref:LandslideLandUse ;
+.
+
+landslidelanduse:VACANT
+    a skos:Concept ;
+    rdfs:label "VACANT"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideLandUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Vacant land and buildings. Previously developed land which is now vacant, vacant buildings, derelict land and buildings."@en ;
+    skos:inScheme ref:LandslideLandUse ;
+    skos:notation "VACANT"@en ;
+    skos:prefLabel "VACANT"@en ;
+    skos:topConceptOf ref:LandslideLandUse ;
+.
+
+landslidelanduse:WATER
+    a skos:Concept ;
+    rdfs:label "WATER"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideLandUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Water and wetland. Sea/estuary, standing water, reservoir, running water, canal, freshwater marsh, salt marsh, bog."@en ;
+    skos:inScheme ref:LandslideLandUse ;
+    skos:notation "WATER"@en ;
+    skos:prefLabel "WATER"@en ;
+    skos:topConceptOf ref:LandslideLandUse ;
+.
+
+landslidelanduse:WOOD
+    a skos:Concept ;
+    rdfs:label "WOOD"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideLandUse"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Woodland. Conifer, broadleaved and mixed woods.Scrub, undifferentiated young woodland, felled woodland."@en ;
+    skos:inScheme ref:LandslideLandUse ;
+    skos:notation "WOOD"@en ;
+    skos:prefLabel "WOOD"@en ;
+    skos:topConceptOf ref:LandslideLandUse ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LandslideLandUse
+    a skos:ConceptScheme ;
+    dcterms:created "2001-08-30"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LandslideLandUse"^^xsd:anyURI ;
+    dcterms:modified "2001-08-30"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary of land use types of the areas on and around the slope where landslides have occurred."@en ;
+    skos:hasTopConcept
+        landslidelanduse:AG ,
+        landslidelanduse:COMMUN ,
+        landslidelanduse:DEFENCE ,
+        landslidelanduse:GRASS ,
+        landslidelanduse:IND-COM ,
+        landslidelanduse:MINERALS ,
+        landslidelanduse:RECREATION ,
+        landslidelanduse:RESIDENT ,
+        landslidelanduse:ROCK ,
+        landslidelanduse:TRANSPORT ,
+        landslidelanduse:VACANT ,
+        landslidelanduse:WATER ,
+        landslidelanduse:WOOD ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_LS_LANDUSE)"@en ;
+    skos:prefLabel "Landslide Land Use"@en ;
+.

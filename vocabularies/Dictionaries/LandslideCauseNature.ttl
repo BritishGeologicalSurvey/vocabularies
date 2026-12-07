@@ -1,0 +1,67 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX landslidecausenature: <http://data.bgs.ac.uk/id/LandslideCauseNature/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+landslidecausenature:A
+    a skos:Concept ;
+    rdfs:label "ARTIFICIAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideCauseNature"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Landslide due  to artificial processes such as excavation, water disposal, placement of material."@en ;
+    skos:inScheme ref:LandslideCauseNature ;
+    skos:notation "A"@en ;
+    skos:prefLabel "ARTIFICIAL"@en ;
+    skos:topConceptOf ref:LandslideCauseNature ;
+.
+
+landslidecausenature:I
+    a skos:Concept ;
+    rdfs:label "INDERTERMINATE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideCauseNature"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Cause may be natural, artificial or a combination of both."@en ;
+    skos:inScheme ref:LandslideCauseNature ;
+    skos:notation "I"@en ;
+    skos:prefLabel "INDERTERMINATE"@en ;
+    skos:topConceptOf ref:LandslideCauseNature ;
+.
+
+landslidecausenature:N
+    a skos:Concept ;
+    rdfs:label "NATURAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/LandslideCauseNature"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Natural due to natural processes such as river undercutting, frost, rainfall as a high magnitude event or long term rainfall."@en ;
+    skos:inScheme ref:LandslideCauseNature ;
+    skos:notation "N"@en ;
+    skos:prefLabel "NATURAL"@en ;
+    skos:topConceptOf ref:LandslideCauseNature ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:LandslideCauseNature
+    a skos:ConceptScheme ;
+    dcterms:created "2001-08-30"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/LandslideCauseNature"^^xsd:anyURI ;
+    dcterms:modified "2001-09-19"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
+    skos:definition "Dictionary table denoting whether a landslide was caused by natural processes (eg high rainfall) or by man-made activity (eg excavation)."@en ;
+    skos:hasTopConcept
+        landslidecausenature:A ,
+        landslidecausenature:I ,
+        landslidecausenature:N ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_LS_CAUSE_NATURE)"@en ;
+    skos:prefLabel "Landslide Cause Nature"@en ;
+.

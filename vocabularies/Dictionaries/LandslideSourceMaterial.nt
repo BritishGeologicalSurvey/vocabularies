@@ -1,0 +1,54 @@
+<http://data.bgs.ac.uk/ref/LandslideSourceMaterial> <http://purl.org/dc/terms/created> "2001-08-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/LandslideSourceMaterial> <http://purl.org/dc/terms/creator> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/ref/LandslideSourceMaterial> <http://purl.org/dc/terms/identifier> "http://data.bgs.ac.uk/ref/LandslideSourceMaterial"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/ref/LandslideSourceMaterial> <http://purl.org/dc/terms/modified> "2001-10-11"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://data.bgs.ac.uk/ref/LandslideSourceMaterial> <http://purl.org/dc/terms/publisher> <http://data.bgs.ac.uk/id/org/bgs> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/DEBRIS> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideSourceMaterial"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/EARTH> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideSourceMaterial"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/MUD> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideSourceMaterial"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/ROCK> <http://purl.org/dc/terms/source> "http://data.bgs.ac.uk/ref/LandslideSourceMaterial"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/DEBRIS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/EARTH> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/MUD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/ROCK> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://data.bgs.ac.uk/ref/LandslideSourceMaterial> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/DEBRIS> <http://www.w3.org/2000/01/rdf-schema#label> "DEBRIS"@en .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/EARTH> <http://www.w3.org/2000/01/rdf-schema#label> "EARTH"@en .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/MUD> <http://www.w3.org/2000/01/rdf-schema#label> "MUD"@en .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/ROCK> <http://www.w3.org/2000/01/rdf-schema#label> "ROCK"@en .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/DEBRIS> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/EARTH> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/MUD> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/ROCK> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/stable> .
+<http://data.bgs.ac.uk/ref/LandslideSourceMaterial> <http://purl.org/linked-data/registry#status> <https://linked.data.gov.au/def/reg-statuses/experimental> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/DEBRIS> <http://www.w3.org/2004/02/skos/core#definition> "Debris.Coarse grained engineering soils dominated by material of gravel size or greater (including boulders)"@en .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/EARTH> <http://www.w3.org/2004/02/skos/core#definition> "Earth. Fine-grained engineering soils dominated by clay to sand-size fractions."@en .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/MUD> <http://www.w3.org/2004/02/skos/core#definition> "Mud"@en .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/ROCK> <http://www.w3.org/2004/02/skos/core#definition> "Rock. Engineering rock lithified or indurated to a degree that it cannot be excavated by digging."@en .
+<http://data.bgs.ac.uk/ref/LandslideSourceMaterial> <http://www.w3.org/2004/02/skos/core#definition> "Dictionary table with codes denoting dominant constituents of material making up the landslide -  for example: debris (mainly gravel or pebbles), earth (dominantly clay) etc.."@en .
+<http://data.bgs.ac.uk/ref/LandslideSourceMaterial> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideSourceMaterial/DEBRIS> .
+<http://data.bgs.ac.uk/ref/LandslideSourceMaterial> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideSourceMaterial/EARTH> .
+<http://data.bgs.ac.uk/ref/LandslideSourceMaterial> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideSourceMaterial/MUD> .
+<http://data.bgs.ac.uk/ref/LandslideSourceMaterial> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://data.bgs.ac.uk/id/LandslideSourceMaterial/ROCK> .
+<http://data.bgs.ac.uk/ref/LandslideSourceMaterial> <http://www.w3.org/2004/02/skos/core#historyNote> "Created for internal use in corporate BGS relational database (dictionary table DIC_LS_DOM_SOURCE_MAT)"@en .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/DEBRIS> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideSourceMaterial> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/EARTH> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideSourceMaterial> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/MUD> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideSourceMaterial> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/ROCK> <http://www.w3.org/2004/02/skos/core#inScheme> <http://data.bgs.ac.uk/ref/LandslideSourceMaterial> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/DEBRIS> <http://www.w3.org/2004/02/skos/core#notation> "DEBRIS"@en .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/EARTH> <http://www.w3.org/2004/02/skos/core#notation> "EARTH"@en .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/MUD> <http://www.w3.org/2004/02/skos/core#notation> "MUD"@en .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/ROCK> <http://www.w3.org/2004/02/skos/core#notation> "ROCK"@en .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/DEBRIS> <http://www.w3.org/2004/02/skos/core#prefLabel> "DEBRIS"@en .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/EARTH> <http://www.w3.org/2004/02/skos/core#prefLabel> "EARTH"@en .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/MUD> <http://www.w3.org/2004/02/skos/core#prefLabel> "MUD"@en .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/ROCK> <http://www.w3.org/2004/02/skos/core#prefLabel> "ROCK"@en .
+<http://data.bgs.ac.uk/ref/LandslideSourceMaterial> <http://www.w3.org/2004/02/skos/core#prefLabel> "Landslide Source Material"@en .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/DEBRIS> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideSourceMaterial> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/EARTH> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideSourceMaterial> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/MUD> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideSourceMaterial> .
+<http://data.bgs.ac.uk/id/LandslideSourceMaterial/ROCK> <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://data.bgs.ac.uk/ref/LandslideSourceMaterial> .
+<http://data.bgs.ac.uk/id/org/bgs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/name> "British Geological Survey" .
+<http://data.bgs.ac.uk/id/org/bgs> <https://schema.org/url> "https://www.bgs.ac.uk/"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+

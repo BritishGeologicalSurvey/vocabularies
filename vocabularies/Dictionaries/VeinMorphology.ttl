@@ -1,0 +1,94 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX n-: <http://data.bgs.ac.uk/id/VeinMorphology/->
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX veinmorphology: <http://data.bgs.ac.uk/id/VeinMorphology/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+n-:1
+    a skos:Concept ;
+    rdfs:label "UNRECORDED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinMorphology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNRECORDED"@en ;
+    skos:inScheme ref:VeinMorphology ;
+    skos:notation "-1"@en ;
+    skos:prefLabel "UNRECORDED"@en ;
+    skos:topConceptOf ref:VeinMorphology ;
+.
+
+veinmorphology:1
+    a skos:Concept ;
+    rdfs:label "PLANAR"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinMorphology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PLANAR"@en ;
+    skos:inScheme ref:VeinMorphology ;
+    skos:notation "1"@en ;
+    skos:prefLabel "PLANAR"@en ;
+    skos:topConceptOf ref:VeinMorphology ;
+.
+
+veinmorphology:2
+    a skos:Concept ;
+    rdfs:label "NON-PLANAR"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinMorphology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NON-PLANAR"@en ;
+    skos:inScheme ref:VeinMorphology ;
+    skos:notation "2"@en ;
+    skos:prefLabel "NON-PLANAR"@en ;
+    skos:topConceptOf ref:VeinMorphology ;
+.
+
+veinmorphology:3
+    a skos:Concept ;
+    rdfs:label "EN ECHELON"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinMorphology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "EN ECHELON"@en ;
+    skos:inScheme ref:VeinMorphology ;
+    skos:notation "3"@en ;
+    skos:prefLabel "EN ECHELON"@en ;
+    skos:topConceptOf ref:VeinMorphology ;
+.
+
+veinmorphology:4
+    a skos:Concept ;
+    rdfs:label "CONJUGATE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/VeinMorphology"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CONJUGATE"@en ;
+    skos:inScheme ref:VeinMorphology ;
+    skos:notation "4"@en ;
+    skos:prefLabel "CONJUGATE"@en ;
+    skos:topConceptOf ref:VeinMorphology ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:VeinMorphology
+    a skos:ConceptScheme ;
+    dcterms:created "1993-01-07"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/VeinMorphology"^^xsd:anyURI ;
+    dcterms:modified "1999-09-23"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of vein morphologies in the surface of measurement, eg planar, en echelon, conjugate."@en ;
+    skos:hasTopConcept
+        n-:1 ,
+        veinmorphology:1 ,
+        veinmorphology:2 ,
+        veinmorphology:3 ,
+        veinmorphology:4 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_VEIN_FORM)"@en ;
+    skos:prefLabel "Vein Morphology"@en ;
+.

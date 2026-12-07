@@ -1,0 +1,158 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX dip: <http://data.bgs.ac.uk/id/Dip/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+dip:CORRUG
+    a skos:Concept ;
+    rdfs:label "CORRUGATED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Dip"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CORRUGATED OR WAVY SURFACE WITH SMALL SCALE, SHORT WAVELENGTH FOLDS"@en ;
+    skos:inScheme ref:Dip ;
+    skos:notation "CORRUG"@en ;
+    skos:prefLabel "CORRUGATED"@en ;
+    skos:topConceptOf ref:Dip ;
+.
+
+dip:GENTL
+    a skos:Concept ;
+    rdfs:label "GENTLE"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Dip"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INCLINED PLANAR SURFACE, DIP 1 TO 5 DEGREES"@en ;
+    skos:inScheme ref:Dip ;
+    skos:notation "GENTL"@en ;
+    skos:prefLabel "GENTLE"@en ;
+    skos:topConceptOf ref:Dip ;
+.
+
+dip:GUND
+    a skos:Concept ;
+    rdfs:label "GENTLY UNDULATING"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Dip"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNDULATING SURFACE, GENERAL DISPOSITION HORIZONTAL"@en ;
+    skos:inScheme ref:Dip ;
+    skos:notation "GUND"@en ;
+    skos:prefLabel "GENTLY UNDULATING"@en ;
+    skos:topConceptOf ref:Dip ;
+.
+
+dip:HORIZ
+    a skos:Concept ;
+    rdfs:label "HORIZONTAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Dip"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PLANAR SURFACE, GENERAL DISPOSITION HORIZONTAL"@en ;
+    skos:inScheme ref:Dip ;
+    skos:notation "HORIZ"@en ;
+    skos:prefLabel "HORIZONTAL"@en ;
+    skos:topConceptOf ref:Dip ;
+.
+
+dip:INCL
+    a skos:Concept ;
+    rdfs:label "INCLINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Dip"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INCLINED PLANAR SURFACE, DIP 6 TO 30 DEGREES"@en ;
+    skos:inScheme ref:Dip ;
+    skos:notation "INCL"@en ;
+    skos:prefLabel "INCLINED"@en ;
+    skos:topConceptOf ref:Dip ;
+.
+
+dip:SDU
+    a skos:Concept ;
+    rdfs:label "STRIKE, DIP UNKNOWN"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Dip"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "USED WHEN STRIKE DIRECTION IS MEASUREABLE, BUT DIP DIRECTION IS UNKNOWN"@en ;
+    skos:inScheme ref:Dip ;
+    skos:notation "SDU"@en ;
+    skos:prefLabel "STRIKE, DIP UNKNOWN"@en ;
+    skos:topConceptOf ref:Dip ;
+.
+
+dip:STEEP
+    a skos:Concept ;
+    rdfs:label "STEEPLY INCLINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Dip"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "INCLINED PLANAR SURFACE, DIP 31 TO 89 DEGREES"@en ;
+    skos:inScheme ref:Dip ;
+    skos:notation "STEEP"@en ;
+    skos:prefLabel "STEEPLY INCLINED"@en ;
+    skos:topConceptOf ref:Dip ;
+.
+
+dip:UNDI
+    a skos:Concept ;
+    rdfs:label "UNDULATING INCLINED"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Dip"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNDULATING SURFACE, INCLINED"@en ;
+    skos:inScheme ref:Dip ;
+    skos:notation "UNDI"@en ;
+    skos:prefLabel "UNDULATING INCLINED"@en ;
+    skos:topConceptOf ref:Dip ;
+.
+
+dip:UNDV
+    a skos:Concept ;
+    rdfs:label "UNDULATING VERTICAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Dip"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "UNDULATING SURFACE, GENERAL DISPOSITION VERTICAL"@en ;
+    skos:inScheme ref:Dip ;
+    skos:notation "UNDV"@en ;
+    skos:prefLabel "UNDULATING VERTICAL"@en ;
+    skos:topConceptOf ref:Dip ;
+.
+
+dip:VERTIC
+    a skos:Concept ;
+    rdfs:label "VERTICAL"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Dip"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "PLANAR SURFACE, GENERAL DISPOSITION VERTICAL"@en ;
+    skos:inScheme ref:Dip ;
+    skos:notation "VERTIC"@en ;
+    skos:prefLabel "VERTICAL"@en ;
+    skos:topConceptOf ref:Dip ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:Dip
+    a skos:ConceptScheme ;
+    dcterms:created "2004-06-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/Dip"^^xsd:anyURI ;
+    dcterms:modified "2004-11-16"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary of generalized dip of a surface based on estimation or inference.                                                              "@en ;
+    skos:hasTopConcept
+        dip:CORRUG ,
+        dip:GENTL ,
+        dip:GUND ,
+        dip:HORIZ ,
+        dip:INCL ,
+        dip:SDU ,
+        dip:STEEP ,
+        dip:UNDI ,
+        dip:UNDV ,
+        dip:VERTIC ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GEN_DIP)"@en ;
+    skos:prefLabel "Dip"@en ;
+.

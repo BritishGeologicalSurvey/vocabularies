@@ -1,0 +1,132 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX geotechnicaltriaxialsamplecondition: <http://data.bgs.ac.uk/id/GeotechnicalTriaxialSampleCondition/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+geotechnicaltriaxialsamplecondition:C
+    a skos:Concept ;
+    rdfs:label "Compacted"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialSampleCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Compacted"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialSampleCondition ;
+    skos:notation "C"@en ;
+    skos:prefLabel "Compacted"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialSampleCondition ;
+.
+
+geotechnicaltriaxialsamplecondition:CORE
+    a skos:Concept ;
+    rdfs:label "Core"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialSampleCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Core"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialSampleCondition ;
+    skos:notation "CORE"@en ;
+    skos:prefLabel "Core"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialSampleCondition ;
+.
+
+geotechnicaltriaxialsamplecondition:N
+    a skos:Concept ;
+    rdfs:label "Recompacted"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialSampleCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Recompacted"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialSampleCondition ;
+    skos:notation "N"@en ;
+    skos:prefLabel "Recompacted"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialSampleCondition ;
+.
+
+geotechnicaltriaxialsamplecondition:PLASTIC
+    a skos:Concept ;
+    rdfs:label "Plastic"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialSampleCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Plastic"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialSampleCondition ;
+    skos:notation "PLASTIC"@en ;
+    skos:prefLabel "Plastic"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialSampleCondition ;
+.
+
+geotechnicaltriaxialsamplecondition:R
+    a skos:Concept ;
+    rdfs:label "Remoulded"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialSampleCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Remoulded"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialSampleCondition ;
+    skos:notation "R"@en ;
+    skos:prefLabel "Remoulded"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialSampleCondition ;
+.
+
+geotechnicaltriaxialsamplecondition:S
+    a skos:Concept ;
+    rdfs:label "Softened specimen"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialSampleCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Softened specimen"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialSampleCondition ;
+    skos:notation "S"@en ;
+    skos:prefLabel "Softened specimen"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialSampleCondition ;
+.
+
+geotechnicaltriaxialsamplecondition:U
+    a skos:Concept ;
+    rdfs:label "Undisturbed"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialSampleCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Undisturbed"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialSampleCondition ;
+    skos:notation "U"@en ;
+    skos:prefLabel "Undisturbed"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialSampleCondition ;
+.
+
+geotechnicaltriaxialsamplecondition:VE
+    a skos:Concept ;
+    rdfs:label "Vertical Extrusion"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialSampleCondition"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Vertical Extrusion"@en ;
+    skos:inScheme ref:GeotechnicalTriaxialSampleCondition ;
+    skos:notation "VE"@en ;
+    skos:prefLabel "Vertical Extrusion"@en ;
+    skos:topConceptOf ref:GeotechnicalTriaxialSampleCondition ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:GeotechnicalTriaxialSampleCondition
+    a skos:ConceptScheme ;
+    dcterms:created "2008-09-10"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/GeotechnicalTriaxialSampleCondition"^^xsd:anyURI ;
+    dcterms:modified "2016-01-08"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geotechnical Database Dictionary Table - Triaxial sample condition"@en ;
+    skos:hasTopConcept
+        geotechnicaltriaxialsamplecondition:C ,
+        geotechnicaltriaxialsamplecondition:CORE ,
+        geotechnicaltriaxialsamplecondition:N ,
+        geotechnicaltriaxialsamplecondition:PLASTIC ,
+        geotechnicaltriaxialsamplecondition:R ,
+        geotechnicaltriaxialsamplecondition:S ,
+        geotechnicaltriaxialsamplecondition:U ,
+        geotechnicaltriaxialsamplecondition:VE ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_GTCH_TRIG_COND)"@en ;
+    skos:prefLabel "Geotechnical Triaxial Sample Condition"@en ;
+.

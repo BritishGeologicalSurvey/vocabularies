@@ -1,0 +1,1887 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX workflowurltext: <http://data.bgs.ac.uk/id/WorkflowURLText/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+workflowurltext:1
+    a skos:Concept ;
+    rdfs:label "Enter new data to be used in modelling into corporate databases."@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Enter new data to be used in modelling into corporate databases."@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "1"@en ;
+    skos:prefLabel "Enter new data to be used in modelling into corporate databases."@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:10
+    a skos:Concept ;
+    rdfs:label "'Overview' documents"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "'Overview' documents"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "10"@en ;
+    skos:prefLabel "'Overview' documents"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:100
+    a skos:Concept ;
+    rdfs:label "About the 3D Modelling System: background"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "About the 3D Modelling System: background"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "100"@en ;
+    skos:prefLabel "About the 3D Modelling System: background"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:101
+    a skos:Concept ;
+    rdfs:label "About the 3D Modelling System: reports and other products"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "About the 3D Modelling System: reports and other products"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "101"@en ;
+    skos:prefLabel "About the 3D Modelling System: reports and other products"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:102
+    a skos:Concept ;
+    rdfs:label "BGS Intranet modelling links"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "BGS Intranet modelling links"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "102"@en ;
+    skos:prefLabel "BGS Intranet modelling links"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:103
+    a skos:Concept ;
+    rdfs:label "Sample models"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sample models"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "103"@en ;
+    skos:prefLabel "Sample models"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:104
+    a skos:Concept ;
+    rdfs:label "Digital Geoscience Spatial Models and the Future of the Geological Map."@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Digital Geoscience Spatial Models and the Future of the Geological Map."@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "104"@en ;
+    skos:prefLabel "Digital Geoscience Spatial Models and the Future of the Geological Map."@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:105
+    a skos:Concept ;
+    rdfs:label "Programme proposal"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Programme proposal"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "105"@en ;
+    skos:prefLabel "Programme proposal"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:106
+    a skos:Concept ;
+    rdfs:label "Scoping study report"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Scoping study report"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "106"@en ;
+    skos:prefLabel "Scoping study report"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:107
+    a skos:Concept ;
+    rdfs:label "Bid for funds for a 5 year programme"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Bid for funds for a 5 year programme"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "107"@en ;
+    skos:prefLabel "Bid for funds for a 5 year programme"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:108
+    a skos:Concept ;
+    rdfs:label "Mid term review"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Mid term review"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "108"@en ;
+    skos:prefLabel "Mid term review"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:109
+    a skos:Concept ;
+    rdfs:label "Building Confidence in Geological Models (a - PPT)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Building Confidence in Geological Models (a - PPT)"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "109"@en ;
+    skos:prefLabel "Building Confidence in Geological Models (a - PPT)"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:11
+    a skos:Concept ;
+    rdfs:label "Who to contact when planning your 3D model"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Who to contact when planning your 3D model"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "11"@en ;
+    skos:prefLabel "Who to contact when planning your 3D model"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:110
+    a skos:Concept ;
+    rdfs:label "Building Confidence in Geological Models (b - report)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Building Confidence in Geological Models (b - report)"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "110"@en ;
+    skos:prefLabel "Building Confidence in Geological Models (b - report)"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:111
+    a skos:Concept ;
+    rdfs:label "Building Confidence in Geological Models (c - appendix)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Building Confidence in Geological Models (c - appendix)"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "111"@en ;
+    skos:prefLabel "Building Confidence in Geological Models (c - appendix)"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:112
+    a skos:Concept ;
+    rdfs:label "Short guide to 3D Modelling System Best Practice"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Short guide to 3D Modelling System Best Practice"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "112"@en ;
+    skos:prefLabel "Short guide to 3D Modelling System Best Practice"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:113
+    a skos:Concept ;
+    rdfs:label "NEXTMAP DTM retrieval"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NEXTMAP DTM retrieval"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "113"@en ;
+    skos:prefLabel "NEXTMAP DTM retrieval"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:114
+    a skos:Concept ;
+    rdfs:label "An introduction to the 3D Modelling System"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "An introduction to the 3D Modelling System"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "114"@en ;
+    skos:prefLabel "An introduction to the 3D Modelling System"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:115
+    a skos:Concept ;
+    rdfs:label "Atlantic Margin"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Atlantic Margin"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "115"@en ;
+    skos:prefLabel "Atlantic Margin"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:116
+    a skos:Concept ;
+    rdfs:label "Uncertainty analysis"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Uncertainty analysis"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "116"@en ;
+    skos:prefLabel "Uncertainty analysis"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:117
+    a skos:Concept ;
+    rdfs:label "Modelling in deformed terranes"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Modelling in deformed terranes"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "117"@en ;
+    skos:prefLabel "Modelling in deformed terranes"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:118
+    a skos:Concept ;
+    rdfs:label "A collection of key aspects of the 3D Modelling System"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A collection of key aspects of the 3D Modelling System"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "118"@en ;
+    skos:prefLabel "A collection of key aspects of the 3D Modelling System"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:119
+    a skos:Concept ;
+    rdfs:label "XMML, OGC and GML"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "XMML, OGC and GML"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "119"@en ;
+    skos:prefLabel "XMML, OGC and GML"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:12
+    a skos:Concept ;
+    rdfs:label "'Modelling & Interpretation' documents"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "'Modelling & Interpretation' documents"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "12"@en ;
+    skos:prefLabel "'Modelling & Interpretation' documents"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:120
+    a skos:Concept ;
+    rdfs:label "Approaches to the measurement of uncertainty in geoscience data modelling"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Approaches to the measurement of uncertainty in geoscience data modelling"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "120"@en ;
+    skos:prefLabel "Approaches to the measurement of uncertainty in geoscience data modelling"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:121
+    a skos:Concept ;
+    rdfs:label "LithoFrame"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "LithoFrame"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "121"@en ;
+    skos:prefLabel "LithoFrame"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:122
+    a skos:Concept ;
+    rdfs:label "3D Visualisation Facility"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "3D Visualisation Facility"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "122"@en ;
+    skos:prefLabel "3D Visualisation Facility"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:123
+    a skos:Concept ;
+    rdfs:label "Reports list produced by the 3D Modelling System"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Reports list produced by the 3D Modelling System"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "123"@en ;
+    skos:prefLabel "Reports list produced by the 3D Modelling System"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:124
+    a skos:Concept ;
+    rdfs:label "Licensing 3DG data"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Licensing 3DG data"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "124"@en ;
+    skos:prefLabel "Licensing 3DG data"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:125
+    a skos:Concept ;
+    rdfs:label "Documenting and Quantifying Uncertainty in your 3D model"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Documenting and Quantifying Uncertainty in your 3D model"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "125"@en ;
+    skos:prefLabel "Documenting and Quantifying Uncertainty in your 3D model"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:126
+    a skos:Concept ;
+    rdfs:label "How to build a fishbone diagram"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "How to build a fishbone diagram"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "126"@en ;
+    skos:prefLabel "How to build a fishbone diagram"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:127
+    a skos:Concept ;
+    rdfs:label "Other 3D Modelling System reports and presentations"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Other 3D Modelling System reports and presentations"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "127"@en ;
+    skos:prefLabel "Other 3D Modelling System reports and presentations"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:128
+    a skos:Concept ;
+    rdfs:label "User guide for textbase markup"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "User guide for textbase markup"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "128"@en ;
+    skos:prefLabel "User guide for textbase markup"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:129
+    a skos:Concept ;
+    rdfs:label "About the 3D Modelling System: news, newsletters, announcements etc"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "About the 3D Modelling System: news, newsletters, announcements etc"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "129"@en ;
+    skos:prefLabel "About the 3D Modelling System: news, newsletters, announcements etc"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:13
+    a skos:Concept ;
+    rdfs:label "'Visualisation' documents"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "'Visualisation' documents"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "13"@en ;
+    skos:prefLabel "'Visualisation' documents"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:130
+    a skos:Concept ;
+    rdfs:label "Key 3D Modelling System contacts"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Key 3D Modelling System contacts"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "130"@en ;
+    skos:prefLabel "Key 3D Modelling System contacts"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:131
+    a skos:Concept ;
+    rdfs:label "Project completion report"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Project completion report"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "131"@en ;
+    skos:prefLabel "Project completion report"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:132
+    a skos:Concept ;
+    rdfs:label "Structural modelling in the Midland Valley"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Structural modelling in the Midland Valley"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "132"@en ;
+    skos:prefLabel "Structural modelling in the Midland Valley"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:133
+    a skos:Concept ;
+    rdfs:label "Help on using modelling checklists"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Help on using modelling checklists"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "133"@en ;
+    skos:prefLabel "Help on using modelling checklists"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:134
+    a skos:Concept ;
+    rdfs:label "Duplicate an existing dataset metadata record and enter metadata"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Duplicate an existing dataset metadata record and enter metadata"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "134"@en ;
+    skos:prefLabel "Duplicate an existing dataset metadata record and enter metadata"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:135
+    a skos:Concept ;
+    rdfs:label "Review your models using the attribute search application"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Review your models using the attribute search application"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "135"@en ;
+    skos:prefLabel "Review your models using the attribute search application"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:136
+    a skos:Concept ;
+    rdfs:label "Metadata home page"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metadata home page"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "136"@en ;
+    skos:prefLabel "Metadata home page"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:137
+    a skos:Concept ;
+    rdfs:label "Closure home page"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Closure home page"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "137"@en ;
+    skos:prefLabel "Closure home page"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:138
+    a skos:Concept ;
+    rdfs:label "Adjust your project plan in light of experiences"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Adjust your project plan in light of experiences"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "138"@en ;
+    skos:prefLabel "Adjust your project plan in light of experiences"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:139
+    a skos:Concept ;
+    rdfs:label "How to complete an existing metadata record"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "How to complete an existing metadata record"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "139"@en ;
+    skos:prefLabel "How to complete an existing metadata record"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:14
+    a skos:Concept ;
+    rdfs:label "Who to contact regarding metadata issues"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Who to contact regarding metadata issues"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "14"@en ;
+    skos:prefLabel "Who to contact regarding metadata issues"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:140
+    a skos:Concept ;
+    rdfs:label "How to enter model visualisations metadata"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "How to enter model visualisations metadata"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "140"@en ;
+    skos:prefLabel "How to enter model visualisations metadata"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:141
+    a skos:Concept ;
+    rdfs:label "Select your metadata record and load model to GLOS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Select your metadata record and load model to GLOS"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "141"@en ;
+    skos:prefLabel "Select your metadata record and load model to GLOS"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:142
+    a skos:Concept ;
+    rdfs:label "Document the surfaces in your model and queue for GSF loading"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Document the surfaces in your model and queue for GSF loading"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "142"@en ;
+    skos:prefLabel "Document the surfaces in your model and queue for GSF loading"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:143
+    a skos:Concept ;
+    rdfs:label "Resource Implications of the 3D Modelling System Workflow"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Resource Implications of the 3D Modelling System Workflow"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "143"@en ;
+    skos:prefLabel "Resource Implications of the 3D Modelling System Workflow"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:15
+    a skos:Concept ;
+    rdfs:label "'Reporting' documents"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "'Reporting' documents"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "15"@en ;
+    skos:prefLabel "'Reporting' documents"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:16
+    a skos:Concept ;
+    rdfs:label "Who to contact when reporting on your models"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Who to contact when reporting on your models"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "16"@en ;
+    skos:prefLabel "Who to contact when reporting on your models"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:17
+    a skos:Concept ;
+    rdfs:label "'Archiving' documents"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "'Archiving' documents"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "17"@en ;
+    skos:prefLabel "'Archiving' documents"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:18
+    a skos:Concept ;
+    rdfs:label "Who to contact when archiving your models"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Who to contact when archiving your models"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "18"@en ;
+    skos:prefLabel "Who to contact when archiving your models"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:19
+    a skos:Concept ;
+    rdfs:label "'Closure' documents"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "'Closure' documents"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "19"@en ;
+    skos:prefLabel "'Closure' documents"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:2
+    a skos:Concept ;
+    rdfs:label "Use the Data Portal GIS to prepare your datasets for modelling."@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Use the Data Portal GIS to prepare your datasets for modelling."@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "2"@en ;
+    skos:prefLabel "Use the Data Portal GIS to prepare your datasets for modelling."@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:20
+    a skos:Concept ;
+    rdfs:label "Who to contact when closing your project"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Who to contact when closing your project"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "20"@en ;
+    skos:prefLabel "Who to contact when closing your project"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:21
+    a skos:Concept ;
+    rdfs:label "Who to contact when producing models"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Who to contact when producing models"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "21"@en ;
+    skos:prefLabel "Who to contact when producing models"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:22
+    a skos:Concept ;
+    rdfs:label "Creation of a BGS corporate standard 3D model"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Creation of a BGS corporate standard 3D model"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "22"@en ;
+    skos:prefLabel "Creation of a BGS corporate standard 3D model"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:23
+    a skos:Concept ;
+    rdfs:label "Establishing a Standard Stratigraphic Model"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Establishing a Standard Stratigraphic Model"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "23"@en ;
+    skos:prefLabel "Establishing a Standard Stratigraphic Model"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:24
+    a skos:Concept ;
+    rdfs:label "A model project plan is available (draft)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "A model project plan is available (draft)"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "24"@en ;
+    skos:prefLabel "A model project plan is available (draft)"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:25
+    a skos:Concept ;
+    rdfs:label "Utilise the BGS project management system"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Utilise the BGS project management system"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "25"@en ;
+    skos:prefLabel "Utilise the BGS project management system"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:26
+    a skos:Concept ;
+    rdfs:label "Spatial based model search (GIS)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Spatial based model search (GIS)"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "26"@en ;
+    skos:prefLabel "Spatial based model search (GIS)"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:27
+    a skos:Concept ;
+    rdfs:label "Textbase (Reports)"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Textbase (Reports)"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "27"@en ;
+    skos:prefLabel "Textbase (Reports)"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:28
+    a skos:Concept ;
+    rdfs:label "Attributes based model search"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Attributes based model search"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "28"@en ;
+    skos:prefLabel "Attributes based model search"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:29
+    a skos:Concept ;
+    rdfs:label "Consult best practice documents and proceed with modelling activities"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Consult best practice documents and proceed with modelling activities"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "29"@en ;
+    skos:prefLabel "Consult best practice documents and proceed with modelling activities"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:3
+    a skos:Concept ;
+    rdfs:label "Refine/modify your datasets for modelling"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Refine/modify your datasets for modelling"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "3"@en ;
+    skos:prefLabel "Refine/modify your datasets for modelling"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:30
+    a skos:Concept ;
+    rdfs:label "Undertake modelling activities including visualisation"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Undertake modelling activities including visualisation"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "30"@en ;
+    skos:prefLabel "Undertake modelling activities including visualisation"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:31
+    a skos:Concept ;
+    rdfs:label "Document any new best practice devised during modelling activities"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Document any new best practice devised during modelling activities"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "31"@en ;
+    skos:prefLabel "Document any new best practice devised during modelling activities"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:32
+    a skos:Concept ;
+    rdfs:label "Consider entering any new reports relating to your model into the textbase"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Consider entering any new reports relating to your model into the textbase"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "32"@en ;
+    skos:prefLabel "Consider entering any new reports relating to your model into the textbase"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:33
+    a skos:Concept ;
+    rdfs:label "Consult best practice documents for generating visualisations"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Consult best practice documents for generating visualisations"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "33"@en ;
+    skos:prefLabel "Consult best practice documents for generating visualisations"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:34
+    a skos:Concept ;
+    rdfs:label "Review your models using the GIS application"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Review your models using the GIS application"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "34"@en ;
+    skos:prefLabel "Review your models using the GIS application"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:35
+    a skos:Concept ;
+    rdfs:label "Document the surfaces in your model"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Document the surfaces in your model"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "35"@en ;
+    skos:prefLabel "Document the surfaces in your model"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:36
+    a skos:Concept ;
+    rdfs:label "Control permissions for accessing your models"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Control permissions for accessing your models"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "36"@en ;
+    skos:prefLabel "Control permissions for accessing your models"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:37
+    a skos:Concept ;
+    rdfs:label "Who to contact to obtain project acceptance for your model"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Who to contact to obtain project acceptance for your model"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "37"@en ;
+    skos:prefLabel "Who to contact to obtain project acceptance for your model"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:38
+    a skos:Concept ;
+    rdfs:label "Who to contact to obtain approval for your model"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Who to contact to obtain approval for your model"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "38"@en ;
+    skos:prefLabel "Who to contact to obtain approval for your model"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:39
+    a skos:Concept ;
+    rdfs:label "About the GSF and exporting data for storage in this non-proprietory format"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "About the GSF and exporting data for storage in this non-proprietory format"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "39"@en ;
+    skos:prefLabel "About the GSF and exporting data for storage in this non-proprietory format"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:4
+    a skos:Concept ;
+    rdfs:label "Any changes to existing data should be fed back to corporate databases"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Any changes to existing data should be fed back to corporate databases"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "4"@en ;
+    skos:prefLabel "Any changes to existing data should be fed back to corporate databases"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:40
+    a skos:Concept ;
+    rdfs:label "About the GLOS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "About the GLOS"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "40"@en ;
+    skos:prefLabel "About the GLOS"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:41
+    a skos:Concept ;
+    rdfs:label "Carry out project closure procedures"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Carry out project closure procedures"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "41"@en ;
+    skos:prefLabel "Carry out project closure procedures"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:42
+    a skos:Concept ;
+    rdfs:label "Create a modelling checklist"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Create a modelling checklist"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "42"@en ;
+    skos:prefLabel "Create a modelling checklist"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:43
+    a skos:Concept ;
+    rdfs:label "Request permission to enter 3D data"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Request permission to enter 3D data"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "43"@en ;
+    skos:prefLabel "Request permission to enter 3D data"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:44
+    a skos:Concept ;
+    rdfs:label "How to initiate a new metadata record from scratch"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "How to initiate a new metadata record from scratch"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "44"@en ;
+    skos:prefLabel "How to initiate a new metadata record from scratch"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:45
+    a skos:Concept ;
+    rdfs:label "Initiate a new metadata record from scratch"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Initiate a new metadata record from scratch"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "45"@en ;
+    skos:prefLabel "Initiate a new metadata record from scratch"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:46
+    a skos:Concept ;
+    rdfs:label "How to create a new metadata record by duplication"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "How to create a new metadata record by duplication"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "46"@en ;
+    skos:prefLabel "How to create a new metadata record by duplication"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:47
+    a skos:Concept ;
+    rdfs:label "Select a metadata record and start a duplicate record"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Select a metadata record and start a duplicate record"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "47"@en ;
+    skos:prefLabel "Select a metadata record and start a duplicate record"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:48
+    a skos:Concept ;
+    rdfs:label "How to edit an existing metadata record"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "How to edit an existing metadata record"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "48"@en ;
+    skos:prefLabel "How to edit an existing metadata record"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:49
+    a skos:Concept ;
+    rdfs:label "Select a metadata record for viewing or editing"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Select a metadata record for viewing or editing"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "49"@en ;
+    skos:prefLabel "Select a metadata record for viewing or editing"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:5
+    a skos:Concept ;
+    rdfs:label "Who to contact when selecting and preparing your data"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Who to contact when selecting and preparing your data"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "5"@en ;
+    skos:prefLabel "Who to contact when selecting and preparing your data"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:50
+    a skos:Concept ;
+    rdfs:label "Select a metadata record and run completion report"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Select a metadata record and run completion report"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "50"@en ;
+    skos:prefLabel "Select a metadata record and run completion report"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:51
+    a skos:Concept ;
+    rdfs:label "How to initiate and enter a new dataset metadata record"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "How to initiate and enter a new dataset metadata record"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "51"@en ;
+    skos:prefLabel "How to initiate and enter a new dataset metadata record"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:52
+    a skos:Concept ;
+    rdfs:label "Initiate a new dataset metadata record from scratch and enter metadata"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Initiate a new dataset metadata record from scratch and enter metadata"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "52"@en ;
+    skos:prefLabel "Initiate a new dataset metadata record from scratch and enter metadata"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:53
+    a skos:Concept ;
+    rdfs:label "How to initiate and enter a new model metadata record"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "How to initiate and enter a new model metadata record"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "53"@en ;
+    skos:prefLabel "How to initiate and enter a new model metadata record"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:54
+    a skos:Concept ;
+    rdfs:label "Initiate a new model metadata record from scratch and enter metadata"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Initiate a new model metadata record from scratch and enter metadata"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "54"@en ;
+    skos:prefLabel "Initiate a new model metadata record from scratch and enter metadata"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:55
+    a skos:Concept ;
+    rdfs:label "Duplicate an existing model metadata record and enter metadata"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Duplicate an existing model metadata record and enter metadata"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "55"@en ;
+    skos:prefLabel "Duplicate an existing model metadata record and enter metadata"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:56
+    a skos:Concept ;
+    rdfs:label "Update dataset metadata in response to changes made during modelling activities"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Update dataset metadata in response to changes made during modelling activities"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "56"@en ;
+    skos:prefLabel "Update dataset metadata in response to changes made during modelling activities"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:57
+    a skos:Concept ;
+    rdfs:label "How to enter geological model and software environment metadata"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "How to enter geological model and software environment metadata"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "57"@en ;
+    skos:prefLabel "How to enter geological model and software environment metadata"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:58
+    a skos:Concept ;
+    rdfs:label "Select your metadata record and enter geological model and software metadata"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Select your metadata record and enter geological model and software metadata"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "58"@en ;
+    skos:prefLabel "Select your metadata record and enter geological model and software metadata"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:59
+    a skos:Concept ;
+    rdfs:label "How to complete GLOS file metadata"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "How to complete GLOS file metadata"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "59"@en ;
+    skos:prefLabel "How to complete GLOS file metadata"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:6
+    a skos:Concept ;
+    rdfs:label "'Data selection' documents"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "'Data selection' documents"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "6"@en ;
+    skos:prefLabel "'Data selection' documents"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:60
+    a skos:Concept ;
+    rdfs:label "Select your metadata record and complete GLOS file metadata"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Select your metadata record and complete GLOS file metadata"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "60"@en ;
+    skos:prefLabel "Select your metadata record and complete GLOS file metadata"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:61
+    a skos:Concept ;
+    rdfs:label "Select your metadata record and enter visualisations metadata"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Select your metadata record and enter visualisations metadata"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "61"@en ;
+    skos:prefLabel "Select your metadata record and enter visualisations metadata"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:62
+    a skos:Concept ;
+    rdfs:label "How to associate metadata records"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "How to associate metadata records"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "62"@en ;
+    skos:prefLabel "How to associate metadata records"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:63
+    a skos:Concept ;
+    rdfs:label "Select your metadata record and enter associations with datasets/other models"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Select your metadata record and enter associations with datasets/other models"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "63"@en ;
+    skos:prefLabel "Select your metadata record and enter associations with datasets/other models"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:64
+    a skos:Concept ;
+    rdfs:label "Inform the 3D Modelling System data manager if your models are incorrectly stored"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Inform the 3D Modelling System data manager if your models are incorrectly stored"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "64"@en ;
+    skos:prefLabel "Inform the 3D Modelling System data manager if your models are incorrectly stored"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:65
+    a skos:Concept ;
+    rdfs:label "How to associate metadata records to GLOS dataset files"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "How to associate metadata records to GLOS dataset files"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "65"@en ;
+    skos:prefLabel "How to associate metadata records to GLOS dataset files"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:66
+    a skos:Concept ;
+    rdfs:label "Select your metadata record and relate GLOS dataset files to their metadata"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Select your metadata record and relate GLOS dataset files to their metadata"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "66"@en ;
+    skos:prefLabel "Select your metadata record and relate GLOS dataset files to their metadata"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:67
+    a skos:Concept ;
+    rdfs:label "Ask the 3D Modelling System data manager to load your model in the GLOS and/or GSF"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Ask the 3D Modelling System data manager to load your model in the GLOS and/or GSF"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "67"@en ;
+    skos:prefLabel "Ask the 3D Modelling System data manager to load your model in the GLOS and/or GSF"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:68
+    a skos:Concept ;
+    rdfs:label "How a model is loaded into the GLOS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "How a model is loaded into the GLOS"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "68"@en ;
+    skos:prefLabel "How a model is loaded into the GLOS"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:69
+    a skos:Concept ;
+    rdfs:label "'Data selection' best practice documents"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "'Data selection' best practice documents"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "69"@en ;
+    skos:prefLabel "'Data selection' best practice documents"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:7
+    a skos:Concept ;
+    rdfs:label "'Data preparation' documents"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "'Data preparation' documents"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "7"@en ;
+    skos:prefLabel "'Data preparation' documents"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:70
+    a skos:Concept ;
+    rdfs:label "'Data preparation' best practice documents"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "'Data preparation' best practice documents"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "70"@en ;
+    skos:prefLabel "'Data preparation' best practice documents"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:71
+    a skos:Concept ;
+    rdfs:label "Use the Data Portal Forms to prepare your datasets for modelling."@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Use the Data Portal Forms to prepare your datasets for modelling."@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "71"@en ;
+    skos:prefLabel "Use the Data Portal Forms to prepare your datasets for modelling."@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:72
+    a skos:Concept ;
+    rdfs:label "Building a 3D model home page"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Building a 3D model home page"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "72"@en ;
+    skos:prefLabel "Building a 3D model home page"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:73
+    a skos:Concept ;
+    rdfs:label "Planning home page"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Planning home page"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "73"@en ;
+    skos:prefLabel "Planning home page"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:74
+    a skos:Concept ;
+    rdfs:label "Data selection and preparation home page"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Data selection and preparation home page"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "74"@en ;
+    skos:prefLabel "Data selection and preparation home page"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:75
+    a skos:Concept ;
+    rdfs:label "Modelling home page"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Modelling home page"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "75"@en ;
+    skos:prefLabel "Modelling home page"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:76
+    a skos:Concept ;
+    rdfs:label "Sign-off home page"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Sign-off home page"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "76"@en ;
+    skos:prefLabel "Sign-off home page"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:77
+    a skos:Concept ;
+    rdfs:label "Reporting home page"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Reporting home page"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "77"@en ;
+    skos:prefLabel "Reporting home page"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:78
+    a skos:Concept ;
+    rdfs:label "Archiving home page"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Archiving home page"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "78"@en ;
+    skos:prefLabel "Archiving home page"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:79
+    a skos:Concept ;
+    rdfs:label "Approval home page"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Approval home page"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "79"@en ;
+    skos:prefLabel "Approval home page"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:8
+    a skos:Concept ;
+    rdfs:label "Search all Best Practice documents"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Search all Best Practice documents"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "8"@en ;
+    skos:prefLabel "Search all Best Practice documents"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:80
+    a skos:Concept ;
+    rdfs:label "DGSM home page"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "DGSM home page"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "80"@en ;
+    skos:prefLabel "DGSM home page"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:81
+    a skos:Concept ;
+    rdfs:label "Best Practice home page"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Best Practice home page"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "81"@en ;
+    skos:prefLabel "Best Practice home page"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:82
+    a skos:Concept ;
+    rdfs:label "Checklists"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Checklists"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "82"@en ;
+    skos:prefLabel "Checklists"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:83
+    a skos:Concept ;
+    rdfs:label "Lithostrat base retrieval by BNG"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lithostrat base retrieval by BNG"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "83"@en ;
+    skos:prefLabel "Lithostrat base retrieval by BNG"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:84
+    a skos:Concept ;
+    rdfs:label "Lithostrat thickness retrieval by BNG"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Lithostrat thickness retrieval by BNG"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "84"@en ;
+    skos:prefLabel "Lithostrat thickness retrieval by BNG"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:85
+    a skos:Concept ;
+    rdfs:label "Drift Thickness and Rockhead information retrieval by BNG"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Drift Thickness and Rockhead information retrieval by BNG"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "85"@en ;
+    skos:prefLabel "Drift Thickness and Rockhead information retrieval by BNG"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:86
+    a skos:Concept ;
+    rdfs:label "SOBI information retrieval by QS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SOBI information retrieval by QS"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "86"@en ;
+    skos:prefLabel "SOBI information retrieval by QS"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:87
+    a skos:Concept ;
+    rdfs:label "Borehole Geology information retrieval by QS"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Borehole Geology information retrieval by QS"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "87"@en ;
+    skos:prefLabel "Borehole Geology information retrieval by QS"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:88
+    a skos:Concept ;
+    rdfs:label "CEH DTM Retrieval"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "CEH DTM Retrieval"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "88"@en ;
+    skos:prefLabel "CEH DTM Retrieval"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:89
+    a skos:Concept ;
+    rdfs:label "Modeller signs Approval Worksheet"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Modeller signs Approval Worksheet"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "89"@en ;
+    skos:prefLabel "Modeller signs Approval Worksheet"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:9
+    a skos:Concept ;
+    rdfs:label "'Planning' documents"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "'Planning' documents"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "9"@en ;
+    skos:prefLabel "'Planning' documents"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:90
+    a skos:Concept ;
+    rdfs:label "Project Leader signs Approval Worksheet"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Project Leader signs Approval Worksheet"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "90"@en ;
+    skos:prefLabel "Project Leader signs Approval Worksheet"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:91
+    a skos:Concept ;
+    rdfs:label "Approval Worksheet"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Approval Worksheet"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "91"@en ;
+    skos:prefLabel "Approval Worksheet"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:92
+    a skos:Concept ;
+    rdfs:label "Metadata manager signs Approval Worksheet"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metadata manager signs Approval Worksheet"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "92"@en ;
+    skos:prefLabel "Metadata manager signs Approval Worksheet"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:93
+    a skos:Concept ;
+    rdfs:label "3D Modelling System data manager signs Approval Worksheet"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "3D Modelling System data manager signs Approval Worksheet"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "93"@en ;
+    skos:prefLabel "3D Modelling System data manager signs Approval Worksheet"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:94
+    a skos:Concept ;
+    rdfs:label "IPR manager signs Approval Worksheet"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "IPR manager signs Approval Worksheet"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "94"@en ;
+    skos:prefLabel "IPR manager signs Approval Worksheet"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:95
+    a skos:Concept ;
+    rdfs:label "Programme manager signs Approval Worksheet"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Programme manager signs Approval Worksheet"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "95"@en ;
+    skos:prefLabel "Programme manager signs Approval Worksheet"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:96
+    a skos:Concept ;
+    rdfs:label "Head of Information Services signs Approval Worksheet"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Head of Information Services signs Approval Worksheet"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "96"@en ;
+    skos:prefLabel "Head of Information Services signs Approval Worksheet"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:97
+    a skos:Concept ;
+    rdfs:label "Metadata application"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Metadata application"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "97"@en ;
+    skos:prefLabel "Metadata application"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:98
+    a skos:Concept ;
+    rdfs:label "About the 3D Modelling System: concept"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "About the 3D Modelling System: concept"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "98"@en ;
+    skos:prefLabel "About the 3D Modelling System: concept"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+workflowurltext:99
+    a skos:Concept ;
+    rdfs:label "About the 3D Modelling System: modelling"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "About the 3D Modelling System: modelling"@en ;
+    skos:inScheme ref:WorkflowURLText ;
+    skos:notation "99"@en ;
+    skos:prefLabel "About the 3D Modelling System: modelling"@en ;
+    skos:topConceptOf ref:WorkflowURLText ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:WorkflowURLText
+    a skos:ConceptScheme ;
+    dcterms:created "2007-02-22"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/WorkflowURLText"^^xsd:anyURI ;
+    dcterms:modified "2007-02-22"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary containing the text for workflow sections (e.g. DGSM, SIGMA) URL links."@en ;
+    skos:hasTopConcept
+        workflowurltext:1 ,
+        workflowurltext:10 ,
+        workflowurltext:100 ,
+        workflowurltext:101 ,
+        workflowurltext:102 ,
+        workflowurltext:103 ,
+        workflowurltext:104 ,
+        workflowurltext:105 ,
+        workflowurltext:106 ,
+        workflowurltext:107 ,
+        workflowurltext:108 ,
+        workflowurltext:109 ,
+        workflowurltext:11 ,
+        workflowurltext:110 ,
+        workflowurltext:111 ,
+        workflowurltext:112 ,
+        workflowurltext:113 ,
+        workflowurltext:114 ,
+        workflowurltext:115 ,
+        workflowurltext:116 ,
+        workflowurltext:117 ,
+        workflowurltext:118 ,
+        workflowurltext:119 ,
+        workflowurltext:12 ,
+        workflowurltext:120 ,
+        workflowurltext:121 ,
+        workflowurltext:122 ,
+        workflowurltext:123 ,
+        workflowurltext:124 ,
+        workflowurltext:125 ,
+        workflowurltext:126 ,
+        workflowurltext:127 ,
+        workflowurltext:128 ,
+        workflowurltext:129 ,
+        workflowurltext:13 ,
+        workflowurltext:130 ,
+        workflowurltext:131 ,
+        workflowurltext:132 ,
+        workflowurltext:133 ,
+        workflowurltext:134 ,
+        workflowurltext:135 ,
+        workflowurltext:136 ,
+        workflowurltext:137 ,
+        workflowurltext:138 ,
+        workflowurltext:139 ,
+        workflowurltext:14 ,
+        workflowurltext:140 ,
+        workflowurltext:141 ,
+        workflowurltext:142 ,
+        workflowurltext:143 ,
+        workflowurltext:15 ,
+        workflowurltext:16 ,
+        workflowurltext:17 ,
+        workflowurltext:18 ,
+        workflowurltext:19 ,
+        workflowurltext:2 ,
+        workflowurltext:20 ,
+        workflowurltext:21 ,
+        workflowurltext:22 ,
+        workflowurltext:23 ,
+        workflowurltext:24 ,
+        workflowurltext:25 ,
+        workflowurltext:26 ,
+        workflowurltext:27 ,
+        workflowurltext:28 ,
+        workflowurltext:29 ,
+        workflowurltext:3 ,
+        workflowurltext:30 ,
+        workflowurltext:31 ,
+        workflowurltext:32 ,
+        workflowurltext:33 ,
+        workflowurltext:34 ,
+        workflowurltext:35 ,
+        workflowurltext:36 ,
+        workflowurltext:37 ,
+        workflowurltext:38 ,
+        workflowurltext:39 ,
+        workflowurltext:4 ,
+        workflowurltext:40 ,
+        workflowurltext:41 ,
+        workflowurltext:42 ,
+        workflowurltext:43 ,
+        workflowurltext:44 ,
+        workflowurltext:45 ,
+        workflowurltext:46 ,
+        workflowurltext:47 ,
+        workflowurltext:48 ,
+        workflowurltext:49 ,
+        workflowurltext:5 ,
+        workflowurltext:50 ,
+        workflowurltext:51 ,
+        workflowurltext:52 ,
+        workflowurltext:53 ,
+        workflowurltext:54 ,
+        workflowurltext:55 ,
+        workflowurltext:56 ,
+        workflowurltext:57 ,
+        workflowurltext:58 ,
+        workflowurltext:59 ,
+        workflowurltext:6 ,
+        workflowurltext:60 ,
+        workflowurltext:61 ,
+        workflowurltext:62 ,
+        workflowurltext:63 ,
+        workflowurltext:64 ,
+        workflowurltext:65 ,
+        workflowurltext:66 ,
+        workflowurltext:67 ,
+        workflowurltext:68 ,
+        workflowurltext:69 ,
+        workflowurltext:7 ,
+        workflowurltext:70 ,
+        workflowurltext:71 ,
+        workflowurltext:72 ,
+        workflowurltext:73 ,
+        workflowurltext:74 ,
+        workflowurltext:75 ,
+        workflowurltext:76 ,
+        workflowurltext:77 ,
+        workflowurltext:78 ,
+        workflowurltext:79 ,
+        workflowurltext:8 ,
+        workflowurltext:80 ,
+        workflowurltext:81 ,
+        workflowurltext:82 ,
+        workflowurltext:83 ,
+        workflowurltext:84 ,
+        workflowurltext:85 ,
+        workflowurltext:86 ,
+        workflowurltext:87 ,
+        workflowurltext:88 ,
+        workflowurltext:89 ,
+        workflowurltext:9 ,
+        workflowurltext:90 ,
+        workflowurltext:91 ,
+        workflowurltext:92 ,
+        workflowurltext:93 ,
+        workflowurltext:94 ,
+        workflowurltext:95 ,
+        workflowurltext:96 ,
+        workflowurltext:97 ,
+        workflowurltext:98 ,
+        workflowurltext:99 ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_WF_URL_TEXT)"@en ;
+    skos:prefLabel "Workflow URL Text"@en ;
+.

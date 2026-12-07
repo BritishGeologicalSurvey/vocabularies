@@ -1,0 +1,80 @@
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ref: <http://data.bgs.ac.uk/ref/>
+PREFIX reg: <http://purl.org/linked-data/registry#>
+PREFIX schema: <https://schema.org/>
+PREFIX seismiclinedataformat: <http://data.bgs.ac.uk/id/SeismicLineDataFormat/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+seismiclinedataformat:D
+    a skos:Concept ;
+    rdfs:label "Digital Format"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicLineDataFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "RECEIVED IN DIGITAL FORMAT"@en ;
+    skos:inScheme ref:SeismicLineDataFormat ;
+    skos:notation "D"@en ;
+    skos:prefLabel "Digital Format"@en ;
+    skos:topConceptOf ref:SeismicLineDataFormat ;
+.
+
+seismiclinedataformat:N
+    a skos:Concept ;
+    rdfs:label "No Digital Data"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicLineDataFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "NO DIGITAL DATA"@en ;
+    skos:inScheme ref:SeismicLineDataFormat ;
+    skos:notation "N"@en ;
+    skos:prefLabel "No Digital Data"@en ;
+    skos:topConceptOf ref:SeismicLineDataFormat ;
+.
+
+seismiclinedataformat:S
+    a skos:Concept ;
+    rdfs:label "Scanned"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicLineDataFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SCANNED"@en ;
+    skos:inScheme ref:SeismicLineDataFormat ;
+    skos:notation "S"@en ;
+    skos:prefLabel "Scanned"@en ;
+    skos:topConceptOf ref:SeismicLineDataFormat ;
+.
+
+seismiclinedataformat:V
+    a skos:Concept ;
+    rdfs:label "Scanned and Vectorised"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/SeismicLineDataFormat"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "SCANNED AND VECTORISED"@en ;
+    skos:inScheme ref:SeismicLineDataFormat ;
+    skos:notation "V"@en ;
+    skos:prefLabel "Scanned and Vectorised"@en ;
+    skos:topConceptOf ref:SeismicLineDataFormat ;
+.
+
+<http://data.bgs.ac.uk/id/org/bgs>
+    a schema:Organization ;
+    schema:name "British Geological Survey" ;
+    schema:url "https://www.bgs.ac.uk/"^^xsd:anyURI ;
+.
+
+ref:SeismicLineDataFormat
+    a skos:ConceptScheme ;
+    dcterms:created "2005-03-24"^^xsd:date ;
+    dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
+    dcterms:identifier "http://data.bgs.ac.uk/ref/SeismicLineDataFormat"^^xsd:anyURI ;
+    dcterms:modified "2005-03-24"^^xsd:date ;
+    dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Dictionary which identifies whether digital data are available and if seismic data were received in digital format or if it was scanned or vectorised."@en ;
+    skos:hasTopConcept
+        seismiclinedataformat:D ,
+        seismiclinedataformat:N ,
+        seismiclinedataformat:S ,
+        seismiclinedataformat:V ;
+    skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_SLI_DATA_FRMT)"@en ;
+    skos:prefLabel "Seismic Line Data Format"@en ;
+.
