@@ -18,7 +18,7 @@ Sub-catalogue: <http://data.bgs.ac.uk/ref/BGSSpatial> BGS Spatial Datasets ([`ca
 | [Lexicon Unit Class](vocabs/Class.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/Class> | 9 | 94 | 2026-12-03T10:30:59Z |
 | [Lexicon Spatial Scope](vocabs/SpatialScope.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/SpatialScope> | 4 | 49 | 2026-12-03T10:30:59Z |
 | [Lexicon Source Reference Type](vocabs/SourceReferenceType.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/SourceReferenceType> | 7 | 76 | 2026-11-03T11:14:26Z |
-| [Geochronology Division](vocabs/Geochronology.ttl) | <http://data.bgs.ac.uk/ref/Geochronology/Division> | 423 | 6681 | 2026-12-01T16:25:00Z |
+| [Geochronology Division](vocabs/Geochronology.ttl) | <http://data.bgs.ac.uk/ref/Geochronology/Division> | 423 | 6696 | 2026-12-07T23:18:37Z |
 | [Geochronology Rank](vocabs/GeochronologyRank.ttl) | <http://data.bgs.ac.uk/ref/Geochronology/Rank> | 17 | 164 | 2026-11-03T11:14:26Z |
 | [The BGS Rock Classification Scheme](vocabs/RockClassAll.ttl) | <http://data.bgs.ac.uk/ref/EarthMaterialClass/RockClassAll> | 3774 | 48873 | 2026-12-01T16:25:00Z |
 | [Rock Classification Scheme - single rock types sub-scheme](vocabs/RockName.ttl) | <http://data.bgs.ac.uk/ref/EarthMaterialClass/RockName> | 3113 | 41464 | 2026-12-01T16:25:00Z |
