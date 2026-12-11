@@ -9,7 +9,7 @@ Sub-catalogue: <http://data.bgs.ac.uk/ref/BGSSpatial> BGS Spatial Datasets ([`ca
 | Vocabulary | Concept scheme (named graph) | Concepts | Triples | Version |
 |:--|:--|--:|--:|:--|
 | [BGS Geoscience Thesaurus](vocabs/GeoscienceThesaurus.ttl) | <http://data.bgs.ac.uk/ref/GeoscienceThesaurus> | 6128 | 66873 | 2026-11-19T09:01:18Z |
-| [BGS Lexicon of Named Rock Units](vocabs/NamedRockUnit.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit> | 18913 | 906152 | 2026-12-10T09:03:06Z |
+| [BGS Lexicon of Named Rock Units](vocabs/NamedRockUnit.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit> | 18913 | 906152 | 2026-12-11T09:03:05Z |
 | [Lexicon Rock Unit Rank](vocabs/RockUnitRank.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/RockUnitRank> | 86 | 861 | 2026-11-03T11:14:26Z |
 | [Lexicon Definition Status](vocabs/DefinitionStatus.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus> | 5 | 58 | 2026-12-01T16:25:00Z |
 | [Lexicon Lithogenetic Type](vocabs/LithogeneticType.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> | 27 | 256 | 2026-12-01T16:25:00Z |
@@ -380,7 +380,7 @@ Sub-catalogue: <http://data.bgs.ac.uk/ref/BGSSpatial> BGS Spatial Datasets ([`ca
 
 | Other dataset | Named graph | Triples | Version |
 |:--|:--|--:|:--|
-| [BGS discovery metadata (data holdings)](graphs/DiscoveryMetadata.ttl) | <http://data.bgs.ac.uk/ref/DiscoveryMetadata> | 8043 | 2026-12-10T09:03:06Z |
+| [BGS discovery metadata (data holdings)](graphs/DiscoveryMetadata.ttl) | <http://data.bgs.ac.uk/ref/DiscoveryMetadata> | 8040 | 2026-12-11T09:03:05Z |
 | [Registry statuses (AGLDWG)](graphs/RegistryStatuses.ttl) | <http://data.bgs.ac.uk/ref/reg-statuses> | 167 | 2026-11-03T11:14:26Z |
 
 Labels: [`background/labels.ttl`](background/labels.ttl) (8224 triples), loaded into the `http://background` graph.
