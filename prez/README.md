@@ -190,7 +190,7 @@ Sub-catalogue: <http://data.bgs.ac.uk/ref/BGSSpatial> BGS Spatial Datasets ([`ca
 | [Metadata Online Function](vocabs/MetadataOnlineFunction.ttl) | <http://data.bgs.ac.uk/ref/MetadataOnlineFunction> | 12 | 134 | 2026-12-07T13:22:43Z |
 | [Metadata Processing Step](vocabs/MetadataProcessingStep.ttl) | <http://data.bgs.ac.uk/ref/MetadataProcessingStep> | 9 | 104 | 2026-12-07T13:22:43Z |
 | [Metadata Presentation Format](vocabs/MetadataPresentationFormat.ttl) | <http://data.bgs.ac.uk/ref/MetadataPresentationFormat> | 15 | 164 | 2026-12-07T13:22:43Z |
-| [Metadata Progress Status](vocabs/MetadataProgressStatus.ttl) | <http://data.bgs.ac.uk/ref/MetadataProgressStatus> | 13 | 144 | 2026-12-07T13:22:43Z |
+| [Metadata Progress Status](vocabs/MetadataProgressStatus.ttl) | <http://data.bgs.ac.uk/ref/MetadataProgressStatus> | 18 | 194 | 2026-12-13T09:02:38Z |
 | [Metadata Measure Of Quality](vocabs/MetadataMeasureOfQuality.ttl) | <http://data.bgs.ac.uk/ref/MetadataMeasureOfQuality> | 19 | 204 | 2026-12-07T13:22:43Z |
 | [Metadata Spatial Representation Type](vocabs/MetadataSpatialRepresentationType.ttl) | <http://data.bgs.ac.uk/ref/MetadataSpatialRepresentationType> | 6 | 74 | 2026-12-07T13:22:43Z |
 | [Metadata Topic Category](vocabs/MetadataTopicCategory.ttl) | <http://data.bgs.ac.uk/ref/MetadataTopicCategory> | 19 | 204 | 2026-12-07T13:22:43Z |
