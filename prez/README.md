@@ -9,7 +9,7 @@ Sub-catalogue: <http://data.bgs.ac.uk/ref/BGSSpatial> BGS Spatial Datasets ([`ca
 | Vocabulary | Concept scheme (named graph) | Concepts | Triples | Version |
 |:--|:--|--:|--:|:--|
 | [BGS Geoscience Thesaurus](vocabs/GeoscienceThesaurus.ttl) | <http://data.bgs.ac.uk/ref/GeoscienceThesaurus> | 6128 | 66873 | 2026-11-19T09:01:18Z |
-| [BGS Lexicon of Named Rock Units](vocabs/NamedRockUnit.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit> | 18913 | 906152 | 2026-12-11T09:03:05Z |
+| [BGS Lexicon of Named Rock Units](vocabs/NamedRockUnit.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit> | 18913 | 906162 | 2026-12-15T09:02:55Z |
 | [Lexicon Rock Unit Rank](vocabs/RockUnitRank.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/RockUnitRank> | 86 | 861 | 2026-11-03T11:14:26Z |
 | [Lexicon Definition Status](vocabs/DefinitionStatus.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/DefinitionStatus> | 5 | 58 | 2026-12-01T16:25:00Z |
 | [Lexicon Lithogenetic Type](vocabs/LithogeneticType.ttl) | <http://data.bgs.ac.uk/ref/Lexicon/LithogeneticType> | 27 | 256 | 2026-12-01T16:25:00Z |

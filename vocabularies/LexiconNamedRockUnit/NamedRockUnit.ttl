@@ -23599,21 +23599,23 @@ namedrockunit:BGTF
     a skos:Concept ;
     lexicon:hasBroaderPredominantAge <http://data.bgs.ac.uk/id/Geochronology/Division/S> ;
     lexicon:hasDefinitionStatus <http://data.bgs.ac.uk/id/Lexicon/DefinitionStatus/INDEX> ;
-    lexicon:hasFormality "Formal"@en ;
+    lexicon:hasFormality "Informal"@en ;
     lexicon:hasOldestAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
     lexicon:hasOldestAgeValue 4.329e+02 ;
     lexicon:hasPredominantAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
     lexicon:hasRevisionNumber 0 ;
+    lexicon:hasRockUnitRank <http://data.bgs.ac.uk/id/Lexicon/RockUnitRank/U> ;
     lexicon:hasTheme <http://data.bgs.ac.uk/id/Lexicon/Theme/BEDRCK> ;
+    lexicon:hasUnitClass <http://data.bgs.ac.uk/id/Lexicon/Class/LS> ;
     lexicon:hasYoungestAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
     lexicon:hasYoungestAgeValue 4.267e+02 ;
     ref:isOnshoreOffshore "Onshore"@en ;
     dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit"^^xsd:anyURI ;
     reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
-    skos:definition "Bedrock. Occurs onshore. Formed during the Wenlock Epoch (Silurian Period) (432.9-426.7 Ma BP)."@en ;
+    skos:definition "Stratified bedrock. Occurs onshore. Deposited during the Wenlock Epoch (Silurian Period) (432.9-426.7 Ma BP)."@en ;
     skos:inScheme lexicon:NamedRockUnit ;
     skos:notation "BGTF"@en ;
-    skos:prefLabel "Benarth Grits And Flags"@en ;
+    skos:prefLabel "Benarth Grits and Flags"@en ;
     skos:topConceptOf lexicon:NamedRockUnit ;
 .
 
@@ -97369,7 +97371,7 @@ namedrockunit:H1098
     ref:isOnshoreOffshore "Onshore"@en ;
     dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit"^^xsd:anyURI ;
     reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
-    skos:altLabel "Nant-Ysgollon Mudstone Formation"@en ;
+    skos:altLabel "Nant-ysgollon Mudstone Formation"@en ;
     skos:definition "Obsolete name. Stratified bedrock. Occurs onshore. Age not entered."@en ;
     skos:inScheme lexicon:NamedRockUnit ;
     skos:notation "-1098"@en ;
@@ -119560,7 +119562,7 @@ namedrockunit:H2348
     ref:isOnshoreOffshore "Onshore"@en ;
     dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit"^^xsd:anyURI ;
     reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
-    skos:altLabel "Nant-Ysgollon Mudstone Formation"@en ;
+    skos:altLabel "Nant-ysgollon Mudstone Formation"@en ;
     skos:definition "Obsolete name. Stratified bedrock. Occurs onshore. Age not entered."@en ;
     skos:inScheme lexicon:NamedRockUnit ;
     skos:notation "-2348"@en ;
@@ -163357,7 +163359,7 @@ namedrockunit:H4799
     ref:isOnshoreOffshore "Onshore"@en ;
     dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit"^^xsd:anyURI ;
     reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
-    skos:altLabel "Mottled Mudstone Member , Wenlock Age"@en ;
+    skos:altLabel "Mottled Mudstone Member, Wenlock Age"@en ;
     skos:definition "Obsolete name. Stratified bedrock. Occurs onshore. Age not entered."@en ;
     skos:inScheme lexicon:NamedRockUnit ;
     skos:notation "-4799"@en ;
@@ -163787,7 +163789,7 @@ namedrockunit:H4819
     ref:isOnshoreOffshore "Onshore"@en ;
     dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit"^^xsd:anyURI ;
     reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
-    skos:altLabel "Nant-Ysgollon Mudstone Formation"@en ;
+    skos:altLabel "Nant-ysgollon Mudstone Formation"@en ;
     skos:definition "Obsolete name. Stratified bedrock. Occurs onshore. Age not entered."@en ;
     skos:inScheme lexicon:NamedRockUnit ;
     skos:notation "-4819"@en ;
@@ -214162,35 +214164,6 @@ namedrockunit:LUMG
     skos:notation "LUMG"@en ;
     skos:prefLabel "Lubcloud Microgranite"@en ;
     skos:topConceptOf lexicon:NamedRockUnit ;
-.
-
-namedrockunit:LUMM
-    a skos:Concept ;
-    lexicon:hasBroaderPredominantAge <http://data.bgs.ac.uk/id/Geochronology/Division/S> ;
-    lexicon:hasDefinitionStatus <http://data.bgs.ac.uk/id/Lexicon/DefinitionStatus/INDEX> ;
-    lexicon:hasFormality "Informal"@en ;
-    lexicon:hasLithology
-        <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/MDST> ,
-        <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/SHMDST> ,
-        <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/SLST> ;
-    lexicon:hasLithologyDescription "Mudstone and siltstone with subsidiary shelly mudstone."@en ;
-    lexicon:hasOldestAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
-    lexicon:hasOldestAgeValue 4.329e+02 ;
-    lexicon:hasPredominantAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
-    lexicon:hasRevisionNumber 0 ;
-    lexicon:hasRockUnitRank <http://data.bgs.ac.uk/id/Lexicon/RockUnitRank/U> ;
-    lexicon:hasTheme <http://data.bgs.ac.uk/id/Lexicon/Theme/BEDRCK> ;
-    lexicon:hasUnitClass <http://data.bgs.ac.uk/id/Lexicon/Class/CMP> ;
-    lexicon:hasYoungestAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
-    lexicon:hasYoungestAgeValue 4.267e+02 ;
-    ref:isOnshoreOffshore "Onshore"@en ;
-    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit"^^xsd:anyURI ;
-    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
-    skos:broader namedrockunit:NGF ;
-    skos:definition "Mudstone and siltstone with subsidiary shelly mudstone. Bedrock. Occurs onshore. Formed during the Wenlock Epoch (Silurian Period) (432.9-426.7 Ma BP)."@en ;
-    skos:inScheme lexicon:NamedRockUnit ;
-    skos:notation "LUMM"@en ;
-    skos:prefLabel "Lower Mottled Mudstone Member And Upper Mottled Mudstone Member (Undifferentiated)"@en ;
 .
 
 namedrockunit:LUMP
@@ -353188,7 +353161,7 @@ namedrockunit:H933
     reg:status <https://linked.data.gov.au/def/reg-statuses/deprecated> ;
     skos:altLabel
         "Glascoed Mudstone Formation"@en ,
-        "Nant-Ysgollon Mudstone Formation"@en ;
+        "Nant-ysgollon Mudstone Formation"@en ;
     skos:definition "Obsolete name. Stratified bedrock. Occurs onshore. Age not entered."@en ;
     skos:inScheme lexicon:NamedRockUnit ;
     skos:notation "-933"@en ;
@@ -365258,41 +365231,6 @@ namedrockunit:LML
     skos:prefLabel "Lower Magnesian Limestone (Durham) [Obsolete: use CDF, RML]"@en ;
 .
 
-namedrockunit:LMM
-    a skos:Concept ;
-    lexicon:hasBroaderPredominantAge <http://data.bgs.ac.uk/id/Geochronology/Division/S> ;
-    lexicon:hasDefinitionStatus <http://data.bgs.ac.uk/id/Lexicon/DefinitionStatus/PNDUPG> ;
-    lexicon:hasFormality "Formal"@en ;
-    lexicon:hasGeographicalDistribution "Not defined."@en ;
-    lexicon:hasLithology
-        <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/MDST> ,
-        <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/SLST> ;
-    lexicon:hasLithologyDescription "Calcareous siltstone, dark grey to black mudstone and irregular mottled mudstone. Shelly fauna. Massive bedding."@en ;
-    lexicon:hasLowerBoundaryDefinition "Contrasts with the ribbon-banded silty mudstones of the Nantglyn Flags."@en ;
-    lexicon:hasMapNotation "LMM"@en ;
-    lexicon:hasObsoleteEquivalent namedrockunit:H2294 ;
-    lexicon:hasOldestAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
-    lexicon:hasOldestAgeValue 4.329e+02 ;
-    lexicon:hasPredominantAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
-    lexicon:hasRevisionNumber 0 ;
-    lexicon:hasRockUnitRank <http://data.bgs.ac.uk/id/Lexicon/RockUnitRank/M> ;
-    lexicon:hasTheme <http://data.bgs.ac.uk/id/Lexicon/Theme/BEDRCK> ;
-    lexicon:hasThicknessDescription "12 - 76m"@en ;
-    lexicon:hasUnitClass <http://data.bgs.ac.uk/id/Lexicon/Class/LS> ;
-    lexicon:hasUpperBoundaryDefinition "Contrasts with the ribbon-banded silty mudstones of the Nantglyn Flags."@en ;
-    lexicon:hasYoungestAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
-    lexicon:hasYoungestAgeValue 4.267e+02 ;
-    ref:isOnshoreOffshore "Onshore"@en ;
-    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit"^^xsd:anyURI ;
-    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
-    skos:altLabel "Mottled Mudstones [Obsolete: use UMM, LMM]"@en ;
-    skos:broader namedrockunit:NGF ;
-    skos:definition "Mudstone and siltstone. Stratified bedrock. Occurs onshore. Deposited during the Wenlock Epoch (Silurian Period) (432.9-426.7 Ma BP)."@en ;
-    skos:inScheme lexicon:NamedRockUnit ;
-    skos:notation "LMM"@en ;
-    skos:prefLabel "Lower Mottled Mudstone Member"@en ;
-.
-
 namedrockunit:LMOCO
     a skos:Concept ;
     lexicon:hasBroaderPredominantAge <http://data.bgs.ac.uk/id/Geochronology/Division/D> ;
@@ -371018,7 +370956,7 @@ namedrockunit:MMU
     skos:definition "Stratified bedrock. Occurs onshore. Deposited during the Wenlock Epoch (Silurian Period) (432.9-426.7 Ma BP)."@en ;
     skos:inScheme lexicon:NamedRockUnit ;
     skos:notation "MMU"@en ;
-    skos:prefLabel "Mottled Mudstone Member , Wenlock Age"@en ;
+    skos:prefLabel "Mottled Mudstone Member, Wenlock Age"@en ;
 .
 
 namedrockunit:MN
@@ -406978,42 +406916,6 @@ namedrockunit:UMLY
     skos:prefLabel "Magnesian Limestone (Yorkshire), Upper [Obsolete: use BTH]"@en ;
 .
 
-namedrockunit:UMM
-    a skos:Concept ;
-    lexicon:hasBroaderPredominantAge <http://data.bgs.ac.uk/id/Geochronology/Division/S> ;
-    lexicon:hasDefinitionStatus <http://data.bgs.ac.uk/id/Lexicon/DefinitionStatus/PNDUPG> ;
-    lexicon:hasFormality "Formal"@en ;
-    lexicon:hasGeographicalDistribution "Not defined."@en ;
-    lexicon:hasLithology
-        <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/MDST> ,
-        <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/SHMDST> ,
-        <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/SLST> ;
-    lexicon:hasLithologyDescription "Calcareous siltstone, dark grey to black mudstone and irregular mottled mudstone. Shelly fauna. Massively bedded."@en ;
-    lexicon:hasLowerBoundaryDefinition "Contrasts with the ribbon-banded silty mudstones of the Nantglyn Flags."@en ;
-    lexicon:hasMapNotation "UMM"@en ;
-    lexicon:hasObsoleteEquivalent namedrockunit:H2294 ;
-    lexicon:hasOldestAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
-    lexicon:hasOldestAgeValue 4.329e+02 ;
-    lexicon:hasPredominantAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
-    lexicon:hasRevisionNumber 0 ;
-    lexicon:hasRockUnitRank <http://data.bgs.ac.uk/id/Lexicon/RockUnitRank/M> ;
-    lexicon:hasTheme <http://data.bgs.ac.uk/id/Lexicon/Theme/BEDRCK> ;
-    lexicon:hasThicknessDescription "12 - 64m"@en ;
-    lexicon:hasUnitClass <http://data.bgs.ac.uk/id/Lexicon/Class/LS> ;
-    lexicon:hasUpperBoundaryDefinition "Contrasts with the ribbon-banded silty mudstones of the Nantglyn Flags."@en ;
-    lexicon:hasYoungestAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
-    lexicon:hasYoungestAgeValue 4.267e+02 ;
-    ref:isOnshoreOffshore "Onshore"@en ;
-    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit"^^xsd:anyURI ;
-    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
-    skos:altLabel "Mottled Mudstones [Obsolete: use UMM, LMM]"@en ;
-    skos:broader namedrockunit:NGF ;
-    skos:definition "Mudstone, shelly mudstone and siltstone. Stratified bedrock. Occurs onshore. Deposited during the Wenlock Epoch (Silurian Period) (432.9-426.7 Ma BP)."@en ;
-    skos:inScheme lexicon:NamedRockUnit ;
-    skos:notation "UMM"@en ;
-    skos:prefLabel "Upper Mottled Mudstone Member"@en ;
-.
-
 namedrockunit:UMNC
     a skos:Concept ;
     lexicon:hasBroaderPredominantAge <http://data.bgs.ac.uk/id/Geochronology/Division/C> ;
@@ -437511,6 +437413,44 @@ namedrockunit:LMKL
     skos:prefLabel "Limekiln Wood Limestone Member"@en ;
 .
 
+namedrockunit:LMM
+    a skos:Concept ;
+    lexicon:hasBroaderPredominantAge <http://data.bgs.ac.uk/id/Geochronology/Division/S> ;
+    lexicon:hasDefinitionStatus <http://data.bgs.ac.uk/id/Lexicon/DefinitionStatus/PNDUPG> ;
+    lexicon:hasFormality "Formal"@en ;
+    lexicon:hasGeographicalDistribution "Not defined."@en ;
+    lexicon:hasLateralEquivalent namedrockunit:LUMM ;
+    lexicon:hasLithology
+        <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/MDST> ,
+        <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/SLST> ;
+    lexicon:hasLithologyDescription "Calcareous siltstone, dark grey to black mudstone and irregular mottled mudstone. Shelly fauna. Massive bedding."@en ;
+    lexicon:hasLowerBoundaryDefinition "Contrasts with the ribbon-banded silty mudstones of the Nantglyn Flags."@en ;
+    lexicon:hasMapNotation "LMM"@en ;
+    lexicon:hasObsoleteEquivalent namedrockunit:H2294 ;
+    lexicon:hasOldestAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
+    lexicon:hasOldestAgeValue 4.329e+02 ;
+    lexicon:hasPredominantAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
+    lexicon:hasRevisionNumber 0 ;
+    lexicon:hasRockUnitRank <http://data.bgs.ac.uk/id/Lexicon/RockUnitRank/M> ;
+    lexicon:hasTheme <http://data.bgs.ac.uk/id/Lexicon/Theme/BEDRCK> ;
+    lexicon:hasThicknessDescription "12 - 76m"@en ;
+    lexicon:hasUnitClass <http://data.bgs.ac.uk/id/Lexicon/Class/LS> ;
+    lexicon:hasUpperBoundaryDefinition "Contrasts with the ribbon-banded silty mudstones of the Nantglyn Flags."@en ;
+    lexicon:hasYoungestAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
+    lexicon:hasYoungestAgeValue 4.267e+02 ;
+    ref:isOnshoreOffshore "Onshore"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:altLabel
+        "Lower Mottled Mudstone Member and Upper Mottled Mudstone Member (Undifferentiated)"@en ,
+        "Mottled Mudstones [Obsolete: use UMM, LMM]"@en ;
+    skos:broader namedrockunit:NGF ;
+    skos:definition "Mudstone and siltstone. Stratified bedrock. Occurs onshore. Deposited during the Wenlock Epoch (Silurian Period) (432.9-426.7 Ma BP)."@en ;
+    skos:inScheme lexicon:NamedRockUnit ;
+    skos:notation "LMM"@en ;
+    skos:prefLabel "Lower Mottled Mudstone Member"@en ;
+.
+
 namedrockunit:LNG
     a skos:Concept ;
     lexicon:hasDefinitionStatus <http://data.bgs.ac.uk/id/Lexicon/DefinitionStatus/PNDUPG> ;
@@ -438226,6 +438166,43 @@ namedrockunit:LTND
     skos:inScheme lexicon:NamedRockUnit ;
     skos:notation "LTND"@en ;
     skos:prefLabel "Lawthorn Diamicton Member"@en ;
+.
+
+namedrockunit:LUMM
+    a skos:Concept ;
+    lexicon:hasBroaderPredominantAge <http://data.bgs.ac.uk/id/Geochronology/Division/S> ;
+    lexicon:hasDefinitionStatus <http://data.bgs.ac.uk/id/Lexicon/DefinitionStatus/INDEX> ;
+    lexicon:hasFormality "Informal"@en ;
+    lexicon:hasLateralEquivalent
+        namedrockunit:LMM ,
+        namedrockunit:UMM ;
+    lexicon:hasLithology
+        <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/MDST> ,
+        <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/SHMDST> ,
+        <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/SLST> ;
+    lexicon:hasLithologyDescription """Mudstone and siltstone with subsidiary shelly mudstone. \r
+\r
+Composite consisting of two or more rock units. See the entries for the constituent units for more information."""@en ;
+    lexicon:hasOldestAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
+    lexicon:hasOldestAgeValue 4.329e+02 ;
+    lexicon:hasPredominantAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
+    lexicon:hasRevisionNumber 0 ;
+    lexicon:hasRockUnitRank <http://data.bgs.ac.uk/id/Lexicon/RockUnitRank/U> ;
+    lexicon:hasTheme <http://data.bgs.ac.uk/id/Lexicon/Theme/BEDRCK> ;
+    lexicon:hasUnitClass <http://data.bgs.ac.uk/id/Lexicon/Class/CMP> ;
+    lexicon:hasYoungestAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
+    lexicon:hasYoungestAgeValue 4.267e+02 ;
+    ref:isOnshoreOffshore "Onshore"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:altLabel
+        "Lower Mottled Mudstone Member"@en ,
+        "Upper Mottled Mudstone Member"@en ;
+    skos:broader namedrockunit:NGF ;
+    skos:definition "Mudstone and siltstone with subsidiary shelly mudstone. Bedrock. Occurs onshore. Formed during the Wenlock Epoch (Silurian Period) (432.9-426.7 Ma BP)."@en ;
+    skos:inScheme lexicon:NamedRockUnit ;
+    skos:notation "LUMM"@en ;
+    skos:prefLabel "Lower Mottled Mudstone Member and Upper Mottled Mudstone Member (Undifferentiated)"@en ;
 .
 
 namedrockunit:LUSA
@@ -452911,6 +452888,45 @@ namedrockunit:UMB
     skos:inScheme lexicon:NamedRockUnit ;
     skos:notation "UMB"@en ;
     skos:prefLabel "Upper Miller's Dale Lava Member"@en ;
+.
+
+namedrockunit:UMM
+    a skos:Concept ;
+    lexicon:hasBroaderPredominantAge <http://data.bgs.ac.uk/id/Geochronology/Division/S> ;
+    lexicon:hasDefinitionStatus <http://data.bgs.ac.uk/id/Lexicon/DefinitionStatus/PNDUPG> ;
+    lexicon:hasFormality "Formal"@en ;
+    lexicon:hasGeographicalDistribution "Not defined."@en ;
+    lexicon:hasLateralEquivalent namedrockunit:LUMM ;
+    lexicon:hasLithology
+        <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/MDST> ,
+        <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/SHMDST> ,
+        <http://data.bgs.ac.uk/id/EarthMaterialClass/RockClassAll/SLST> ;
+    lexicon:hasLithologyDescription "Calcareous siltstone, dark grey to black mudstone and irregular mottled mudstone. Shelly fauna. Massively bedded."@en ;
+    lexicon:hasLowerBoundaryDefinition "Contrasts with the ribbon-banded silty mudstones of the Nantglyn Flags."@en ;
+    lexicon:hasMapNotation "UMM"@en ;
+    lexicon:hasObsoleteEquivalent namedrockunit:H2294 ;
+    lexicon:hasOldestAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
+    lexicon:hasOldestAgeValue 4.329e+02 ;
+    lexicon:hasPredominantAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
+    lexicon:hasRevisionNumber 0 ;
+    lexicon:hasRockUnitRank <http://data.bgs.ac.uk/id/Lexicon/RockUnitRank/M> ;
+    lexicon:hasTheme <http://data.bgs.ac.uk/id/Lexicon/Theme/BEDRCK> ;
+    lexicon:hasThicknessDescription "12 - 64m"@en ;
+    lexicon:hasUnitClass <http://data.bgs.ac.uk/id/Lexicon/Class/LS> ;
+    lexicon:hasUpperBoundaryDefinition "Contrasts with the ribbon-banded silty mudstones of the Nantglyn Flags."@en ;
+    lexicon:hasYoungestAge <http://data.bgs.ac.uk/id/Geochronology/Division/SW> ;
+    lexicon:hasYoungestAgeValue 4.267e+02 ;
+    ref:isOnshoreOffshore "Onshore"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/Lexicon/NamedRockUnit"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:altLabel
+        "Lower Mottled Mudstone Member and Upper Mottled Mudstone Member (Undifferentiated)"@en ,
+        "Mottled Mudstones [Obsolete: use UMM, LMM]"@en ;
+    skos:broader namedrockunit:NGF ;
+    skos:definition "Mudstone, shelly mudstone and siltstone. Stratified bedrock. Occurs onshore. Deposited during the Wenlock Epoch (Silurian Period) (432.9-426.7 Ma BP)."@en ;
+    skos:inScheme lexicon:NamedRockUnit ;
+    skos:notation "UMM"@en ;
+    skos:prefLabel "Upper Mottled Mudstone Member"@en ;
 .
 
 namedrockunit:UMS
@@ -486106,7 +486122,7 @@ namedrockunit:NYNG
     reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
     skos:altLabel
         "Nant-Ysgollen Mudstone Formation and Nantglyn Flags Formation (Undifferentiated) [Obsolete: use NYNG]"@en ,
-        "Nant-Ysgollon Mudstone Formation"@en ,
+        "Nant-ysgollon Mudstone Formation"@en ,
         "Nantglyn Flags Formation"@en ,
         "Nantglyn Flags Formation and Nant-Ysgollon Mudstone Formation (Undifferentiated) [Duplicate: use NYNG]"@en ;
     skos:definition "Bedrock. Occurs onshore. Formed during the Wenlock Epoch - to - Ludlow Epoch (Silurian Period) (432.9-422.7 Ma BP)."@en ;
@@ -502717,7 +502733,7 @@ namedrockunit:NYG
     skos:inScheme lexicon:NamedRockUnit ;
     skos:narrower namedrockunit:BANW ;
     skos:notation "NYG"@en ;
-    skos:prefLabel "Nant-Ysgollon Mudstone Formation"@en ;
+    skos:prefLabel "Nant-ysgollon Mudstone Formation"@en ;
     skos:topConceptOf lexicon:NamedRockUnit ;
 .
 
