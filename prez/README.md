@@ -60,7 +60,7 @@ Sub-catalogue: <http://data.bgs.ac.uk/ref/BGSSpatial> BGS Spatial Datasets ([`ca
 | [Offshore Mud Plasticity](vocabs/OffshoreMudPlasticity.ttl) | <http://data.bgs.ac.uk/ref/OffshoreMudPlasticity> | 4 | 54 | 2026-12-07T13:22:43Z |
 | [Offshore Navigation Equipment](vocabs/OffshoreNavigationEquipment.ttl) | <http://data.bgs.ac.uk/ref/OffshoreNavigationEquipment> | 25 | 264 | 2026-12-07T13:22:43Z |
 | [Offshore Paper Form Type](vocabs/OffshorePaperFormType.ttl) | <http://data.bgs.ac.uk/ref/OffshorePaperFormType> | 27 | 284 | 2026-12-07T13:22:43Z |
-| [Offshore Property Source](vocabs/OffshorePropertySource.ttl) | <http://data.bgs.ac.uk/ref/OffshorePropertySource> | 23 | 244 | 2026-12-07T13:22:43Z |
+| [Offshore Property Source](vocabs/OffshorePropertySource.ttl) | <http://data.bgs.ac.uk/ref/OffshorePropertySource> | 24 | 254 | 2026-12-17T09:03:01Z |
 | [Offshore Property Type](vocabs/OffshorePropertyType.ttl) | <http://data.bgs.ac.uk/ref/OffshorePropertyType> | 295 | 2964 | 2026-12-07T13:22:43Z |
 | [Offshore Sample Method](vocabs/OffshoreSampleMethod.ttl) | <http://data.bgs.ac.uk/ref/OffshoreSampleMethod> | 37 | 384 | 2026-12-07T13:22:43Z |
 | [Offshore Sample Success](vocabs/OffshoreSampleSuccess.ttl) | <http://data.bgs.ac.uk/ref/OffshoreSampleSuccess> | 5 | 64 | 2026-12-07T13:22:43Z |
@@ -380,7 +380,7 @@ Sub-catalogue: <http://data.bgs.ac.uk/ref/BGSSpatial> BGS Spatial Datasets ([`ca
 
 | Other dataset | Named graph | Triples | Version |
 |:--|:--|--:|:--|
-| [BGS discovery metadata (data holdings)](graphs/DiscoveryMetadata.ttl) | <http://data.bgs.ac.uk/ref/DiscoveryMetadata> | 8046 | 2026-12-16T09:02:50Z |
+| [BGS discovery metadata (data holdings)](graphs/DiscoveryMetadata.ttl) | <http://data.bgs.ac.uk/ref/DiscoveryMetadata> | 8040 | 2026-12-17T09:03:01Z |
 | [Registry statuses (AGLDWG)](graphs/RegistryStatuses.ttl) | <http://data.bgs.ac.uk/ref/reg-statuses> | 167 | 2026-11-03T11:14:26Z |
 
 Labels: [`background/labels.ttl`](background/labels.ttl) (8224 triples), loaded into the `http://background` graph.

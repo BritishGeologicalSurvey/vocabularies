@@ -283,6 +283,18 @@ offshorepropertysource:PSANMB
     skos:topConceptOf ref:OffshorePropertySource ;
 .
 
+offshorepropertysource:SB2BGE
+    a skos:Concept ;
+    rdfs:label "BoGe: TCE Seabed GeoMaP project 2026-2027"@en ;
+    dcterms:source "http://data.bgs.ac.uk/ref/OffshorePropertySource"^^xsd:anyURI ;
+    reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
+    skos:definition "Geological and geotechnical data compiled for the The Crown Estate Seabed GeoMaP (Seabed Geology 2) project. Data derived by digitisation and interpretation of borehole logs and reports from BGS records and the Marine Data Exchange (MDE)."@en ;
+    skos:inScheme ref:OffshorePropertySource ;
+    skos:notation "SB2BGE"@en ;
+    skos:prefLabel "BoGe: TCE Seabed GeoMaP project 2026-2027"@en ;
+    skos:topConceptOf ref:OffshorePropertySource ;
+.
+
 <http://data.bgs.ac.uk/id/org/bgs>
     a schema:Organization ;
     schema:name "British Geological Survey" ;
@@ -294,7 +306,7 @@ ref:OffshorePropertySource
     dcterms:created "2010-09-09"^^xsd:date ;
     dcterms:creator <http://data.bgs.ac.uk/id/org/bgs> ;
     dcterms:identifier "http://data.bgs.ac.uk/ref/OffshorePropertySource"^^xsd:anyURI ;
-    dcterms:modified "2026-07-06"^^xsd:date ;
+    dcterms:modified "2026-12-16"^^xsd:date ;
     dcterms:publisher <http://data.bgs.ac.uk/id/org/bgs> ;
     reg:status <https://linked.data.gov.au/def/reg-statuses/stable> ;
     skos:definition "Dictionary of source of properties (the data domain) for the Coastal and Marine Database e.g. sample data may be PSA (Partical Size Analysis), GEOL (Geological) or GTCH (Geotechnical)."@en ;
@@ -321,7 +333,8 @@ ref:OffshorePropertySource
         offshorepropertysource:MGADJ ,
         offshorepropertysource:PSA ,
         offshorepropertysource:PSALEG ,
-        offshorepropertysource:PSANMB ;
+        offshorepropertysource:PSANMB ,
+        offshorepropertysource:SB2BGE ;
     skos:historyNote "Created for internal use in corporate BGS relational database (dictionary table DIC_CMD_PROPERTY_SOURCE)"@en ;
     skos:prefLabel "Offshore Property Source"@en ;
 .
